@@ -2,6 +2,7 @@ import {useEffect, useRef, useState} from 'react';
 import {Download, Moon, Plus, Sun} from 'lucide-react';
 import FlashcardsDeck from './components/FlashcardsDeck';
 import GrammarExercises from './components/GrammarExercises';
+import HomeLanding from './components/HomeLanding';
 import LearningPath from './components/LearningPath';
 import ScriptureReader from './components/ScriptureReader';
 import {CORPUS_TEXTS} from './data/corpus';
@@ -19,7 +20,7 @@ import type {
   WordBreakdown,
 } from './types/sanskrit';
 
-type ActiveView = 'reader' | 'learn' | 'flashcards' | 'grammar';
+type ActiveView = 'home' | 'reader' | 'learn' | 'flashcards' | 'grammar';
 
 const STORAGE_KEYS = {
   theme: 'vakya_theme_v1',
@@ -60,7 +61,7 @@ function loadJson<T>(key: string, fallback: T): T {
 }
 
 export default function App() {
-  const [activeView, setActiveView] = useState<ActiveView>('reader');
+  const [activeView, setActiveView] = useState<ActiveView>('home');
   const [theme, setTheme] = useState<'light' | 'dark'>(() =>
     loadJson<'light' | 'dark'>(STORAGE_KEYS.theme, 'light'),
   );
@@ -357,7 +358,7 @@ export default function App() {
           {/* Zone 1: Single text element wordmark */}
           <button
             type="button"
-            onClick={() => setActiveView('reader')}
+            onClick={() => setActiveView('home')}
             className="font-display text-lg sm:text-2xl font-semibold text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap shrink-0 text-left inline-flex items-baseline gap-1.5"
           >
             <span>Prajñā</span>
@@ -366,13 +367,14 @@ export default function App() {
             </span>
           </button>
 
-          {/* Zone 2: 4 concise single-line text links */}
+          {/* Zone 2: 5 concise single-line text links */}
           <nav
             aria-label="Primary workspace navigation"
             className="flex items-center gap-2 sm:gap-7"
           >
             {(
               [
+                ['home', 'Home'],
                 ['reader', 'Reader'],
                 ['learn', 'Learn'],
                 ['flashcards', 'Flashcards'],
@@ -573,6 +575,19 @@ export default function App() {
 
       {/* Main Content */}
       <main className="flex-1 max-w-[1280px] w-full mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 min-w-0">
+        {activeView === 'home' && (
+          <HomeLanding
+            texts={mergedTexts}
+            onSelectView={setActiveView}
+            onSelectText={(id) => {
+              setSelectedTextId(id);
+              setActiveView('reader');
+            }}
+            completedModuleCount={completedModuleIds.length}
+            totalFlashcards={flashcards.length}
+          />
+        )}
+
         {activeView === 'learn' && (
           <LearningPath
             texts={mergedTexts}

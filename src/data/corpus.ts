@@ -1049,6 +1049,114 @@ export const CORPUS_TEXTS: ScriptureText[] = [
       },
     ],
   },
+  {
+    id: 'panchatantra-mitrabheda',
+    title: 'Pañcatantra (Mitrabheda)',
+    sanskritTitle: 'पञ्चतन्त्रम् (मित्रभेदः)',
+    category: 'Fables & Stories / Niti Shastra',
+    subTitle: 'The Tale of the Monkey and the Wedge (वानरकीलप्रसङ्गः)',
+    description:
+      'Classic Sanskrit animal fable prose from Viṣṇuśarman illustrating practical statecraft, cause-and-effect thinking, and unwise interference.',
+    verses: [
+      {
+        id: 'pt-1-para-1',
+        ref: 'Mitrabheda Kathā 1',
+        sectionTitle: 'Paragraph 1 — The Carpenter and the Wedge',
+        devanagari:
+          'कस्मिंश्चिद्वने कश्चित् काष्ठकारः स्वगृहनिर्माणार्थं महन्तं वृक्षं करपत्रेण द्विधा छिनत्ति स्म।\nतदा तस्य मध्याह्ने भोजनवेला अभवत्। स च काष्ठस्य मध्ये खण्डितं काष्ठं स्थापयित्वा भोजनार्थं गृहं गतः।',
+        iast: 'kasmiṃścid vane kaścit kāṣṭhakāraḥ svagṛhanirmānārthaṃ mahantaṃ vṛkṣaṃ karapatreṇa dvidhā chinatti sma |\ntadā tasya madhyāhne bhojanavelā abhavat | sa ca kāṣṭhasya madhye khaṇḍitaṃ kāṣṭhaṃ sthāpayitvā bhojanārthaṃ gṛhaṃ gataḥ ||',
+        padaccheda: 'कस्मिन् । चित् । वने । कः । चित् । काष्ठकारः । स्वगृहनिर्माणार्थम् । महन्तम् । वृक्षम् । करपत्रेण । द्विधा । छिनत्ति । स्म । तदा । तस्य । मध्याह्ने । भोजनवेला । अभवत् । सः । च । काष्ठस्य । मध्ये । खण्डितम् । काष्ठम् । स्थापयित्वा । भोजनार्थम् । गृहम् । गतः ॥',
+        anvaya: 'कस्मिंश्चिद् वने कश्चित् काष्ठकारः स्वगृहनिर्माणार्थं करपत्रेण महन्तं वृक्षं द्विधा छिनत्ति स्म । तदा तस्य मध्याह्ने भोजनवेला अभवत् । स च काष्ठस्य मध्ये खण्डितं काष्ठं (कीलम्) स्थापयित्वा भोजनार्थं गृहं गतः ।',
+        translation:
+          'In a certain forest, a carpenter was cutting a large tree in two with a saw for building his house. Then midday mealtime arrived for him. He placed a wooden wedge into the middle of the cut log and went home for his meal.',
+        words: [
+          { word: 'काष्ठकारः', iast: 'kāṣṭhakāraḥ', rootOrStem: 'काष्ठकार (kāṣṭhakāra)', grammarTag: 'Prathamā Ekavacana, M.', meaning: 'carpenter' },
+          { word: 'करपत्रेण', iast: 'karapatreṇa', rootOrStem: 'करपत्र (karapatra)', grammarTag: 'Tṛtīyā Ekavacana, N.', meaning: 'with a saw (hand-leaf)' },
+          { word: 'छिनत्ति', iast: 'chinatti', rootOrStem: 'छिद् (chid, 7P)', grammarTag: 'Laṭ (Present), 3rd Sg.', meaning: 'cuts, splits' },
+          { word: 'स्थापयित्वा', iast: 'sthāpayitvā', rootOrStem: 'स्था + णिच् + क्त्वा', grammarTag: 'Avyaya (Gerund)', meaning: 'having placed / inserted' }
+        ]
+      },
+      {
+        id: 'pt-1-para-2',
+        ref: 'Mitrabheda Kathā 2',
+        sectionTitle: 'Paragraph 2 — The Intrusion of the Monkeys',
+        devanagari:
+          'तस्मिन्नन्तरे वानराणां यूथं तत्र समागतम्।\nतस्मिन् यूथे एको मर्कटः अतिचपलः आसीत्। स च तस्य वृक्षस्योपरि उपविश्य तं काष्ठकीलम् करेण अकर्षत्।',
+        iast: 'tasminnantare vānarāṇāṃ yūthaṃ tatra samāgatam |\ntasmin yūthe eko markaṭaḥ aticapalaḥ āsīt | sa ca tasya vṛkṣasyopari upaviśya taṃ kāṣṭhakīlam kareṇa akarṣat ||',
+        padaccheda: 'तस्मिन् । अन्तरे । वानराणाम् । यूथम् । तत्र । समागतम् । तस्मिन् । यूथे । एकः । मर्कटः । अतिचपलः । आसीत् । सः । च । तस्य । वृक्षस्य । उपरि । उपविश्य । तम् । काष्ठकीलम् । करेण । अकर्षत् ॥',
+        anvaya: 'तस्मिन्नन्तरे वानराणां यूथं तत्र समागतम् । तस्मिन् यूथे एको मर्कटः अतिचपल आसीत् । स च तस्य वृक्षस्योपरि उपविश्य तं काष्ठकीलम् करेण अकर्षत् ।',
+        translation:
+          'In the meantime, a troop of monkeys arrived there. In that troop, one monkey was extremely restless. He sat upon that tree and pulled out the wooden wedge with his hand.',
+        words: [
+          { word: 'वानराणाम्', iast: 'vānarāṇām', rootOrStem: 'वानर (vānara)', grammarTag: 'Ṣaṣṭhī Bahuvacana, M.', meaning: 'of the monkeys' },
+          { word: 'अतिचपलः', iast: 'aticapalaḥ', rootOrStem: 'अतिचपल (aticapala)', grammarTag: 'Prathamā Ekavacana, M.', meaning: 'extremely restless / fickle' },
+          { word: 'अकर्षत्', iast: 'akarṣat', rootOrStem: 'कृष् (kṛṣ, 1P)', grammarTag: 'Laṅ (Imperfect), 3rd Sg.', meaning: 'pulled, dragged' }
+        ]
+      },
+      {
+        id: 'pt-1-para-3',
+        ref: 'Mitrabheda Kathā 3',
+        sectionTitle: 'Paragraph 3 — The Foolish Intermeddling and Result',
+        devanagari:
+          'कीलके कृष्टे सति काष्ठखण्डद्वयं सम्यक् संलग्नि अभवत्। तेन वानरस्य पुच्छं तन्मध्ये पीडितम् अभवत्।\nस च मर्कटः वेदनया मूर्च्छितो जातः। अतोऽनधिकृतचेष्टा न कर्तव्या इति नीतिः।',
+        iast: 'kīlake kṛṣṭe sati kāṣṭhakhaṇḍadvayaṃ samyak saṃlagni abhavat | tena vānarasya pucchaṃ tanmadhye pīḍitam abhavat |\nsa ca markaṭaḥ vedanayā mūrcchito jātaḥ | ato ’nadhikṛtaceṣṭā na kartavyā iti nītiḥ ||',
+        padaccheda: 'कीले । कृष्टे । सति । काष्ठखण्डद्वयम् । सम्यक् । संलग्नि । अभवत् । तेन । वानरस्य । पुच्छम् । तत् । मध्ये । पीडितम् । अभवत् । सः । च । मर्कटः । वेदनया । मूर्च्छितः । जातः । अतः । अनधिकृतचेष्टा । न । कर्तव्या । इति । नीतिः ॥',
+        anvaya: 'कीले कृष्टे सति काष्ठखण्डद्वयं संलग्ग्मम् अभवत् । तेन वानरस्य पुच्छं तन्मध्ये पीडितम् अभवत् । स च मर्कटः वेदनया मूर्च्छितो जातः । अतः अनधिकृतचेष्टा न कर्तव्या इति नीतिः ।',
+        translation:
+          'When the wedge was pulled out, the two pieces of wood snapped back together tightly. Thereby the tail of the monkey was crushed in the middle. That monkey fainted from the pain. Hence the moral: one should not meddle in matters where one has no authority or business.',
+        words: [
+          { word: 'कृष्टे सति', iast: 'kṛṣṭe sati', rootOrStem: 'कृष् + सति (Sati Saptamī)', grammarTag: 'Locative Absolute', meaning: 'when pulled / extracted' },
+          { word: 'वेदनया', iast: 'vedanayā', rootOrStem: 'वेदना (vedanā)', grammarTag: 'Tṛtīyā Ekavacana, F.', meaning: 'by pain / agony' },
+          { word: 'कर्तव्या', iast: 'kartavyā', rootOrStem: 'कृ + तव्यत्', grammarTag: 'Kṛtya Participle, Nom. Sg. F.', meaning: 'to be done / undertaken' }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'hitopadesha-suvarna',
+    title: 'Hitopadeśa (Suvarṇa-Haṃsa)',
+    sanskritTitle: 'हितोपदेशः (सुवर्णहंस कथा)',
+    category: 'Fables & Stories / Niti Shastra',
+    subTitle: 'The Golden-Feathered Swan and the Poor Brāhmaṇa',
+    description:
+      'Classic Sanskrit moral fable prose on gratitude, contentment, and the danger of greed.',
+    verses: [
+      {
+        id: 'hit-1-para-1',
+        ref: 'Hitopadeśa Kathā 1',
+        sectionTitle: 'Paragraph 1 — The Impoverished Brāhmaṇa',
+        devanagari:
+          'कस्मिंश्चिद् अधिष्ठाने एको दरिद्रो ब्राह्मणो वसति स्म।\nतस्य कुटुम्बभारोऽतीव काठिन्येनाभवत्। एकदा स ब्राह्मणः प्रातर्काले देवपूजां कृत्वा सरसस्तटे चिन्तान्वितो उपविष्टः।',
+        iast: 'kasmiṃścid adhiṣṭhāne eko daridro brāhmaṇo vasati sma |\ntasya kuṭumbabhāro ’tīva kāṭhinyenābhavat | ekadā sa brāhmaṇaḥ prātarkāle devapūjāṃ kṛtvā sarasastaṭe cintānvito upaviṣṭaḥ ||',
+        padaccheda: 'कस्मिन् । चित् । अधिष्ठाने । एकः । दरिद्रः । ब्राह्मणः । वसति । स्म । तस्य । कुटुम्बभारः । अतिव । काठिन्येनाभवत् । एकदा । सः । ब्राह्मणः । प्रातर्काले । देवपूजाम् । कृत्वा । सरसः । तटे । चिन्तान्वितः । उपविष्टः ॥',
+        anvaya: 'कस्मिंश्चिद् अधिष्ठाने एको दरिद्रो ब्राह्मणो वसति स्म । तस्य कुटुम्बभारोऽतीव काठिन्येनाभवत् । एकदा स ब्राह्मणः प्रातर्काले देवपूजां कृत्वा सरसस्तटे चिन्तान्वित उपविष्टः ।',
+        translation:
+          'In a certain town, a poor Brāhmaṇa lived. The burden of supporting his family became extremely difficult. Once that Brāhmaṇa, after performing morning worship, sat full of anxiety on the bank of a lake.',
+        words: [
+          { word: 'दरिद्रः', iast: 'daridraḥ', rootOrStem: 'दरिद्र (daridra)', grammarTag: 'Prathamā Ekavacana, M.', meaning: 'poor, impoverished' },
+          { word: 'कुटुम्बभारः', iast: 'kuṭumbabhāraḥ', rootOrStem: 'कुटुम्ब + भार', grammarTag: 'Ṣaṣṭhī Tatpuruṣa, Nom. Sg. M.', meaning: 'burden of family maintenance' },
+          { word: 'चिन्तान्वितः', iast: 'cintānvitaḥ', rootOrStem: 'चिन्ता + अन्वित', grammarTag: 'Prathamā Ekavacana, M.', meaning: 'filled with worry / anxiety' }
+        ]
+      },
+      {
+        id: 'hit-1-para-2',
+        ref: 'Hitopadeśa Kathā 2',
+        sectionTitle: 'Paragraph 2 — The Golden Swan’s Gift',
+        devanagari:
+          'तत्र सरसि एकः सुवर्णहंसः समागत्य अवदत्—"भो ब्राह्मण! अहं तव दुःलं दृष्ट्वा प्रसीदामि। मदीयपक्षाणां स्वर्णैकं पिण्डं गृह्णित्वा स्वकुटुम्बं पोषय।"',
+        iast: 'tatra sarasi ekaḥ suvarṇahaṃsaḥ samāgatya avadat — "bho brāhmaṇa! ahaṃ tava duḥkhaṃ dṛṣṭvā prasīdāmi | madīyapakṣāṇaṃ svarṇaikaṃ piṇḍaṃ gṛhṇitvā svakuṭumbaṃ poṣaya" ||',
+        padaccheda: 'तत्र । सरसि । एकः । सुवर्णहंसः । समागत्य । अवदत् । भोः । ब्राह्मण । अहम् । तव । दुःखम् । दृष्ट्वा । प्रसीदामि । मदीयपक्षाणाम् । स्वर्णैकम् । पिण्डम् । गृह्णित्वा । स्वकुटुम्बम् । पोषय ॥',
+        anvaya: 'तत्र सरसि एकः सुवर्णहंसः समागत्य अवदत् — "भो ब्राह्मण ! अहं तव दुःखं दृष्ट्वा प्रसीदामि । मदीयपक्षाणां स्वर्णैकं पिण्डं गृह्णित्वा स्वकुटुम्बं पोषय।"',
+        translation:
+          'In that lake, a golden swan arrived and said: "O Brāhmaṇa! Seeing your sorrow, I am pleased. Taking a golden feather from my wings, nourish your family."',
+        words: [
+          { word: 'सुवर्णहंसः', iast: 'suvarṇahaṃsaḥ', rootOrStem: 'सुवर्ण + हंस', grammarTag: 'Prathamā Ekavacana, M.', meaning: 'golden swan' },
+          { word: 'समागत्य', iast: 'samāgatya', rootOrStem: 'सम् + आ + गम् + ल्यप्', grammarTag: 'Avyaya (Gerund)', meaning: 'having arrived' },
+          { word: 'पोषय', iast: 'poṣaya', rootOrStem: 'पुष् + णिच् (poṣay)', grammarTag: 'Loṭ (Imperative), 2nd Sg.', meaning: 'nourish! sustain!' }
+        ]
+      }
+    ]
+  }
 ];
 
 export function stripVedicAccents(text: string): string {

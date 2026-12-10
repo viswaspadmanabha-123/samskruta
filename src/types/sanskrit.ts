@@ -52,7 +52,14 @@ export interface ScriptureText {
   id: string;
   title: string;
   sanskritTitle: string;
-  category: 'Upaniṣad' | 'Itihāsa / Gītā' | 'Advaita' | 'Stotra' | 'Veda (Yajurveda)';
+  category:
+    | 'Upaniṣad'
+    | 'Itihāsa / Gītā'
+    | 'Advaita'
+    | 'Stotra'
+    | 'Veda (Yajurveda)'
+    | 'Fables & Stories / Niti Shastra'
+    | 'Classical Prose & Kathā';
   vedaTradition?: string;
   subTitle: string;
   description: string;
