@@ -1,0 +1,1484 @@
+{
+  "level": 1,
+  "id": "level-01",
+  "tier": "beginner",
+  "title": "Level 01 · Script, Śikṣā & First Words",
+  "sanskritSubtitle": "वर्णमाला · उच्चारणम् · प्रथमशब्दाः",
+  "description": "Learn Devanāgarī vowels, consonant articulation places (स्थानम्), starter vocabulary, and two-word sentences from scratch.",
+  "lessons": [
+    {
+      "id": "l1-01-vowels",
+      "title": "Vowels (स्वराः): Short, Long & Compound",
+      "intro": "Learn the 13 primary Sanskrit vowels, why vowel length (1 vs 2 mātrās) changes meaning, and where each sound resonates.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sanskrit distinguishes vowel quantity. In basic teaching, ह्रस्व (short) vowels are typically one mātrā and दीर्घ (long) vowels two mātrās. Do not treat length as optional decoration: it can distinguish forms and affect metre. Pluta (protracted) vowels occur in specialised contexts and are not simply ordinary long vowels."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Letter",
+            "IAST",
+            "Place (स्थानम्)",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "अ",
+              "a",
+              "kaṇṭhya",
+              "short a"
+            ],
+            [
+              "इ",
+              "i",
+              "tālavya",
+              "short i"
+            ],
+            [
+              "उ",
+              "u",
+              "oṣṭhya",
+              "short u"
+            ],
+            [
+              "ऋ",
+              "ṛ",
+              "mūrdhanya",
+              "vocalic r"
+            ],
+            [
+              "ऌ",
+              "ḷ",
+              "dantya",
+              "vocalic l; uncommon"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Letter",
+            "IAST",
+            "Place (स्थानम्)",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "आ",
+              "ā",
+              "kaṇṭhya",
+              "long ā"
+            ],
+            [
+              "ई",
+              "ī",
+              "tālavya",
+              "long ī"
+            ],
+            [
+              "ऊ",
+              "ū",
+              "oṣṭhya",
+              "long ū"
+            ],
+            [
+              "ॠ",
+              "ṝ",
+              "mūrdhanya",
+              "long vocalic r; uncommon"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Letter",
+            "IAST",
+            "Place (स्थानम्)",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "ए",
+              "e",
+              "kaṇṭhatālavya",
+              "throat–palate"
+            ],
+            [
+              "ऐ",
+              "ai",
+              "kaṇṭhatālavya",
+              "throat–palate"
+            ],
+            [
+              "ओ",
+              "o",
+              "kaṇṭhoṣṭhya",
+              "throat–lips"
+            ],
+            [
+              "औ",
+              "au",
+              "kaṇṭhoṣṭhya",
+              "throat–lips"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "नरः · नाराः | दिनम् · दीनम्",
+          "iast": "naraḥ · nārāḥ | dinam · dīnam",
+          "meaning": "Short vs. long vowels change meaning completely (ह्रस्व vs. दीर्घ)",
+          "pairs": [
+            {
+              "dev": "नरः / नाराः",
+              "gloss": "man (short a) vs. men (long ā)"
+            },
+            {
+              "dev": "दिनम् / दीनम्",
+              "gloss": "day (short i) vs. distressed/humble (long ī)"
+            },
+            {
+              "dev": "कुलम् / कूलम्",
+              "gloss": "family/clan (short u) vs. riverbank (long ū)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ऋषिः · देवः · ऐश्वर्यम् · औषधम्",
+          "iast": "ṛṣiḥ · devaḥ · aiśvaryam · auṣadham",
+          "meaning": "Vocalic ऋ (ṛ) and Sandhyakṣara (diphthong) vowels ए, ऐ, ओ, औ in everyday words",
+          "pairs": [
+            {
+              "dev": "ऋषिः (ṛṣiḥ)",
+              "gloss": "sage — syllabic retroflex vowel ऋ"
+            },
+            {
+              "dev": "देवः (devaḥ)",
+              "gloss": "god — long guṇa vowel ए (e)"
+            },
+            {
+              "dev": "ऐश्वर्यम् (aiśvaryam)",
+              "gloss": "sovereignty — vṛddhi diphthong ऐ (ai)"
+            },
+            {
+              "dev": "औषधम् (auṣadham)",
+              "gloss": "medicine — vṛddhi diphthong औ (au)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-02-consonants",
+      "title": "Consonant Matrix (व्यञ्जनानि) by Place of Articulation",
+      "intro": "Sanskrit arranges 25 stop consonants scientifically from throat to lips in five rows of five.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Traditional descriptions classify sounds by their principal place of articulation: kaṇṭhya (throat/velar region), tālavya (palatal), mūrdhanya (retroflex/cerebral), dantya (dental) and oṣṭhya (labial). Some vowels and consonants are described as having combined places."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Articulation Place",
+            "Devanāgarī Row",
+            "IAST",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "कण्ठ्य · kaṇṭhya",
+              "क ख ग घ ङ",
+              "ka kha ga gha ṅa",
+              "Velar / throat-region stops"
+            ],
+            [
+              "तालव्य · tālavya",
+              "च छ ज झ ञ",
+              "ca cha ja jha ña",
+              "Palatal stops"
+            ],
+            [
+              "मूर्धन्य · mūrdhanya",
+              "ट ठ ड ढ ण",
+              "ṭa ṭha ḍa ḍha ṇa",
+              "Retroflex stops"
+            ],
+            [
+              "दन्त्य · dantya",
+              "त थ द ध न",
+              "ta tha da dha na",
+              "Dental stops"
+            ],
+            [
+              "ओष्ठ्य · oṣṭhya",
+              "प फ ब भ म",
+              "pa pha ba bha ma",
+              "Labial stops"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "The five stop rows each contrast unvoiced unaspirated, unvoiced aspirated, voiced unaspirated, voiced aspirated and nasal sounds. For example: क ख ग घ ङ. Aspiration is an audible breath release, not merely speaking more loudly.",
+              "bold": false
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "कामः · खगः | तातः · तथा | नटः · नतः",
+          "iast": "kāmaḥ · khagaḥ | tātaḥ · tathā | naṭaḥ · nataḥ",
+          "meaning": "Unaspirated (अल्पप्राण) vs. aspirated (महाप्राण) and retroflex (मूर्धन्य) vs. dental (दन्त्य)",
+          "pairs": [
+            {
+              "dev": "क / ख",
+              "gloss": "कामः (desire, light puff) vs. खगः (bird, strong breath)"
+            },
+            {
+              "dev": "त / थ",
+              "gloss": "तातः (father, tongue behind teeth) vs. तथा (so, aspirated)"
+            },
+            {
+              "dev": "ट / त",
+              "gloss": "नटः (actor, tongue curled back) vs. नतः (bowed, dental)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "चन्द्रः · जलम् · ज्ञानम् · फलम् · बलम्",
+          "iast": "candraḥ · jalam · jñānam · phalam · balam",
+          "meaning": "Voiceless vs. voiced stops across palatal (तालव्य) and labial (ओष्ठ्य) rows",
+          "pairs": [
+            {
+              "dev": "च / ज",
+              "gloss": "चन्द्रः (moon, voiceless palatal) vs. जलम् (water, voiced)"
+            },
+            {
+              "dev": "फ / ब",
+              "gloss": "फलम् (fruit, aspirated ph — not English f!) vs. बलम् (strength)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-03-semivowels-sibilants",
+      "title": "Semivowels, Sibilants, Anusvāra & Visarga",
+      "intro": "Complete the Devanāgarī sound system with य र ल व, श ष स ह, ं (anusvāra), and ः (visarga).",
+      "blocks": [
+        {
+          "type": "example",
+          "dev": "य र ल व",
+          "iast": "ya ra la va",
+          "meaning": "अन्तःस्थाः — semivowels",
+          "extra": [
+            {
+              "text": "Traditionally associated with palate, retroflex region, teeth and teeth/lips respectively."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "श ष स ह",
+          "iast": "śa ṣa sa ha",
+          "meaning": "ऊष्माणः — sibilants and breath sound",
+          "extra": [
+            {
+              "text": "Palatal ś, retroflex ṣ, dental s and throat h."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ं ः",
+          "iast": "ṃ ḥ",
+          "meaning": "अयोगवाहाः — additional signs",
+          "extra": [
+            {
+              "text": "Anusvāra and visarga. Their phonetic realisation is context- and tradition-sensitive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-04-first-words",
+      "title": "First 37 Words & Two-Word Sentences",
+      "intro": "Practice reading your very first Sanskrit nouns and present-tense verbs directly in Devanāgarī.",
+      "blocks": [
+        {
+          "type": "example",
+          "dev": "रामः पठति। सीता लिखति।",
+          "iast": "rāmaḥ paṭhati. sītā likhati.",
+          "meaning": "Rāma reads. Sītā writes.",
+          "pairs": [
+            {
+              "dev": "रामः",
+              "gloss": "Rāma (subject, masculine nominative singular)"
+            },
+            {
+              "dev": "पठति",
+              "gloss": "reads (present tense, 3rd person singular)"
+            },
+            {
+              "dev": "सीता",
+              "gloss": "Sītā (subject, feminine nominative singular)"
+            },
+            {
+              "dev": "लिखति",
+              "gloss": "writes (present tense, 3rd person singular)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Use the Vocabulary Deck and Practice Passages tabs below to save these 37 starter words straight to your Flashcards.",
+              "bold": false
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "iast": "bālakaḥ phalam khādati.",
+          "meaning": "The boy eats a fruit.",
+          "pairs": [
+            {
+              "dev": "बालकः",
+              "gloss": "boy (nominative singular subject)"
+            },
+            {
+              "dev": "फलम्",
+              "gloss": "fruit (accusative singular object)"
+            },
+            {
+              "dev": "खादति",
+              "gloss": "eats (present tense 3rd singular)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गुरुः शिष्यम् वदति। शिष्यः पुस्तकम् पठति।",
+          "iast": "guruḥ śiṣyam vadati. śiṣyaḥ pustakam paṭhati.",
+          "meaning": "The teacher speaks to the student. The student reads a book.",
+          "pairs": [
+            {
+              "dev": "गुरुः / शिष्यम्",
+              "gloss": "teacher (subject -ः) / student (object -म्)"
+            },
+            {
+              "dev": "शिष्यः / पुस्तकम्",
+              "gloss": "student (subject -ः) / book (object -म्)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl1-q01",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which letter is the short vowel a?",
+      "options": [
+        "अ",
+        "आ",
+        "इ",
+        "ई"
+      ],
+      "answer": 0,
+      "explanation": "अ is short a; आ is long ā."
+    },
+    {
+      "id": "lvl1-q02",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which letter is long ī?",
+      "options": [
+        "इ",
+        "ई",
+        "उ",
+        "ऊ"
+      ],
+      "answer": 1,
+      "explanation": "ई is long ī; इ is short i."
+    },
+    {
+      "id": "lvl1-q03",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which letter represents ṛ?",
+      "options": [
+        "ऋ",
+        "ॠ",
+        "ए",
+        "ऐ"
+      ],
+      "answer": 0,
+      "explanation": "ऋ represents vocalic ṛ."
+    },
+    {
+      "id": "lvl1-q04",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which is the diphthong ai?",
+      "options": [
+        "ए",
+        "ऐ",
+        "ओ",
+        "औ"
+      ],
+      "answer": 1,
+      "explanation": "ऐ is ai."
+    },
+    {
+      "id": "lvl1-q05",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which consonant is the first in the ka-group?",
+      "options": [
+        "च",
+        "क",
+        "ट",
+        "त"
+      ],
+      "answer": 1,
+      "explanation": "क is the first consonant of the guttural/ka group."
+    },
+    {
+      "id": "lvl1-q06",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which is a dental consonant?",
+      "options": [
+        "ट",
+        "त",
+        "प",
+        "च"
+      ],
+      "answer": 1,
+      "explanation": "त is dental; ट is retroflex."
+    },
+    {
+      "id": "lvl1-q07",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which is a retroflex consonant?",
+      "options": [
+        "द",
+        "ड",
+        "न",
+        "ब"
+      ],
+      "answer": 1,
+      "explanation": "ड is retroflex."
+    },
+    {
+      "id": "lvl1-q08",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which vowel sign gives the sound ā in का?",
+      "options": [
+        "ि",
+        "ा",
+        "ी",
+        "ु"
+      ],
+      "answer": 1,
+      "explanation": "The sign ा gives ā."
+    },
+    {
+      "id": "lvl1-q09",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "How is कि read?",
+      "options": [
+        "ki",
+        "kī",
+        "ka",
+        "ku"
+      ],
+      "answer": 0,
+      "explanation": "कि is read ki."
+    },
+    {
+      "id": "lvl1-q10",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "How is की read?",
+      "options": [
+        "ki",
+        "kī",
+        "ke",
+        "kai"
+      ],
+      "answer": 1,
+      "explanation": "की is read kī."
+    },
+    {
+      "id": "lvl1-q11",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “boy”?",
+      "options": [
+        "बालिका",
+        "बालकः",
+        "गुरुः",
+        "फलम्"
+      ],
+      "answer": 1,
+      "explanation": "बालकः means boy."
+    },
+    {
+      "id": "lvl1-q12",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “girl”?",
+      "options": [
+        "बालिका",
+        "बालकः",
+        "शिष्यः",
+        "जलम्"
+      ],
+      "answer": 0,
+      "explanation": "बालिका means girl."
+    },
+    {
+      "id": "lvl1-q13",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “fruit”?",
+      "options": [
+        "पुस्तकम्",
+        "फलम्",
+        "जलम्",
+        "गुरुः"
+      ],
+      "answer": 1,
+      "explanation": "फलम् means fruit."
+    },
+    {
+      "id": "lvl1-q14",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “water”?",
+      "options": [
+        "जलम्",
+        "फलम्",
+        "शिष्यः",
+        "सीता"
+      ],
+      "answer": 0,
+      "explanation": "जलम् means water."
+    },
+    {
+      "id": "lvl1-q15",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “teacher”?",
+      "options": [
+        "शिष्यः",
+        "गुरुः",
+        "बालकः",
+        "रामः"
+      ],
+      "answer": 1,
+      "explanation": "गुरुः means teacher."
+    },
+    {
+      "id": "lvl1-q16",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “reads”?",
+      "options": [
+        "लिखति",
+        "पठति",
+        "गच्छति",
+        "पिबति"
+      ],
+      "answer": 1,
+      "explanation": "पठति means reads or studies."
+    },
+    {
+      "id": "lvl1-q17",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “writes”?",
+      "options": [
+        "खादति",
+        "नमति",
+        "लिखति",
+        "अस्ति"
+      ],
+      "answer": 2,
+      "explanation": "लिखति means writes."
+    },
+    {
+      "id": "lvl1-q18",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “goes”?",
+      "options": [
+        "गच्छति",
+        "आगच्छति",
+        "पठति",
+        "क्रीडति"
+      ],
+      "answer": 0,
+      "explanation": "गच्छति means goes."
+    },
+    {
+      "id": "lvl1-q19",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “drinks”?",
+      "options": [
+        "खादति",
+        "पिबति",
+        "नमति",
+        "लिखति"
+      ],
+      "answer": 1,
+      "explanation": "पिबति means drinks."
+    },
+    {
+      "id": "lvl1-q20",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which pronoun means “I”?",
+      "options": [
+        "त्वम्",
+        "अहम्",
+        "एषः",
+        "सा"
+      ],
+      "answer": 1,
+      "explanation": "अहम् means I."
+    },
+    {
+      "id": "lvl1-q21",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which pronoun means “you” (singular)?",
+      "options": [
+        "अहम्",
+        "सा",
+        "त्वम्",
+        "एषः"
+      ],
+      "answer": 2,
+      "explanation": "त्वम् means you, singular."
+    },
+    {
+      "id": "lvl1-q22",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "In रामः पठति, which word is the subject?",
+      "options": [
+        "पठति",
+        "रामः",
+        "Both are verbs",
+        "Neither"
+      ],
+      "answer": 1,
+      "explanation": "रामः is nominative singular and is the subject."
+    },
+    {
+      "id": "lvl1-q23",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "In बालकः फलम् खादति, which is the object?",
+      "options": [
+        "बालकः",
+        "फलम्",
+        "खादति",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "फलम् is the neuter accusative object."
+    },
+    {
+      "id": "lvl1-q24",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "What does रामः पठति mean?",
+      "options": [
+        "Rāma writes",
+        "Rāma reads",
+        "Rāma drinks",
+        "Rāma goes"
+      ],
+      "answer": 1,
+      "explanation": "रामः is Rāma; पठति is reads."
+    },
+    {
+      "id": "lvl1-q25",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "What does सीता लिखति mean?",
+      "options": [
+        "Sītā reads",
+        "Sītā writes",
+        "Sītā comes",
+        "Sītā bows"
+      ],
+      "answer": 1,
+      "explanation": "लिखति means writes."
+    },
+    {
+      "id": "lvl1-q26",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which form means “I read”?",
+      "options": [
+        "पठति",
+        "पठसि",
+        "पठामि",
+        "पठन्ति"
+      ],
+      "answer": 2,
+      "explanation": "पठामि is first-person singular present."
+    },
+    {
+      "id": "lvl1-q27",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which form means “you write”?",
+      "options": [
+        "लिखति",
+        "लिखसि",
+        "लिखामि",
+        "लिखन्ति"
+      ],
+      "answer": 1,
+      "explanation": "लिखसि is second-person singular present."
+    },
+    {
+      "id": "lvl1-q28",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “comes”?",
+      "options": [
+        "गच्छति",
+        "आगच्छति",
+        "नमति",
+        "क्रीडति"
+      ],
+      "answer": 1,
+      "explanation": "आगच्छति means comes or approaches."
+    },
+    {
+      "id": "lvl1-q29",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “bows / salutes”?",
+      "options": [
+        "नमति",
+        "पिबति",
+        "खादति",
+        "पठति"
+      ],
+      "answer": 0,
+      "explanation": "नमति means bows or salutes."
+    },
+    {
+      "id": "lvl1-q30",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which is an indeclinable meaning “and”?",
+      "options": [
+        "अत्र",
+        "इति",
+        "च",
+        "अहम्"
+      ],
+      "answer": 2,
+      "explanation": "च is an indeclinable conjunction meaning and."
+    },
+    {
+      "id": "lvl1-l1-extra-q1",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word means “river”?",
+      "options": [
+        "नदी",
+        "गजः",
+        "गृहम्",
+        "रात्रिः"
+      ],
+      "answer": 0,
+      "explanation": "नदी (nadī) means river."
+    },
+    {
+      "id": "lvl1-l1-extra-q2",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which is the IAST form of पुष्पम्?",
+      "options": [
+        "puṣpam",
+        "puṣpaḥ",
+        "puṣpā",
+        "puṣpe"
+      ],
+      "answer": 0,
+      "explanation": "पुष्पम् is puṣpam."
+    },
+    {
+      "id": "lvl1-l1-extra-q3",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "What does नमस्ते commonly express?",
+      "options": [
+        "Greeting / salutation",
+        "Good night",
+        "A question",
+        "A command"
+      ],
+      "answer": 0,
+      "explanation": "नमस्ते is a greeting or salutation."
+    },
+    {
+      "id": "lvl1-l1-extra-q4",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which mark is the double daṇḍa?",
+      "options": [
+        "॥",
+        "।",
+        "ं",
+        "ः"
+      ],
+      "answer": 0,
+      "explanation": "॥ is the double daṇḍa."
+    },
+    {
+      "id": "lvl1-l1-extra-q5",
+      "level": 1,
+      "levelTitle": "Level 01 · Script, Śikṣā & First Words",
+      "tier": "beginner",
+      "topicTag": "Script & Foundations",
+      "question": "Which word contains a long ā vowel?",
+      "options": [
+        "माता",
+        "मति",
+        "फलम्",
+        "जलम्"
+      ],
+      "answer": 0,
+      "explanation": "माता is mātā, with long ā."
+    }
+  ],
+  "vocabulary": [
+    {
+      "dev": "रामः",
+      "iast": "rāmaḥ",
+      "meaning": "Rāma (masculine name)",
+      "type": "noun",
+      "note": "Masculine, nominative singular; subject form in the example रामः पठति।"
+    },
+    {
+      "dev": "सीता",
+      "iast": "sītā",
+      "meaning": "Sītā (feminine name)",
+      "type": "noun",
+      "note": "Feminine, nominative singular; subject form in सीता लिखति।"
+    },
+    {
+      "dev": "बालकः",
+      "iast": "bālakaḥ",
+      "meaning": "boy",
+      "type": "noun",
+      "note": "Masculine, nominative singular."
+    },
+    {
+      "dev": "बालिका",
+      "iast": "bālikā",
+      "meaning": "girl",
+      "type": "noun",
+      "note": "Feminine, nominative singular."
+    },
+    {
+      "dev": "गुरुः",
+      "iast": "guruḥ",
+      "meaning": "teacher; revered person",
+      "type": "noun",
+      "note": "Masculine, nominative singular."
+    },
+    {
+      "dev": "शिष्यः",
+      "iast": "śiṣyaḥ",
+      "meaning": "student; pupil",
+      "type": "noun",
+      "note": "Masculine, nominative singular."
+    },
+    {
+      "dev": "फलम्",
+      "iast": "phalam",
+      "meaning": "fruit",
+      "type": "noun",
+      "note": "Neuter, nominative/accusative singular; फलम् is the object in बालकः फलम् खादति।"
+    },
+    {
+      "dev": "पुस्तकम्",
+      "iast": "pustakam",
+      "meaning": "book",
+      "type": "noun",
+      "note": "Neuter, nominative/accusative singular."
+    },
+    {
+      "dev": "जलम्",
+      "iast": "jalam",
+      "meaning": "water",
+      "type": "noun",
+      "note": "Neuter, nominative/accusative singular."
+    },
+    {
+      "dev": "पठति",
+      "iast": "paṭhati",
+      "meaning": "reads; studies",
+      "type": "verb",
+      "note": "√पठ्, present tense, third person singular, parasmaipada."
+    },
+    {
+      "dev": "लिखति",
+      "iast": "likhati",
+      "meaning": "writes",
+      "type": "verb",
+      "note": "√लिख्, present tense, third person singular, parasmaipada."
+    },
+    {
+      "dev": "खादति",
+      "iast": "khādati",
+      "meaning": "eats",
+      "type": "verb",
+      "note": "√खाद्, present tense, third person singular, parasmaipada."
+    },
+    {
+      "dev": "पिबति",
+      "iast": "pibati",
+      "meaning": "drinks",
+      "type": "verb",
+      "note": "√पा, present tense, third person singular, parasmaipada; present stem पिब-."
+    },
+    {
+      "dev": "गच्छति",
+      "iast": "gacchati",
+      "meaning": "goes",
+      "type": "verb",
+      "note": "√गम्, present tense, third person singular, parasmaipada."
+    },
+    {
+      "dev": "आगच्छति",
+      "iast": "āgacchati",
+      "meaning": "comes; approaches",
+      "type": "verb",
+      "note": "आ + √गम्, present tense, third person singular, parasmaipada."
+    },
+    {
+      "dev": "क्रीडति",
+      "iast": "krīḍati",
+      "meaning": "plays",
+      "type": "verb",
+      "note": "√क्रीड्, present tense, third person singular, parasmaipada."
+    },
+    {
+      "dev": "नमति",
+      "iast": "namati",
+      "meaning": "bows; salutes",
+      "type": "verb",
+      "note": "√नम्, present tense, third person singular, parasmaipada."
+    },
+    {
+      "dev": "अहम्",
+      "iast": "aham",
+      "meaning": "I",
+      "type": "pronoun",
+      "note": "First-person pronoun, nominative singular."
+    },
+    {
+      "dev": "त्वम्",
+      "iast": "tvam",
+      "meaning": "you (singular)",
+      "type": "pronoun",
+      "note": "Second-person pronoun, nominative singular."
+    },
+    {
+      "dev": "एषः",
+      "iast": "eṣaḥ",
+      "meaning": "this (masculine)",
+      "type": "pronoun",
+      "note": "Demonstrative pronoun, masculine nominative singular."
+    },
+    {
+      "dev": "सा",
+      "iast": "sā",
+      "meaning": "that / she (feminine)",
+      "type": "pronoun",
+      "note": "Demonstrative pronoun, feminine nominative singular."
+    },
+    {
+      "dev": "अस्ति",
+      "iast": "asti",
+      "meaning": "is; exists",
+      "type": "verb",
+      "note": "√अस्, present tense, third person singular, parasmaipada."
+    },
+    {
+      "dev": "च",
+      "iast": "ca",
+      "meaning": "and",
+      "type": "indeclinable",
+      "note": "Indeclinable conjunction; usually follows the word or phrase it connects."
+    },
+    {
+      "dev": "अत्र",
+      "iast": "atra",
+      "meaning": "here",
+      "type": "indeclinable",
+      "note": "Adverb of place."
+    },
+    {
+      "dev": "इति",
+      "iast": "iti",
+      "meaning": "thus; quotation marker",
+      "type": "indeclinable",
+      "note": "Often marks the end of quoted or reported words."
+    },
+    {
+      "dev": "गृहम्",
+      "iast": "gṛham",
+      "meaning": "house",
+      "note": "Neuter noun; locative singular गृहे means “in the house”."
+    },
+    {
+      "dev": "विद्यालयः",
+      "iast": "vidyālayaḥ",
+      "meaning": "school",
+      "note": "Masculine a-stem noun."
+    },
+    {
+      "dev": "नदी",
+      "iast": "nadī",
+      "meaning": "river",
+      "note": "Feminine ī-stem noun."
+    },
+    {
+      "dev": "वृक्षः",
+      "iast": "vṛkṣaḥ",
+      "meaning": "tree",
+      "note": "Masculine a-stem noun."
+    },
+    {
+      "dev": "मार्गः",
+      "iast": "mārgaḥ",
+      "meaning": "road, path",
+      "note": "Masculine a-stem noun."
+    },
+    {
+      "dev": "अश्वः",
+      "iast": "aśvaḥ",
+      "meaning": "horse",
+      "note": "Masculine a-stem noun."
+    },
+    {
+      "dev": "गजः",
+      "iast": "gajaḥ",
+      "meaning": "elephant",
+      "note": "Masculine a-stem noun."
+    },
+    {
+      "dev": "पुष्पम्",
+      "iast": "puṣpam",
+      "meaning": "flower",
+      "note": "Neuter a-stem noun."
+    },
+    {
+      "dev": "माता",
+      "iast": "mātā",
+      "meaning": "mother",
+      "note": "Irregular feminine kinship noun."
+    },
+    {
+      "dev": "पिता",
+      "iast": "pitā",
+      "meaning": "father",
+      "note": "Irregular masculine kinship noun."
+    },
+    {
+      "dev": "दिनम्",
+      "iast": "dinam",
+      "meaning": "day",
+      "note": "Neuter a-stem noun."
+    },
+    {
+      "dev": "रात्रिः",
+      "iast": "rātriḥ",
+      "meaning": "night",
+      "note": "Feminine i-stem noun."
+    }
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A student reads",
+      "levelLabel": "Very gentle",
+      "dev": "बालकः पठति।",
+      "iast": "bālakaḥ paṭhati.",
+      "words": [
+        [
+          "बालकः",
+          "boy; masculine nominative singular"
+        ],
+        [
+          "पठति",
+          "reads; present, third person singular"
+        ]
+      ],
+      "anvaya": "बालकः पठति।",
+      "literal": "The boy reads.",
+      "translation": "A boy is reading.",
+      "question": "Who is reading?",
+      "answer": "बालकः (the boy)",
+      "note": "A short constructed practice sentence. The nominative form बालकः is the subject.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "p2",
+      "title": "Two simple actions",
+      "levelLabel": "Very gentle",
+      "dev": "रामः पठति। सीता लिखति।",
+      "iast": "rāmaḥ paṭhati. sītā likhati.",
+      "words": [
+        [
+          "रामः",
+          "Rāma; masculine nominative singular"
+        ],
+        [
+          "पठति",
+          "reads"
+        ],
+        [
+          "सीता",
+          "Sītā; feminine nominative singular"
+        ],
+        [
+          "लिखति",
+          "writes"
+        ]
+      ],
+      "anvaya": "रामः पठति। सीता लिखति।",
+      "literal": "Rāma reads. Sītā writes.",
+      "translation": "Rāma is reading. Sītā is writing.",
+      "question": "What does Sītā do?",
+      "answer": "लिखति — she writes",
+      "note": "Two independent clauses. The verb is third-person singular in both.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "p3",
+      "title": "A fruit and water",
+      "levelLabel": "Beginner",
+      "dev": "बालकः फलम् खादति। बालिका जलम् पिबति।",
+      "iast": "bālakaḥ phalam khādati. bālikā jalam pibati.",
+      "words": [
+        [
+          "बालकः",
+          "boy; nominative singular"
+        ],
+        [
+          "फलम्",
+          "fruit; neuter accusative singular"
+        ],
+        [
+          "खादति",
+          "eats"
+        ],
+        [
+          "बालिका",
+          "girl; nominative singular"
+        ],
+        [
+          "जलम्",
+          "water; neuter accusative singular"
+        ],
+        [
+          "पिबति",
+          "drinks"
+        ]
+      ],
+      "anvaya": "बालकः फलम् खादति। बालिका जलम् पिबति।",
+      "literal": "The boy eats fruit. The girl drinks water.",
+      "translation": "A boy eats a fruit. A girl drinks water.",
+      "question": "Which word is the object of खादति?",
+      "answer": "फलम्",
+      "note": "The neuter form फलम् is the object (karman) of the action खादति.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "p4",
+      "title": "I read; you write",
+      "levelLabel": "Beginner",
+      "dev": "अहं पठामि। त्वं लिखसि।",
+      "iast": "ahaṃ paṭhāmi. tvaṃ likhasi.",
+      "words": [
+        [
+          "अहम्",
+          "I; first person singular"
+        ],
+        [
+          "पठामि",
+          "I read; first person singular present"
+        ],
+        [
+          "त्वम्",
+          "you; second person singular"
+        ],
+        [
+          "लिखसि",
+          "you write; second person singular present"
+        ]
+      ],
+      "anvaya": "अहम् पठामि। त्वम् लिखसि।",
+      "literal": "I read. You write.",
+      "translation": "I am reading. You are writing.",
+      "question": "Which verb form means “you write”?",
+      "answer": "लिखसि",
+      "note": "The verb ending changes with person: पठामि is first person singular; लिखसि is second person singular.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "p5",
+      "title": "A teacher and a student",
+      "levelLabel": "Beginner",
+      "dev": "गुरुः आगच्छति। शिष्यः नमति।",
+      "iast": "guruḥ āgacchati. śiṣyaḥ namati.",
+      "words": [
+        [
+          "गुरुः",
+          "teacher; masculine nominative singular"
+        ],
+        [
+          "आगच्छति",
+          "comes; present third person singular"
+        ],
+        [
+          "शिष्यः",
+          "student; masculine nominative singular"
+        ],
+        [
+          "नमति",
+          "bows; present third person singular"
+        ]
+      ],
+      "anvaya": "गुरुः आगच्छति। शिष्यः नमति।",
+      "literal": "The teacher comes. The student bows.",
+      "translation": "The teacher arrives. The student offers a respectful greeting.",
+      "question": "Who bows?",
+      "answer": "शिष्यः (the student)",
+      "note": "Two short clauses. The subjects are in the nominative singular.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "p6",
+      "title": "At home",
+      "levelLabel": "Beginner · constructed practice",
+      "dev": "माता गृहे अस्ति। बालकः गृहे पठति।",
+      "iast": "mātā gṛhe asti. bālakaḥ gṛhe paṭhati.",
+      "words": [
+        [
+          "माता",
+          "mother; feminine nominative singular"
+        ],
+        [
+          "गृहे",
+          "in the house; locative singular"
+        ],
+        [
+          "अस्ति",
+          "is; present, third person singular"
+        ],
+        [
+          "बालकः",
+          "boy; masculine nominative singular"
+        ],
+        [
+          "पठति",
+          "reads; present, third person singular"
+        ]
+      ],
+      "anvaya": "माता गृहे अस्ति। बालकः गृहे पठति।",
+      "literal": "Mother is in the house. The boy reads in the house.",
+      "translation": "Mother is at home. The boy studies at home.",
+      "question": "Where does the boy read?",
+      "answer": "गृहे — in the house / at home.",
+      "note": "Original learner-created practice passage.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "p7",
+      "title": "The flower",
+      "levelLabel": "Beginner · constructed practice",
+      "dev": "पुष्पम् सुन्दरम् अस्ति। बालिका पुष्पं पश्यति।",
+      "iast": "puṣpam sundaram asti. bālikā puṣpaṃ paśyati.",
+      "words": [
+        [
+          "पुष्पम्",
+          "flower; neuter nominative singular"
+        ],
+        [
+          "सुन्दरम्",
+          "beautiful; neuter nominative singular"
+        ],
+        [
+          "अस्ति",
+          "is"
+        ],
+        [
+          "बालिका",
+          "girl; feminine nominative singular"
+        ],
+        [
+          "पश्यति",
+          "sees; present, third person singular"
+        ]
+      ],
+      "anvaya": "पुष्पम् सुन्दरम् अस्ति। बालिका पुष्पं पश्यति।",
+      "literal": "The flower is beautiful. The girl sees the flower.",
+      "translation": "The flower is beautiful. A girl looks at it.",
+      "question": "What does the girl see?",
+      "answer": "पुष्पम् — the flower.",
+      "note": "Original learner-created practice passage; the repeated noun is used to make the object role visible.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "p8",
+      "title": "Two friends",
+      "levelLabel": "Beginner · constructed practice",
+      "dev": "द्वौ सखायौ उद्याने क्रीडतः। तौ हसतः।",
+      "iast": "dvau sakhāyau udyāne krīḍataḥ. tau hasataḥ.",
+      "words": [
+        [
+          "द्वौ",
+          "two; masculine nominative dual"
+        ],
+        [
+          "सखायौ",
+          "two friends; masculine nominative dual of सखि"
+        ],
+        [
+          "उद्याने",
+          "in the garden; locative singular"
+        ],
+        [
+          "क्रीडतः",
+          "play; present, third person dual"
+        ],
+        [
+          "तौ",
+          "those two; masculine nominative dual"
+        ],
+        [
+          "हसतः",
+          "laugh; present, third person dual"
+        ]
+      ],
+      "anvaya": "द्वौ सखायौ उद्याने क्रीडतः। तौ हसतः।",
+      "literal": "Two friends play in the garden. Those two laugh.",
+      "translation": "Two friends play in the garden and laugh.",
+      "question": "Which number is shown by क्रीडतः?",
+      "answer": "Dual — the action is performed by two.",
+      "note": "Original learner-created practice passage introducing dual agreement.",
+      "isConstructedLearnerExample": true
+    }
+  ]
+}

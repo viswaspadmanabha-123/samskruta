@@ -1,0 +1,2032 @@
+{
+  "level": 5,
+  "id": "level-05",
+  "tier": "intermediate",
+  "title": "Level 05 · Word Formation, Sandhi & Samāsa",
+  "sanskritSubtitle": "सन्धिः · समासः · कृदन्ताः",
+  "description": "Decode Vowel/Consonant/Visarga Sandhi, major compound patterns, and Ktvā/Lyap/Tumun verb derivatives.",
+  "lessons": [
+    {
+      "id": "l5-01",
+      "title": "What is Sandhi?",
+      "intro": "Sandhi is a sound change that occurs where sounds meet, often at word boundaries.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "सन्धि (sandhi)",
+              "bold": true
+            },
+            {
+              "text": " means joining. When two sounds meet, Sanskrit spelling often shows a change rather than preserving both original sounds unchanged. Sandhi is important in continuous text because it can hide the boundary between words."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "देव + आलयः → देवालयः",
+          "iast": "deva + ālayaḥ → devālayaḥ",
+          "meaning": "Two vowels meet and combine."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "To understand a sandhied form, practise both directions: "
+            },
+            {
+              "text": "sandhi",
+              "bold": true
+            },
+            {
+              "text": " (joining) and "
+            },
+            {
+              "text": "sandhi-viccheda",
+              "bold": true
+            },
+            {
+              "text": " (separating). The written form alone may sometimes allow more than one analysis; context helps decide."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Reading habit:",
+              "bold": true
+            },
+            {
+              "text": " First read the whole word as written. Then look for a possible sound boundary. Do not split every long word automatically—some are simple lexical words."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "reveal",
+          "buttonLabel": "Show a second example",
+          "heading": "गुरु + उपदेशः → गुरूपदेशः",
+          "text": "गुरु + उपदेशः → गुरूपदेशःHere उ + उ becomes ऊ. The joined form means “instruction/teaching of a teacher” in this illustrative compound context."
+        },
+        {
+          "type": "example",
+          "dev": "सत् + चित् + आनन्दः → सच्चिदानन्दः",
+          "iast": "sat + cit + ānandaḥ → saccidānandaḥ",
+          "meaning": "Consonant assimilation across word/stem boundaries",
+          "pairs": [
+            {
+              "dev": "त् + च् → च्च्",
+              "gloss": "Ścutva assimilation"
+            },
+            {
+              "dev": "त् + आ → दा",
+              "gloss": "Jaśtva voicing before vowel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-02",
+      "title": "Vowel Sandhi: savarṇa dīrgha",
+      "intro": "Learn the long-vowel combination when two similar vowels meet.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In "
+            },
+            {
+              "text": "सवर्णदीर्घ सन्धि (savarṇa-dīrgha)",
+              "bold": true
+            },
+            {
+              "text": ", two homogeneous vowels combine into one long vowel. The basic beginner pattern is:"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "heading": "अ / आ + अ / आ",
+              "dev": "आ",
+              "sub": "a / ā + a / ā → ā"
+            },
+            {
+              "heading": "इ / ई + इ / ई",
+              "dev": "ई",
+              "sub": "i / ī + i / ī → ī"
+            },
+            {
+              "heading": "उ / ऊ + उ / ऊ",
+              "dev": "ऊ",
+              "sub": "u / ū + u / ū → ū"
+            },
+            {
+              "heading": "ऋ + ऋ",
+              "dev": "ॠ",
+              "sub": "ṛ + ṛ → ṝ (rare)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Examples: देव + आलयः → देवालयः (a + ā → ā); मुनि + इन्द्रः → मुनीन्द्रः (i + i → ī); गुरु + उपदेशः → गुरूपदेशः (u + u → ū)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "The rule describes the sound meeting. Always check whether the resulting word is actually used with the intended meaning."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "हिम + आलयः → हिमालयः | विद्या + अर्थी → विद्यार्थी",
+          "iast": "hima + ālayaḥ → himālayaḥ | vidyā + arthī → vidyārthī",
+          "meaning": "Savarṇa-dīrgha: अ/आ + अ/आ → आ",
+          "pairs": [
+            {
+              "dev": "हिम + आलयः",
+              "gloss": "abode of snow (अ + आ → आ)"
+            },
+            {
+              "dev": "विद्या + अर्थी",
+              "gloss": "seeker of knowledge (आ + अ → आ)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कवि + ईश्वरः → कवीश्वरः | भानु + उदयः → भानूदयः",
+          "iast": "kavi + īśvaraḥ → kavīśvaraḥ | bhānu + udayaḥ → bhānūdayaḥ",
+          "meaning": "Savarṇa-dīrgha with i-vowels and u-vowels",
+          "pairs": [
+            {
+              "dev": "इ + ई → ई",
+              "gloss": "कवीश्वरः (lord of poets)"
+            },
+            {
+              "dev": "उ + उ → ऊ",
+              "gloss": "भानूदयः (sunrise)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-03",
+      "title": "Vowel Sandhi: guṇa and vṛddhi",
+      "intro": "Recognise common a/ā combinations with i, u and ṛ vowels.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Two important vowel transformations are "
+            },
+            {
+              "text": "गुण (guṇa)",
+              "bold": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "वृद्धि (vṛddhi)",
+              "bold": true
+            },
+            {
+              "text": ". For beginner reading, remember these common outcomes:"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Meeting",
+            "Result",
+            "Example"
+          ],
+          "rows": [
+            [
+              "अ / आ + इ / ई",
+              "ए",
+              "देव + इन्द्रः → देवेन्द्रः"
+            ],
+            [
+              "अ / आ + उ / ऊ",
+              "ओ",
+              "पर + उपकारः → परोपकारः"
+            ],
+            [
+              "अ / आ + ऋ",
+              "अर्",
+              "देव + ऋषिः → देवर्षिः"
+            ],
+            [
+              "अ / आ + ए / ऐ",
+              "ऐ",
+              "वृद्धि outcome"
+            ],
+            [
+              "अ / आ + ओ / औ",
+              "औ",
+              "वृद्धि outcome"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "At this stage, learn to recognise ए, ओ and the common forms देवेन्द्रः and परोपकारः. More detailed derivations belong to advanced grammar."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "महा + ईशः → महेशः | सूर्य + उदयः → सूर्योदयः",
+          "iast": "mahā + īśaḥ → maheśaḥ | sūrya + udayaḥ → sūryodayaḥ",
+          "meaning": "Guṇa Sandhi: अ/आ + इ/ई → ए; अ/आ + उ/ऊ → ओ",
+          "pairs": [
+            {
+              "dev": "आ + ई → ए",
+              "gloss": "महेशः (Great Lord)"
+            },
+            {
+              "dev": "अ + उ → ओ",
+              "gloss": "सूर्योदयः (sunrise)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "एक + एकम् → एकैकम् | महा + औषधम् → महौषधम्",
+          "iast": "eka + ekam → ekaikam | mahā + auṣadham → mahauṣadham",
+          "meaning": "Vṛddhi Sandhi: अ/आ + ए/ऐ → ऐ; अ/आ + ओ/औ → औ",
+          "pairs": [
+            {
+              "dev": "अ + ए → ऐ",
+              "gloss": "एकैकम् (one by one)"
+            },
+            {
+              "dev": "आ + औ → औ",
+              "gloss": "महौषधम् (great remedy)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-04",
+      "title": "Consonant and visarga Sandhi",
+      "intro": "Notice how consonants and visarga change at sound boundaries.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Consonant sandhi and visarga sandhi are especially common in continuous Sanskrit. The exact result depends on the sounds on both sides. Begin with a few familiar patterns rather than trying to memorise every rule at once."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत् + च → तच्च",
+          "iast": "tat + ca → tacca",
+          "meaning": "A final त् changes before च."
+        },
+        {
+          "type": "example",
+          "dev": "नमः + ते → नमस्ते",
+          "iast": "namaḥ + te → namaste",
+          "meaning": "Visarga changes before त् in this common expression."
+        },
+        {
+          "type": "example",
+          "dev": "रामः + गच्छति → रामो गच्छति",
+          "iast": "rāmaḥ + gacchati → rāmo gacchati",
+          "meaning": "A common visarga transformation before a voiced consonant."
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Visarga rules are context-sensitive. Treat these as common reading examples, not a complete rule list."
+            }
+          ],
+          "tone": "info"
+        }
+      ]
+    },
+    {
+      "id": "l5-05",
+      "title": "Sandhi-viccheda: splitting joined forms",
+      "intro": "Use context and grammar to recover word boundaries.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "सन्धिविच्छेद (sandhi-viccheda)",
+              "bold": true
+            },
+            {
+              "text": " is the separation of a joined form into its underlying words. It is a reading skill: identify the likely sound change, propose the split, and check whether the parts make grammatical and contextual sense."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "extra": [
+            {
+              "text": "देवालयः",
+              "bold": true
+            },
+            {
+              "text": "देव + आलयःdeva + ālayaḥabode of a deity"
+            },
+            {
+              "text": "देवेन्द्रः",
+              "bold": true
+            },
+            {
+              "text": "देव + इन्द्रःdeva + indraḥlord of the gods"
+            },
+            {
+              "text": "नमस्ते",
+              "bold": true
+            },
+            {
+              "text": "नमः + तेnamaḥ + tesalutation to you"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "There may be more than one possible split for an unfamiliar form. Use the sentence, the likely case endings and the meaning to test your proposal."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तस्मादसक्तः ← तस्मात् + असक्तः | कर्मण्येव ← कर्मणि + एव",
+          "iast": "tasmād asaktaḥ ← tasmāt + asaktaḥ | karmaṇy eva ← karmaṇi + eva",
+          "meaning": "Splitting consonant voicing (द् ← त्) and Yaṇ semivowel (य् ← इ)",
+          "pairs": [
+            {
+              "dev": "तस्मात् + असक्तः",
+              "gloss": "Bhagavad Gītā 3.19"
+            },
+            {
+              "dev": "कर्मणि + एव",
+              "gloss": "Bhagavad Gītā 2.47"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-06",
+      "title": "What is Samāsa?",
+      "intro": "A compound combines two or more words into one compact expression.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "समास (samāsa)",
+              "bold": true
+            },
+            {
+              "text": " is compounding: two or more words are brought together into a single compound. The expanded explanation is called "
+            },
+            {
+              "text": "विग्रह (vigraha)",
+              "bold": true
+            },
+            {
+              "text": ". A compound may express a relation that would otherwise be shown by a case ending or a conjunction."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "राजपुत्रः",
+          "iast": "rājaputraḥ",
+          "meaning": "राज्ञः पुत्रः — the king's son",
+          "extra": [
+            {
+              "text": "The compound is shorter than the expanded phrase. The vigraha makes the relationship explicit."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Learn to ask: What are the members? What relationship connects them? Which member is primary? These questions help identify the compound type."
+            }
+          ]
+        },
+        {
+          "type": "reveal",
+          "buttonLabel": "Show another vigraha",
+          "heading": "नीलकमलम्",
+          "text": "नीलकमलम्नीलम् कमलम् — a blue lotus. The adjective qualifies the noun."
+        },
+        {
+          "type": "example",
+          "dev": "धर्मक्षेत्रम् ← धर्मस्य क्षेत्रम्",
+          "iast": "dharmakṣetram ← dharmasya kṣetram",
+          "meaning": "The field of dharma (Ṣaṣṭhī Tatpuruṣa, Gītā 1.1)",
+          "pairs": [
+            {
+              "dev": "धर्म + क्षेत्रम्",
+              "gloss": "drops internal case ending -स्य when compounded"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-07",
+      "title": "The main types of Samāsa",
+      "intro": "Recognise the common compound families by their meaning.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Traditional grammar describes several compound types. These beginner definitions help you recognise the broad relationship; detailed subtypes and technical conditions are studied later."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Type",
+            "Basic idea",
+            "Example / vigraha"
+          ],
+          "rows": [
+            [
+              "अव्ययीभाव",
+              "First member is often an indeclinable; whole compound behaves adverbially",
+              "यथाशक्ति — according to one's ability"
+            ],
+            [
+              "तत्पुरुष",
+              "One member qualifies or depends on the other; second member is primary",
+              "राजपुत्रः — राज्ञः पुत्रः"
+            ],
+            [
+              "कर्मधारय",
+              "Descriptive relation; often adjective + noun",
+              "नीलकमलम् — नीलं कमलम्"
+            ],
+            [
+              "द्वन्द्व",
+              "Members are coordinated; “and” is understood",
+              "मातापितरौ — माता च पिता च"
+            ],
+            [
+              "बहुव्रीहि",
+              "Compound describes an external referent; “whose…”",
+              "पीताम्बरः — पीतम् अम्बरं यस्य सः"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Some grammars treat कर्मधारय as a subtype of तत्पुरुष. The labels describe traditional analysis, not just the English translation."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "राजपुरुषः (Tatpuruṣa) · रामलक्ष्मणौ (Dvandva)",
+          "iast": "rājapuruṣaḥ · rāmalakṣmaṇau",
+          "meaning": "राज्ञः पुरुषः (king's officer) · रामश्च लक्ष्मणश्च (Rāma & Lakṣmaṇa)",
+          "pairs": [
+            {
+              "dev": "Tatpuruṣa",
+              "gloss": "second word holds primary meaning"
+            },
+            {
+              "dev": "Dvandva",
+              "gloss": "both words joined by 'and'"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "नीलोत्पलम् (Karmadhāraya) · पीताम्बरः (Bahuvrīhi)",
+          "iast": "nīlotpalam · pītāmbaraḥ",
+          "meaning": "blue lotus · one whose garment is yellow (Viṣṇu)",
+          "pairs": [
+            {
+              "dev": "Karmadhāraya",
+              "gloss": "adjective + noun in same case"
+            },
+            {
+              "dev": "Bahuvrīhi",
+              "gloss": "possessor outside the compound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-08",
+      "title": "Kṛdanta: words derived from verbal roots",
+      "intro": "Recognise nouns and adjectives formed with primary suffixes.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "कृदन्त (kṛdanta)",
+              "bold": true
+            },
+            {
+              "text": " forms are derived from a verbal root (धातु) by adding a primary suffix (कृत् प्रत्यय). They can function as nouns or adjectives. The exact form depends on the root and suffix."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "extra": [
+            {
+              "text": "पठ् + अक",
+              "bold": true
+            },
+            {
+              "text": "पाठकःpāṭhakaḥreader"
+            },
+            {
+              "text": "गम् + अन",
+              "bold": true
+            },
+            {
+              "text": "गमनम्gamanamgoing / movement"
+            },
+            {
+              "text": "कृ + त",
+              "bold": true
+            },
+            {
+              "text": "कृतम्kṛtamdone / made"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "When analysing a kṛdanta, identify the root, recognise the derived form, and ask whether it is being used as a noun or adjective. Do not assume every suffix attaches mechanically without stem changes."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठित्वा (Ktvā) · आगम्य (Lyap) · पठितुम् (Tumun)",
+          "iast": "paṭhitvā · āgamya · paṭhitum",
+          "meaning": "having read · having come · in order to read",
+          "pairs": [
+            {
+              "dev": "क्त्वा vs. ल्यप्",
+              "gloss": "no prefix takes -त्वा; prefix आ- takes -य"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-09",
+      "title": "Taddhita: secondary derivation",
+      "intro": "Understand words formed from nouns and other nominal bases.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "तद्धित (taddhita)",
+              "bold": true
+            },
+            {
+              "text": " suffixes form secondary derivatives, often from nouns or other nominal bases. They can express relation, descent, belonging, quality, measure and other meanings."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "extra": [
+            {
+              "text": "वेद + इक",
+              "bold": true
+            },
+            {
+              "text": "वैदिकःvaidikaḥVedic; related to the Veda"
+            },
+            {
+              "text": "पुर + अण (illustrative formation)",
+              "bold": true
+            },
+            {
+              "text": "पौरःpauraḥrelating to a town / townsman"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For reading, learn common derived words as vocabulary and recognise that a suffix may change the word class or meaning. The full taddhita system is extensive; this lesson introduces the concept rather than listing all suffixes."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "धर्म + इक → धार्मिकः | गुरु + त्व → गुरुत्वम्",
+          "iast": "dharma + ika → dhārmikaḥ | guru + tva → gurutvam",
+          "meaning": "Taddhita suffixes turn nouns into adjectives or abstract nouns",
+          "pairs": [
+            {
+              "dev": "धार्मिकः",
+              "gloss": "righteous person (with vṛddhi आ)"
+            },
+            {
+              "dev": "गुरुत्वम्",
+              "gloss": "heaviness / importance (-त्व neuter)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-10",
+      "title": "Prefixes, suffixes and integrated word analysis",
+      "intro": "Bring together upasarga, pratyaya, sandhi and samāsa in a reading routine.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "उपसर्ग (upasarga)",
+              "bold": true
+            },
+            {
+              "text": " is a prefix associated especially with verbal roots; a "
+            },
+            {
+              "text": "प्रत्यय (pratyaya)",
+              "bold": true
+            },
+            {
+              "text": " is a suffix or affix added in derivation or inflection. A word can also contain sandhi or belong to a compound. These are different layers of analysis."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "extra": [
+            {
+              "text": "प्र + गम्",
+              "bold": true
+            },
+            {
+              "text": "प्रगच्छतिpra + gacchatigoes forth / proceeds"
+            },
+            {
+              "text": "पठ् + अक",
+              "bold": true
+            },
+            {
+              "text": "पाठकःpāṭhakaḥreader (kṛdanta)"
+            },
+            {
+              "text": "देव + आलयः",
+              "bold": true
+            },
+            {
+              "text": "देवालयःdevālayaḥcompound with vowel sandhi"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "A five-step reading method"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the written form as a whole."
+              }
+            ],
+            [
+              {
+                "text": "Look for a likely sandhi boundary and try a split."
+              }
+            ],
+            [
+              {
+                "text": "Identify prefixes and suffixes where recognisable."
+              }
+            ],
+            [
+              {
+                "text": "For a compound, identify members and write a vigraha."
+              }
+            ],
+            [
+              {
+                "text": "Use case endings, verb agreement and context to confirm the meaning."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "A grammatical analysis is a reasoned proposal. If the context does not support it, reconsider the split or the meaning."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "वि + ज्ञा + न → विज्ञानम् | अनु + गम् + त → अनुगतः",
+          "iast": "vi + jñā + na → vijñānam | anu + gam + ta → anugataḥ",
+          "meaning": "Trace prefix + root + suffix together",
+          "pairs": [
+            {
+              "dev": "वि- + √ज्ञा + ल्युट्",
+              "gloss": "distinct knowledge"
+            },
+            {
+              "dev": "अनु- + √गम् + क्त",
+              "gloss": "followed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-extra-1",
+      "title": "Sandhi: practise separating forms",
+      "intro": "Move between a joined form and its component words.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Worked examples"
+        },
+        {
+          "type": "example",
+          "dev": "देव + इन्द्रः → देवेन्द्रः",
+          "iast": "deva + indraḥ → devendraḥ",
+          "extra": [
+            {
+              "text": "अ + इ combine as ए."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "महा + ईश्वरः → महेश्वरः",
+          "iast": "mahā + īśvaraḥ → maheśvaraḥ",
+          "extra": [
+            {
+              "text": "आ + ई combine as ए in this vowel-sandhi pattern."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत् + जनः → तज्जनः",
+          "iast": "tat + janaḥ → tajjanaḥ",
+          "extra": [
+            {
+              "text": "Consonant sandhi changes the final त् before ज."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "When analysing a real text, check whether the proposed split fits both the sound rule and the meaning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-extra-2",
+      "title": "Common suffixes and word families",
+      "intro": "Notice how suffixes form related words.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Word-family examples · teaching set"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पठ् → पाठः",
+                "dev": true
+              },
+              {
+                "text": " paṭh → pāṭhaḥ — read/study → lesson or reading."
+              }
+            ],
+            [
+              {
+                "text": "गम् → गमनम्",
+                "dev": true
+              },
+              {
+                "text": " gam → gamanam — go → going."
+              }
+            ],
+            [
+              {
+                "text": "कृ → करणम्",
+                "dev": true
+              },
+              {
+                "text": " kṛ → karaṇam — do/make → doing, instrument."
+              }
+            ],
+            [
+              {
+                "text": "ज्ञा → ज्ञानम्",
+                "dev": true
+              },
+              {
+                "text": " jñā → jñānam — know → knowledge."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "These are useful lexical families; the precise derivation and suffix analysis should be checked against the relevant grammatical formation."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "√कृ → करोति (verb) · कृतम् (done) · कर्ता (doer) · कर्तव्यम् (to be done)",
+          "iast": "karoti · kṛtam · kartā · kartavyam",
+          "meaning": "One root √कृ builds an entire family of words",
+          "pairs": [
+            {
+              "dev": "कृतम्",
+              "gloss": "-क्त participle"
+            },
+            {
+              "dev": "कर्ता",
+              "gloss": "-तृच् agent noun"
+            },
+            {
+              "dev": "कर्तव्यम्",
+              "gloss": "-तव्य gerundive"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सत्य + वत् → सत्यवान् | बल + वत् → बलवान्",
+          "iast": "satya + vat → satyavān | bala + vat → balavān",
+          "meaning": "Possessive suffix -मत्/-वत् meaning 'endowed with'",
+          "pairs": [
+            {
+              "dev": "सत्यवान्",
+              "gloss": "truthful one"
+            },
+            {
+              "dev": "बलवान्",
+              "gloss": "strong one"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Grammar reference · quick identification"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start with the finite verb (तिङन्तम्).",
+              "bold": true
+            },
+            {
+              "text": " A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "extra": [
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " — masculine, nominative singular, subject. "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — neuter, accusative singular, object. "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — finite verb, third-person singular present."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gender clues (learn the dictionary gender)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुल्लिङ्गम्: देवः, बालकः, गुरुः"
+              }
+            ],
+            [
+              {
+                "text": "स्त्रीलिङ्गम्: लता, बालिका, नदी"
+              }
+            ],
+            [
+              {
+                "text": "नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Eight vibhaktis · quick function"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "प्रथमा — subject"
+              }
+            ],
+            [
+              {
+                "text": "द्वितीया — direct object / goal in common motion constructions"
+              }
+            ],
+            [
+              {
+                "text": "तृतीया — instrument / means / accompaniment"
+              }
+            ],
+            [
+              {
+                "text": "चतुर्थी — recipient / beneficiary"
+              }
+            ],
+            [
+              {
+                "text": "पञ्चमी — source / separation"
+              }
+            ],
+            [
+              {
+                "text": "षष्ठी — possession / relation"
+              }
+            ],
+            [
+              {
+                "text": "सप्तमी — location / time"
+              }
+            ],
+            [
+              {
+                "text": "सम्बोधन — direct address"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open the full Grammar Reference",
+              "href": "#grammarReference"
+            },
+            {
+              "text": " for declension patterns, verb tables and alternative sentence frames."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अज्ञः सुखमाराध्यः (अ + ज्ञः)",
+          "iast": "ajñaḥ sukham ārādhyaḥ",
+          "meaning": "The ignorant person is easily pleased (nañ-tatpuruṣa अ + ज्ञ)",
+          "pairs": [
+            {
+              "dev": "अ- (नञ्)",
+              "gloss": "negative prefix 'not'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-conversation",
+      "title": "Conversational Sanskrit · इच्छाः योजनाश्च",
+      "intro": "Express wants, abilities and plans with infinitives and common expressions.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "संवादः · Plans for the day"
+        },
+        {
+          "type": "example",
+          "dev": "अद्य त्वं किं कर्तुम् इच्छसि?",
+          "iast": "adya tvaṃ kiṃ kartum icchasi?",
+          "meaning": "What do you want to do today?",
+          "extra": [
+            {
+              "text": "अहं संस्कृतं पठितुम् इच्छामि।",
+              "dev": true
+            },
+            {
+              "text": "I want to study Sanskrit.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "किं त्वं संस्कृतेन वक्तुं शक्नोषि?",
+          "meaning": "Can you speak in Sanskrit?",
+          "extra": [
+            {
+              "text": "आम्, अहं किञ्चित् वक्तुं शक्नोमि।",
+              "dev": true
+            },
+            {
+              "text": "Yes, I can speak a little.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Grammar:",
+              "bold": true
+            },
+            {
+              "text": " कर्तुम्, पठितुम्, वक्तुम् are infinitive forms. इच्छामि and शक्नोमि are finite first-person singular forms. An infinitive is not the finite verb of the sentence."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Useful expressions"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "मम अभ्यासः आवश्यकः।",
+                "dev": true
+              },
+              {
+                "text": " — I need practice."
+              }
+            ],
+            [
+              {
+                "text": "मया पुनः प्रयत्नः करणीयः।",
+                "dev": true
+              },
+              {
+                "text": " — I should try again. (gerundive construction; advanced form)"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l5-reading-expansion",
+      "title": "A classical compound, unpacked",
+      "intro": "समासः · compound reading",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In Kālidāsa’s "
+            },
+            {
+              "text": "Meghadūta",
+              "italic": true
+            },
+            {
+              "text": " the compound "
+            },
+            {
+              "text": "कान्ताविरहगुरुणा",
+              "dev": true
+            },
+            {
+              "text": " (kāntā-viraha-guruṇā) occurs in the opening verse. It can be analysed in parts: कान्ता (beloved) + विरह (separation) + गुरु (heavy/weighty), with the resulting form in the instrumental singular."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "This is a source-attested form from "
+            },
+            {
+              "text": "Meghadūta",
+              "italic": true
+            },
+            {
+              "text": " 1.1. The full compound analysis is a grammatical teaching explanation; compounds may admit more than one interpretive nuance."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Task:",
+              "bold": true
+            },
+            {
+              "text": " Find the final case ending and explain why the compound functions adverbially with the sense “because of the weight of separation from his beloved”."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सूर्यवंशप्रभवः नृपः",
+          "iast": "sūryavaṃśaprabhavaḥ nṛpaḥ",
+          "meaning": "A king born in the solar lineage (Kalidāsa's Raghuvaṃśa motif)",
+          "pairs": [
+            {
+              "dev": "सूर्यस्य वंशः",
+              "gloss": "lineage of the Sun (Ṣaṣṭhī Tatpuruṣa)"
+            },
+            {
+              "dev": "...तस्मात् प्रभवः यस्य सः",
+              "gloss": "whose origin is from that (Bahuvrīhi)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "शरणागतवत्सलः भगवान्",
+          "iast": "śaraṇāgatavatsalaḥ bhagavān",
+          "meaning": "The Lord affectionate toward those who seek refuge",
+          "pairs": [
+            {
+              "dev": "शरणम् आगतः",
+              "gloss": "come to refuge"
+            },
+            {
+              "dev": "शरणागतेषु वत्सलः",
+              "gloss": "affectionate toward them (Saptamī Tatpuruṣa)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl5-l5q01",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What does sandhi describe?",
+      "options": [
+        "A noun case",
+        "A sound change where sounds meet",
+        "A verb tense",
+        "A metre"
+      ],
+      "answer": 1,
+      "explanation": "Sandhi describes sound changes at the meeting of sounds."
+    },
+    {
+      "id": "lvl5-l5q02",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is sandhi-viccheda?",
+      "options": [
+        "Joining two roots",
+        "Separating a joined form into its parts",
+        "Changing a noun's gender",
+        "Conjugating a verb"
+      ],
+      "answer": 1,
+      "explanation": "Sandhi-viccheda is the separation or analysis of a joined form."
+    },
+    {
+      "id": "lvl5-l5q03",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which form is the result of देव + आलयः?",
+      "options": [
+        "देवालयः",
+        "देवइालयः",
+        "देवालयम्",
+        "देवाः"
+      ],
+      "answer": 0,
+      "explanation": "देव + आलयः gives देवालयः through vowel sandhi."
+    },
+    {
+      "id": "lvl5-l5q04",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is the result of अ/आ + इ/ई in common guṇa sandhi?",
+      "options": [
+        "आ",
+        "ए",
+        "ओ",
+        "ऐ"
+      ],
+      "answer": 1,
+      "explanation": "The common guṇa result is ए."
+    },
+    {
+      "id": "lvl5-l5q05",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is the result of अ/आ + उ/ऊ in common guṇa sandhi?",
+      "options": [
+        "ई",
+        "ऐ",
+        "ओ",
+        "औ"
+      ],
+      "answer": 2,
+      "explanation": "The common guṇa result is ओ."
+    },
+    {
+      "id": "lvl5-l5q06",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which is a common example of visarga sandhi?",
+      "options": [
+        "नमः + ते → नमस्ते",
+        "राम + फलम् → रामफलम्",
+        "गम् + ति → गमति",
+        "फल + जलम् → फलजलम्"
+      ],
+      "answer": 0,
+      "explanation": "नमस्ते is a familiar visarga-sandhi form."
+    },
+    {
+      "id": "lvl5-l5q07",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which pair illustrates savarṇa-dīrgha?",
+      "options": [
+        "अ + अ → आ",
+        "अ + इ → ए",
+        "अ + उ → ओ",
+        "अ + ए → ऐ"
+      ],
+      "answer": 0,
+      "explanation": "Similar vowels combine into a long vowel."
+    },
+    {
+      "id": "lvl5-l5q08",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Why is sandhi important when reading continuous Sanskrit?",
+      "options": [
+        "It marks gender",
+        "It can obscure word boundaries",
+        "It changes every noun",
+        "It replaces case endings"
+      ],
+      "answer": 1,
+      "explanation": "Sound changes can make adjacent words appear as one form."
+    },
+    {
+      "id": "lvl5-l5q09",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What does samāsa mean?",
+      "options": [
+        "Conjugation",
+        "Compounding",
+        "Declension",
+        "Pronunciation"
+      ],
+      "answer": 1,
+      "explanation": "Samāsa is the formation of a compound."
+    },
+    {
+      "id": "lvl5-l5q10",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is vigraha?",
+      "options": [
+        "The expanded explanation of a compound",
+        "A verb root",
+        "A vowel sign",
+        "A case ending"
+      ],
+      "answer": 0,
+      "explanation": "Vigraha expresses the relationship between compound members."
+    },
+    {
+      "id": "lvl5-l5q11",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "राजपुत्रः is expanded as:",
+      "options": [
+        "राजा पठति",
+        "राज्ञः पुत्रः",
+        "पुत्रेण राजा",
+        "राजसु पुत्रः"
+      ],
+      "answer": 1,
+      "explanation": "राज्ञः पुत्रः means the king's son."
+    },
+    {
+      "id": "lvl5-l5q12",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which compound type coordinates members with an understood 'and'?",
+      "options": [
+        "द्वन्द्व",
+        "बहुव्रीहि",
+        "अव्ययीभाव",
+        "कर्मधारय"
+      ],
+      "answer": 0,
+      "explanation": "Dvन्द्व coordinates its members."
+    },
+    {
+      "id": "lvl5-l5q13",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which compound type often describes an external referent as 'whose…'?",
+      "options": [
+        "तत्पुरुष",
+        "बहुव्रीहि",
+        "द्वन्द्व",
+        "अव्ययीभाव"
+      ],
+      "answer": 1,
+      "explanation": "Bahuvrīhi describes something outside the compound members."
+    },
+    {
+      "id": "lvl5-l5q14",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "नीलकमलम् is a descriptive adjective-noun compound commonly treated as:",
+      "options": [
+        "कर्मधारय",
+        "द्वन्द्व",
+        "बहुव्रीहि",
+        "अव्ययीभाव"
+      ],
+      "answer": 0,
+      "explanation": "Nīla qualifies kamala: a blue lotus."
+    },
+    {
+      "id": "lvl5-l5q15",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which type often behaves adverbially and begins with an indeclinable?",
+      "options": [
+        "अव्ययीभाव",
+        "द्वन्द्व",
+        "बहुव्रीहि",
+        "कर्मधारय"
+      ],
+      "answer": 0,
+      "explanation": "Avyayībhāva compounds commonly function adverbially."
+    },
+    {
+      "id": "lvl5-l5q16",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is the purpose of identifying a compound's members?",
+      "options": [
+        "To remove all vowels",
+        "To understand the relationship expressed",
+        "To find the verb person",
+        "To determine metre only"
+      ],
+      "answer": 1,
+      "explanation": "The members and their relationship produce the compound meaning."
+    },
+    {
+      "id": "lvl5-l5q17",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is a kṛdanta?",
+      "options": [
+        "A word derived from a verbal root with a primary suffix",
+        "A compound of two pronouns",
+        "A case name",
+        "A punctuation mark"
+      ],
+      "answer": 0,
+      "explanation": "Kṛdanta forms are derived from dhātus with kṛt suffixes."
+    },
+    {
+      "id": "lvl5-l5q18",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which word means 'reader' and is a kṛdanta example?",
+      "options": [
+        "पाठकः",
+        "देवालयः",
+        "राजपुत्रः",
+        "नमस्ते"
+      ],
+      "answer": 0,
+      "explanation": "पाठकः is a derivative related to पठ्."
+    },
+    {
+      "id": "lvl5-l5q19",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "गमनम् commonly means:",
+      "options": [
+        "reading",
+        "going / movement",
+        "king's son",
+        "knowledge"
+      ],
+      "answer": 1,
+      "explanation": "गमनम् is a verbal noun meaning going or movement."
+    },
+    {
+      "id": "lvl5-l5q20",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "कृतम् is related to which root?",
+      "options": [
+        "गम्",
+        "कृ",
+        "पठ्",
+        "भू"
+      ],
+      "answer": 1,
+      "explanation": "कृतम् is derived from कृ, to do/make."
+    },
+    {
+      "id": "lvl5-l5q21",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "A kṛdanta may function as:",
+      "options": [
+        "Only a finite verb",
+        "A noun or adjective",
+        "Only an indeclinable",
+        "Only a pronoun"
+      ],
+      "answer": 1,
+      "explanation": "Kṛdanta forms can function nominally or adjectivally."
+    },
+    {
+      "id": "lvl5-l5q22",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is a taddhita form generally derived from?",
+      "options": [
+        "A nominal base",
+        "Only an indeclinable",
+        "Only a finite verb ending",
+        "A punctuation sign"
+      ],
+      "answer": 0,
+      "explanation": "Taddhita suffixes commonly form secondary derivatives from nominal bases."
+    },
+    {
+      "id": "lvl5-l5q23",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "वैदिकः is related to which base?",
+      "options": [
+        "गम्",
+        "वेद",
+        "फल",
+        "जल"
+      ],
+      "answer": 1,
+      "explanation": "वैदिकः is a derivative related to वेद."
+    },
+    {
+      "id": "lvl5-l5q24",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which is a common sense of तद्धित derivation?",
+      "options": [
+        "Relation or belonging",
+        "Only past tense",
+        "Only dual number",
+        "Only sentence punctuation"
+      ],
+      "answer": 0,
+      "explanation": "Taddhita suffixes can express relation, descent, belonging and other meanings."
+    },
+    {
+      "id": "lvl5-l5q25",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is an upasarga?",
+      "options": [
+        "A prefix associated especially with verbal roots",
+        "A case ending",
+        "A compound's expanded form",
+        "A long vowel"
+      ],
+      "answer": 0,
+      "explanation": "Upasargas are prefixes used with roots and verb forms."
+    },
+    {
+      "id": "lvl5-l5q26",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is a pratyaya?",
+      "options": [
+        "A suffix or affix",
+        "A sentence subject",
+        "A type of visarga",
+        "A metre"
+      ],
+      "answer": 0,
+      "explanation": "Pratyaya means an affix, commonly a suffix in these lessons."
+    },
+    {
+      "id": "lvl5-l5q27",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which is an upasarga example?",
+      "options": [
+        "प्र-",
+        "-अक",
+        "-अन",
+        "-इक"
+      ],
+      "answer": 0,
+      "explanation": "प्र is a prefix."
+    },
+    {
+      "id": "lvl5-l5q28",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which suffix is shown in the beginner kṛdanta example पाठकः?",
+      "options": [
+        "अक",
+        "इक",
+        "त्व",
+        "मत्"
+      ],
+      "answer": 0,
+      "explanation": "The lesson illustrates पठ् + अक with stem/grade change."
+    },
+    {
+      "id": "lvl5-l5q29",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which is the best first step when analysing an unfamiliar formed word?",
+      "options": [
+        "Guess the translation immediately",
+        "Read the whole written form first",
+        "Remove the last letter",
+        "Assume it is a compound"
+      ],
+      "answer": 1,
+      "explanation": "Start with the attested form, then investigate possible boundaries."
+    },
+    {
+      "id": "lvl5-l5q30",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which statement about sandhi splitting is correct?",
+      "options": [
+        "Every long word must be split",
+        "Context helps confirm a proposed split",
+        "Only vowels can change",
+        "A split is always unique"
+      ],
+      "answer": 1,
+      "explanation": "Context and grammar help choose among possible analyses."
+    },
+    {
+      "id": "lvl5-l5q31",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which word is a compound example?",
+      "options": [
+        "राजपुत्रः",
+        "पठति",
+        "गच्छामि",
+        "अहम्"
+      ],
+      "answer": 0,
+      "explanation": "राजपुत्रः combines two nominal members."
+    },
+    {
+      "id": "lvl5-l5q32",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which word is an example of vowel sandhi?",
+      "options": [
+        "देवेन्द्रः",
+        "पठति",
+        "बालकः",
+        "फलम्"
+      ],
+      "answer": 0,
+      "explanation": "देव + इन्द्रः gives देवेन्द्रः."
+    },
+    {
+      "id": "lvl5-l5q33",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is the compound analysis of मातापितरौ?",
+      "options": [
+        "माता च पिता च",
+        "राज्ञः पुत्रः",
+        "नीलं कमलम्",
+        "यथाशक्ति"
+      ],
+      "answer": 0,
+      "explanation": "The dual compound means mother and father."
+    },
+    {
+      "id": "lvl5-l5q34",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is the meaning of यथाशक्ति?",
+      "options": [
+        "according to one's ability",
+        "king's son",
+        "reader",
+        "going"
+      ],
+      "answer": 0,
+      "explanation": "यथाशक्ति is a common avyayībhāva-style example."
+    },
+    {
+      "id": "lvl5-l5q35",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which is a bahuvrīhi-style vigraha?",
+      "options": [
+        "पीतम् अम्बरं यस्य सः",
+        "राज्ञः पुत्रः",
+        "माता च पिता च",
+        "नीलं कमलम्"
+      ],
+      "answer": 0,
+      "explanation": "It means one whose garment is yellow."
+    },
+    {
+      "id": "lvl5-l5q36",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which pair is correctly matched?",
+      "options": [
+        "कृ — कृतम्",
+        "पठ् — गमनम्",
+        "वेद — गच्छति",
+        "गम् — पाठकः"
+      ],
+      "answer": 0,
+      "explanation": "कृतम् is derived from कृ."
+    },
+    {
+      "id": "lvl5-l5q37",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What does नमस्ते come from in the lesson's analysis?",
+      "options": [
+        "नमः + ते",
+        "नम + अस्ति",
+        "नमस् + ति",
+        "न + मते"
+      ],
+      "answer": 0,
+      "explanation": "नमः + ते becomes नमस्ते."
+    },
+    {
+      "id": "lvl5-l5q38",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which statement best distinguishes upasarga and pratyaya?",
+      "options": [
+        "Both are only case endings",
+        "Upasarga is a prefix; pratyaya is an affix/suffix",
+        "Upasarga is a noun; pratyaya is a verb",
+        "They mean exactly the same"
+      ],
+      "answer": 1,
+      "explanation": "They occupy different positions and functions in word formation."
+    },
+    {
+      "id": "lvl5-l5q39",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Why should a proposed word split be checked against sentence grammar?",
+      "options": [
+        "To make the word longer",
+        "Because multiple analyses may be possible and context selects the right one",
+        "Because Sanskrit has no word order",
+        "Because sandhi removes all case endings"
+      ],
+      "answer": 1,
+      "explanation": "Context, case endings and agreement help confirm a reading."
+    },
+    {
+      "id": "lvl5-l5q40",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Which sequence is a useful integrated analysis routine?",
+      "options": [
+        "Translate → guess → ignore form",
+        "Read → split sandhi → identify formation → check grammar/context",
+        "Count letters → choose a meaning",
+        "Find suffix only"
+      ],
+      "answer": 1,
+      "explanation": "A staged analysis uses form, morphology and context."
+    },
+    {
+      "id": "lvl5-l5-extra-q1",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "देव + इन्द्रः gives which form?",
+      "options": [
+        "देवेन्द्रः",
+        "देविन्द्रः",
+        "देवन्द्रः",
+        "देवइन्द्रः"
+      ],
+      "answer": 0,
+      "explanation": "अ + इ combine as ए."
+    },
+    {
+      "id": "lvl5-l5-extra-q2",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "What is sandhi-viccheda?",
+      "options": [
+        "Separating a joined form",
+        "Changing tense",
+        "Declining a noun",
+        "Translating freely"
+      ],
+      "answer": 0,
+      "explanation": "Sandhi-viccheda separates a sandhied form."
+    },
+    {
+      "id": "lvl5-l5-extra-q3",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "गमनम् is related to which root?",
+      "options": [
+        "गम्",
+        "कृ",
+        "ज्ञा",
+        "पठ्"
+      ],
+      "answer": 0,
+      "explanation": "गमनम् is a nominal form associated with गम्, to go."
+    },
+    {
+      "id": "lvl5-l5-extra-q4",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "ज्ञानम् belongs to which lexical family here?",
+      "options": [
+        "ज्ञा",
+        "गम्",
+        "पठ्",
+        "भू"
+      ],
+      "answer": 0,
+      "explanation": "ज्ञानम् is associated with ज्ञा, to know."
+    },
+    {
+      "id": "lvl5-l5-extra-q5",
+      "level": 5,
+      "levelTitle": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "tier": "intermediate",
+      "topicTag": "Sandhi",
+      "question": "Why check context after splitting sandhi?",
+      "options": [
+        "More than one analysis may be possible",
+        "Sandhi has no rules",
+        "Every split is correct",
+        "Context changes spelling only"
+      ],
+      "answer": 0,
+      "explanation": "Sound rules and meaning together help select an analysis."
+    }
+  ],
+  "passages": [
+    {
+      "id": "l5p1",
+      "title": "Unpacking Sandhi & Samāsa",
+      "levelLabel": "Level 5 · Practice Example",
+      "dev": "सूर्योदये महर्षिः गङ्गातीरं गत्वा देवालये परमेश्वरं पूजयति।",
+      "iast": "sūryodaye maharṣiḥ gaṅgātīraṃ gatvā devālaye parameśvaraṃ pūjayati.",
+      "translation": "At sunrise, having gone to the Gaṅgā's bank, the great sage worships the Supreme Lord in the temple.",
+      "words": [
+        [
+          "सूर्योदये",
+          "सूर्य + उदये (Guṇa)"
+        ],
+        [
+          "महर्षिः",
+          "महा + ऋषिः (Guṇa)"
+        ],
+        [
+          "गङ्गातीरम्",
+          "गङ्गायाः तीरम् (6th Tatpuruṣa)"
+        ],
+        [
+          "देवालये",
+          "देव + आलये (Savarṇa-dīrgha)"
+        ],
+        [
+          "गत्वा",
+          "√गम् + क्त्वा"
+        ]
+      ],
+      "question": "How does महा + ऋषिः combine?",
+      "answer": "Guṇa Sandhi (आ + ऋ → अर्): महर्षिः.",
+      "isConstructedLearnerExample": true
+    }
+  ]
+}

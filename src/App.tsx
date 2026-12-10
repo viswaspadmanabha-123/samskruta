@@ -7,6 +7,7 @@ import ScriptureReader from './components/ScriptureReader';
 import {CORPUS_TEXTS} from './data/corpus';
 import {fetchCorpusCatalog, fetchScriptureText} from './data/corpusLoader';
 import {INITIAL_GRAMMAR_QUESTIONS, SEED_FLASHCARDS} from './data/exercises';
+import type {VocabWord} from './types/learning';
 import type {
   DifficultyLevel,
   ExerciseTopic,
@@ -298,6 +299,29 @@ export default function App() {
     setFlashcards((prev) => prev.filter((c) => c.id !== cardId));
   };
 
+  const handleAddVocabFlashcard = (word: VocabWord) => {
+    setFlashcards((prev) => {
+      if (prev.some((fc) => fc.devanagari === word.dev)) {
+        return prev;
+      }
+      const next: FlashcardItem = {
+        id: `fc-vocab-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+        devanagari: word.dev,
+        iast: word.iast,
+        rootOrStem: word.dev,
+        grammarTag: word.type,
+        meaning: word.meaning,
+        sourceRef: 'Level 01 · Starter Vocabulary',
+        exampleLine: word.note,
+        intervalDays: 0,
+        easeFactor: 2.5,
+        repetitions: 0,
+        dueAt: Date.now(),
+      };
+      return [next, ...prev];
+    });
+  };
+
   const handleAddCustomVerse = (textId: string, verse: VerseEntry) => {
     setCustomVersesByText((prev) => ({
       ...prev,
@@ -564,6 +588,9 @@ export default function App() {
               setActiveView('grammar');
               window.scrollTo({top: 0, behavior: 'smooth'});
             }}
+            onRecordAnswer={handleRecordAnswer}
+            flashcards={flashcards}
+            onAddVocabFlashcard={handleAddVocabFlashcard}
           />
         )}
 

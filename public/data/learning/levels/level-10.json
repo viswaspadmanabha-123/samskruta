@@ -1,0 +1,4070 @@
+{
+  "level": 10,
+  "id": "level-10",
+  "tier": "advanced",
+  "title": "Level 10 · Sustained Reading of Literature",
+  "sanskritSubtitle": "दीर्घग्रन्थपठनम्",
+  "description": "Sustain comprehension across multi-chapter stories, Daṇḍin/Bāṇa prose, and full Upaniṣadic discourses without constant translation.",
+  "lessons": [
+    {
+      "id": "l10-01",
+      "title": "Building a sustainable reading practice",
+      "intro": "Create a repeatable method for reading several connected paragraphs rather than isolated sentences.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sustained reading means following an argument or story across several sentences. The task is no longer only to parse a sentence; it is also to remember who is acting, what has already happened and how each new sentence advances the whole passage."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Daily cycle (30–45 minutes):",
+              "bold": true
+            },
+            {
+              "text": " read aloud once; mark finite verbs; divide into clauses; resolve sandhi; identify unfamiliar forms; prepare a provisional anvaya; translate; then reread the whole passage without stopping."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "heading",
+          "text": "Keep a reading record"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Work, section and edition (if using a published text)"
+              }
+            ],
+            [
+              {
+                "text": "Passage boundaries and date of reading"
+              }
+            ],
+            [
+              {
+                "text": "Five difficult forms with evidence for each analysis"
+              }
+            ],
+            [
+              {
+                "text": "One syntactic difficulty and how you resolved it"
+              }
+            ],
+            [
+              {
+                "text": "A short summary in your own words"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Do not measure progress only by the number of words translated. Measure whether you can explain why your analysis is plausible."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते । (Gītā 4.38)",
+          "iast": "na hi jñānena sadṛśaṃ pavitram iha vidyate |",
+          "meaning": "Nothing in this world is as purifying as wisdom.",
+          "pairs": [
+            {
+              "dev": "ज्ञानेन सदृशम्",
+              "gloss": "सदृशम् ('equal to') governs Instrumental or Genitive"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति ॥",
+          "iast": "tat svayaṃ yogasaṃsiddhaḥ kālenātmani vindati ||",
+          "meaning": "He who is perfected in yoga realizes that within himself in time.",
+          "pairs": [
+            {
+              "dev": "कालेन",
+              "gloss": "in the fullness of time"
+            },
+            {
+              "dev": "विन्दति",
+              "gloss": "discovers / realizes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-02",
+      "title": "Reading across sentence boundaries",
+      "intro": "Track participants, pronouns, omitted subjects and repeated vocabulary across a paragraph.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In connected prose, the subject of a sentence may be supplied by context, and pronouns often refer to a person or thing introduced earlier. A new sentence may also continue an earlier contrast or cause-and-effect sequence."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Reference tracking"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Underline every noun phrase when it first appears."
+              }
+            ],
+            [
+              {
+                "text": "Circle pronouns and demonstratives such as सः, सा, तत्, एषः and तस्य."
+              }
+            ],
+            [
+              {
+                "text": "Draw an arrow to the antecedent, checking gender, number and case."
+              }
+            ],
+            [
+              {
+                "text": "Record when the topic changes."
+              }
+            ],
+            [
+              {
+                "text": "Reread the paragraph with the referents restored mentally."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "A pronoun's grammatical agreement narrows the possibilities; discourse context identifies the intended referent."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "अथ राजा सर्वान् मन्त्रिणः समाहूय इदम् अब्रवीत्। ते तु तस्य वचनं निशम्य...",
+          "iast": "atha rājā sarvān mantriṇaḥ samāhūya idam abravīt. te tu tasya vacanaṃ niśamya...",
+          "meaning": "Then the king summoned all ministers and spoke thus. They, having heard his words...",
+          "pairs": [
+            {
+              "dev": "ते तु",
+              "gloss": "bridges sentence 2 back to सर्वान् मन्त्रिणः"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तस्मात् अस्माभिः अपि तथैव आचरणीयम्।",
+          "iast": "tasmāt asmābhiḥ api tathaiva ācaraṇīyam.",
+          "meaning": "Therefore we too must act in that very way.",
+          "pairs": [
+            {
+              "dev": "आचरणीयम्",
+              "gloss": "Passive gerundive + Instrumental agent अस्माभिः"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-03",
+      "title": "Paragraph architecture and discourse markers",
+      "intro": "Recognise sequence, cause, contrast, concession, purpose and conclusion.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Longer passages are organised by relationships between clauses. Notice words such as अथ, ततः, अनन्तरम्, यतः, अतः, किन्तु, तथापि, यदि and तर्हि. Their force depends on the construction in which they occur."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Build a paragraph map"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Opening:",
+                "bold": true
+              },
+              {
+                "text": " introduces the setting, question or claim."
+              }
+            ],
+            [
+              {
+                "text": "Development:",
+                "bold": true
+              },
+              {
+                "text": " gives events, reasons, examples or objections."
+              }
+            ],
+            [
+              {
+                "text": "Turning point:",
+                "bold": true
+              },
+              {
+                "text": " marks contrast, consequence or a change of speaker."
+              }
+            ],
+            [
+              {
+                "text": "Conclusion:",
+                "bold": true
+              },
+              {
+                "text": " states the result, lesson or resolution."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Write a one-line summary for each sentence before attempting a polished paragraph translation. This prevents a fluent English rendering from hiding a mistaken logical connection."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्रथमं तावत् ... किञ्च ... अपि च ... इति सिद्धान्तः।",
+          "iast": "prathamaṃ tāvat ... kiñca ... api ca ... iti siddhāntaḥ.",
+          "meaning": "Classical prose & śāstra paragraph signposts",
+          "pairs": [
+            {
+              "dev": "प्रथमं तावत्",
+              "gloss": "First of all..."
+            },
+            {
+              "dev": "किञ्च / अपि च",
+              "gloss": "Moreover / Furthermore..."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत्र अयमर्थः —",
+          "iast": "tatra ayam arthaḥ —",
+          "meaning": "In that context, this is the meaning —",
+          "pairs": [
+            {
+              "dev": "तत्र",
+              "gloss": "points backward to the topic under discussion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-04",
+      "title": "Managing long compounds and nested syntax",
+      "intro": "Analyse compound structure without losing the sentence's main grammatical frame.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Long compounds compress relationships that English normally expresses with prepositions or relative clauses. First identify the compound's final member and its external case ending. Then test plausible internal divisions and vigraha expressions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Three-pass method"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Mark the compound as one unit in the sentence."
+              }
+            ],
+            [
+              {
+                "text": "Identify its head and external syntactic role."
+              }
+            ],
+            [
+              {
+                "text": "Only then propose an internal vigraha and classify the relation."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For nested syntax, bracket subordinate clauses and participial phrases. Do not let a long modifier obscure the finite verb governing the main clause."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ग्रामहितचिन्तकः",
+          "extra": [
+            {
+              "text": "One possible teaching vigraha: ग्रामस्य हितं चिन्तयति इति (one who considers the welfare of the village). The exact analysis should always be tested against context."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्रसन्नगम्भीरपदां सरस्वतीम् (Bhāravi, Kirātārjunīya style)",
+          "iast": "prasannagambhīrapadāṃ sarasvatīm",
+          "meaning": "Speech whose words are both lucid and profound",
+          "pairs": [
+            {
+              "dev": "प्रसन्नानि च गम्भीराणि च पदानि यस्याः सा (ताम्)",
+              "gloss": "Karmadhāraya nested inside feminine Bahuvrīhi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-05",
+      "title": "Participles, absolutives and temporal sequence",
+      "intro": "Distinguish simultaneous description from completed prior action and finite narrative events.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Participles can describe a participant or circumstance; absolutives commonly express an action completed before the main verb's action by the same understood agent. A finite verb normally anchors the clause's tense and person."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ask three questions"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Is the form adjectival and agreeing with a noun?"
+              }
+            ],
+            [
+              {
+                "text": "Does it express a prior action by the main clause's agent (often a क्त्वा/ल्यप् form)?"
+              }
+            ],
+            [
+              {
+                "text": "Is it the finite predicate of its own clause?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Translate the sequence only after identifying the agent. English “having done”, “while doing” and “who has done” are not interchangeable."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वनं प्रविश्य, तरुच्छायाम् आश्रित्य, श्रान्तः पथिकः सुषुप्तवान्।",
+          "iast": "vanaṃ praviśya, tarucchāyām āśritya, śrāntaḥ pathikaḥ suṣuptavān.",
+          "meaning": "Having entered the forest and taken shelter beneath a tree's shade, the weary traveler fell asleep.",
+          "pairs": [
+            {
+              "dev": "प्रविश्य → आश्रित्य → सुषुप्तवान्",
+              "gloss": "three successive stages in a single sentence"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्रबुद्धः सन् स पुनः स्वग्रामं प्रति प्रस्थितः।",
+          "iast": "prabuddhaḥ san sa punaḥ svagrāmaṃ prati prasthitaḥ.",
+          "meaning": "Upon awakening, he set forth once again toward his village.",
+          "pairs": [
+            {
+              "dev": "प्रबुद्धः सन्",
+              "gloss": "Ktavatu/Kta + सत् ('being awakened')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-06",
+      "title": "From literal translation to readable English",
+      "intro": "Preserve every grammatical relation first, then improve English without changing the Sanskrit.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A reliable translation has two drafts. The first is deliberately close to the Sanskrit: it exposes case relations, negation, particles and clause boundaries. The second is readable English, but it must preserve those relations."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Revision checklist"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Have all finite verbs been represented?"
+              }
+            ],
+            [
+              {
+                "text": "Have negation and contrast been preserved?"
+              }
+            ],
+            [
+              {
+                "text": "Are pronoun references clear and justified?"
+              }
+            ],
+            [
+              {
+                "text": "Have supplied words been marked as understood rather than present?"
+              }
+            ],
+            [
+              {
+                "text": "Has a metaphor or technical term been flattened without explanation?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Never improve style by silently changing the claim. If a phrase is uncertain, record alternatives and the grammatical evidence for each."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "यथा काष्ठं च काष्ठं च समेयातां महार्णवे। (Rāmāyaṇa / Hitopadeśa)",
+          "iast": "yathā kāṣṭhaṃ ca kāṣṭhaṃ ca sameyātāṃ mahārṇave |",
+          "meaning": "Literal: As a piece of wood and a piece of wood come together in a great ocean. Idiomatic: Just as two drifting logs meet briefly on the open sea.",
+          "pairs": [
+            {
+              "dev": "समेयाताम्",
+              "gloss": "Vidhiliṅ dual of सम् + आ + √इ ('might meet')"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "समेत्य च व्यपेयातां तद्वद् भूतसमागमः ॥",
+          "iast": "sametya ca vyapeyātāṃ tadvad bhūtasamāgamaḥ ||",
+          "meaning": "...and having met, drift apart—such is the meeting of beings.",
+          "pairs": [
+            {
+              "dev": "व्यपेयाताम्",
+              "gloss": "वि + अप + √इ ('might part ways')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-07",
+      "title": "Using dictionaries and commentaries critically",
+      "intro": "Use reference works to test a reading, not to replace grammatical reasoning.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A dictionary entry offers possible meanings, not an automatic translation. Check the headword, grammatical form, construction, register and context. For compounds, search likely members separately as well as the whole expression."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Responsible reference workflow"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Make your own provisional analysis."
+              }
+            ],
+            [
+              {
+                "text": "Look up the lemma and note the relevant sense."
+              }
+            ],
+            [
+              {
+                "text": "Check the construction and examples in a grammar."
+              }
+            ],
+            [
+              {
+                "text": "Compare a commentary or translation where appropriate."
+              }
+            ],
+            [
+              {
+                "text": "Record disagreements rather than blending them into one unsupported answer."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For traditional texts, distinguish the base text, a commentator's explanation and a modern translator's interpretation."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गुणः (quality / string / virtue / secondary trait)",
+          "iast": "guṇaḥ",
+          "meaning": "Check root √गुण् and contextual domain (Sāṅkhya, Grammar, Kāvya, or Nīti)",
+          "pairs": [
+            {
+              "dev": "त्रिगुणाः",
+              "gloss": "Sattva, Rajas, Tamas (philosophy)"
+            },
+            {
+              "dev": "धनुर्गुणः",
+              "gloss": "bowstring (epic/kāvya)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "हरिः (Viṣṇu / lion / monkey / Indra / ray of light)",
+          "iast": "hariḥ",
+          "meaning": "Amarakośa lists multiple homonyms (Nānārtha); grammar + episode settles the right sense",
+          "pairs": [
+            {
+              "dev": "हरिश्चन्द्रः / हरिभक्तिः",
+              "gloss": "resolved by collocation & commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-08",
+      "title": "Reading narrative and dialogue",
+      "intro": "Follow speaker changes, reported speech, motivation and the sequence of events.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Narrative prose may shift between narrator, direct speech and reported thought. Mark each speaker and addressee. Look for verbs of saying, asking, thinking, seeing and hearing, and identify the clause or quotation connected with them."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Dialogue map"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Who speaks?"
+              }
+            ],
+            [
+              {
+                "text": "Who is addressed?"
+              }
+            ],
+            [
+              {
+                "text": "What question or event prompted the speech?"
+              }
+            ],
+            [
+              {
+                "text": "Which words are quoted, and which are the narrator's?"
+              }
+            ],
+            [
+              {
+                "text": "What changes after the speech?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Do not infer a character's motive merely because it would make the story smoother. Separate explicit statements from reasonable inference."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अरे वयस्य! किमिदं त्वया कृतम्? (Direct Dramatic Address)",
+          "iast": "are vayasya! kim idaṃ tvayā kṛtam?",
+          "meaning": "Oh friend! What is this you have done?",
+          "pairs": [
+            {
+              "dev": "वयस्य",
+              "gloss": "Vocative friendly address in Sanskrit drama"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "भो राजन्, श्रूयतां मम निवेदनम्।",
+          "iast": "bho rājan, śrūyatāṃ mama nivedanam.",
+          "meaning": "O King, let my petition be heard.",
+          "pairs": [
+            {
+              "dev": "श्रूयताम्",
+              "gloss": "Polite passive imperative ('kindly hear')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-09",
+      "title": "Independent translation project",
+      "intro": "Complete a passage from first reading through a defensible final translation and commentary.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Choose a passage of approximately 8–15 sentences from a text suited to your level. Use a reliable edition and preserve its wording. Your project should show the reasoning, not only the final English paragraph."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Required deliverables"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Source citation and passage boundaries."
+              }
+            ],
+            [
+              {
+                "text": "Continuous text and padaccheda where needed."
+              }
+            ],
+            [
+              {
+                "text": "Word-by-word morphology for difficult forms."
+              }
+            ],
+            [
+              {
+                "text": "Anvaya or clause map for complex sentences."
+              }
+            ],
+            [
+              {
+                "text": "Literal translation followed by polished translation."
+              }
+            ],
+            [
+              {
+                "text": "Five notes explaining important decisions or uncertainties."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Keep an uncertainty log. A careful unresolved question is better scholarship than a confident guess."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "स्वतन्त्रपाठलेखः: मूलम् · पदच्छेदः · अन्वयः · अर्थः",
+          "iast": "svatantrapāṭhalekhaḥ",
+          "meaning": "Four-step independent reading journal workflow",
+          "pairs": [
+            {
+              "dev": "Step 1–4",
+              "gloss": "Source verse → Word split → Prose Anvaya → Translation"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "परोक्षे कार्यहन्तारं प्रत्यक्षे प्रियवादिनम् । वर्जयेत्तादृशं मित्रम्... (Subhāṣita)",
+          "iast": "parokṣe kāryahantāraṃ pratyakṣe priyavādinam | varjayet tādṛśaṃ mitram...",
+          "meaning": "One should avoid such a friend who ruins your work behind your back while speaking sweetly to your face.",
+          "pairs": [
+            {
+              "dev": "परोक्षे / प्रत्यक्षे",
+              "gloss": "antithetical Saptamī pair"
+            },
+            {
+              "dev": "वर्जयेत्",
+              "gloss": "Vidhiliṅ: one ought to shun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-10",
+      "title": "Cumulative reading assessment and next steps",
+      "intro": "Evaluate whether you can read unfamiliar connected Sanskrit with a transparent method.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "At the end of this level, attempt an unfamiliar passage without looking at a translation. Work for 45–60 minutes, then compare your analysis with a reliable reference if one is available."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Self-assessment"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Text handling:",
+                "bold": true
+              },
+              {
+                "text": " preserve the source and resolve sandhi carefully."
+              }
+            ],
+            [
+              {
+                "text": "Morphology:",
+                "bold": true
+              },
+              {
+                "text": " justify forms from stems, roots and endings."
+              }
+            ],
+            [
+              {
+                "text": "Syntax:",
+                "bold": true
+              },
+              {
+                "text": " identify main and subordinate clauses."
+              }
+            ],
+            [
+              {
+                "text": "Discourse:",
+                "bold": true
+              },
+              {
+                "text": " track referents and logical connections."
+              }
+            ],
+            [
+              {
+                "text": "Translation:",
+                "bold": true
+              },
+              {
+                "text": " preserve meaning before improving style."
+              }
+            ],
+            [
+              {
+                "text": "Scholarship:",
+                "bold": true
+              },
+              {
+                "text": " distinguish text, grammar, interpretation and uncertainty."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "After Level 10, continue by selecting one author or genre—narrative, kāvya, drama, philosophical prose or śāstra—and read regularly with a grammar, dictionary and a trustworthy edition."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अष्टादशपुराणेषु व्यासस्य वचनद्वयम् । परोपकारः पुण्याय पापाय परपीडनम् ॥",
+          "iast": "aṣṭādaśapurāṇeṣu vyāsasya vacanadvayam | paropakāraḥ puṇyāya pāpāya parapīḍanam ||",
+          "meaning": "Across all eighteen Purāṇas, Vyāsa states two maxims: helping others brings merit; harming others brings sin.",
+          "pairs": [
+            {
+              "dev": "पुण्याय / पापाय",
+              "gloss": "Caturthī expresses purpose ('leads to merit / sin')"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "श्रद्धावान् लभते ज्ञानं तत्परः संयतेन्द्रियः । (Gītā 4.39)",
+          "iast": "śraddhāvān labhate jñānaṃ tatparaḥ saṃyatendriyaḥ |",
+          "meaning": "The person of earnest faith, devoted and self-controlled, attains wisdom.",
+          "pairs": [
+            {
+              "dev": "श्रद्धावान्",
+              "gloss": "मतुप् possessive (-वत्)"
+            },
+            {
+              "dev": "संयतेन्द्रियः",
+              "gloss": "Bahuvrīhi: whose senses are restrained"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-1",
+      "title": "Maintain coherence across a longer passage",
+      "intro": "Track topic, reference, time and logical progression over multiple sentences.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Connected prose · original learner passage"
+        },
+        {
+          "type": "example",
+          "dev": "एकस्मिन् ग्रामे वृद्धः आचार्यः वसति स्म। प्रतिदिनं सः बालकान् संस्कृतं पाठयति स्म। ते प्रथमं शब्दान् अपठन्, अनन्तरं वाक्यानि अरचयन्। शनैः शनैः ते लघूनि कथानकानि अपि अवगन्तुं समर्थाः अभवन्।",
+          "iast": "ekasmin grāme vṛddhaḥ ācāryaḥ vasati sma. pratidinaṃ saḥ bālakān saṃskṛtaṃ pāṭhayati sma. te prathamaṃ śabdān apaṭhan, anantaraṃ vākyāni aracayan. śanaiḥ śanaiḥ te laghūni kathānakāni api avagantuṃ samarthāḥ abhavan.",
+          "extra": [
+            {
+              "text": "Reading map:",
+              "bold": true
+            },
+            {
+              "text": " setting → teacher’s daily activity → students’ first task → next task → resulting ability."
+            },
+            {
+              "text": "Grammar focus:",
+              "bold": true
+            },
+            {
+              "text": " imperfect/periphrastic past constructions with स्म; infinitive अवगन्तुम्; adjective agreement in लघूनि कथानकानि."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Read once for the narrative arc before parsing every form."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "एवं पञ्चतन्त्रस्य पञ्चसु तन्त्रेषु नीतिशास्त्रं वर्णितम्। ततः मण्डूकः अवदत्...",
+          "iast": "evaṃ pañcatantrasya pañcasu tantreṣu nītiśāstraṃ varṇitam. tataḥ maṇḍūkaḥ avadat...",
+          "meaning": "Thus across the five books of the Pañcatantra statecraft is expounded. Then the frog spoke...",
+          "pairs": [
+            {
+              "dev": "एवम् ... ततः",
+              "gloss": "connective transitions keeping multi-paragraph unity clear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-2",
+      "title": "Write an independent reading commentary",
+      "intro": "Turn grammatical observations into a concise, evidence-based commentary.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Commentary template"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Text and source:",
+                "bold": true
+              },
+              {
+                "text": " work, chapter/verse, edition and any variant readings."
+              }
+            ],
+            [
+              {
+                "text": "Structure:",
+                "bold": true
+              },
+              {
+                "text": " sentence boundaries, clauses and finite verbs."
+              }
+            ],
+            [
+              {
+                "text": "Forms:",
+                "bold": true
+              },
+              {
+                "text": " explain only the forms that affect the construction or meaning."
+              }
+            ],
+            [
+              {
+                "text": "Anvaya:",
+                "bold": true
+              },
+              {
+                "text": " give a grammatically justified prose order."
+              }
+            ],
+            [
+              {
+                "text": "Translation:",
+                "bold": true
+              },
+              {
+                "text": " distinguish literal sense from fluent rendering."
+              }
+            ],
+            [
+              {
+                "text": "Interpretation:",
+                "bold": true
+              },
+              {
+                "text": " connect the passage to its immediate context without claiming more than the text supports."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Keep uncertain readings marked as uncertain; do not silently repair the source."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत्र समासविग्रहः — राजधर्मः = राज्ञः धर्मः",
+          "iast": "tatra samāsavigrahaḥ",
+          "meaning": "Model note in an independent reading commentary",
+          "pairs": [
+            {
+              "dev": "टिप्पणी",
+              "gloss": "always record rule + source verse reference"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अत्र 'अपि' शब्दः सम्भावनायां प्रयुज्यते, न तु प्रश्ने।",
+          "iast": "atra 'api' śabdaḥ sambhāvanāyāṃ prayujyate, na tu praśne.",
+          "meaning": "Sample Sanskrit commentary sentence: Here the word 'api' is used in the sense of concession/possibility, not as a question marker.",
+          "pairs": [
+            {
+              "dev": "अत्र / न तु",
+              "gloss": "standard commentarial framing phrases"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-13",
+      "title": "Daṇḍin: untangling compound-rich prose",
+      "intro": "Daṇḍin’s opening description is a compact exercise in identifying the head noun and unpacking long compounds.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Text:",
+              "bold": true
+            },
+            {
+              "text": " Daṇḍin, "
+            },
+            {
+              "text": "Daśakumāracarita",
+              "italic": true
+            },
+            {
+              "text": ", Pūrvapīṭhikā 1.1."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The selected GRETIL text has uneven word segmentation. Do not assume every visible sequence is a separate word. Locate the head noun "
+            },
+            {
+              "text": "nagarī",
+              "italic": true
+            },
+            {
+              "text": ", then work backwards through its feminine agreeing modifiers."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Find the finite verb "
+              },
+              {
+                "text": "asti",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Identify "
+              },
+              {
+                "text": "puṣpapurī nāma nagarī",
+                "italic": true
+              },
+              {
+                "text": " as the existential subject phrase."
+              }
+            ],
+            [
+              {
+                "text": "Segment the long compounds into semantic units."
+              }
+            ],
+            [
+              {
+                "text": "Check gender, case and number agreement before translating."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open GRETIL text",
+              "href": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_daNDin-dazakumAracarita.htm"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अस्ति समस्तनगरीनिकषायमाणा ... मगधदेशशेखरीभूता पुष्यपुरी नाम नगरी ॥ (Daṇḍin, Daśakumāracarita 1.1)",
+          "iast": "asti samastanagarīnikaṣāyamāṇā ... magadhadeśaśekharībhūtā puṣpapurī nāma nagarī ||",
+          "meaning": "There is a city named Puṣpapurī, acting as the touchstone for all cities and standing as the crest-jewel of Magadha.",
+          "pairs": [
+            {
+              "dev": "अस्ति ... पुष्यपुरी नाम नगरी",
+              "gloss": "core sentence frame: finite verb अस्ति + head noun नगरी"
+            },
+            {
+              "dev": "निकषायमाणा / शेखरीभूता",
+              "gloss": "long feminine nominative modifiers leading up to नगरी"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तस्यां राजहंसो नाम नृपतिः बभूव।",
+          "iast": "tasyāṃ rājahaṃso nāma nṛpatiḥ babhūva.",
+          "meaning": "In that city there ruled a king named Rājahaṃsa.",
+          "pairs": [
+            {
+              "dev": "तस्याम्",
+              "gloss": "in that [city] (referring back to नगरी)"
+            },
+            {
+              "dev": "बभूव",
+              "gloss": "Liṭ Perfect: existed / ruled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-14",
+      "title": "Bāṇa: participles and ornate narrative",
+      "intro": "Bāṇa’s prose layers simultaneous actions through participles and compounds. Build a clause map before translating.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Text:",
+              "bold": true
+            },
+            {
+              "text": " Bāṇabhaṭṭa, "
+            },
+            {
+              "text": "Harṣacarita",
+              "italic": true
+            },
+            {
+              "text": ", Prathama Ucchvāsa."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In the selected passage, distinguish the main narrative predicate from participial descriptions. "
+            },
+            {
+              "text": "adhitiṣṭhan",
+              "italic": true
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "kurvan",
+              "italic": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "bhāvayan",
+              "italic": true
+            },
+            {
+              "text": " describe circumstances or simultaneous activities; "
+            },
+            {
+              "text": "āsāṃ-cakre",
+              "italic": true
+            },
+            {
+              "text": " carries the narrative forward."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Mark the main finite verb."
+              }
+            ],
+            [
+              {
+                "text": "Group the participles with the subject they describe."
+              }
+            ],
+            [
+              {
+                "text": "Identify the instrumental phrase describing the divine retinue."
+              }
+            ],
+            [
+              {
+                "text": "Find the object of "
+              },
+              {
+                "text": "bhāvayan",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Write a literal syntactic translation, then a readable literary translation."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The passage is presented in IAST from the cited electronic edition; no Devanāgarī transcription has been invented."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open GRETIL text",
+              "href": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bANa-harSacarita.htm"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अभवच्च तस्मिन् कुलाचलशृङ्गसङ्गिनी ... प्रभाकरवर्धनो नाम राजा। (Bāṇa, Harṣacarita style)",
+          "iast": "abhavac ca tasmin ... prabhākaravardhano nāma rājā.",
+          "meaning": "And there lived in that lineage a king named Prabhākaravardhana.",
+          "pairs": [
+            {
+              "dev": "Bāṇa's method",
+              "gloss": "stack dozens of descriptive compounds before revealing the final noun राजा"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सकलधरणीतलतिलकभूते भुवने",
+          "iast": "sakaladharaṇītalatilakabhūte bhuvane",
+          "meaning": "In a realm that had become the forehead-ornament of the entire earth",
+          "pairs": [
+            {
+              "dev": "...भूते भुवने",
+              "gloss": "adjective ending -ए signals agreement with भुवने"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-15",
+      "title": "Independent story · Chapter 1: The lost manuscript",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reader selection:",
+              "bold": true
+            },
+            {
+              "text": " Chapter 1 · The lost manuscript"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the Devanāgarī passage aloud."
+              }
+            ],
+            [
+              {
+                "text": "Mark finite verbs and identify their subjects."
+              }
+            ],
+            [
+              {
+                "text": "Find the non-finite forms and explain their function."
+              }
+            ],
+            [
+              {
+                "text": "Map each noun to its case and syntactic role."
+              }
+            ],
+            [
+              {
+                "text": "Write a literal translation before consulting the fluent translation."
+              }
+            ],
+            [
+              {
+                "text": "Answer the comprehension prompts independently."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Use the passage selector below and choose "
+            },
+            {
+              "text": "Chapter 1 · The lost manuscript",
+              "italic": true
+            },
+            {
+              "text": ". Reveal the panels only after making your own attempt."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "एकस्मिन् ग्रामे देवदत्तः नाम छात्रः वसति स्म।",
+          "iast": "ekasmin grāme devadattaḥ nāma chātraḥ vasati sma.",
+          "meaning": "In a certain village lived a student named Devadatta.",
+          "pairs": [
+            {
+              "dev": "वसति स्म",
+              "gloss": "habitual past narrative"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "“पुस्तकालये मम पुरातनं पुस्तकम् अस्ति। तत् सावधानतया आनय।”",
+          "iast": "“pustakālaye mama purātanaṃ pustakam asti. tat sāvadhanatayā ānaya.”",
+          "meaning": "“In the library is my old manuscript. Bring it carefully.”",
+          "pairs": [
+            {
+              "dev": "आनय",
+              "gloss": "आ + √नी imperative: bring!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-16",
+      "title": "Independent story · Chapter 2: The empty shelf",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reader selection:",
+              "bold": true
+            },
+            {
+              "text": " Chapter 2 · The empty shelf"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the Devanāgarī passage aloud."
+              }
+            ],
+            [
+              {
+                "text": "Mark finite verbs and identify their subjects."
+              }
+            ],
+            [
+              {
+                "text": "Find the non-finite forms and explain their function."
+              }
+            ],
+            [
+              {
+                "text": "Map each noun to its case and syntactic role."
+              }
+            ],
+            [
+              {
+                "text": "Write a literal translation before consulting the fluent translation."
+              }
+            ],
+            [
+              {
+                "text": "Answer the comprehension prompts independently."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Use the passage selector below and choose "
+            },
+            {
+              "text": "Chapter 2 · The empty shelf",
+              "italic": true
+            },
+            {
+              "text": ". Reveal the panels only after making your own attempt."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पुस्तकालयस्य फलकं शून्यम् आसीत्।",
+          "iast": "pustakālayasya phalakaṃ śūnyam āsīt.",
+          "meaning": "The library shelf was empty.",
+          "pairs": [
+            {
+              "dev": "पुस्तकालयस्य फलकम्",
+              "gloss": "Genitive relationship"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "“कुत्र गतम् इदं पुस्तकम्?” इति सः अचिन्तयत्।",
+          "iast": "“kutra gatam idaṃ pustakam?” iti saḥ acintayat.",
+          "meaning": "“Where has this manuscript gone?” he thought.",
+          "pairs": [
+            {
+              "dev": "इति ... अचिन्तयत्",
+              "gloss": "internal thought marked by इति"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-17",
+      "title": "Independent story · Chapter 3: Following the clue",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reader selection:",
+              "bold": true
+            },
+            {
+              "text": " Chapter 3 · Following the clue"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the Devanāgarī passage aloud."
+              }
+            ],
+            [
+              {
+                "text": "Mark finite verbs and identify their subjects."
+              }
+            ],
+            [
+              {
+                "text": "Find the non-finite forms and explain their function."
+              }
+            ],
+            [
+              {
+                "text": "Map each noun to its case and syntactic role."
+              }
+            ],
+            [
+              {
+                "text": "Write a literal translation before consulting the fluent translation."
+              }
+            ],
+            [
+              {
+                "text": "Answer the comprehension prompts independently."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Use the passage selector below and choose "
+            },
+            {
+              "text": "Chapter 3 · Following the clue",
+              "italic": true
+            },
+            {
+              "text": ". Reveal the panels only after making your own attempt."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत्र एकं हस्तलिखितं पत्रम् अपतत्।",
+          "iast": "tatra ekaṃ hastalikhitam patram apatat.",
+          "meaning": "There lay a single handwritten note.",
+          "pairs": [
+            {
+              "dev": "हस्तलिखितम्",
+              "gloss": "Tṛtīyā Tatpuruṣa: written by hand"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तस्मिन् पत्रे ग्रामस्य उत्तरदिशि स्थितस्य मठस्य नाम लिखितम् आसीत्।",
+          "iast": "tasmin patre grāmasya uttaradiśi sthitasya maṭhasya nāma likhitam āsīt.",
+          "meaning": "On that slip was written the name of a monastery situated north of the village.",
+          "pairs": [
+            {
+              "dev": "उत्तरदिशि स्थितस्य",
+              "gloss": "locative + genitive participle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-18",
+      "title": "Independent story · Chapter 4: The careful examination",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reader selection:",
+              "bold": true
+            },
+            {
+              "text": " Chapter 4 · The careful examination"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the Devanāgarī passage aloud."
+              }
+            ],
+            [
+              {
+                "text": "Mark finite verbs and identify their subjects."
+              }
+            ],
+            [
+              {
+                "text": "Find the non-finite forms and explain their function."
+              }
+            ],
+            [
+              {
+                "text": "Map each noun to its case and syntactic role."
+              }
+            ],
+            [
+              {
+                "text": "Write a literal translation before consulting the fluent translation."
+              }
+            ],
+            [
+              {
+                "text": "Answer the comprehension prompts independently."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Use the passage selector below and choose "
+            },
+            {
+              "text": "Chapter 4 · The careful examination",
+              "italic": true
+            },
+            {
+              "text": ". Reveal the panels only after making your own attempt."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "मठाधिपतिः पृष्टः सन् सविनयम् उत्तरम् अददात्।",
+          "iast": "maṭhādhipatiḥ pṛṣṭaḥ san savinayam uttaram adadāt.",
+          "meaning": "Upon being asked, the head of the monastery courteously gave a reply.",
+          "pairs": [
+            {
+              "dev": "पृष्टः सन्",
+              "gloss": "passive participle + सत्"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "“पत्रसङ्ख्यां परीक्ष्य मया सुरक्षितं स्थापितम्” इति सः अवदत्।",
+          "iast": "“patrasaṅkhyāṃ parīkṣya mayā surakṣitaṃ sthāpitam” iti saḥ avadat.",
+          "meaning": "“After checking the folio numbers, I kept it safely,” he said.",
+          "pairs": [
+            {
+              "dev": "परीक्ष्य",
+              "gloss": "Lyap gerund of परि + √ईक्ष्"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-19",
+      "title": "Independent story · Chapter 5: Returning the book",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reader selection:",
+              "bold": true
+            },
+            {
+              "text": " Chapter 5 · Returning the book"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the Devanāgarī passage aloud."
+              }
+            ],
+            [
+              {
+                "text": "Mark finite verbs and identify their subjects."
+              }
+            ],
+            [
+              {
+                "text": "Find the non-finite forms and explain their function."
+              }
+            ],
+            [
+              {
+                "text": "Map each noun to its case and syntactic role."
+              }
+            ],
+            [
+              {
+                "text": "Write a literal translation before consulting the fluent translation."
+              }
+            ],
+            [
+              {
+                "text": "Answer the comprehension prompts independently."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Use the passage selector below and choose "
+            },
+            {
+              "text": "Chapter 5 · Returning the book",
+              "italic": true
+            },
+            {
+              "text": ". Reveal the panels only after making your own attempt."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ग्रन्थं प्राप्य देवदत्तः तं गुरवे सम्यक् समर्पितवान्।",
+          "iast": "granthaṃ prāpya devadattaḥ taṃ gurave samyak samarpitavān.",
+          "meaning": "Having obtained the manuscript, Devadatta duly presented it to his teacher.",
+          "pairs": [
+            {
+              "dev": "गुरवे",
+              "gloss": "Caturthī recipient with समर्पितवान्"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "परितुष्टः गुरुः छात्रं दीर्घायुषा आशीर्वचनैः च अभिनन्दितवान्।",
+          "iast": "parituṣṭaḥ guruḥ chātraṃ dīrghāyuṣā āśīrvacanaiḥ ca abhinanditavān.",
+          "meaning": "Pleased, the teacher blessed the student with long life and words of praise.",
+          "pairs": [
+            {
+              "dev": "परितुष्टः",
+              "gloss": "adjective in agreement with गुरुः"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-20",
+      "title": "Authentic text lab · Pañcatantra opening (Mitrabheda)",
+      "intro": "This lesson uses an identified electronic edition of the Pañcatantra. The source text remains on its host site; this course provides a reading route and grammatical tasks, not a republished copy.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reader selection:",
+              "bold": true
+            },
+            {
+              "text": " Pañcatantra · Mitrabheda · opening narrative"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Open the linked source edition from the reader card."
+              }
+            ],
+            [
+              {
+                "text": "Read the paragraph beginning "
+              },
+              {
+                "text": "tadyathānuśrūyate",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Identify the setting phrase and the introduction of King Amarashakti."
+              }
+            ],
+            [
+              {
+                "text": "Analyse अस्ति, बभूव, आहूय and प्रोवाच."
+              }
+            ],
+            [
+              {
+                "text": "Mark the locative, genitive and accusative phrases."
+              }
+            ],
+            [
+              {
+                "text": "Write your own translation before consulting another translation."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Edition caution:",
+              "bold": true
+            },
+            {
+              "text": " the electronic source identifies a 1991 printed base text and explicitly notes variant readings across editions. Treat this as one witness, not the only possible text."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तद्यथानुश्रूयते — अस्ति दाक्षिणात्ये जनपदे महिलारोप्यं नाम नगरम्। (Pañcatantra, Mitrabheda)",
+          "iast": "tadyathānuśrūyate — asti dākṣiṇātye janapade mahilāropyaṃ nāma nagaram.",
+          "meaning": "Thus it is handed down: in the southern country there is a city named Mahilāropya.",
+          "pairs": [
+            {
+              "dev": "तद्यथानुश्रूयते",
+              "gloss": "traditional Pañcatantra story opening formula"
+            },
+            {
+              "dev": "दाक्षिणात्ये जनपदे",
+              "gloss": "Saptamī setting"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत्र सकलार्थिसार्थकल्पद्रुमः ... अमरशक्तिर्नाम राजा बभूव।",
+          "iast": "tatra sakalārthisārthakalpadrumaḥ ... amaraśaktir nāma rājā babhūva.",
+          "meaning": "There ruled a king named Amaraśakti, a wish-fulfilling tree to all supplicants.",
+          "pairs": [
+            {
+              "dev": "सकल-अर्थि-सार्थ-कल्पद्रुमः",
+              "gloss": "Karmadhāraya metaphor praise compound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-extra-21",
+      "title": "Authentic text lab · Vardhamānaka narrative",
+      "intro": "Move from short clauses to connected prose. Use the source-linked reader card and work in small sentence groups.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reader selection:",
+              "bold": true
+            },
+            {
+              "text": " Pañcatantra · Mitrabheda · Vardhamānaka episode"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the merchant’s introduction and his thought at night."
+              }
+            ],
+            [
+              {
+                "text": "Separate prose narration from embedded verses."
+              }
+            ],
+            [
+              {
+                "text": "Track the merchant, the caravan and Sañjīvaka as discourse participants."
+              }
+            ],
+            [
+              {
+                "text": "Split compounds and explain their grammatical relationships."
+              }
+            ],
+            [
+              {
+                "text": "Analyse absolutives and participles before translating."
+              }
+            ],
+            [
+              {
+                "text": "Write a literal translation, then a fluent narrative translation."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Do not silently normalize variant readings. Record uncertain forms and compare another edition if available."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत्र च वर्धमानको नाम वणिक्पुत्रः धर्मोपार्जितधनः प्रतिवसति स्म। (Pañcatantra, Mitrabheda)",
+          "iast": "tatra ca vardhamānako nāma vaṇikputraḥ dharmopārjitadhanaḥ prativasati sma.",
+          "meaning": "And there lived a merchant's son named Vardhamānaka, who earned his wealth righteously.",
+          "pairs": [
+            {
+              "dev": "धर्म-उपार्जित-धनः",
+              "gloss": "Bahuvrīhi: whose wealth was earned by dharma"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तेन कदाचिद् रात्रौ शय्यारूढेन चिन्तितम् — 'प्रभूतधनस्य अपि उद्योगः कर्तव्यः।' ",
+          "iast": "tena kadācid rātrau śayyārūḍhena cintitam...",
+          "meaning": "Lying on his bed one night, he reflected: 'Even one with abundant wealth should remain industrious.'",
+          "pairs": [
+            {
+              "dev": "तेन ... चिन्तितम्",
+              "gloss": "Impersonal/passive past construction typical of fable prose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Grammar reference · quick identification"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start with the finite verb (तिङन्तम्).",
+              "bold": true
+            },
+            {
+              "text": " A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "extra": [
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " — masculine, nominative singular, subject. "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — neuter, accusative singular, object. "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — finite verb, third-person singular present."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gender clues (learn the dictionary gender)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुल्लिङ्गम्: देवः, बालकः, गुरुः"
+              }
+            ],
+            [
+              {
+                "text": "स्त्रीलिङ्गम्: लता, बालिका, नदी"
+              }
+            ],
+            [
+              {
+                "text": "नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Eight vibhaktis · quick function"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "प्रथमा — subject"
+              }
+            ],
+            [
+              {
+                "text": "द्वितीया — direct object / goal in common motion constructions"
+              }
+            ],
+            [
+              {
+                "text": "तृतीया — instrument / means / accompaniment"
+              }
+            ],
+            [
+              {
+                "text": "चतुर्थी — recipient / beneficiary"
+              }
+            ],
+            [
+              {
+                "text": "पञ्चमी — source / separation"
+              }
+            ],
+            [
+              {
+                "text": "षष्ठी — possession / relation"
+              }
+            ],
+            [
+              {
+                "text": "सप्तमी — location / time"
+              }
+            ],
+            [
+              {
+                "text": "सम्बोधन — direct address"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open the full Grammar Reference",
+              "href": "#grammarReference"
+            },
+            {
+              "text": " for declension patterns, verb tables and alternative sentence frames."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गन्तुमिच्छति → जिगमिषति (Sannanta Desiderative)",
+          "iast": "gantum icchati → jigamiṣati",
+          "meaning": "Desires to go (condensed derivative verb stem from √गम् + सन्)",
+          "pairs": [
+            {
+              "dev": "सन् प्रत्ययः",
+              "gloss": "reduplicated root + -स/-इष expresses 'desires to do X'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-conversation",
+      "title": "Conversational Sanskrit · स्वतन्त्रचर्चा",
+      "intro": "Hold a short discussion about a text, explain uncertainty and ask for clarification.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "संवादः · Discussing a difficult passage"
+        },
+        {
+          "type": "example",
+          "dev": "अस्य वाक्यस्य अन्वयः स्पष्टः नास्ति।",
+          "meaning": "The prose order of this sentence is not clear.",
+          "extra": [
+            {
+              "text": "कृपया पदच्छेदं पुनः दर्शयतु।",
+              "dev": true
+            },
+            {
+              "text": "Please show the word division again.",
+              "bold": true
+            },
+            {
+              "text": "अत्र एतत् पदं तृतीयाविभक्तौ अस्ति इति मे प्रतिभाति।",
+              "dev": true
+            },
+            {
+              "text": "It seems to me that this word is in the instrumental case.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "भवतः व्याख्या युक्ता, किन्तु अन्यः पाठभेदः अपि अस्ति।",
+          "meaning": "Your explanation is reasonable, but another textual reading also exists."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Useful scholarly phrases:",
+              "bold": true
+            },
+            {
+              "text": " इति मे प्रतिभाति (it seems to me); अत्र संशयः अस्ति (there is a doubt here); पाठभेदः (variant reading); प्रमाणम् (evidence); पुनर्विचारः आवश्यकः (reconsideration is needed)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Task:",
+              "bold": true
+            },
+            {
+              "text": " Explain a grammatical analysis in four sentences, mark what is certain and what remains uncertain, and ask one precise question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-correspondence",
+      "title": "Formal Correspondence & Scholarly Discussion · औपचारिकपत्रव्यवहारः",
+      "intro": "Write formal notes to teachers or institutions using Vidhiliṅ politeness, passive respect constructions, and clear analytical framing.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Advanced Sanskrit correspondence combines warmth with concise classical idiom: using "
+            },
+            {
+              "text": "यदि ... स्यात् ... तर्हि",
+              "dev": true,
+              "bold": true
+            },
+            {
+              "text": " (Vidhiliṅ conditional politeness), instrumental agent "
+            },
+            {
+              "text": "भवता",
+              "dev": true,
+              "bold": true
+            },
+            {
+              "text": " with past participles, and precise scholarly framing when discussing a text."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "आदरणीय आचार्यवर्य, सादरं प्रणमामि। भवता प्रदत्तं पाठं पठित्वा मम बहु उपकारः अभवत्।",
+          "iast": "ādaraṇīya ācāryavarya, sādaraṃ praṇamāmi. bhavatā pradattaṃ pāṭhaṃ paṭhitvā mama bahu upakāraḥ abhavat.",
+          "meaning": "Respected Noble Teacher, I bow respectfully. Having studied the lesson given by you, I have benefitted greatly.",
+          "pairs": [
+            {
+              "dev": "भवता प्रदत्तम्",
+              "gloss": "given by you (Instrumental polite agent + Kta)"
+            },
+            {
+              "dev": "पठित्वा",
+              "gloss": "absolutive linking prior study to gratitude"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यदि भवतां समयः स्यात्, तर्हि आगामिनि सप्ताहे एकं प्रश्नं प्रष्टुम् इच्छामि। भवदीयः शिष्यः / भवदीया शिष्या।",
+          "iast": "yadi bhavatāṃ samayaḥ syāt, tarhi āgāmini saptāhe ekaṃ praśnaṃ praṣṭum icchāmi. bhavadīyaḥ śiṣyaḥ / bhavadīyā śiṣyā.",
+          "meaning": "Should you have time, next week I wish to ask one question. Sincerely yours (student).",
+          "pairs": [
+            {
+              "dev": "स्यात्",
+              "gloss": "Vidhiliṅ optative softens formal requests"
+            },
+            {
+              "dev": "भवदीयः / भवदीया",
+              "gloss": "Formal closing: Sincerely yours"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Discourse Move",
+            "Classical Spoken / Written Expression",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Partial agreement",
+              "प्रायशः सत्यमेतत्, किन्तु...",
+              "Mostly true, however..."
+            ],
+            [
+              "Stating a reading",
+              "मम मते अत्र कर्तृपदं...",
+              "In my view the subject here is..."
+            ],
+            [
+              "Clarification",
+              "कृपया पुनः स्पष्टयतु।",
+              "Kindly clarify that again."
+            ],
+            [
+              "Closing to teacher",
+              "भवतः अनुग्रहकाङ्क्षी / भवदीयः शिष्यः",
+              "Seeking your guidance / Your student"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-reading-expansion",
+      "title": "Meghadūta 1.3–1.4: syntax in context",
+      "intro": "मेघदूतम् १.३–१.४ · स्वतन्त्रविश्लेषणम्",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Authentic source text (IAST as transcribed in GRETIL):",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "tasya sthitvā katham api puraḥ ketakādhānahetor\nantarbāṣpaś ciram anucaro rājarājasya dadhyau |\nmeghāloke bhavati sukhino 'py anyathāvṛtti cetaḥ\nkaṇṭhāśleṣapraṇayini jane kiṃ punar dūrasaṃsthe || 1.3 ||"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "pratyāsanne nabhasi dayitājīvitālambanārthī\njīmūtena svakuśalamayīṃ hārayiṣyan pravṛttim |\nsa pratyagraiḥ kuṭajakusumaiḥ kalpitārghāya tasmai\nprītaḥ prītipramukhavacanaṃ svāgataṃ vyājahāra || 1.4 ||"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Study focus:",
+              "bold": true
+            },
+            {
+              "text": " 1.3 contrasts the effect of seeing a cloud on those whose beloved is near and far away. 1.4 shows the yakṣa preparing to address the cloud. Analyse the absolutive स्थित्वा, participle हārayiṣyan (future active participle), locative phrase मेघालोके, and the compounds कण्ठाश्लेषप्रणयिन् and स्वकुशलमयीम्."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Note:",
+              "bold": true
+            },
+            {
+              "text": " IAST is retained here because the selected source transcription is being used directly; do not treat a newly generated Devanāgarī rendering as a verified edition. "
+            },
+            {
+              "text": "GRETIL source",
+              "href": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तस्य स्थित्वा कथमपि पुरः कौतुकाधानहेतोः... (Meghadūta 1.3)",
+          "iast": "tasya sthitvā katham api puraḥ kautukādhānahetoḥ...",
+          "meaning": "Standing somehow before that cloud, which awakened his yearning...",
+          "pairs": [
+            {
+              "dev": "स्थित्वा",
+              "gloss": "Ktvā absolutive of √स्था"
+            },
+            {
+              "dev": "कथमपि",
+              "gloss": "with great effort / somehow"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्रत्यासन्ने नभसि दयिताजीवितालम्बनार्थी (Meghadūta 1.4)",
+          "iast": "pratyāsanne nabhasi dayitājīvitālambanārthī",
+          "meaning": "As the month of Śrāvaṇa drew near, desiring to sustain the life of his beloved...",
+          "pairs": [
+            {
+              "dev": "प्रत्यासन्ने नभसि",
+              "gloss": "Locative Absolute ('when Śrāvaṇa drew close')"
+            },
+            {
+              "dev": "...आलम्बनार्थी",
+              "gloss": "desirous of supporting her life"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl10-l10q01",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What is the main purpose of a reading journal?",
+      "options": [
+        "To copy every sentence",
+        "To record evidence, decisions and unresolved questions",
+        "To replace a dictionary",
+        "To avoid rereading"
+      ],
+      "answer": 1,
+      "explanation": "A journal makes the process and evidence behind a reading visible."
+    },
+    {
+      "id": "lvl10-l10q02",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What should you identify first when reading a connected passage?",
+      "options": [
+        "Every rare compound",
+        "The source and passage boundaries",
+        "A polished English style",
+        "The metre in all prose"
+      ],
+      "answer": 1,
+      "explanation": "Knowing the source and boundaries gives the passage a reliable frame."
+    },
+    {
+      "id": "lvl10-l10q03",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Why mark finite verbs across a paragraph?",
+      "options": [
+        "They anchor clauses and help reveal sentence structure",
+        "They always occur last",
+        "They are the only words that matter",
+        "They determine metre"
+      ],
+      "answer": 0,
+      "explanation": "Finite verbs help locate predicates and clause boundaries."
+    },
+    {
+      "id": "lvl10-l10q04",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A pronoun's antecedent should be identified using",
+      "options": [
+        "English word order alone",
+        "Agreement and discourse context",
+        "The nearest word in every case",
+        "A guess based on story"
+      ],
+      "answer": 1,
+      "explanation": "Morphological agreement narrows candidates; context resolves the reference."
+    },
+    {
+      "id": "lvl10-l10q05",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Which pair commonly signals a conditional relation?",
+      "options": [
+        "यथा…तथा",
+        "यदि…तर्हि",
+        "यत्र…तत्र",
+        "न…च"
+      ],
+      "answer": 1,
+      "explanation": "यदि…तर्हि is the if…then pair."
+    },
+    {
+      "id": "lvl10-l10q06",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Which word can signal contrast?",
+      "options": [
+        "किन्तु",
+        "अथ",
+        "अनन्तरम्",
+        "ततः"
+      ],
+      "answer": 0,
+      "explanation": "किन्तु commonly means but/however."
+    },
+    {
+      "id": "lvl10-l10q07",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A paragraph map helps you identify",
+      "options": [
+        "Only noun genders",
+        "Opening, development, turning point and conclusion",
+        "Only sandhi rules",
+        "The author’s biography"
+      ],
+      "answer": 1,
+      "explanation": "A paragraph map tracks discourse architecture."
+    },
+    {
+      "id": "lvl10-l10q08",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "When analysing a long compound, first identify",
+      "options": [
+        "Its English translation",
+        "Its external case ending and role in the sentence",
+        "Every possible internal vigraha",
+        "Its metre"
+      ],
+      "answer": 1,
+      "explanation": "Establish the compound's external role before internal expansion."
+    },
+    {
+      "id": "lvl10-l10q09",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Why should a compound's vigraha be tested against context?",
+      "options": [
+        "One compound may admit competing analyses",
+        "Vigraha never matters",
+        "Context changes the spelling",
+        "All compounds are avyayībhāva"
+      ],
+      "answer": 0,
+      "explanation": "A proposed expansion must fit both form and sentence meaning."
+    },
+    {
+      "id": "lvl10-l10q10",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A participle agreeing with a noun is usually",
+      "options": [
+        "A finite clause by itself",
+        "An adjectival verbal form",
+        "An indeclinable particle",
+        "A case ending"
+      ],
+      "answer": 1,
+      "explanation": "Participles can function adjectivally and agree with nouns."
+    },
+    {
+      "id": "lvl10-l10q11",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "An absolutive commonly expresses",
+      "options": [
+        "A prior action by the same understood agent",
+        "A future action by a new speaker",
+        "A noun's gender",
+        "A direct quotation"
+      ],
+      "answer": 0,
+      "explanation": "This is the common sequencing function of क्त्वा/ल्यप् absolutives."
+    },
+    {
+      "id": "lvl10-l10q12",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Which English phrase often represents an absolutive?",
+      "options": [
+        "Because of",
+        "Having done",
+        "Who will do",
+        "Is doing"
+      ],
+      "answer": 1,
+      "explanation": "‘Having done’ often conveys the prior action, subject to context."
+    },
+    {
+      "id": "lvl10-l10q13",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A finite verb normally anchors",
+      "options": [
+        "The clause's person and number",
+        "The compound's internal vigraha",
+        "The dictionary alphabet",
+        "The page number"
+      ],
+      "answer": 0,
+      "explanation": "Finite verbal morphology identifies person and number and anchors the predicate."
+    },
+    {
+      "id": "lvl10-l10q14",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Why make a literal first draft?",
+      "options": [
+        "To produce awkward English permanently",
+        "To expose grammatical relations before stylistic revision",
+        "To avoid morphology",
+        "To remove particles"
+      ],
+      "answer": 1,
+      "explanation": "A close draft helps preserve syntax and logical relations."
+    },
+    {
+      "id": "lvl10-l10q15",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A polished translation is acceptable only if it",
+      "options": [
+        "Sounds elegant regardless of meaning",
+        "Preserves the Sanskrit's relations and claims",
+        "Deletes repeated words",
+        "Adds explanations as if they were text"
+      ],
+      "answer": 1,
+      "explanation": "Style may improve, but meaning and grammatical relationships must remain."
+    },
+    {
+      "id": "lvl10-l10q16",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "When a word's meaning is uncertain, a dictionary should be used to",
+      "options": [
+        "Choose the first listed sense automatically",
+        "Compare possible senses with form and context",
+        "Replace the grammar analysis",
+        "Ignore the construction"
+      ],
+      "answer": 1,
+      "explanation": "Dictionary senses must be tested against morphology and usage."
+    },
+    {
+      "id": "lvl10-l10q17",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A commentary should be distinguished from",
+      "options": [
+        "The base text itself",
+        "All grammar",
+        "All Sanskrit manuscripts",
+        "A noun stem"
+      ],
+      "answer": 0,
+      "explanation": "The base text and commentator's explanation are different layers."
+    },
+    {
+      "id": "lvl10-l10q18",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In dialogue analysis, identify",
+      "options": [
+        "Only the longest sentence",
+        "Speaker, addressee and prompting event",
+        "Only the final word",
+        "The translator's opinion"
+      ],
+      "answer": 1,
+      "explanation": "Speaker and addressee are essential to interpreting dialogue."
+    },
+    {
+      "id": "lvl10-l10q19",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A character's motive should not be stated as fact unless",
+      "options": [
+        "It is explicit or clearly supported by evidence",
+        "It makes the story nicer",
+        "A translation suggests it",
+        "It is familiar from another story"
+      ],
+      "answer": 0,
+      "explanation": "Separate explicit statements from inference."
+    },
+    {
+      "id": "lvl10-l10q20",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Which is a required part of the independent project?",
+      "options": [
+        "Only a fluent translation",
+        "Source citation and passage boundaries",
+        "A new Sanskrit text",
+        "No grammar notes"
+      ],
+      "answer": 1,
+      "explanation": "The project begins by identifying its source and exact scope."
+    },
+    {
+      "id": "lvl10-l10q21",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What is an uncertainty log for?",
+      "options": [
+        "Hiding difficult readings",
+        "Recording unresolved alternatives and evidence",
+        "Listing only known words",
+        "Replacing the final translation"
+      ],
+      "answer": 1,
+      "explanation": "It preserves scholarly honesty and shows where more work is needed."
+    },
+    {
+      "id": "lvl10-l10q22",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "The best measure of reading progress is",
+      "options": [
+        "Words translated per minute only",
+        "Ability to explain and justify an analysis",
+        "Number of pages copied",
+        "Number of dictionary tabs"
+      ],
+      "answer": 1,
+      "explanation": "Reasoned explanation is a stronger measure than raw speed."
+    },
+    {
+      "id": "lvl10-l10q23",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the village passage, why did people assemble?",
+      "options": [
+        "To celebrate a festival",
+        "The well's water had decreased",
+        "A king had arrived",
+        "They wanted to leave"
+      ],
+      "answer": 1,
+      "explanation": "The water in the old well had become scarce in summer."
+    },
+    {
+      "id": "lvl10-l10q24",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the village passage, what does ज्ञातव्यः express?",
+      "options": [
+        "A completed action",
+        "An obligation or necessity",
+        "A future conditional",
+        "A direct question"
+      ],
+      "answer": 1,
+      "explanation": "The gerundive conveys ‘to be known/must be identified’."
+    },
+    {
+      "id": "lvl10-l10q25",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the teacher passage, what is the first grammatical clue for identifying the subject?",
+      "options": [
+        "The English translation",
+        "The finite verb's person and number",
+        "The longest noun",
+        "The first word"
+      ],
+      "answer": 1,
+      "explanation": "The teacher advises checking the verb before examining case forms."
+    },
+    {
+      "id": "lvl10-l10q26",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the teacher passage, विग्रह means",
+      "options": [
+        "Compound analysis/expansion",
+        "A tense",
+        "A quotation mark",
+        "A metre"
+      ],
+      "answer": 0,
+      "explanation": "Vigraha expresses the internal relation of a compound."
+    },
+    {
+      "id": "lvl10-l10q27",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the traveller passage, द्वौ मार्गौ shows",
+      "options": [
+        "Singular",
+        "Dual",
+        "Plural",
+        "Vocative"
+      ],
+      "answer": 1,
+      "explanation": "द्वौ and मार्गौ are dual forms: two roads."
+    },
+    {
+      "id": "lvl10-l10q28",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the traveller passage, why is the river route recommended?",
+      "options": [
+        "It is the route to the city and the mountain route is difficult in rainy season",
+        "It is shorter according to a map",
+        "The forest guard lives there",
+        "The river is dry"
+      ],
+      "answer": 0,
+      "explanation": "The guard recommends the riverbank road and warns about the mountain route."
+    },
+    {
+      "id": "lvl10-l10q29",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the manuscript passage, what should be done when a reading is unclear?",
+      "options": [
+        "Invent a certain reading",
+        "Consult another copy or compare with scholars",
+        "Erase the manuscript",
+        "Ignore the letters"
+      ],
+      "answer": 1,
+      "explanation": "The passage explicitly recommends comparison rather than unsupported certainty."
+    },
+    {
+      "id": "lvl10-l10q30",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "यत्र…तत्र expresses",
+      "options": [
+        "If…then",
+        "Where…there",
+        "Although…yet",
+        "Neither…nor"
+      ],
+      "answer": 1,
+      "explanation": "These are correlative locative adverbs."
+    },
+    {
+      "id": "lvl10-l10q31",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Which phrase means ‘not merely…but rather’?",
+      "options": [
+        "यथा…तथा",
+        "न केवलम्…अपि तु",
+        "यदि…तर्हि",
+        "यत्र…तत्र"
+      ],
+      "answer": 1,
+      "explanation": "न केवलम्…अपि तु creates a contrastive correction or expansion."
+    },
+    {
+      "id": "lvl10-l10q32",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Which should remain unchanged in your notes?",
+      "options": [
+        "The source text wording",
+        "Your first translation",
+        "Your guess",
+        "The dictionary definition"
+      ],
+      "answer": 0,
+      "explanation": "Preserve the source and keep analysis separate from it."
+    },
+    {
+      "id": "lvl10-l10q33",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A clause map is especially useful when",
+      "options": [
+        "A sentence contains several subordinate clauses",
+        "A word has one syllable",
+        "A text is written in IAST",
+        "There are no verbs"
+      ],
+      "answer": 0,
+      "explanation": "Bracketing clauses makes nested syntax manageable."
+    },
+    {
+      "id": "lvl10-l10q34",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What is the best order for a difficult passage?",
+      "options": [
+        "Polish, guess, then parse",
+        "Read, locate verbs, resolve forms, map syntax, translate",
+        "Translate from English, then change Sanskrit",
+        "Skip unknown forms"
+      ],
+      "answer": 1,
+      "explanation": "The sequence moves from observation to grammatical analysis and translation."
+    },
+    {
+      "id": "lvl10-l10q35",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Why compare multiple translations?",
+      "options": [
+        "To select the longest one",
+        "To notice interpretive choices while checking against grammar",
+        "To avoid reading Sanskrit",
+        "To remove ambiguity automatically"
+      ],
+      "answer": 1,
+      "explanation": "Translations can reveal choices, but the Sanskrit remains the evidence."
+    },
+    {
+      "id": "lvl10-l10q36",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "A reliable edition is important because",
+      "options": [
+        "It guarantees one interpretation",
+        "It establishes the text being analysed",
+        "It removes all grammar difficulties",
+        "It provides an English answer"
+      ],
+      "answer": 1,
+      "explanation": "The reading must be tied to a known textual basis."
+    },
+    {
+      "id": "lvl10-l10q37",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What should a final translation do with supplied words?",
+      "options": [
+        "Insert them silently",
+        "Mark or explain them as understood from context",
+        "Delete the sentence",
+        "Treat them as Sanskrit text"
+      ],
+      "answer": 1,
+      "explanation": "English may need supplied words, but they should not be confused with text actually present."
+    },
+    {
+      "id": "lvl10-l10q38",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Which skill is central to sustained narrative reading?",
+      "options": [
+        "Tracking participants and event sequence",
+        "Memorising only isolated declensions",
+        "Ignoring connectors",
+        "Translating each word without context"
+      ],
+      "answer": 0,
+      "explanation": "Narrative comprehension depends on reference tracking and sequence."
+    },
+    {
+      "id": "lvl10-l10q39",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "After Level 10, a useful next step is",
+      "options": [
+        "Stop reading texts",
+        "Choose a genre or author and read regularly with reference tools",
+        "Avoid dictionaries",
+        "Only repeat beginner quizzes"
+      ],
+      "answer": 1,
+      "explanation": "A focused reading path builds depth in a chosen genre or author."
+    },
+    {
+      "id": "lvl10-l10q40",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What distinguishes responsible interpretation?",
+      "options": [
+        "It merges text, grammar and commentary",
+        "It separates text, grammatical analysis and interpretation",
+        "It ignores uncertainty",
+        "It treats every translation as identical"
+      ],
+      "answer": 1,
+      "explanation": "The course consistently distinguishes source wording, grammar and interpretation."
+    },
+    {
+      "id": "lvl10-l10-extra-q1",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What is the first step in sustained reading?",
+      "options": [
+        "Read the text accurately as a whole",
+        "Translate every word immediately",
+        "Skip variant readings",
+        "Begin with interpretation"
+      ],
+      "answer": 0,
+      "explanation": "First establish the text and read it accurately."
+    },
+    {
+      "id": "lvl10-l10-extra-q2",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Why consult an edition when variants occur?",
+      "options": [
+        "To know the textual basis",
+        "To avoid grammar",
+        "To change the author’s wording",
+        "To remove context"
+      ],
+      "answer": 0,
+      "explanation": "The edition provides the basis for the reading adopted."
+    },
+    {
+      "id": "lvl10-l10-extra-q3",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What does पुनः पुनः mean?",
+      "options": [
+        "Repeatedly",
+        "Immediately",
+        "Rarely",
+        "Silently"
+      ],
+      "answer": 0,
+      "explanation": "पुनः पुनः means again and again."
+    },
+    {
+      "id": "lvl10-l10-extra-q4",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Which form in the passage means “should support”?",
+      "options": [
+        "समर्थयेत्",
+        "दृश्यन्ते",
+        "पठितव्यः",
+        "ज्ञातव्यः"
+      ],
+      "answer": 0,
+      "explanation": "समर्थयेत् is optative third-person singular."
+    },
+    {
+      "id": "lvl10-l10-extra-q5",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "How should conclusions be presented?",
+      "options": [
+        "Supported by textual evidence",
+        "As guesses without evidence",
+        "Without noting uncertainty",
+        "By ignoring context"
+      ],
+      "answer": 0,
+      "explanation": "The passage recommends supporting conclusions with evidence."
+    },
+    {
+      "id": "lvl10-l10q46",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the source-guided Pañcatantra opening, what does the locative phrase जनपदे contribute?",
+      "options": [
+        "It marks the setting",
+        "It marks the direct object",
+        "It marks the instrument",
+        "It marks possession"
+      ],
+      "answer": 0,
+      "explanation": "A locative phrase can establish the geographical setting."
+    },
+    {
+      "id": "lvl10-l10q47",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In the form आहूय, which construction is being practised?",
+      "options": [
+        "Infinitive",
+        "Absolutive",
+        "Passive finite verb",
+        "Future participle"
+      ],
+      "answer": 1,
+      "explanation": "आहूय is an absolutive, marking an action prior to the main verb."
+    },
+    {
+      "id": "lvl10-l10q48",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "Why does the course link to the Pañcatantra edition instead of copying its full text?",
+      "options": [
+        "The text has no Devanāgarī",
+        "The edition notes restrictions on copying and reposting",
+        "The text is not Sanskrit",
+        "The source has no edition information"
+      ],
+      "answer": 1,
+      "explanation": "The source page requests that its prepared text not be copied or reposted without permission."
+    },
+    {
+      "id": "lvl10-l10q49",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What should a learner do when editions differ?",
+      "options": [
+        "Silently choose one reading",
+        "Ignore the source note",
+        "Record the variant and identify the edition used",
+        "Replace it with a modern paraphrase"
+      ],
+      "answer": 2,
+      "explanation": "Edition awareness is part of responsible textual reading."
+    },
+    {
+      "id": "lvl10-l10q50",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "In a compound, what should be identified before proposing a vigraha?",
+      "options": [
+        "Only the number of syllables",
+        "The head word and syntactic relation",
+        "The English translation",
+        "The metre alone"
+      ],
+      "answer": 1,
+      "explanation": "A compound analysis must be supported by its syntax and context."
+    },
+    {
+      "id": "lvl10-l10q51",
+      "level": 10,
+      "levelTitle": "Level 10 · Sustained Reading of Literature",
+      "tier": "advanced",
+      "topicTag": "Sustained Reading",
+      "question": "What is the recommended first translation of a dense prose sentence?",
+      "options": [
+        "A polished literary translation",
+        "A literal translation showing grammatical relations",
+        "A summary only",
+        "A free retelling"
+      ],
+      "answer": 1,
+      "explanation": "A literal draft makes grammatical decisions visible before producing fluent English."
+    }
+  ],
+  "passages": [
+    {
+      "id": "village",
+      "title": "The village assembly and the common well",
+      "levelLabel": "Original teaching composition · sustained narrative 1",
+      "dev": "एकस्मिन् ग्रामे बहवः कृषकाः निवसन्ति स्म। ग्रामस्य मध्ये पुरातनः कूपः आसीत्। ग्रीष्मकाले तस्मिन् कूपे जलं शनैः शनैः न्यूनम् अभवत्। ग्रामवासिनः चिन्तिताः सन्तः सभायां समागताः।\nएकः वृद्धः कृषकः अवदत्—‘यदि वयं सर्वे मिलित्वा कार्यं कुर्मः, तर्हि कूपः पुनः उपयोगी भविष्यति।’ अन्यः जनः अकथयत्—‘प्रथमं कूपस्य दोषः ज्ञातव्यः।’ ततः युवानः कूपस्य समीपं गत्वा तस्य भित्तिं परीक्षितवन्तः।\nतेषां मध्ये एकः शिल्पकर्मणि कुशलः आसीत्। सः भग्नाः शिलाः अपसार्य नूतनाः शिलाः स्थापयितुं शक्नोति स्म। ग्रामस्य स्त्रियः भोजनं जलं च आनयन्; बालकाः लघूनि उपकरणानि अनयन्। सर्वे स्वशक्त्यानुसारं साहाय्यं कृतवन्तः।\nकतिपयेषु दिनेṣu कूपः स्वच्छः अभवत्। जलं पुनः प्राप्तम्। ग्रामप्रमुखः अवदत्—‘अस्माकं कार्यस्य फलम् एकस्य पुरुषस्य न, अपि तु सर्वेषां सहयोगस्य फलम्।’ तदा सर्वे प्रसन्नाः अभवन्।",
+      "iast": "ekasmin grāme bahavaḥ kṛṣakāḥ nivasanti sma. grāmasya madhye purātanaḥ kūpaḥ āsīt. grīṣmakāle tasmin kūpe jalaṃ śanaiḥ śanaiḥ nyūnam abhavat. grāmavāsinaḥ cintitāḥ santaḥ sabhāyāṃ samāgatāḥ.\neko vṛddhaḥ kṛṣakaḥ avadat—‘yadi vayaṃ sarve militvā kāryaṃ kurmaḥ, tarhi kūpaḥ punaḥ upayogī bhaviṣyati.’ anyaḥ janaḥ akathayat—‘prathamaṃ kūpasya doṣaḥ jñātavyaḥ.’ tataḥ yuvānaḥ kūpasya samīpaṃ gatvā tasya bhittiṃ parīkṣitavantaḥ.\nteṣāṃ madhye ekaḥ śilpakarmaṇi kuśalaḥ āsīt. saḥ bhagnāḥ śilāḥ apasārya nūtanāḥ śilāḥ sthāpayituṃ śaknoti sma. grāmasya striyaḥ bhojanaṃ jalaṃ ca ānayan; bālakāḥ laghūni upakaraṇāni anayan. sarve svaśaktyanusāraṃ sāhāyyaṃ kṛtavantaḥ.\nkatipayeṣu dineṣu kūpaḥ svacchaḥ abhavat. jalaṃ punaḥ prāptam. grāmapramukhaḥ avadat—‘asmākaṃ kāryasya phalam ekasya puruṣasya na, api tu sarveṣāṃ sahayogasya phalam.’ tadā sarve prasannāḥ abhavan.",
+      "words": [
+        [
+          "निवसन्ति स्म",
+          "used to live; imperfective past expression"
+        ],
+        [
+          "कूपः",
+          "well; masculine nominative singular"
+        ],
+        [
+          "न्यूनम् अभवत्",
+          "became less"
+        ],
+        [
+          "चिन्तिताः सन्तः",
+          "being concerned; participial phrase"
+        ],
+        [
+          "मिलित्वा",
+          "having joined together; absolutive"
+        ],
+        [
+          "ज्ञातव्यः",
+          "to be known / must be identified; gerundive"
+        ],
+        [
+          "परीक्षितवन्तः",
+          "examined; masculine nominative plural perfect active participle"
+        ],
+        [
+          "शिल्पकर्मणि कुशलः",
+          "skilled in craft/masonry; locative relation"
+        ],
+        [
+          "अपसार्य",
+          "having removed; absolutive"
+        ],
+        [
+          "स्वशक्त्यनुसारम्",
+          "according to one's own ability"
+        ],
+        [
+          "सहयोगस्य",
+          "of cooperation; genitive singular"
+        ]
+      ],
+      "translation": "In a certain village many farmers lived. In the middle of the village there was an old well. During summer, the water in it gradually became less. The villagers, being concerned, gathered in an assembly.\nAn elderly farmer said, ‘If we all work together, the well will become useful again.’ Another person said, ‘First the defect in the well must be identified.’ Then the young men went near the well and examined its wall.\nAmong them was someone skilled in masonry. He could remove the broken stones and set new stones in place. The village women brought food and water; the children brought small tools. Everyone helped according to their ability.\nAfter a few days the well was clean. Water was available again. The village head said, ‘The result of our work is not the achievement of one person, but the result of everyone’s cooperation.’ Then all were pleased.",
+      "question": "Why did the villagers assemble?",
+      "answer": "एकस्मिन् ग्रामे — Locative singular sets the scene: ‘in a certain village’. | निवसन्ति स्म — Present form with स्म expresses habitual past in this teaching passage.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "teacher",
+      "title": "The teacher, the student and the difficult question",
+      "levelLabel": "Original teaching composition · sustained dialogue 2",
+      "dev": "विद्यालये एकः आचार्यः विद्यार्थिभ्यः संस्कृतं पाठयति स्म। एकदा सः कक्षायां लघुं गद्यांशं पठित्वा तस्य अर्थं पृच्छति स्म। सर्वे छात्राः मौनेन अतिष्ठन्, किन्तु एकः छात्रः हस्तम् उत्थाप्य प्रश्नम् अपृच्छत्।\n‘आचार्य, अस्मिन् वाक्ये कर्ता कः इति कथं जानीयाम?’ इति सः अपृच्छत्। आचार्यः अवदत्—‘केवलं शब्दक्रमं मा पश्य। क्रियापदं पश्य, तस्य पुरुषं वचनं च अवगच्छ, ततः विभक्तिरूपाणि परीक्षस्व।’\nछात्रः पुनः वाक्यं अपठत्। तेन कर्ता ज्ञातः, कर्म अपि निश्चितम्। तथापि एकः समासः तस्य बोधं न अवरुन्धत्; सः तस्य विग्रहं कर्तुं प्रयत्नम् अकरोत्। आचार्यः तं प्रशंस्य अवदत्—‘शीघ्रं उत्तरं दातुं अपेक्षया युक्त्या विचारः श्रेष्ठः।’\nततः अन्ये छात्राः अपि प्रश्नान् पृष्टवन्तः। कक्षा संवादेन समृद्धा अभवत्। अन्ते आचार्यः सर्वेभ्यः एकं कार्यम् अदात्—गृहं गत्वा स्वयम् एकं वाक्यं विश्लेष्य आगच्छत।",
+      "iast": "vidyālaye ekaḥ ācāryaḥ vidyārthibhyaḥ saṃskṛtaṃ pāṭhayati sma. ekadā saḥ kakṣāyāṃ laghuṃ gadyāṃśaṃ paṭhitvā tasya arthaṃ pṛcchati sma. sarve chātrāḥ maunena atiṣṭhan, kintu ekaḥ chātraḥ hastam utthāpya praśnam apṛcchat.\n‘ācārya, asmin vākye kartā kaḥ iti kathaṃ jānīyāma?’ iti saḥ apṛcchat. ācāryaḥ avadat—‘kevalaṃ śabdakramam mā paśya. kriyāpadam paśya, tasya puruṣaṃ vacanaṃ ca avagaccha, tataḥ vibhaktirūpāṇi parīkṣasva.’\nchātraḥ punaḥ vākyaṃ apaṭhat. tena kartā jñātaḥ, karma api niścitam. tathāpi ekaḥ samāsaḥ tasya bodhaṃ na avarundhat; saḥ tasya vigrahaṃ kartuṃ prayatnam akarot. ācāryaḥ taṃ praśaṃsya avadat—‘śīghraṃ uttaraṃ dātuṃ apekṣayā yuktyā vicāraḥ śreṣṭhaḥ.’\ntataḥ anye chātrāḥ api praśnān pṛṣṭavantaḥ. kakṣā saṃvādena samṛddhā abhavat. ante ācāryaḥ sarvebhyaḥ ekaṃ kāryam adāt—gṛhaṃ gatvā svayam ekaṃ vākyaṃ viśleṣya āgacchata.",
+      "words": [
+        [
+          "पाठयति स्म",
+          "used to teach"
+        ],
+        [
+          "गद्यांशम्",
+          "prose passage; accusative singular"
+        ],
+        [
+          "मौनेन",
+          "in silence; instrumental singular"
+        ],
+        [
+          "उत्थाप्य",
+          "having raised; absolutive"
+        ],
+        [
+          "कर्तृ",
+          "agent/subject (technical grammar term)"
+        ],
+        [
+          "विभक्तिरूपाणि",
+          "case forms; neuter plural"
+        ],
+        [
+          "अवगच्छ",
+          "understand; imperative, 2nd singular"
+        ],
+        [
+          "विग्रहम्",
+          "analytical expansion of a compound"
+        ],
+        [
+          "प्रशंस्य",
+          "having praised; absolutive"
+        ],
+        [
+          "युक्त्या",
+          "by reasoning; instrumental singular"
+        ],
+        [
+          "समृद्धा अभवत्",
+          "became enriched"
+        ]
+      ],
+      "translation": "At a school a teacher used to teach Sanskrit to students. One day he read a short prose passage in class and asked its meaning. All the students remained silent, but one student raised his hand and asked a question.\n‘Teacher, how can we know who the subject is in this sentence?’ he asked. The teacher said, ‘Do not look only at word order. Look at the verb, understand its person and number, and then examine the case forms.’\nThe student read the sentence again. By that means the subject was identified and the object too was determined. Yet one compound did not obstruct his understanding; he attempted to analyse its expansion. Praising him, the teacher said, ‘Reasoned thought is better than giving a quick answer.’\nThen the other students also asked questions. The class became enriched through dialogue. At the end the teacher gave everyone one task: ‘Go home, analyse one sentence by yourselves, and come back.’",
+      "question": "What question did the student ask?",
+      "answer": "विद्यार्थिभ्यः — Dative plural: the persons to whom Sanskrit is taught. | पठित्वा — Absolutive: after reading, he asked.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "traveller",
+      "title": "The traveller and the forest path",
+      "levelLabel": "Original teaching composition · sustained narrative 3",
+      "dev": "एकः पथिकः दूरात् नगरं गन्तुम् इच्छन् प्रातःकाले ग्रामात् निर्गतः। मार्गे घनः वनप्रदेशः आसीत्। तत्र बहवः वृक्षाः, लताः, पक्षिणः च आसन्। पथिकः शीघ्रं गच्छन् मार्गं विस्मृतवान्।\nकिञ्चित् दूरं गत्वा सः द्वौ मार्गौ अपश्यत्। एकः मार्गः नदीतीरं प्रति गच्छति स्म, अपरः पर्वतस्य पादं प्रति। सः कस्य मार्गस्य ग्रहणं करणीयम् इति चिन्तयन् तत्र स्थितम् एकं वनपालम् अपृच्छत्।\nवनपालः अवदत्—‘यदि त्वं नगरं गन्तुम् इच्छसि, नदीतीरमार्गं गृहाण। पर्वतमार्गः दीर्घः अस्ति, वर्षाकाले च दुर्गमः भवति।’ पथिकः तस्य वचनं श्रुत्वा धन्यवादं दत्त्वा नदीमार्गेण अगच्छत्।\nमार्गे सः श्रान्तान् यात्रिकान् अपि अपश्यत्। तान् जलं दत्त्वा सः स्वयम् अपि विश्रामम् अकरोत्। सायंकाले सः नगरं प्राप्तवान्। सः अवगच्छत् यत् शीघ्रगमनात् अधिकं उचितमार्गस्य ज्ञानम् आवश्यकम्।",
+      "iast": "ekaḥ pathikaḥ dūrāt nagaraṃ gantum icchan prātaḥkāle grāmāt nirgataḥ. mārge ghanaḥ vanapradeśaḥ āsīt. tatra bahavaḥ vṛkṣāḥ, latāḥ, pakṣiṇaḥ ca āsan. pathikaḥ śīghraṃ gacchan mārgaṃ vismṛtavān.\nkiñcit dūraṃ gatvā saḥ dvau mārgau apaśyat. ekaḥ mārgaḥ nadītīraṃ prati gacchati sma, aparaḥ parvatasya pādaṃ prati. saḥ kasya mārgasya grahaṇaṃ karaṇīyam iti cintayan tatra sthitam ekaṃ vanapālam apṛcchat.\nvanapālaḥ avadat—‘yadi tvaṃ nagaraṃ gantum icchasi, nadītīramārgaṃ gṛhāṇa. parvatamārgaḥ dīrghaḥ asti, varṣākāle ca durgamaḥ bhavati.’ pathikaḥ tasya vacanaṃ śrutvā dhanyavādaṃ dattvā nadīmārgeṇa agacchat.\nmārge saḥ śrāntān yātrikān api apaśyat. tān jalaṃ dattvā saḥ svayam api viśrāmam akarot. sāyaṃkāle saḥ nagaraṃ prāptavān. saḥ avagacchat yat śīghragamanāt adhikaṃ ucitamārgasya jñānam āvaśyakam.",
+      "words": [
+        [
+          "पथिकः",
+          "traveller; masculine nominative singular"
+        ],
+        [
+          "गन्तुम् इच्छन्",
+          "wishing to go; infinitive plus present participle"
+        ],
+        [
+          "निर्गतः",
+          "departed; past passive participle used adjectivally"
+        ],
+        [
+          "वनप्रदेशः",
+          "forest region"
+        ],
+        [
+          "विस्मृतवान्",
+          "forgot; masculine nominative singular perfect active participle"
+        ],
+        [
+          "द्वौ मार्गौ",
+          "two roads; dual"
+        ],
+        [
+          "ग्रहणं करणीयम्",
+          "must be taken; gerundive construction"
+        ],
+        [
+          "वनपालम्",
+          "forest guard; accusative singular"
+        ],
+        [
+          "दुर्गमः",
+          "difficult to traverse"
+        ],
+        [
+          "श्रान्तान् यात्रिकान्",
+          "tired travellers; accusative plural"
+        ],
+        [
+          "प्राप्तवान्",
+          "reached; masculine nominative singular perfect active participle"
+        ]
+      ],
+      "translation": "A traveller, wishing to go to a distant city, left the village in the morning. On the way there was a dense forest region. There were many trees, creepers and birds there. Walking quickly, the traveller forgot the path.\nAfter going a little distance he saw two roads. One road went towards the riverbank, the other towards the foot of the mountain. Wondering which road should be taken, he asked a forest guard who was standing there.\nThe guard said, ‘If you wish to go to the city, take the riverbank road. The mountain road is long and becomes difficult during the rainy season.’ Having heard his words and offered thanks, the traveller went by the river road.\nOn the way he also saw tired travellers. Having given them water, he himself rested too. In the evening he reached the city. He understood that knowledge of the proper route is more necessary than merely moving quickly.",
+      "question": "Why did the traveller lose the path?",
+      "answer": "गन्तुम् इच्छन् — Infinitive governed by इच्छन्; the participle agrees with पथिकः. | गच्छन् मार्गं विस्मृतवान् — Present participle gives accompanying circumstance; finite narrative predicate is विस्मृतवान्.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "archive",
+      "title": "The careful keeper of manuscripts",
+      "levelLabel": "Original teaching composition · sustained narrative 4",
+      "dev": "राजकीयग्रन्थालये अनेकानि प्राचीनानि पुस्तकानि पाण्डुलिपयः च रक्षितानि आसन्। तेषां मध्ये केचन ग्रन्थाः जीर्णाः, केचन तु सम्यक् स्थिताः आसन्। ग्रन्थपालः प्रतिदिनं तानि निरीक्षते स्म।\nएकदा नवः सहायकः आगत्य अवदत्—‘एतानि पुरातनानि पत्राणि शीघ्रं पठितुं शक्यन्ते वा?’ ग्रन्थपालः उत्तरम् अदात्—‘प्रथमं तेषां अवस्था ज्ञातव्या। स्पर्शात् पूर्वं हस्तौ स्वच्छौ कर्तव्यौ, पत्राणि च सावधानतया उद्घाटनीयानि।’\nततः सः सहायकाय एकां पाण्डुलिपिम् अदर्शयत्। तस्याः पत्रेषु अक्षराणि केषुचित् स्थलेषु अस्पष्टानि आसन्। ग्रन्थपालः दीपस्य प्रकाशं परिवर्त्य अक्षराणि दर्शितवान्। सः अपि अवदत्—‘यत्र पाठः स्पष्टः नास्ति, तत्र अनुमानं निश्चयवत् न लिखेत्। अन्यप्रतिः अथवा विद्वद्भिः सह तुलना करणीया।’\nसहायकः सर्वं लिखित्वा नियमाः स्मृतवान्। सः अवगच्छत् यत् ग्रन्थरक्षणं केवलं वस्तूनां संरक्षणं न, अपि तु ज्ञानस्य उत्तरदायित्वपूर्णं संरक्षणम् अस्ति।",
+      "iast": "rājakīyagranthālaye anekāni prācīnāni pustakāni pāṇḍulipayaḥ ca rakṣitāni āsan. teṣāṃ madhye kecana granthāḥ jīrṇāḥ, kecana tu samyak sthitāḥ āsan. granthapālaḥ pratidinaṃ tāni nirīkṣate sma.\nekadā navaḥ sahāyakaḥ āgatya avadat—‘etāni purātanāni patrāṇi śīghraṃ paṭhituṃ śakyante vā?’ granthapālaḥ uttaram adāt—‘prathamaṃ teṣāṃ avasthā jñātavyā. sparśāt pūrvam hastau svacchau kartavyau, patrāṇi ca sāvadhānatayā udghāṭanīyāni.’\ntataḥ saḥ sahāyakāya ekāṃ pāṇḍulipim adarśayat. tasyāḥ patreṣu akṣarāṇi keṣucit sthaleṣu aspasṭāni āsan. granthapālaḥ dīpasya prakāśaṃ parivartya akṣarāṇi darśitavān. saḥ api avadat—‘yatra pāṭhaḥ spaṣṭaḥ na asti, tatra anumānaṃ niścayavat na likhet. anyapratiḥ athavā vidvadbhiḥ saha tulanā karaṇīyā.’\nsahāyakaḥ sarvaṃ likhitvā niyamāḥ smṛtavān. saḥ avagacchat yat grantharakṣaṇaṃ kevalaṃ vastūnāṃ saṃrakṣaṇaṃ na, api tu jñānasya uttaradāyitvapūrṇaṃ saṃrakṣaṇam asti.",
+      "words": [
+        [
+          "ग्रन्थालये",
+          "in the library; locative singular"
+        ],
+        [
+          "पाण्डुलिपयः",
+          "manuscripts; feminine nominative plural"
+        ],
+        [
+          "रक्षितानि आसन्",
+          "had been preserved; neuter plural passive construction"
+        ],
+        [
+          "ग्रन्थपालः",
+          "keeper/librarian"
+        ],
+        [
+          "निरीक्षते स्म",
+          "used to inspect"
+        ],
+        [
+          "अवस्था",
+          "condition; feminine nominative singular"
+        ],
+        [
+          "कर्तव्यौ",
+          "to be done; masculine dual gerundive"
+        ],
+        [
+          "उद्घाटनीयानि",
+          "to be opened; neuter plural gerundive"
+        ],
+        [
+          "अस्पष्टानि",
+          "unclear; neuter plural"
+        ],
+        [
+          "अनुमानम्",
+          "inference/guess"
+        ],
+        [
+          "तुलना करणीया",
+          "comparison should be made"
+        ],
+        [
+          "उत्तरदायित्वपूर्णम्",
+          "responsible; compound adjective"
+        ]
+      ],
+      "translation": "In the royal library many old books and manuscripts were preserved. Among them some works were worn, while others were in good condition. The keeper inspected them every day.\nOnce a new assistant came and asked, ‘Can these old leaves be read quickly?’ The keeper replied, ‘First their condition must be known. Before touching them, the hands must be clean, and the leaves must be opened carefully.’\nThen he showed the assistant a manuscript. In some places on its leaves the letters were unclear. The keeper changed the lamp’s light and showed the letters. He also said, ‘Where the reading is not clear, one should not write a guess as though it were certain. Another copy should be consulted, or a comparison should be made with learned people.’\nThe assistant wrote everything down and remembered the rules. He understood that preservation of manuscripts is not merely preservation of objects, but the responsible preservation of knowledge.",
+      "question": "What kinds of material were kept in the library?",
+      "answer": "रक्षितानि आसन् — Past passive participle agrees with neuter plural objects; auxiliary gives past sense. | निरीक्षते स्म — Present ātmanepada form with स्म expresses habitual past.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "l10p1",
+      "title": "A method of careful reading",
+      "levelLabel": "Advanced · sustained original learner prose",
+      "dev": "प्राचीनग्रन्थस्य अध्ययनं धैर्येण करणीयम्। प्रथमं पाठः शुद्धतया पठितव्यः। यत्र पाठभेदाः दृश्यन्ते, तत्र संस्करणस्य आधारः ज्ञातव्यः। ततः पदच्छेदः, रूपविचारः, अन्वयः च करणीयः। केवलं शब्दार्थज्ञानं पर्याप्तं न भवति, यतः वाक्यार्थः प्रसङ्गेन सह एव स्पष्टो भवति। अतः विद्यार्थी पाठं पुनः पुनः पठित्वा स्वस्य निष्कर्षान् प्रमाणैः समर्थयेत्।",
+      "iast": "prācīnagranthasya adhyayanaṃ dhairyeṇa karaṇīyam. prathamaṃ pāṭhaḥ śuddhatayā paṭhitavyaḥ. yatra pāṭhabhedāḥ dṛśyante, tatra saṃskaraṇasya ādhāraḥ jñātavyaḥ. tataḥ padacchedaḥ, rūpavicāraḥ, anvayaḥ ca karaṇīyaḥ. kevalaṃ śabdārthajñānaṃ paryāptaṃ na bhavati, yataḥ vākyārthaḥ prasaṅgena saha eva spaṣṭo bhavati. ataḥ vidyārthī pāṭhaṃ punaḥ punaḥ paṭhitvā svasya niṣkarṣān pramāṇaiḥ samarthayet.",
+      "words": [
+        [
+          "प्राचीनग्रन्थस्य",
+          "of an ancient text; genitive singular compound"
+        ],
+        [
+          "धैर्येण",
+          "with patience; instrumental singular"
+        ],
+        [
+          "पाठभेदाः",
+          "variant readings; nominative plural"
+        ],
+        [
+          "संस्करणस्य",
+          "of the edition; genitive singular"
+        ],
+        [
+          "पदच्छेदः",
+          "word division"
+        ],
+        [
+          "रूपविचारः",
+          "analysis of grammatical forms"
+        ],
+        [
+          "पर्याप्तम्",
+          "sufficient; neuter nominative singular"
+        ],
+        [
+          "प्रसङ्गेन",
+          "by/with context; instrumental singular"
+        ],
+        [
+          "निष्कर्षान्",
+          "conclusions; accusative plural"
+        ],
+        [
+          "प्रमाणैः",
+          "with evidence; instrumental plural"
+        ]
+      ],
+      "translation": "The study of an ancient text should be undertaken patiently. First, the text should be read accurately. Where variant readings are seen, the basis of the edition should be known. Then word division, analysis of forms and prose order should be prepared. Knowledge of word meanings alone is not sufficient, because the meaning of a sentence becomes clear only in its context. Therefore, the student should read the text repeatedly and support their conclusions with evidence.",
+      "question": "Why is knowledge of word meanings alone insufficient?",
+      "answer": "करणीयम् / पठितव्यः / ज्ञातव्यः — gerundive forms expressing what should be done | यत्र … तत्र — correlative expressions: where … there",
+      "note": "Original sustained-reading passage written for this course; not a quotation from a classical author.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "dandin1",
+      "title": "Daṇḍin · Daśakumāracarita, Pūrvapīṭhikā 1.1",
+      "levelLabel": "Advanced classical prose · IAST source text",
+      "dev": "",
+      "iast": "asti samastanagarīnikaṣāyamāṇā śaśvadagaṇyapaṇyavistāritamaṇigaṇādivastujātavyākhyātaratnākaramāhātmyā magadhadeśaśekharībhūtā puṣpapurī nāma nagarī ||",
+      "words": [
+        [
+          "asti",
+          "there is / was; 3rd singular present of √as"
+        ],
+        [
+          "puṣpapurī nāma nagarī",
+          "a city named Puṣpapurī; nominative singular"
+        ],
+        [
+          "magadhadeśaśekharībhūtā",
+          "become the crest/jewel of the Magadha region; feminine nominative singular compound adjective"
+        ],
+        [
+          "maṇigaṇa",
+          "groups / collections of jewels"
+        ],
+        [
+          "vastujāta",
+          "varieties of objects / goods"
+        ],
+        [
+          "ratnākaramāhātmya",
+          "the greatness of the ocean; compound"
+        ],
+        [
+          "nagarī",
+          "city; feminine nominative singular"
+        ]
+      ],
+      "translation": "There was a city named Puṣpapurī, foremost among the cities of the Magadha region, whose splendour proclaimed the greatness of the ocean through its abundant varieties of precious objects and jewels displayed in countless markets.",
+      "question": "Identify the head noun of the sentence.",
+      "answer": "asti ... nagarī — The clause is existential: ‘there is/was a city’. The noun nagarī is the head. | puṣpapurī nāma nagarī — nāma (‘by name’) introduces the city's name.",
+      "note": "Daṇḍin, Daśakumāracarita, Pūrvapīṭhikā, 1.1. GRETIL electronic text; the source notes that its text is converted from an earlier encoding and that word boundaries are not consistently marked.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "bana1",
+      "title": "Bāṇa · Harṣacarita, Prathama Ucchvāsa, opening prose",
+      "levelLabel": "Advanced ornate prose · IAST source text",
+      "dev": "",
+      "iast": "evam anuśrūyate: purā kila bhagavān sva-lokam adhitiṣṭhan paramêṣṭhī vikāsini-padma-viṣṭhare samupaviṣṭaḥ sunāsīr a-pramukhair gīrvāṇaiḥ parivṛto brahmôdyāḥ kathāḥ kurvann anyāś ca nir-avadyā vidyā-goṣṭhīr bhāvayan kadācid āsāṃ-cakre.",
+      "words": [
+        [
+          "evam anuśrūyate",
+          "thus it is heard / related; narrative formula"
+        ],
+        [
+          "purā",
+          "formerly, once; indeclinable"
+        ],
+        [
+          "adhitiṣṭhan",
+          "presiding over; present active participle, nominative singular masculine"
+        ],
+        [
+          "samupaviṣṭaḥ",
+          "seated; past passive participle, nominative singular masculine"
+        ],
+        [
+          "parivṛtaḥ",
+          "surrounded; past passive participle, nominative singular masculine"
+        ],
+        [
+          "gīrvāṇaiḥ",
+          "by/with the gods; instrumental plural"
+        ],
+        [
+          "kurvan",
+          "doing, conducting; present active participle"
+        ],
+        [
+          "vidyā-goṣṭhīḥ",
+          "assemblies/discussions of learning; accusative plural"
+        ],
+        [
+          "āsāṃ-cakre",
+          "sat / took his seat; perfect middle form"
+        ]
+      ],
+      "translation": "Thus it is traditionally heard: Once, the venerable supreme being, while presiding over his own world, was seated upon a blossoming lotus-seat, surrounded by the gods led by Indra. He was discussing themes concerning Brahman and reflecting on other faultless assemblies of learning; on one occasion he sat in this manner.",
+      "question": "Identify the finite narrative verb.",
+      "answer": "adhitiṣṭhan ... samupaviṣṭaḥ — A participial phrase sets the circumstance for the main narrative predicate. | sunāsīr a-pramukhaiḥ gīrvāṇaiḥ — Instrumental plural phrase describing those accompanying the deity; sunāsīr (Indra) is their leader.",
+      "note": "Bāṇabhaṭṭa, Harṣacarita, Prathama Ucchvāsa. GRETIL text based on Parab, 7th ed., Nirnaya-Sagar Press (1946); source text is IAST and retains its editorial segmentation.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "travellers-independent",
+      "title": "The travellers and the forest shelter — independent reading",
+      "levelLabel": "Original teaching composition · advanced connected narrative",
+      "dev": "वर्षाकालः समीपम् आगच्छति स्म। द्वौ यात्रिकौ पर्वतमार्गेण ग्रामं प्रति गच्छतः स्म। आकाशे मेघाः शनैः शनैः समागताः। मार्गः अपि वर्षाजलेन आर्द्रः अभवत्। तदा ते दूरस्थं वृक्षसमूहं दृष्टवन्तौ।\n“अत्र रात्रिं यापयावः,” इति एकः अवदत्। अपरः प्रत्युवाच—“प्रथमं स्थानस्य सुरक्षितत्वं परीक्षावः। वनमध्ये सर्वत्र विश्वासः न करणीयः।”\nतौ वृक्षाणां समीपं गत्वा भूमिं निरीक्षितवन्तौ। तत्र पूर्वं कश्चित् अग्निं प्रज्वालयित्वा गतः इति चिह्नानि अपश्यताम्। समीपे शुष्कानि काष्ठानि अपि आसन्। तौ तानि सङ्गृह्य लघुं अग्निं प्रज्वालयामासतुः। रात्रौ वर्षा आरब्धा, किन्तु वृक्षच्छायायां तौ सुरक्षितौ अतिष्ठताम्। प्रभाते ग्रामवासिनः तौ दृष्ट्वा मार्गं दर्शितवन्तः। यात्रिकौ कृतज्ञतया तान् अभिवाद्य स्वमार्गेण प्रस्थितवन्तौ।",
+      "iast": "",
+      "words": [
+        [
+          "वर्षाकालः",
+          "rainy season; nominative singular"
+        ],
+        [
+          "समीपम् आगच्छति स्म",
+          "was approaching; habitual past construction"
+        ],
+        [
+          "द्वौ यात्रिकौ",
+          "two travellers; nominative dual"
+        ],
+        [
+          "पर्वतमार्गेण",
+          "by a mountain path; instrumental singular"
+        ],
+        [
+          "दृष्टवन्तौ",
+          "the two saw; past active participle, nominative dual masculine"
+        ],
+        [
+          "यापयावः",
+          "let us two spend / pass; 1st person dual"
+        ],
+        [
+          "सुरक्षितत्वम्",
+          "safety / condition of being safe; abstract noun"
+        ],
+        [
+          "निरीक्षितवन्तौ",
+          "the two inspected; past active participle, nominative dual"
+        ],
+        [
+          "प्रज्वालयित्वा",
+          "having kindled; absolutive in त्वा"
+        ],
+        [
+          "अपश्यताम्",
+          "the two saw; imperfect, 3rd person dual"
+        ],
+        [
+          "अतिष्ठताम्",
+          "the two remained; imperfect, 3rd person dual"
+        ],
+        [
+          "प्रस्थितवन्तौ",
+          "the two set out; past active participle, nominative dual"
+        ]
+      ],
+      "translation": "The rainy season was approaching. Two travellers were going towards a village by a mountain path. Clouds gradually gathered in the sky. The path too became wet with rainwater. Then the two saw a group of trees in the distance.\n“Let us spend the night here,” said one. The other replied, “First let us examine whether the place is safe. One should not trust everything in a forest.”\nThe two went near the trees and inspected the ground. There they saw signs that someone had earlier lit a fire and departed. Dry pieces of wood were also nearby. They gathered them and kindled a small fire. At night rain began, but they remained safe under the shade of the trees. In the morning the villagers saw them and showed them the way. The travellers respectfully greeted them with gratitude and set out on their way.",
+      "question": "Retell the sequence of events in five Sanskrit sentences.",
+      "answer": "द्वौ यात्रिकौ ... गच्छतः स्म — Dual subject with a dual verb; स्म marks the narrative past. | पर्वतमार्गेण — Instrumental singular expresses the route or means.",
+      "note": "Original teaching composition. It is not a quotation from a classical author; it is designed to practise connected narrative prose and dual-number forms.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "friends_in_the_forest",
+      "title": "The friends in the forest: a connected fable",
+      "levelLabel": "Original teaching composition · sustained narrative 2 · not a classical quotation",
+      "dev": "पुरातने वने एकः मृगः निवसति स्म। तस्य काकेन सह मैत्री आसीत्। समीपे एकः मूषकः अपि वसति स्म। ते त्रयः प्रतिदिनं मिलित्वा सुखेन कालम् अनयन्।\nएकदा वनम् आगतः कश्चित् व्याधः वृक्षस्य अधः जालम् आस्तीर्य। जलम् अन्विष्यन् मृगः तत्र आगत्य जाले बद्धः अभवत्। सः दुःखितः सन् मित्राणि स्मृत्वा उच्चैः अरौत्।\nतस्य शब्दं श्रुत्वा काकः शीघ्रं तत्र आगच्छत्। मृगं जाले बद्धं दृष्ट्वा सः मूषकं साहाय्यार्थम् आह्वयत्। मूषकः स्वदन्तैः शनैः शनैः जालस्य सूत्राणि अकर्तयत्। किञ्चित् कालानन्तरं मृगः बन्धनात् मुक्तः अभवत्।\nतस्मिन् एव काले व्याधः प्रत्यागच्छत्। काकः वृक्षम् उपागच्छत्, मूषकः बिलम् अविशत्, मृगः वेगेन वनस्य अन्तः अधावत्। व्याधः रिक्तं जालं दृष्ट्वा निराशः अभवत्।\nअनन्तरं मित्राणि सुरक्षिते स्थाने समागच्छन्। मृगः अवदत्—‘संकटे उपस्थिते सति मित्राणाम् सहायता अमूल्या भवति।’ काकः प्रत्यवदत्—‘एकस्य बलं सीमितम्, किन्तु सर्वेषां बुद्धिः साहाय्यं च मिलित्वा संकटं निवारयतः।’",
+      "iast": "purātane vane ekaḥ mṛgaḥ nivasati sma. tasya kākena saha maitrī āsīt. samīpe ekaḥ mūṣakaḥ api vasati sma. te trayaḥ pratidinaṃ militvā sukhena kālam anayan.\nekadā vanam āgataḥ kaścit vyādhaḥ vṛkṣasya adhaḥ jālam āstīrya. jalam anviṣyan mṛgaḥ tatra āgatya jāle baddhaḥ abhavat. saḥ duḥkhitaḥ san mitrāṇi smṛtvā uccaiḥ araut.\ntasya śabdaṃ śrutvā kākaḥ śīghraṃ tatra āgacchat. mṛgaṃ jāle baddhaṃ dṛṣṭvā saḥ mūṣakaṃ sāhāyyārtham āhvayat. mūṣakaḥ svadantaiḥ śanaiḥ śanaiḥ jālasya sūtrāṇi akartayat. kiñcit kālānantaraṃ mṛgaḥ bandhanāt muktaḥ abhavat.\ntasmin eva kāle vyādhaḥ pratyāgacchat. kākaḥ vṛkṣam upāgacchat, mūṣakaḥ bilam aviśat, mṛgaḥ vegena vanasya antaḥ adhāvat. vyādhaḥ riktaṃ jālaṃ dṛṣṭvā nirāśaḥ abhavat.\nanantaraṃ mitrāṇi surakṣite sthāne samāgacchan. mṛgaḥ avadat—‘saṅkaṭe upasthite sati mitrāṇām sahāyatā amūlyā bhavati.’ kākaḥ pratyavadat—‘ekasya balaṃ sīmitaṃ, kintu sarveṣāṃ buddhiḥ sāhāyyaṃ ca militvā saṅkaṭaṃ nivārayataḥ.’",
+      "words": [
+        [
+          "पुरातने वने",
+          "in an ancient forest; locative singular"
+        ],
+        [
+          "मृगः",
+          "deer; masculine nominative singular"
+        ],
+        [
+          "काकेन सह",
+          "with the crow; instrumental + सह"
+        ],
+        [
+          "मैत्री",
+          "friendship; feminine nominative singular"
+        ],
+        [
+          "मिलित्वा",
+          "having joined together; absolutive"
+        ],
+        [
+          "व्याधः",
+          "hunter; masculine nominative singular"
+        ],
+        [
+          "जालम् अस्तारयत्",
+          "spread a net; imperfect"
+        ],
+        [
+          "अन्विष्यन्",
+          "while searching; present active participle"
+        ],
+        [
+          "बद्धः अभवत्",
+          "became bound/caught; participle + verb"
+        ],
+        [
+          "श्रुत्वा",
+          "having heard; absolutive"
+        ],
+        [
+          "दृष्ट्वा",
+          "having seen; absolutive"
+        ],
+        [
+          "साहाय्यार्थम्",
+          "for the purpose of help; -अर्थम् compound"
+        ],
+        [
+          "स्वदन्तैः",
+          "with its own teeth; instrumental plural"
+        ],
+        [
+          "मुक्तः अभवत्",
+          "became free; participle + verb"
+        ],
+        [
+          "प्रत्यागच्छत्",
+          "returned; imperfect"
+        ],
+        [
+          "बिलम् अविशत्",
+          "entered the hole; imperfect"
+        ],
+        [
+          "सुरक्षिते स्थाने",
+          "in a safe place; locative singular"
+        ],
+        [
+          "उपस्थिते सति",
+          "when [danger] is present; locative absolute"
+        ],
+        [
+          "अमूल्या",
+          "invaluable; feminine nominative singular"
+        ],
+        [
+          "निवारयतः",
+          "they avert; third-person dual present"
+        ]
+      ],
+      "translation": "A deer lived in an ancient forest. He was friends with a crow. A mouse also lived nearby. The three spent their time happily together every day.\nOne day a hunter came into the forest and spread a net beneath a tree. While searching for water, the deer came there and became caught in the net. Distressed, he remembered his friends and cried aloud.\nHearing his sound, the crow quickly came there. Seeing the deer caught in the net, he called the mouse for help. The mouse slowly cut the threads of the net with his teeth. After some time the deer was freed from the trap.\nAt that very moment the hunter returned. The crow went up into a tree, the mouse entered its hole, and the deer ran swiftly into the forest. Seeing the empty net, the hunter became disappointed.\nLater the friends met in a safe place. The deer said, “When danger arises, the help of friends is invaluable.” The crow replied, “The strength of one is limited, but the intelligence and help of all together overcome danger.”",
+      "question": "Who are the three friends, and where do they live?",
+      "answer": "तस्य काकेन सह मैत्री आसीत् — तस्य is genitive; काकेन is instrumental governed by सह. | ते त्रयः — त्रयः is masculine nominative plural agreeing with the three friends.",
+      "note": "Original Sanskrit teaching composition created for this course. It is inspired by the common fable motif of animals helping one another, but it is not a quotation or adaptation of a specific Pañcatantra recension.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "story_ch1",
+      "title": "Chapter 1 · The lost manuscript",
+      "levelLabel": "Level 10 · Original five-chapter teaching composition",
+      "dev": "एकस्मिन् ग्रामे देवदत्तः नाम छात्रः वसति स्म। सः गुरोः आश्रमे संस्कृतम् अधीतवान्। एकदा गुरुः तम् आहूय अवदत्—“पुस्तकालये मम पुरातनं पुस्तकम् अस्ति। तत् सावधानतया आनय।” छात्रः गुरोः आज्ञां स्वीकृत्य पुस्तकालयं गतः।",
+      "iast": "",
+      "words": [
+        [
+          "एकस्मिन् ग्रामे",
+          "in a certain village; locative singular"
+        ],
+        [
+          "छात्रः",
+          "student; masculine nominative singular"
+        ],
+        [
+          "गुरोः",
+          "of the teacher; genitive singular"
+        ],
+        [
+          "अधीतवान्",
+          "studied; masculine nominative singular perfect active participle"
+        ],
+        [
+          "आहूय",
+          "having called; absolutive"
+        ],
+        [
+          "आज्ञाम्",
+          "instruction; accusative singular"
+        ],
+        [
+          "पुस्तकालयम्",
+          "library; accusative singular"
+        ]
+      ],
+      "translation": "In a certain village lived a student named Devadatta. He studied Sanskrit in his teacher’s hermitage. One day the teacher called him and said, “There is my old book in the library. Bring it carefully.” The student accepted the teacher’s instruction and went to the library.",
+      "question": "Who is Devadatta?",
+      "answer": "एकस्मिन् ग्रामे — Locative phrase establishes the setting. | देवदत्तः नाम छात्रः — नाम introduces the person’s name.",
+      "note": "Original teaching composition for this course; not a quotation from a classical work.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "story_ch2",
+      "title": "Chapter 2 · The empty shelf",
+      "levelLabel": "Level 10 · Original five-chapter teaching composition",
+      "dev": "पुस्तकालये बहूनि पुस्तकानि आसन्। देवदत्तः प्रत्येकं पीठम् अपश्यत्, किन्तु गुरोः पुस्तकम् न अपश्यत्। सः सेवकं पृष्टवान्—“एतत् पुस्तकम् कुत्र स्थापितम्?” सेवकः अवदत्—“अहं न जानामि। प्रातः कश्चित् अतिथिः अत्र आगतः।” छात्रः चिन्तितः अभवत्।",
+      "iast": "",
+      "words": [
+        [
+          "बहूनि",
+          "many; neuter accusative/nominative plural"
+        ],
+        [
+          "प्रत्येकम्",
+          "each; distributive adverb"
+        ],
+        [
+          "किन्तु",
+          "but; conjunction"
+        ],
+        [
+          "पृष्टवान्",
+          "asked; masculine nominative singular perfect active participle"
+        ],
+        [
+          "कुत्र",
+          "where; interrogative adverb"
+        ],
+        [
+          "अतिथिः",
+          "guest; masculine nominative singular"
+        ],
+        [
+          "चिन्तितः",
+          "thoughtful / concerned; masculine nominative singular"
+        ]
+      ],
+      "translation": "There were many books in the library. Devadatta looked at every shelf, but did not see the teacher’s book. He asked the attendant, “Where was this book placed?” The attendant said, “I do not know. A visitor came here in the morning.” The student became thoughtful.",
+      "question": "What did Devadatta inspect?",
+      "answer": "बहूनि पुस्तकानि आसन् — Imperfect verb आसन् agrees with neuter plural subject. | प्रत्येकं पीठम् — Distributive use of प्रत्येकम्: each shelf.",
+      "note": "Original teaching composition for this course; not a quotation from a classical work.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "story_ch3",
+      "title": "Chapter 3 · Following the clue",
+      "levelLabel": "Level 10 · Original five-chapter teaching composition",
+      "dev": "देवदत्तः सेवकस्य वचनं श्रुत्वा अतिथिं अन्वेष्टुम् आरब्धवान्। ग्रामस्य मार्गेषु गच्छन् सः एकं वृद्धं पुरुषम् अपश्यत्। वृद्धः पुस्तकम् हस्ते धारयति स्म। छात्रः विनयेन अपृच्छत्—“भवतः हस्ते यत् पुस्तकम् अस्ति, तत् कुतः प्राप्तम्?” वृद्धः अवदत्—“एतत् मम नास्ति; मार्गे मया प्राप्तम्।”",
+      "iast": "",
+      "words": [
+        [
+          "श्रुत्वा",
+          "having heard; absolutive"
+        ],
+        [
+          "अन्वेष्टुम्",
+          "to search; infinitive"
+        ],
+        [
+          "आरब्धवान्",
+          "began; masculine nominative singular perfect active participle"
+        ],
+        [
+          "गच्छन्",
+          "while going; present active participle"
+        ],
+        [
+          "विनयेन",
+          "respectfully; instrumental singular"
+        ],
+        [
+          "भवतः",
+          "of you; genitive singular honorific"
+        ],
+        [
+          "मया",
+          "by me; instrumental singular"
+        ],
+        [
+          "प्राप्तम्",
+          "obtained/found; past passive participle, neuter singular"
+        ]
+      ],
+      "translation": "Having heard the attendant’s words, Devadatta began to search for the visitor. While walking along the village roads, he saw an old man. The old man was holding a book in his hand. The student respectfully asked, “The book that is in your hand—where did you get it?” The old man said, “This is not mine; I found it on the road.”",
+      "question": "What prompted Devadatta to search?",
+      "answer": "श्रुत्वा — Absolutive marks the action completed before the main action. | अन्वेष्टुम् आरब्धवान् — Infinitive complements आरब्धवान्: began to search.",
+      "note": "Original teaching composition for this course; not a quotation from a classical work.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "story_ch4",
+      "title": "Chapter 4 · The careful examination",
+      "levelLabel": "Level 10 · Original five-chapter teaching composition",
+      "dev": "वृद्धः पुस्तकम् छात्राय अदर्शयत्। देवदत्तः आवरणम् अपश्यत्। तत्र गुरोः नाम लिखितम् आसीत्। पुस्तकस्य अन्ते गुरुणा लिखिता एका टिप्पणी अपि आसीत्—“यः एतत् पुस्तकं प्राप्नुयात्, सः आश्रमे निवेदयेत्।” वृद्धः तत् पठित्वा छात्राय पुस्तकम् अददात्।",
+      "iast": "",
+      "words": [
+        [
+          "छात्राय",
+          "to the student; dative singular"
+        ],
+        [
+          "आवरणम्",
+          "cover; neuter accusative singular"
+        ],
+        [
+          "लिखितम्",
+          "written; past passive participle"
+        ],
+        [
+          "गुरुणा",
+          "by the teacher; instrumental singular"
+        ],
+        [
+          "टिप्पणी",
+          "note; feminine nominative singular"
+        ],
+        [
+          "प्राप्नुयात्",
+          "might find; optative, third person singular"
+        ],
+        [
+          "निवेदयेत्",
+          "should report; optative, third person singular"
+        ],
+        [
+          "पठित्वा",
+          "having read; absolutive"
+        ],
+        [
+          "अददात्",
+          "gave; imperfect, third person singular"
+        ]
+      ],
+      "translation": "The old man showed the book to the student. Devadatta looked at its cover. The teacher’s name was written there. At the end of the book there was also a note written by the teacher: “Whoever finds this book should report it at the hermitage.” Having read it, the old man gave the book to the student.",
+      "question": "What was written on the cover?",
+      "answer": "छात्राय अदर्शयत् — Dative marks the recipient: showed to the student. | नाम लिखितम् आसीत् — Past passive participle with आसीत्: had been written.",
+      "note": "Original teaching composition for this course; not a quotation from a classical work.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "story_ch5",
+      "title": "Chapter 5 · Returning the book",
+      "levelLabel": "Level 10 · Original five-chapter teaching composition",
+      "dev": "देवदत्तः पुस्तकम् आदाय आश्रमं प्रत्यागच्छत्। सः सर्वं वृत्तान्तं गुरवे न्यवेदयत्। गुरुः प्रसन्नः अभवत्। सः अवदत्—“त्वया केवलं पुस्तकं न प्राप्तम्; सत्यवचनस्य महत्त्वम् अपि ज्ञातम्।” ततः गुरुः छात्राय पुस्तकं दत्त्वा तस्य अध्ययनम् अनुवर्तयितुम् आदिशत्। देवदत्तः कृतज्ञः सन् पुनः अध्ययनम् आरब्धवान्।",
+      "iast": "",
+      "words": [
+        [
+          "आदाय",
+          "having taken; absolutive"
+        ],
+        [
+          "प्रत्यागच्छत्",
+          "returned; imperfect, third person singular"
+        ],
+        [
+          "वृत्तान्तम्",
+          "account; masculine accusative singular"
+        ],
+        [
+          "गुरवे",
+          "to the teacher; dative singular"
+        ],
+        [
+          "त्वया",
+          "by you; instrumental singular"
+        ],
+        [
+          "सत्यवचनस्य",
+          "of truthful speech; genitive singular"
+        ],
+        [
+          "दत्त्वा",
+          "having given; absolutive"
+        ],
+        [
+          "अनुवर्तयितुम्",
+          "to continue; infinitive"
+        ],
+        [
+          "कृतज्ञः सन्",
+          "being grateful; participial phrase"
+        ],
+        [
+          "आरब्धवान्",
+          "began; masculine nominative singular perfect active participle"
+        ]
+      ],
+      "translation": "Taking the book, Devadatta returned to the hermitage. He reported the whole account to the teacher. The teacher was pleased. He said, “You have not merely recovered a book; you have also understood the importance of truthful speech.” Then, giving the book to the student, the teacher instructed him to continue its study. Being grateful, Devadatta began studying again.",
+      "question": "Where did Devadatta return?",
+      "answer": "आदाय…प्रत्यागच्छत् — Absolutive gives the prior action: having taken, he returned. | गुरवे न्यवेदयत् — Dative marks the person to whom the account was reported.",
+      "note": "Original teaching composition for this course; not a quotation from a classical work.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "panchatantra_intro",
+      "title": "Pañcatantra · Mitrabheda · opening narrative (source-guided reading)",
+      "levelLabel": "Level 10 · Authentic source study · Vishnusharman Pañcatantra, Mitrabheda, Kathāmukha",
+      "dev": "Read the opening prose paragraph in the linked source edition, beginning with “तद्यथानुश्रूयते” and continuing through the introduction of King Amarashakti and his three sons. The source text is intentionally opened at its edition page rather than copied into this learning site.",
+      "iast": "",
+      "words": [
+        [
+          "तद्यथानुश्रूयते",
+          "thus it is heard / the story goes; narrative formula"
+        ],
+        [
+          "अस्ति",
+          "there is; present, third person singular"
+        ],
+        [
+          "जनपदे",
+          "in a region; locative singular"
+        ],
+        [
+          "नगरम्",
+          "city; neuter accusative/nominative singular, determined by syntax"
+        ],
+        [
+          "राजा",
+          "king; masculine nominative singular"
+        ],
+        [
+          "बभूव",
+          "became / was; perfect, third person singular"
+        ],
+        [
+          "त्रयः पुत्राः",
+          "three sons; masculine nominative plural"
+        ],
+        [
+          "आहूय",
+          "having summoned; absolutive"
+        ],
+        [
+          "प्रोवाच",
+          "said; perfect, third person singular"
+        ]
+      ],
+      "translation": "Reading task: identify the setting, the king, the three sons and the narrative verbs. Draft your own sentence-by-sentence translation from the linked edition before consulting a printed or teacher-approved translation. This course does not supply an edition-specific translation.",
+      "question": "What geographical phrase establishes the setting?",
+      "answer": "तद्यथानुश्रूयते — A conventional narrative transition introduces the account. | अस्ति … नगरम् — Existential clause: “there is a city”; locate the subject and the locative setting.",
+      "note": "Authentic source: Pañcatantra, Book 1 (Mitrabheda), Kathāmukha. The electronic edition identifies its base text as Ramchandra Jha, Vidyabhavan Sanskrit Granthamala 17, 6th edition (Varanasi, 1991), and notes that editions vary. Text is linked externally and is not reproduced here.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "panchatantra_mitrabheda_narrative",
+      "title": "Pañcatantra · Mitrabheda · Vardhamānaka episode (source-guided reading)",
+      "levelLabel": "Level 10 · Authentic source study · Book 1, opening narrative",
+      "dev": "In the linked edition, read the prose beginning “तद्यथानुश्रूयते” in the Vardhamānaka episode, from the merchant’s introduction through the account of the bull Sañjīvaka reaching the Yamunā bank. Work in short sentence groups; the original edition contains dense compounds and embedded quotations.",
+      "iast": "",
+      "words": [
+        [
+          "वणिक्पुत्रः",
+          "merchant’s son; compound, nominative singular"
+        ],
+        [
+          "रात्रौ",
+          "at night; locative singular"
+        ],
+        [
+          "चिन्ता",
+          "thought / concern; feminine nominative singular"
+        ],
+        [
+          "वित्ते",
+          "in wealth; locative singular"
+        ],
+        [
+          "उक्तञ्च",
+          "and it is said; quotation formula"
+        ],
+        [
+          "आदाय",
+          "having taken; absolutive"
+        ],
+        [
+          "अनुज्ञातः",
+          "having been permitted; past passive participle, nominative singular"
+        ],
+        [
+          "अवतीर्णः",
+          "having descended; past passive participle, nominative singular"
+        ],
+        [
+          "आसाद्य",
+          "having reached / encountered; absolutive"
+        ]
+      ],
+      "translation": "Reading task: reconstruct the sequence of events and the relationships among Vardhamānaka, Sañjīvaka and the caravan attendants. Produce your own translation; no modern paraphrase is substituted for the source.",
+      "question": "Who is the merchant’s son, and what concern arises at night?",
+      "answer": "Long compounds — Split compounds only after identifying the head word and its case relation; do not guess from length alone. | रात्रौ शय्यारूढस्य — Locative time expression plus genitive participial phrase; identify whose state is described.",
+      "note": "Authentic source: Pañcatantra, Book 1 (Mitrabheda), Vardhamāna-vṛttānta. The electronic edition notes differences among editions; consult its source note before treating wording as definitive.",
+      "isConstructedLearnerExample": false
+    }
+  ]
+}

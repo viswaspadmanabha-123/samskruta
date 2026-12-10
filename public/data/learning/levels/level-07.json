@@ -1,0 +1,2298 @@
+{
+  "level": 7,
+  "id": "level-07",
+  "tier": "intermediate",
+  "title": "Level 07 · Sanskrit Prose Reading",
+  "sanskritSubtitle": "गद्यपठनम् · बोधः",
+  "description": "Read connected multi-sentence Sanskrit prose narratives and trace pronouns, participles, and narrative flow.",
+  "lessons": [
+    {
+      "id": "l7-01",
+      "title": "Reading beyond the simple sentence",
+      "intro": "Build a reading routine that combines word forms, sentence roles and context.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "At this stage, you already know how to identify many noun forms, verb endings, compounds and sentence roles. Longer prose asks you to combine these skills across several sentences."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Reading principle:",
+              "bold": true
+            },
+            {
+              "text": " Do not translate word by word in the order printed. First find the sentence boundaries and finite verbs; then connect the words grammatically."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "heading",
+          "text": "A six-step reading routine"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the whole sentence once for its general sense."
+              }
+            ],
+            [
+              {
+                "text": "Mark each finite verb and identify its person and number."
+              }
+            ],
+            [
+              {
+                "text": "Find the subject and objects using agreement and case endings."
+              }
+            ],
+            [
+              {
+                "text": "Identify modifiers, compounds and indeclinables."
+              }
+            ],
+            [
+              {
+                "text": "Look for participles, absolutives and clause connectors."
+              }
+            ],
+            [
+              {
+                "text": "Write a simple anvaya, then translate naturally."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In a paragraph, repeat this process sentence by sentence. Finally, ask how the sentences connect: sequence, reason, contrast, condition or description."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "एकस्मिन् वने कश्चन सिंहः अवसत्। सः प्रतिदिनं मृगान् अमारयत्।",
+          "iast": "ekasmin vane kaścana siṃhaḥ avasat. saḥ pratidinaṃ mṛgān amārayat.",
+          "meaning": "In a certain forest lived a lion. Every day he hunted deer.",
+          "pairs": [
+            {
+              "dev": "सः",
+              "gloss": "tracks 'सिंहः' across sentence boundary"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "एतत् श्रुत्वा सर्वे पशवः मिलित्वा तम् उपागच्छन्।",
+          "iast": "etat śrutvā sarve paśavaḥ militvā tam upāgacchan.",
+          "meaning": "Hearing this, all the animals met and approached him.",
+          "pairs": [
+            {
+              "dev": "श्रुत्वा · मिलित्वा",
+              "gloss": "absolutives sequence prior steps before उपागच्छन्"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-02",
+      "title": "Participles: verbal forms used like adjectives",
+      "intro": "Recognise participles and connect them to the nouns they describe.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "कृदन्त",
+              "bold": true
+            },
+            {
+              "text": " can express an action while behaving like a noun or adjective. A participle often carries verbal meaning but agrees with a noun in gender, number and case."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठन् बालकः लिखति।",
+          "iast": "paṭhan bālakaḥ likhati.",
+          "extra": [
+            {
+              "text": "The boy who is reading writes. "
+            },
+            {
+              "text": "पठन्",
+              "bold": true
+            },
+            {
+              "text": " describes "
+            },
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " and conveys an ongoing action."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "हसन्ती बालिका गायति।",
+          "iast": "hasantī bālikā gāyati.",
+          "extra": [
+            {
+              "text": "The smiling girl sings. "
+            },
+            {
+              "text": "हसन्ती",
+              "bold": true
+            },
+            {
+              "text": " is a feminine participial form agreeing with "
+            },
+            {
+              "text": "बालिका",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For reading, ask: which noun does the participle describe? What action or state does it add? Does its form agree with that noun?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Participial forms have full declension patterns. Learn the common forms in context before attempting to derive every form independently."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-03",
+      "title": "Present active participles",
+      "intro": "Identify an ongoing action expressed by a participle.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The present active participle commonly expresses an action being performed by the noun it qualifies. It is formed from a verbal base and declines like an adjective."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गच्छन् बालकः मार्गं पश्यति।",
+          "extra": [
+            {
+              "text": "The boy who is going looks at the road. "
+            },
+            {
+              "text": "गच्छन्",
+              "bold": true
+            },
+            {
+              "text": " describes the boy."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठन्तः छात्राः प्रश्नान् पृच्छन्ति।",
+          "extra": [
+            {
+              "text": "The students who are reading ask questions. "
+            },
+            {
+              "text": "पठन्तः",
+              "bold": true
+            },
+            {
+              "text": " is masculine nominative plural, agreeing with "
+            },
+            {
+              "text": "छात्राः",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Form",
+            "Example",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Masculine singular",
+              "पठन्",
+              "one male/person reading"
+            ],
+            [
+              "Feminine singular",
+              "पठन्ती",
+              "one female/person reading"
+            ],
+            [
+              "Neuter singular",
+              "पठत्",
+              "neuter referent reading"
+            ],
+            [
+              "Masculine plural",
+              "पठन्तः",
+              "people reading"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "These are useful nominative forms for recognition. Other cases and numbers have further forms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-04",
+      "title": "Past passive participles",
+      "intro": "Recognise completed actions and result states in forms such as कृत and लिखित.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The past passive participle (often called "
+            },
+            {
+              "text": "क्तान्त",
+              "bold": true
+            },
+            {
+              "text": " in traditional teaching) commonly expresses a completed action or resulting state. It frequently ends in "
+            },
+            {
+              "text": "-त",
+              "bold": true
+            },
+            {
+              "text": " or "
+            },
+            {
+              "text": "-न",
+              "bold": true
+            },
+            {
+              "text": ", though the exact form depends on the root."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "लिखितं पत्रम्",
+          "extra": [
+            {
+              "text": "a written letter — "
+            },
+            {
+              "text": "लिखितम्",
+              "bold": true
+            },
+            {
+              "text": " describes the letter."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कृतं कार्यम्",
+          "extra": [
+            {
+              "text": "work that has been done — "
+            },
+            {
+              "text": "कृतम्",
+              "bold": true
+            },
+            {
+              "text": " is related to कृ, “do/make”."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठितं पुस्तकम्",
+          "extra": [
+            {
+              "text": "a book that has been read — "
+            },
+            {
+              "text": "पठितम्",
+              "bold": true
+            },
+            {
+              "text": " describes the book."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "These forms agree with the noun they qualify. In context, a past passive participle can also form part of a passive-style expression. Translate according to the sentence, not by a fixed English ending."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-05",
+      "title": "Absolutives: -त्वा and -य",
+      "intro": "Understand an action completed before the main verb.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "An "
+            },
+            {
+              "text": "अव्यय / ल्यबन्त or क्त्वान्त absolutive",
+              "bold": true
+            },
+            {
+              "text": " commonly expresses an action completed before another action by the same understood subject. Common forms end in "
+            },
+            {
+              "text": "-त्वा",
+              "bold": true
+            },
+            {
+              "text": " or, in certain formations with prefixes, "
+            },
+            {
+              "text": "-य",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "रामः पुस्तकं पठित्वा लिखति।",
+          "iast": "rāmaḥ pustakaṃ paṭhitvā likhati.",
+          "extra": [
+            {
+              "text": "Having read the book, Rāma writes."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गृहं गत्वा सः विश्रामं करोति।",
+          "extra": [
+            {
+              "text": "Having gone home, he rests. "
+            },
+            {
+              "text": "गत्वा",
+              "bold": true
+            },
+            {
+              "text": " is the absolutive of गम्."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्रणम्य गुरुः शिष्यं शिक्षयति।",
+          "extra": [
+            {
+              "text": "Having bowed, the teacher instructs the student. "
+            },
+            {
+              "text": "प्रणम्य",
+              "bold": true
+            },
+            {
+              "text": " illustrates the -य form."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reading check: identify the absolutive, then identify the finite verb. Usually the absolutive action is understood as preceding the main action, and its subject is normally shared with the main clause."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-06",
+      "title": "Participles and absolutives in sequence",
+      "intro": "Distinguish an adjective-like participle from an indeclinable action form.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Both participles and absolutives come from verbal roots, but they work differently in a sentence."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "columns": [
+            {
+              "title": "Participial form",
+              "dev": "पठन् बालकः लिखति।",
+              "text": "पठन् describes बालकः. It agrees with the noun."
+            },
+            {
+              "title": "Absolutive",
+              "dev": "बालकः पठित्वा लिखति।",
+              "text": "पठित्वा adds a prior action. It is indeclinable and does not agree with बालकः."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ask two questions:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Does the form qualify a noun and agree with it? It is likely a participle."
+              }
+            ],
+            [
+              {
+                "text": "Does it express an earlier action connected to the main verb? It may be an absolutive."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In a longer sentence, more than one participial or absolutive form may occur. Resolve each one separately before translating."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्रातः स्नात्वा, देवं पूजयित्वा, भोजनं कृत्वा सः सभां गच्छति।",
+          "iast": "prātaḥ snātvā, devaṃ pūjayitvā, bhojanaṃ kṛtvā saḥ sabhāṃ gacchati.",
+          "meaning": "After bathing in the morning, worshipping God, and eating, he goes to the assembly.",
+          "pairs": [
+            {
+              "dev": "स्नात्वा → पूजयित्वा → कृत्वा → गच्छति",
+              "gloss": "classic Sanskrit action chain ending in one finite verb"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "मार्गे गच्छन् पथिकः छायायां विश्रान्तवान्।",
+          "iast": "mārge gacchan pathikaḥ chāyāyāṃ viśrāntavān.",
+          "meaning": "While walking along the road, the traveler rested in the shade.",
+          "pairs": [
+            {
+              "dev": "गच्छन्",
+              "gloss": "simultaneous participle matching पथिकः"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-07",
+      "title": "Relative and correlative constructions",
+      "intro": "Connect a relative expression with its corresponding demonstrative.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sanskrit often pairs a relative form with a correlative form. Common pairs include "
+            },
+            {
+              "text": "यः … सः",
+              "bold": true
+            },
+            {
+              "text": " (who … he), "
+            },
+            {
+              "text": "या … सा",
+              "bold": true
+            },
+            {
+              "text": " (who/which … she/that), and "
+            },
+            {
+              "text": "यत् … तत्",
+              "bold": true
+            },
+            {
+              "text": " (what/which … that)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यः परिश्रमं करोति सः सफलः भवति।",
+          "iast": "yaḥ pariśramaṃ karoti saḥ saphalaḥ bhavati.",
+          "extra": [
+            {
+              "text": "He who works hard becomes successful."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "या बालिका गायति सा मम भगिनी अस्ति।",
+          "extra": [
+            {
+              "text": "The girl who sings is my sister."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यत् त्वं इच्छसि तत् कुरु।",
+          "extra": [
+            {
+              "text": "Do that which you wish."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The relative pronoun agrees with its referent in gender and number, and takes the case required by its role in its own clause. The correlative form reflects the relationship in the main clause."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-08",
+      "title": "Sentence transformations: combine and expand",
+      "intro": "Turn two short sentences into a connected sentence without losing grammatical relations.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sentence transformation helps reveal how Sanskrit expresses relationships compactly. Keep the meaning stable while changing the structure."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "रामः गृहं गच्छति। सः पठति।",
+          "meaning": "Two simple sentences",
+          "extra": [
+            {
+              "text": "With an absolutive",
+              "bold": true
+            },
+            {
+              "text": "रामः गृहं गत्वा पठति।",
+              "dev": true
+            },
+            {
+              "text": "Rāma goes home and then studies. The subject is shared."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः परिश्रमं करोति। बालकः सफलः भवति।",
+          "meaning": "Two simple sentences",
+          "extra": [
+            {
+              "text": "With a relative-correlative pair",
+              "bold": true
+            },
+            {
+              "text": "यः बालकः परिश्रमं करोति सः सफलः भवति।",
+              "dev": true
+            },
+            {
+              "text": "The boy who works hard becomes successful."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Before combining sentences, check that the subjects are the same when using an absolutive. For relative-correlative constructions, ensure that the relative clause and main clause refer to the intended person or thing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-09",
+      "title": "Reading a paragraph: sequence and reference",
+      "intro": "Track pronouns, repeated nouns, participles and action sequence across a paragraph.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In prose, a pronoun may refer to a noun in an earlier sentence. Participles and absolutives can compress events. Read the whole paragraph before deciding what each pronoun refers to."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "एकः छात्रः प्रातः उत्तिष्ठति। सः स्नानं कृत्वा विद्यालयं गच्छति। मार्गे गच्छन् सः मित्रं पश्यति। मित्रेण सह सम्भाष्य सः समयेन विद्यालयं प्राप्नोति। विद्यालये पठन् सः नूतनं ज्ञानं लभते।",
+          "iast": "ekaḥ chātraḥ prātaḥ uttiṣṭhati. saḥ snānaṃ kṛtvā vidyālayaṃ gacchati. mārge gacchan saḥ mitraṃ paśyati. mitreṇa saha sambhāṣya saḥ samayena vidyālayaṃ prāpnoti. vidyālaye paṭhan saḥ nūtanaṃ jñānaṃ labhate.",
+          "extra": [
+            {
+              "text": "Meaning:",
+              "bold": true
+            },
+            {
+              "text": " A student gets up in the morning. Having bathed, he goes to school. While going on the road, he sees a friend. Having spoken with the friend, he reaches school on time. Studying at school, he gains new knowledge."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Track the references:",
+              "bold": true
+            },
+            {
+              "text": " सः refers to the student throughout. मित्रेण is instrumental with सह. कृत्वा and सम्भाष्य are absolutives; गच्छन् and पठन् are participles."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्रथमं शिष्यः प्रश्नम् अपृच्छत्। ततः आचार्यः सोदाहरणम् उत्तरं दत्तवान्।",
+          "iast": "prathamaṃ śiṣyaḥ praśnam apṛcchat. tataḥ ācāryaḥ sodāharaṇam uttaraṃ dattavān.",
+          "meaning": "First the student asked a question. Then the teacher gave an answer with an example.",
+          "pairs": [
+            {
+              "dev": "प्रथमम् ... ततः",
+              "gloss": "discourse sequence adverbs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-10",
+      "title": "Independent reading practice",
+      "intro": "Use a complete workflow to analyse a longer passage and answer comprehension questions.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Read the passage once without stopping. On the second reading, underline finite verbs, circle participles and absolutives, and mark relative-correlative pairs."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पुरा एकस्मिन् ग्रामे विद्वान् गुरुः अवसत्। तस्य आश्रमे अनेकाः छात्राः वसन्ति स्म। ते प्रतिदिनं प्रातः उत्थाय स्नानं कृत्वा गुरुम् उपगच्छन्ति स्म। गुरुः वेदान् पठन् तान् अर्थं बोधयति स्म। यः छात्रः सावधानतया शृणोति स्म सः शीघ्रं विषयम् अवगच्छत्। अध्ययनं समाप्य छात्राः गुरवे प्रणमन्ति स्म।",
+          "iast": "purā ekasmin grāme vidvān guruḥ avasat. tasya āśrame anekāḥ chātrāḥ vasanti sma. te pratidinaṃ prātaḥ utthāya snānaṃ kṛtvā gurum upagacchanti sma. guruḥ vedān paṭhan tān arthaṃ bodhayati sma. yaḥ chātraḥ sāvadhānatayā śṛṇoti sma saḥ śīghraṃ viṣayam avagacchat. adhyayanaṃ samāpya chātrāḥ gurave praṇamanti sma.",
+          "extra": [
+            {
+              "text": "Meaning:",
+              "bold": true
+            },
+            {
+              "text": " Long ago, a learned teacher lived in a village. Many students lived in his āśrama. Every day they rose in the morning, bathed and approached the teacher. The teacher, reciting the Vedas, explained their meaning to them. The student who listened attentively understood the subject quickly. Having completed their study, the students bowed to the teacher."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Comprehension and grammar tasks"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Where did the learned teacher live?"
+              }
+            ],
+            [
+              {
+                "text": "What did the students do before approaching the teacher?"
+              }
+            ],
+            [
+              {
+                "text": "Identify the absolutives in the passage."
+              }
+            ],
+            [
+              {
+                "text": "Identify the participle that describes the teacher."
+              }
+            ],
+            [
+              {
+                "text": "Explain the यः … सः relationship."
+              }
+            ],
+            [
+              {
+                "text": "Write the anvaya of the final sentence."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Suggested final anvaya:",
+              "bold": true
+            },
+            {
+              "text": " छात्राः अध्ययनं समाप्य गुरवे प्रणमन्ति स्म।"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "न केवलं पठनं, अपि तु चिन्तनमपि आवश्यकम्।",
+          "iast": "na kevalaṃ paṭhanaṃ, api tu cintanam api āvaśyakam.",
+          "meaning": "Not only reading, but reflection as well is essential.",
+          "pairs": [
+            {
+              "dev": "न केवलम् ... अपि तु",
+              "gloss": "correlative prose idiom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-extra-1",
+      "title": "Track reference across a paragraph",
+      "intro": "Follow pronouns and repeated nouns through connected prose.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Mini paragraph · original learner prose"
+        },
+        {
+          "type": "example",
+          "dev": "एकः छात्रः गुरुकुलं गच्छति। सः तत्र गुरुम् नमति। गुरुः तस्मै पुस्तकं ददाति। छात्रः तत् पुस्तकं पठति।",
+          "iast": "ekaḥ chātraḥ gurukulaṃ gacchati. saḥ tatra gurum namati. guruḥ tasmai pustakaṃ dadāti. chātraḥ tat pustakaṃ paṭhati.",
+          "extra": [
+            {
+              "text": "Reference chain:",
+              "bold": true
+            },
+            {
+              "text": " सः = छात्रः; तत्र = at the gurukula; तस्मै = to the student; तत् = the book (नपुंसकलिङ्ग)."
+            },
+            {
+              "text": "Before translating pronouns, identify their antecedents in the preceding sentence."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कश्चित् नृपः आसीत्। तस्य द्वौ मन्त्री आस्ताम्। तौ सदा प्रजाहितम् अचिन्तयताम्।",
+          "iast": "kaścit nṛpaḥ āsīt. tasya dvau mantrī āstām. tau sadā prajāhitam acintayatām.",
+          "meaning": "There was a king. He had two ministers. The two always thought of citizens' welfare.",
+          "pairs": [
+            {
+              "dev": "नृपः → तस्य | मन्त्री → तौ",
+              "gloss": "pronouns switch number cleanly (Sg. → Dual)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-extra-2",
+      "title": "Read a paragraph for sequence",
+      "intro": "Use time words and verb forms to reconstruct events.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Mini paragraph · original learner prose"
+        },
+        {
+          "type": "example",
+          "dev": "प्रातः बालिका उद्याने गच्छति। सा पुष्पाणि पश्यति। ततः सा मातरं आह्वयति। माता आगच्छति, उभे पुष्पाणि चिनुतः।",
+          "iast": "prātaḥ bālikā udyāne gacchati. sā puṣpāṇi paśyati. tataḥ sā mātaraṃ āhvayati. mātā āgacchati, ubhe puṣpāṇi cinutaḥ.",
+          "extra": [
+            {
+              "text": "Sequence:",
+              "bold": true
+            },
+            {
+              "text": " goes to the garden → sees flowers → calls her mother → both gather flowers."
+            },
+            {
+              "text": "Notice उभे and the dual verb चिनुतः: the final action has two participants."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सूर्ये अस्तं गते, पक्षिणः नीडान् प्रत्यागच्छन्।",
+          "iast": "sūrye astaṃ gate, pakṣiṇaḥ nīḍān pratyāgacchan.",
+          "meaning": "When the sun set, the birds returned to their nests.",
+          "pairs": [
+            {
+              "dev": "सूर्ये अस्तं गते",
+              "gloss": "Sati Saptamī (Locative Absolute) sets background time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Grammar reference · quick identification"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start with the finite verb (तिङन्तम्).",
+              "bold": true
+            },
+            {
+              "text": " A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "extra": [
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " — masculine, nominative singular, subject. "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — neuter, accusative singular, object. "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — finite verb, third-person singular present."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gender clues (learn the dictionary gender)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुल्लिङ्गम्: देवः, बालकः, गुरुः"
+              }
+            ],
+            [
+              {
+                "text": "स्त्रीलिङ्गम्: लता, बालिका, नदी"
+              }
+            ],
+            [
+              {
+                "text": "नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Eight vibhaktis · quick function"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "प्रथमा — subject"
+              }
+            ],
+            [
+              {
+                "text": "द्वितीया — direct object / goal in common motion constructions"
+              }
+            ],
+            [
+              {
+                "text": "तृतीया — instrument / means / accompaniment"
+              }
+            ],
+            [
+              {
+                "text": "चतुर्थी — recipient / beneficiary"
+              }
+            ],
+            [
+              {
+                "text": "पञ्चमी — source / separation"
+              }
+            ],
+            [
+              {
+                "text": "षष्ठी — possession / relation"
+              }
+            ],
+            [
+              {
+                "text": "सप्तमी — location / time"
+              }
+            ],
+            [
+              {
+                "text": "सम्बोधन — direct address"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open the full Grammar Reference",
+              "href": "#grammarReference"
+            },
+            {
+              "text": " for declension patterns, verb tables and alternative sentence frames."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "शश्वत् ज्ञानम् अन्विष्यते सद्भिः।",
+          "iast": "śaśvat jñānam anviṣyate sadbhiḥ.",
+          "meaning": "Knowledge is continually sought by the wise.",
+          "pairs": [
+            {
+              "dev": "अन्विष्यते",
+              "gloss": "passive (-यते) with instrumental agent सद्भिः"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-conversation",
+      "title": "Conversational Sanskrit · कथनं श्रवणं च",
+      "intro": "Practise narrating a short event and asking follow-up questions.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "संवादः · A short account"
+        },
+        {
+          "type": "example",
+          "dev": "मार्गे किं अभवत्?",
+          "meaning": "What happened on the way?",
+          "extra": [
+            {
+              "text": "वृष्टिः अभवत्, अतः वयं वृक्षस्य अधः अतिष्ठाम।",
+              "dev": true
+            },
+            {
+              "text": "It rained, so we stood under a tree.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ततः किम् अकुर्वत?",
+          "meaning": "What did they do then?",
+          "extra": [
+            {
+              "text": "ते समीपस्थं गृहं गत्वा जलम् अपिबन्।",
+              "dev": true
+            },
+            {
+              "text": "They went to a nearby house and drank water.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Grammar focus:",
+              "bold": true
+            },
+            {
+              "text": " गत्वा is an absolutive (“having gone”); अपिबन् is third-person plural imperfect. वृष्टिः is feminine nominative singular; वृक्षस्य is genitive singular governed by अधः in this expression."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Speaking task:",
+              "bold": true
+            },
+            {
+              "text": " Retell the event in three sentences. Use प्रथमम् (first), ततः (then), अन्ते (finally)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-correspondence",
+      "title": "Day-to-Day Correspondence · पत्रलेखनम् (Letters & Invitations)",
+      "intro": "Master personal letters to family and warm event invitations using traditional Sanskrit salutations, place/date headers, and closings.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sanskrit correspondence follows a clear, graceful structure: origin place with "
+            },
+            {
+              "text": "-तः (-taḥ ablative)",
+              "bold": true
+            },
+            {
+              "text": " and date at the top, a respectful salutation tailored to relationship, the timeless opening "
+            },
+            {
+              "text": "अत्र कुशलं तत्रास्तु",
+              "dev": true,
+              "bold": true
+            },
+            {
+              "text": ", clear prose paragraphs, and an agreeing sign-off."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पुण्यपत्तनतः · दिनाङ्कः १०-१२-२०२६\nपूज्यमातृपितृचरणयोः सादरं प्रणामाः। अत्र कुशलं तत्रास्तु।",
+          "iast": "puṇyapattanataḥ · dināṅkaḥ 10-12-2026 | pūjyamātṛpitṛcaraṇayoḥ sādaraṃ praṇāmāḥ. atra kuśalaṃ tatrāstu.",
+          "meaning": "From Pune · Date: 10-12-2026. Respectful salutations to revered Mother and Father. All is well here; may it be well there.",
+          "pairs": [
+            {
+              "dev": "पुण्यपत्तनतः",
+              "gloss": "-तः suffix marks sender city"
+            },
+            {
+              "dev": "अत्र कुशलं तत्रास्तु",
+              "gloss": "traditional well-being opening"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अस्माकं गृहे आगामिनि शनिवासरे गोष्ठी आयोजिता अस्ति। भवताम् उपस्थितिः आनन्दं वर्धयिष्यति।",
+          "iast": "asmākaṃ gṛhe āgāmini śanivāsare goṣṭhī āyojitā asti. bhavatām upasthitiḥ ānandaṃ vardhayiṣyati.",
+          "meaning": "At our home this coming Saturday a gathering is arranged. Your presence will increase our joy.",
+          "pairs": [
+            {
+              "dev": "आगामिनि शनिवासरे",
+              "gloss": "Saptamī time expression"
+            },
+            {
+              "dev": "आयोजिता अस्ति",
+              "gloss": "Kta participle + अस्ति (has been arranged)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Recipient",
+            "Salutation",
+            "Sign-off"
+          ],
+          "rows": [
+            [
+              "Parents / Elders",
+              "पूज्यमातृपितृचरणयोः प्रणामाः",
+              "भवतां प्रियः पुत्रः / प्रिया पुत्री"
+            ],
+            [
+              "Close Friend",
+              "प्रिय मित्र ___, सप्रेम नमस्ते",
+              "भवतः / भवत्याः मित्रम्"
+            ],
+            [
+              "Event Invitation",
+              "मान्याः मित्राणि सपरिवारं निमन्त्र्यन्ते",
+              "विनीताः, ___परिवारः"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "task",
+          "runs": [
+            {
+              "text": "Try writing one:",
+              "bold": true
+            },
+            {
+              "text": " Open the Dialogue tab → Letters & Messages to hear every section aloud and practice without English glosses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l7-reading-expansion",
+      "title": "A short prose passage: the rain",
+      "intro": "वर्णनात्मकगद्यं · connected clauses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Constructed graded prose:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "आकाशे मेघाः सन्ति। शनैः वर्षा आरभते। पथिकाः वृक्षस्य अधः तिष्ठन्ति। वर्षा समाप्ता भवति, ततः ते ग्रामं गच्छन्ति।",
+              "dev": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Meaning:",
+              "bold": true
+            },
+            {
+              "text": " There are clouds in the sky. Slowly, rain begins. Travellers stand under a tree. The rain ends, and then they go to the village."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Analyse:",
+              "bold": true
+            },
+            {
+              "text": " मेघाः (masculine nominative plural), वर्षा (feminine nominative singular), पथिकाः (masculine nominative plural), ग्रामम् (accusative goal)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गगनं कृष्णमेघैः आच्छादितम् अभवत्। मन्दः पवनः वहति स्म।",
+          "iast": "gaganaṃ kṛṣṇameghaiḥ ācchāditam abhavat. mandaḥ pavanaḥ vahati sma.",
+          "meaning": "The sky became covered with dark clouds. A gentle breeze was blowing.",
+          "pairs": [
+            {
+              "dev": "आच्छादितम् अभवत्",
+              "gloss": "passive participle + अभवत्"
+            },
+            {
+              "dev": "वहति स्म",
+              "gloss": "present verb + स्म = habitual past"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अचिरादेव महती वृष्टिः आरब्धा, भूमिः च तृप्ता जाता।",
+          "iast": "acirād eva mahatī vṛṣṭiḥ ārabdhā, bhūmiḥ ca tṛptā jātā.",
+          "meaning": "Before long a heavy rain began, and the earth became refreshed.",
+          "pairs": [
+            {
+              "dev": "अचिरादेव",
+              "gloss": "very soon (अचिरात् + एव)"
+            },
+            {
+              "dev": "आरब्धा / तृप्ता जाता",
+              "gloss": "feminine -आ participles agreeing with वृष्टिः and भूमिः"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl7-l7q01",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What is a participle?",
+      "options": [
+        "A verbal form that can function like an adjective or noun",
+        "A case ending only",
+        "A punctuation mark",
+        "A conjunction"
+      ],
+      "answer": 0,
+      "explanation": "A participle has verbal meaning and can function nominally or adjectivally."
+    },
+    {
+      "id": "lvl7-l7q02",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In पठन् बालकः लिखति, what does पठन् do?",
+      "options": [
+        "It is the finite verb",
+        "It describes बालकः",
+        "It is an object",
+        "It is an indeclinable"
+      ],
+      "answer": 1,
+      "explanation": "पठन् is a participle agreeing with and describing बालकः."
+    },
+    {
+      "id": "lvl7-l7q03",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Which form is a feminine nominative singular present participle in the lesson?",
+      "options": [
+        "पठन्",
+        "पठन्तः",
+        "पठन्ती",
+        "पठत्"
+      ],
+      "answer": 2,
+      "explanation": "पठन्ती is the feminine singular form shown."
+    },
+    {
+      "id": "lvl7-l7q04",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "पठन्तः छात्राः is:",
+      "options": [
+        "students who are reading",
+        "a book that was read",
+        "having read the students",
+        "the teacher reads"
+      ],
+      "answer": 0,
+      "explanation": "पठन्तः is a masculine nominative plural participle agreeing with छात्राः."
+    },
+    {
+      "id": "lvl7-l7q05",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "A past passive participle commonly expresses:",
+      "options": [
+        "An ongoing action by the subject only",
+        "A completed action or resulting state",
+        "A future command",
+        "A question"
+      ],
+      "answer": 1,
+      "explanation": "Past passive participles commonly express completed action or result."
+    },
+    {
+      "id": "lvl7-l7q06",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Which word means 'written' in लिखितं पत्रम्?",
+      "options": [
+        "पत्रम्",
+        "लिखितम्",
+        "लिखति",
+        "लेखनी"
+      ],
+      "answer": 1,
+      "explanation": "लिखितम् is the participial form describing the letter."
+    },
+    {
+      "id": "lvl7-l7q07",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "कृतम् is related to which verbal root?",
+      "options": [
+        "गम्",
+        "कृ",
+        "पठ्",
+        "दृश्"
+      ],
+      "answer": 1,
+      "explanation": "कृतम् is the past participle related to कृ."
+    },
+    {
+      "id": "lvl7-l7q08",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "पठितं पुस्तकम् means:",
+      "options": [
+        "a book that has been read",
+        "a book that reads",
+        "reading a book",
+        "a book will read"
+      ],
+      "answer": 0,
+      "explanation": "पठितम् describes a book that has been read."
+    },
+    {
+      "id": "lvl7-l7q09",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What does an absolutive commonly express?",
+      "options": [
+        "A noun's gender",
+        "An action completed before the main action",
+        "A person's name",
+        "A compound type"
+      ],
+      "answer": 1,
+      "explanation": "The absolutive often marks a prior action by the same understood subject."
+    },
+    {
+      "id": "lvl7-l7q10",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Which form is the absolutive of गम् used in the lesson?",
+      "options": [
+        "गच्छति",
+        "गतः",
+        "गत्वा",
+        "गमनम्"
+      ],
+      "answer": 2,
+      "explanation": "गत्वा means having gone."
+    },
+    {
+      "id": "lvl7-l7q11",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "पठित्वा is:",
+      "options": [
+        "A finite present verb",
+        "An absolutive",
+        "A feminine noun",
+        "A relative pronoun"
+      ],
+      "answer": 1,
+      "explanation": "पठित्वा is the absolutive of पठ्."
+    },
+    {
+      "id": "lvl7-l7q12",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In रामः पुस्तकं पठित्वा लिखति, which action is prior?",
+      "options": [
+        "लिखति",
+        "पठित्वा",
+        "रामः",
+        "पुस्तकम्"
+      ],
+      "answer": 1,
+      "explanation": "Reading is expressed as the prior action."
+    },
+    {
+      "id": "lvl7-l7q13",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "An absolutive commonly shares its understood subject with:",
+      "options": [
+        "The main clause",
+        "The nearest adjective only",
+        "The object only",
+        "A relative pronoun"
+      ],
+      "answer": 0,
+      "explanation": "The subject is normally shared with the main verb."
+    },
+    {
+      "id": "lvl7-l7q14",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Which is a common absolutive ending?",
+      "options": [
+        "-त्वा",
+        "-न्ती",
+        "-स्य",
+        "-भ्याम्"
+      ],
+      "answer": 0,
+      "explanation": "-त्वā is a common absolutive ending."
+    },
+    {
+      "id": "lvl7-l7q15",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "प्रणम्य illustrates which type of form?",
+      "options": [
+        "A -य absolutive",
+        "A locative noun",
+        "A dual pronoun",
+        "A future verb"
+      ],
+      "answer": 0,
+      "explanation": "प्रणम्य is an absolutive form ending in -य."
+    },
+    {
+      "id": "lvl7-l7q16",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What is the key difference between a participle and an absolutive?",
+      "options": [
+        "Both always decline",
+        "A participle agrees with a noun; an absolutive is indeclinable",
+        "An absolutive is always a finite verb",
+        "A participle never comes from a root"
+      ],
+      "answer": 1,
+      "explanation": "Participles agree with nouns; absolutives do not decline."
+    },
+    {
+      "id": "lvl7-l7q17",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "यः … सः commonly means:",
+      "options": [
+        "when … then",
+        "who … he/that one",
+        "because … therefore",
+        "if … or"
+      ],
+      "answer": 1,
+      "explanation": "Yah-saḥ is a relative-correlative pair."
+    },
+    {
+      "id": "lvl7-l7q18",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "या … सा is used with which referent?",
+      "options": [
+        "Feminine singular",
+        "Masculine plural only",
+        "Neuter singular only",
+        "No gender"
+      ],
+      "answer": 0,
+      "explanation": "या and सा are feminine singular forms in the common pair."
+    },
+    {
+      "id": "lvl7-l7q19",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "यत् … तत् commonly means:",
+      "options": [
+        "what/which … that",
+        "who … he",
+        "where … there",
+        "when … then"
+      ],
+      "answer": 0,
+      "explanation": "Yat-tat is a neuter relative-correlative pair."
+    },
+    {
+      "id": "lvl7-l7q20",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In यः परिश्रमं करोति सः सफलः भवति, सः refers to:",
+      "options": [
+        "परिश्रमम्",
+        "यः छात्रः / the person who works hard",
+        "भवति",
+        "सफलः only"
+      ],
+      "answer": 1,
+      "explanation": "The correlative सः points back to the person introduced by यः."
+    },
+    {
+      "id": "lvl7-l7q21",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "The relative pronoun takes its case according to:",
+      "options": [
+        "Its role in its own clause",
+        "The last word in the paragraph",
+        "The English translation only",
+        "The main verb's tense"
+      ],
+      "answer": 0,
+      "explanation": "Its case is determined by its syntactic role in the relative clause."
+    },
+    {
+      "id": "lvl7-l7q22",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In यः बालकः परिश्रमं करोति सः सफलः भवति, what is the relative clause?",
+      "options": [
+        "सः सफलः भवति",
+        "यः बालकः परिश्रमं करोति",
+        "परिश्रमं only",
+        "सफलः only"
+      ],
+      "answer": 1,
+      "explanation": "The clause introduced by यः is the relative clause."
+    },
+    {
+      "id": "lvl7-l7q23",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What should be checked before combining two clauses with an absolutive?",
+      "options": [
+        "That the understood subject is shared",
+        "That both verbs are future",
+        "That both nouns are neuter",
+        "That no object occurs"
+      ],
+      "answer": 0,
+      "explanation": "The absolutive normally shares its subject with the main clause."
+    },
+    {
+      "id": "lvl7-l7q24",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "How does an absolutive transformation change the sentence?",
+      "options": [
+        "It expresses one action as prior to the main action",
+        "It changes the subject's gender",
+        "It always makes a question",
+        "It removes all case endings"
+      ],
+      "answer": 0,
+      "explanation": "The prior action is expressed by an indeclinable form."
+    },
+    {
+      "id": "lvl7-l7q25",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Which is a useful first step when reading a long paragraph?",
+      "options": [
+        "Translate every word immediately",
+        "Read the whole passage once for general sense",
+        "Ignore sentence boundaries",
+        "Look only for compounds"
+      ],
+      "answer": 1,
+      "explanation": "A first uninterrupted reading gives the overall context."
+    },
+    {
+      "id": "lvl7-l7q26",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Why track pronouns across sentences?",
+      "options": [
+        "They may refer to a noun introduced earlier",
+        "They always begin a new sentence",
+        "They replace verbs",
+        "They show only tense"
+      ],
+      "answer": 0,
+      "explanation": "Pronouns maintain reference and cohesion across a paragraph."
+    },
+    {
+      "id": "lvl7-l7q27",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In the student passage, सः repeatedly refers to:",
+      "options": [
+        "the teacher",
+        "the student",
+        "the village",
+        "the school"
+      ],
+      "answer": 1,
+      "explanation": "सः refers back to the student introduced at the start."
+    },
+    {
+      "id": "lvl7-l7q28",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In मित्रेण सह, मित्रेण is:",
+      "options": [
+        "Instrumental singular",
+        "Accusative plural",
+        "Nominative dual",
+        "Locative singular"
+      ],
+      "answer": 0,
+      "explanation": "सह commonly takes the instrumental."
+    },
+    {
+      "id": "lvl7-l7q29",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In स्नानं कृत्वा, कृत्वा expresses:",
+      "options": [
+        "Having bathed/done",
+        "Will bathe",
+        "While bathing as an adjective",
+        "The bath's location"
+      ],
+      "answer": 0,
+      "explanation": "कृत्वा is an absolutive from कृ."
+    },
+    {
+      "id": "lvl7-l7q30",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In मार्गे गच्छन्, गच्छन् describes:",
+      "options": [
+        "मार्गे",
+        "सः / the student",
+        "मित्रम्",
+        "समयेन"
+      ],
+      "answer": 1,
+      "explanation": "गच्छन् is a participle describing the student."
+    },
+    {
+      "id": "lvl7-l7q31",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Which is a finite verb in the passage?",
+      "options": [
+        "कृत्वा",
+        "गच्छन्",
+        "पश्यति",
+        "प्रणम्य"
+      ],
+      "answer": 2,
+      "explanation": "पश्यति is finite; the other listed forms are participles or absolutives."
+    },
+    {
+      "id": "lvl7-l7q32",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What does समयेन commonly mean in the example?",
+      "options": [
+        "on time / at the proper time",
+        "from the road",
+        "with a friend",
+        "having bathed"
+      ],
+      "answer": 0,
+      "explanation": "समयेन means at the proper time/in time in this context."
+    },
+    {
+      "id": "lvl7-l7q33",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What does विद्यालये indicate?",
+      "options": [
+        "Location",
+        "Instrument",
+        "Recipient",
+        "Agent"
+      ],
+      "answer": 0,
+      "explanation": "विद्यालये is locative, at school."
+    },
+    {
+      "id": "lvl7-l7q34",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In the final passage, उत्थाय is:",
+      "options": [
+        "An absolutive",
+        "A nominative noun",
+        "A future verb",
+        "A compound"
+      ],
+      "answer": 0,
+      "explanation": "उत्थाय is an absolutive meaning having risen."
+    },
+    {
+      "id": "lvl7-l7q35",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In गुरवे प्रणमन्ति, गुरवे is:",
+      "options": [
+        "Dative singular",
+        "Accusative singular",
+        "Locative plural",
+        "Instrumental dual"
+      ],
+      "answer": 0,
+      "explanation": "गुरवे is dative singular, to the teacher."
+    },
+    {
+      "id": "lvl7-l7q36",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In यः छात्रः … सः शीघ्रं विषयम् अवगच्छत्, यः and सः form:",
+      "options": [
+        "A relative-correlative pair",
+        "A compound",
+        "A dual noun",
+        "A visarga sandhi"
+      ],
+      "answer": 0,
+      "explanation": "The pair links the relative clause to the main clause."
+    },
+    {
+      "id": "lvl7-l7q37",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Which sequence is best for analysing a participle?",
+      "options": [
+        "Find its noun, check agreement, interpret its verbal meaning",
+        "Translate only the suffix",
+        "Treat it as a finite verb every time",
+        "Ignore its gender"
+      ],
+      "answer": 0,
+      "explanation": "A participle's agreement and noun connection help identify its role."
+    },
+    {
+      "id": "lvl7-l7q38",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What is the best way to translate a paragraph with absolutives?",
+      "options": [
+        "Keep every Sanskrit word in the original order",
+        "Translate the absolutive action before or in relation to the main verb",
+        "Ignore the absolutive",
+        "Translate only finite verbs"
+      ],
+      "answer": 1,
+      "explanation": "Absolutives commonly express an earlier action."
+    },
+    {
+      "id": "lvl7-l7q39",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What is the goal of anvaya before translation?",
+      "options": [
+        "To identify the grammatical connections and clear prose order",
+        "To add extra words",
+        "To change the meaning",
+        "To replace Sanskrit with English word order"
+      ],
+      "answer": 0,
+      "explanation": "Anvaya makes syntactic relations explicit."
+    },
+    {
+      "id": "lvl7-l7q40",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What should you do if a pronoun's referent is unclear?",
+      "options": [
+        "Use the surrounding sentences and grammatical agreement",
+        "Assume it refers to the nearest verb",
+        "Ignore the pronoun",
+        "Choose a meaning without checking"
+      ],
+      "answer": 0,
+      "explanation": "Context and agreement resolve reference."
+    },
+    {
+      "id": "lvl7-l7-extra-q1",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "In the mini paragraph, सः refers to whom?",
+      "options": [
+        "छात्रः",
+        "गुरुः",
+        "पुस्तकम्",
+        "गुरुकुलम्"
+      ],
+      "answer": 0,
+      "explanation": "सः refers back to छात्रः."
+    },
+    {
+      "id": "lvl7-l7-extra-q2",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "तस्मै means what in the paragraph?",
+      "options": [
+        "To the student",
+        "From the teacher",
+        "In the book",
+        "With the friend"
+      ],
+      "answer": 0,
+      "explanation": "तस्मै is dative singular, referring to the student."
+    },
+    {
+      "id": "lvl7-l7-extra-q3",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "What does उपविश्य express?",
+      "options": [
+        "Having sat down",
+        "While sitting tomorrow",
+        "Will sit",
+        "Sits"
+      ],
+      "answer": 0,
+      "explanation": "उपविश्य is an absolutive, a prior action."
+    },
+    {
+      "id": "lvl7-l7-extra-q4",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Which word signals “then/afterwards”?",
+      "options": [
+        "ततः",
+        "कः",
+        "न",
+        "अपि"
+      ],
+      "answer": 0,
+      "explanation": "ततः marks sequence."
+    },
+    {
+      "id": "lvl7-l7-extra-q5",
+      "level": 7,
+      "levelTitle": "Level 07 · Sanskrit Prose Reading",
+      "tier": "intermediate",
+      "topicTag": "Prose Reading",
+      "question": "Why track pronoun antecedents?",
+      "options": [
+        "To know which participant is meant",
+        "To identify meter",
+        "To find vowel length",
+        "To count syllables"
+      ],
+      "answer": 0,
+      "explanation": "Reference tracking maintains coherence across sentences."
+    }
+  ],
+  "passages": [
+    {
+      "id": "student",
+      "title": "A student's day",
+      "levelLabel": "Intermediate",
+      "dev": "एकः छात्रः प्रातः उत्तिष्ठति। सः स्नानं कृत्वा विद्यालयं गच्छति। मार्गे गच्छन् सः मित्रं पश्यति। मित्रेण सह सम्भाष्य सः समयेन विद्यालयं प्राप्नोति। विद्यालये पठन् सः नूतनं ज्ञानं लभते।",
+      "iast": "ekaḥ chātraḥ prātaḥ uttiṣṭhati. saḥ snānaṃ kṛtvā vidyālayaṃ gacchati. mārge gacchan saḥ mitraṃ paśyati. mitreṇa saha sambhāṣya saḥ samayena vidyālayaṃ prāpnoti. vidyālaye paṭhan saḥ nūtanaṃ jñānaṃ labhate.",
+      "words": [
+        [
+          "एकः",
+          "one; a certain"
+        ],
+        [
+          "छात्रः",
+          "student"
+        ],
+        [
+          "प्रातः",
+          "in the morning"
+        ],
+        [
+          "उत्तिष्ठति",
+          "gets up"
+        ],
+        [
+          "स्नानम्",
+          "bath"
+        ],
+        [
+          "कृत्वा",
+          "having done"
+        ],
+        [
+          "मार्गे",
+          "on the road"
+        ],
+        [
+          "मित्रम्",
+          "friend"
+        ],
+        [
+          "सम्भाष्य",
+          "having spoken"
+        ],
+        [
+          "समयेन",
+          "on time"
+        ],
+        [
+          "ज्ञानम्",
+          "knowledge"
+        ],
+        [
+          "लभते",
+          "obtains"
+        ]
+      ],
+      "translation": "A student gets up in the morning. Having bathed, he goes to school. While going on the road, he sees a friend. Having spoken with the friend, he reaches school on time. Studying at school, he gains new knowledge.",
+      "question": "What does the student do before going to school?",
+      "answer": "कृत्वा — absolutive from कृ; prior action | गच्छन् — present participle agreeing with सः",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "teacher",
+      "title": "The teacher and the students",
+      "levelLabel": "Intermediate",
+      "dev": "गुरुः कक्षायां प्रविशति। छात्राः उत्थाय तं नमन्ति। गुरुः पुस्तकं उद्घाट्य पाठं पठति। यः छात्रः सावधानतया शृणोति सः प्रश्नान् सम्यक् उत्तरति। पाठं श्रुत्वा सर्वे छात्राः अभ्यासं कुर्वन्ति।",
+      "iast": "guruḥ kakṣāyāṃ praviśati. chātrāḥ utthāya taṃ namanti. guruḥ pustakaṃ udghāṭya pāṭhaṃ paṭhati. yaḥ chātraḥ sāvadhānatayā śṛṇoti saḥ praśnān samyak uttarati. pāṭhaṃ śrutvā sarve chātrāḥ abhyāsaṃ kurvanti.",
+      "words": [
+        [
+          "कक्षायाम्",
+          "in the classroom"
+        ],
+        [
+          "प्रविशति",
+          "enters"
+        ],
+        [
+          "उत्थाय",
+          "having risen"
+        ],
+        [
+          "नमन्ति",
+          "bow"
+        ],
+        [
+          "उद्घाट्य",
+          "having opened"
+        ],
+        [
+          "पाठः",
+          "lesson"
+        ],
+        [
+          "सावधानतया",
+          "attentively"
+        ],
+        [
+          "शृणोति",
+          "listens"
+        ],
+        [
+          "सम्यक्",
+          "correctly"
+        ],
+        [
+          "अभ्यासम्",
+          "practice"
+        ]
+      ],
+      "translation": "The teacher enters the classroom. The students rise and bow to him. The teacher opens the book and reads the lesson. The student who listens attentively answers the questions correctly. Having heard the lesson, all the students practise.",
+      "question": "Where does the teacher enter?",
+      "answer": "उत्थाय — absolutive; prior to bowing | उद्घाट्य — absolutive; prior to reading",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "farmer",
+      "title": "The diligent farmer",
+      "levelLabel": "Intermediate",
+      "dev": "एकः कृषकः ग्रामे वसति। सः प्रतिदिनं प्रातः क्षेत्रं गच्छति। क्षेत्रे कार्यं कुर्वन् सः बीजानि वपति। वृष्टिं दृष्ट्वा कृषकः प्रसन्नः भवति। यः कृषकः परिश्रमं करोति सः उत्तमं फलम् लभते।",
+      "iast": "ekaḥ kṛṣakaḥ grāme vasati. saḥ pratidinaṃ prātaḥ kṣetraṃ gacchati. kṣetre kāryaṃ kurvan saḥ bījāni vapati. vṛṣṭiṃ dṛṣṭvā kṛṣakaḥ prasannaḥ bhavati. yaḥ kṛṣakaḥ pariśramaṃ karoti saḥ uttamaṃ phalam labhate.",
+      "words": [
+        [
+          "कृषकः",
+          "farmer"
+        ],
+        [
+          "ग्रामे",
+          "in a village"
+        ],
+        [
+          "क्षेत्रम्",
+          "field"
+        ],
+        [
+          "कार्यं कुर्वन्",
+          "working"
+        ],
+        [
+          "बीजानि",
+          "seeds"
+        ],
+        [
+          "वपति",
+          "sows"
+        ],
+        [
+          "वृष्टिम्",
+          "rainfall"
+        ],
+        [
+          "दृष्ट्वा",
+          "having seen"
+        ],
+        [
+          "प्रसन्नः",
+          "pleased"
+        ],
+        [
+          "फलम्",
+          "result; fruit"
+        ]
+      ],
+      "translation": "A farmer lives in a village. Every day he goes to the field in the morning. While working in the field, he sows seeds. Seeing the rainfall, the farmer becomes happy. The farmer who works hard obtains a good result.",
+      "question": "Where does the farmer live?",
+      "answer": "कुर्वन् — present participle from कृ | दृष्ट्वा — absolutive from दृश्",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "library",
+      "title": "In the library",
+      "levelLabel": "Intermediate",
+      "dev": "बालिका पुस्तकालयं गच्छति। तत्र सा मित्रेण सह पुस्तकानि पश्यति। यत् पुस्तकं सा इच्छति तत् सा गृहं नयति। पुस्तकं गृहीत्वा सा शान्तचित्ता उपविशति। पठन्ती सा नूतनान् विचारान् जानाति।",
+      "iast": "bālikā pustakālayaṃ gacchati. tatra sā mitreṇa saha pustakāni paśyati. yat pustakaṃ sā icchati tat sā gṛhaṃ nayati. pustakaṃ gṛhītvā sā śāntacittā upaviśati. paṭhantī sā nūtanān vicārān jānāti.",
+      "words": [
+        [
+          "पुस्तकालयम्",
+          "library"
+        ],
+        [
+          "तत्र",
+          "there"
+        ],
+        [
+          "सा",
+          "she"
+        ],
+        [
+          "पुस्तकानि",
+          "books"
+        ],
+        [
+          "इच्छति",
+          "wants"
+        ],
+        [
+          "गृहम्",
+          "home"
+        ],
+        [
+          "नयति",
+          "takes; leads"
+        ],
+        [
+          "गृहीत्वा",
+          "having taken"
+        ],
+        [
+          "शान्तचित्ता",
+          "calm-minded"
+        ],
+        [
+          "विचारान्",
+          "ideas"
+        ]
+      ],
+      "translation": "A girl goes to the library. There she looks at books with a friend. She takes home the book that she wants. Having taken the book, she sits with a calm mind. While reading, she learns new ideas.",
+      "question": "Where does the girl go?",
+      "answer": "यत् … तत् — neuter relative-correlative pair | मित्रेण सह — instrumental with सह",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "l7p1",
+      "title": "A visit to the library",
+      "levelLabel": "Intermediate · original learner prose",
+      "dev": "एकः छात्रः पुस्तकालयं गच्छति। तत्र सः अनेकानि पुस्तकानि पश्यति। सः संस्कृतव्याकरणस्य पुस्तकं गृह्णाति। ततः मित्रेण सह उपविश्य पठति।",
+      "iast": "ekaḥ chātraḥ pustakālayaṃ gacchati. tatra saḥ anekāni pustakāni paśyati. saḥ saṃskṛtavyākaraṇasya pustakaṃ gṛhṇāti. tataḥ mitreṇa saha upaviśya paṭhati.",
+      "words": [
+        [
+          "पुस्तकालयम्",
+          "library; accusative singular"
+        ],
+        [
+          "अनेकानि",
+          "many; neuter accusative plural"
+        ],
+        [
+          "व्याकरणस्य",
+          "of grammar; genitive singular"
+        ],
+        [
+          "गृह्णाति",
+          "takes; present, third person singular"
+        ],
+        [
+          "उपविश्य",
+          "having sat down; absolutive"
+        ],
+        [
+          "मित्रेण सह",
+          "with a friend; instrumental + सह"
+        ]
+      ],
+      "translation": "A student goes to the library. There he sees many books. He takes a book on Sanskrit grammar. Then, sitting with a friend, he studies.",
+      "question": "What does the student take?",
+      "answer": "तत्र — indeclinable adverb: there | पुस्तकानि — neuter accusative plural, object of पश्यति",
+      "note": "Original learner-created prose for graded reading; not a quotation from a classical work.",
+      "isConstructedLearnerExample": true
+    }
+  ]
+}

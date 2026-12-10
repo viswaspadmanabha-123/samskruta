@@ -1,0 +1,689 @@
+{
+  "title": "Spoken Sanskrit & Correspondence — संभाषणं पत्रव्यवहारश्च",
+  "subtitle": "Practical everyday conversations, phone calls, messages, invitations, and letters across Beginner, Intermediate, and Advanced stages.",
+  "dialogues": [
+    {
+      "id": "conv-intro",
+      "levelNum": 2,
+      "levelLabel": "Level 02 · Beginner",
+      "title": "Greetings & First Introduction",
+      "sanskritTitle": "अभिवादनं परिचयश्च",
+      "setting": "Meeting someone politely for the first time",
+      "lines": [
+        {
+          "speakerSa": "अरुणः",
+          "speakerEn": "Aruṇa",
+          "sa": "नमस्ते। मम नाम अरुणः। भवतः नाम किम्?",
+          "iast": "namaste. mama nāma aruṇaḥ. bhavataḥ nāma kim?",
+          "en": "Hello. My name is Aruṇa. What is your name?",
+          "grammarNote": "भवतः (genitive of भवत् m.) asks politely for a man's name; for a woman use भवत्याः."
+        },
+        {
+          "speakerSa": "मीरा",
+          "speakerEn": "Mīrā",
+          "sa": "नमस्ते अरुणमहोदय! मम नाम मीरा। अहं बेङ्गलूरुनगरात् आगच्छामि।",
+          "iast": "namaste aruṇamahodaya! mama nāma mīrā. ahaṃ beṅgalūrunagarāt āgacchāmi.",
+          "en": "Hello, Mr. Aruṇa! My name is Mīrā. I come from Bengaluru.",
+          "grammarNote": "नगरात् uses Pañcamī (ablative) to express 'from the city'."
+        },
+        {
+          "speakerSa": "अरुणः",
+          "speakerEn": "Aruṇa",
+          "sa": "कथम् अस्ति भवती? सर्वं कुशलं वा?",
+          "iast": "katham asti bhavatī? sarvaṃ kuśalaṃ vā?",
+          "en": "How are you (polite fem.)? Is everything well?",
+          "grammarNote": "कुशलम् ('well / fine') paired with yes/no particle वा."
+        },
+        {
+          "speakerSa": "मीरा",
+          "speakerEn": "Mīrā",
+          "sa": "आम्, सर्वं कुशलम्। धन्यवादः। भवान् किं करोति?",
+          "iast": "ām, sarvaṃ kuśalam. dhanyavādaḥ. bhavān kiṃ karoti?",
+          "en": "Yes, all is well. Thank you. What do you do?",
+          "grammarNote": "भवान् (polite masc. 'you') always takes 3rd-person singular verb endings (करोति)."
+        },
+        {
+          "speakerSa": "अरुणः",
+          "speakerEn": "Aruṇa",
+          "sa": "अहम् अध्यापकः अस्मि। संस्कृतं पाठयामि। भवती तु?",
+          "iast": "aham adhyāpakaḥ asmi. saṃskṛtaṃ pāṭhayāmi. bhavatī tu?",
+          "en": "I am a teacher. I teach Sanskrit. And you?",
+          "grammarNote": "तु gently turns the question back: 'And what about you?'"
+        },
+        {
+          "speakerSa": "मीरा",
+          "speakerEn": "Mīrā",
+          "sa": "अहं चिकित्सिका अस्मि। अधुना संस्कृतं पठामि।",
+          "iast": "ahaṃ cikitsikā asmi. adhunā saṃskṛtaṃ paṭhāmi.",
+          "en": "I am a physician. Right now I am studying Sanskrit.",
+          "grammarNote": "चिकित्सकः (m.) / चिकित्सिका (f.) agrees in gender with the speaker."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "भवतः / भवत्याः नाम किम्?",
+          "iast": "bhavataḥ / bhavatyāḥ nāma kim?",
+          "en": "What is your name? (polite m./f.)",
+          "usage": "First meeting / polite introduction"
+        },
+        {
+          "sa": "सर्वं कुशलम्। धन्यवादः।",
+          "iast": "sarvaṃ kuśalam. dhanyavādaḥ.",
+          "en": "Everything is well. Thank you.",
+          "usage": "Warm everyday response"
+        },
+        {
+          "sa": "कृपया शनैः वदतु।",
+          "iast": "kṛpayā śanaiḥ vadatu.",
+          "en": "Please speak slowly.",
+          "usage": "Asking someone to slow down"
+        }
+      ]
+    },
+    {
+      "id": "conv-home",
+      "levelNum": 2,
+      "levelLabel": "Level 02 · Beginner",
+      "title": "Morning at Home & Breakfast",
+      "sanskritTitle": "गृहवार्ता प्रातराशश्च",
+      "setting": "Everyday conversation at home between mother and son",
+      "lines": [
+        {
+          "speakerSa": "माता",
+          "speakerEn": "Mother",
+          "sa": "अये राघव, उत्तिष्ठ। सप्तवादनं जातम्।",
+          "iast": "aye rāghava, uttiṣṭha. saptavādanaṃ jātam.",
+          "en": "Rāghava, get up! It is seven o'clock.",
+          "grammarNote": "वादनम् tells time on the hour: सप्तवादनम् (7:00), अष्टवादनम् (8:00)."
+        },
+        {
+          "speakerSa": "राघवः",
+          "speakerEn": "Rāghava",
+          "sa": "सुप्रभातम् अम्ब! अद्य प्रातराशे किम् अस्ति?",
+          "iast": "suprabhātam amba! adya prātarāśe kim asti?",
+          "en": "Good morning, Mother! What is for breakfast today?",
+          "grammarNote": "अम्ब is the affectionate vocative 'Mother'; प्रातराशे is Saptamī ('for breakfast')."
+        },
+        {
+          "speakerSa": "माता",
+          "speakerEn": "Mother",
+          "sa": "इदानीम् उपमा फलानि च सन्ति। किं त्वं दुग्धं पिबसि?",
+          "iast": "idānīm upamā phalāni ca santi. kiṃ tvaṃ dugdhaṃ pibasi?",
+          "en": "Right now there is upmā and fruits. Will you drink milk?",
+          "grammarNote": "सन्ति (3rd pl.) agrees with multiple subjects; त्वम् pairs with पिबसि."
+        },
+        {
+          "speakerSa": "राघवः",
+          "speakerEn": "Rāghava",
+          "sa": "आम् अम्ब, एकं चषकं दुग्धं ददातु। अतिरुचिकरम् अस्ति!",
+          "iast": "ām amba, ekaṃ caṣakaṃ dugdhaṃ dadātu. atirucikaram asti!",
+          "en": "Yes Mother, please give me one cup of milk. It is very delicious!",
+          "grammarNote": "ददातु (Loṭ imperative) expresses a warm request: 'please give'."
+        },
+        {
+          "speakerSa": "माता",
+          "speakerEn": "Mother",
+          "sa": "शीघ्रं खाद, अन्यथा कार्यालयाय विलम्बः भविष्यति।",
+          "iast": "śīghraṃ khāda, anyathā kāryālayāya vilambaḥ bhaviṣyati.",
+          "en": "Eat quickly, otherwise you will be late for the office.",
+          "grammarNote": "कार्यालयाय uses Caturthī ('for the office'); भविष्यति is simple future (Lṛṭ)."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "सप्तवादनं जातम्",
+          "iast": "saptavādanaṃ jātam",
+          "en": "It is seven o'clock",
+          "usage": "Telling time at home"
+        },
+        {
+          "sa": "एकं चषकं जलं ददातु",
+          "iast": "ekaṃ caṣakaṃ jalaṃ dadātu",
+          "en": "Please give one cup of water",
+          "usage": "Polite household request"
+        },
+        {
+          "sa": "अतिरुचिकरम् अस्ति",
+          "iast": "atirucikaram asti",
+          "en": "It is very delicious",
+          "usage": "Complimenting food"
+        }
+      ]
+    },
+    {
+      "id": "conv-market",
+      "levelNum": 4,
+      "levelLabel": "Level 04 · Intermediate",
+      "title": "At the Market: Prices & Polite Requests",
+      "sanskritTitle": "आपणसंवादः",
+      "setting": "Asking prices and buying fruit respectfully",
+      "lines": [
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Customer",
+          "sa": "क्षम्यताम् महोदय, एतस्य आम्रफलस्य मूल्यं कियत्?",
+          "iast": "kṣamyatām mahodaya, etasya āmraphalasya mūlyaṃ kiyat?",
+          "en": "Excuse me sir, how much is the price of this mango?",
+          "grammarNote": "क्षम्यताम् is the standard polite 'Excuse me / Pardon me'."
+        },
+        {
+          "speakerSa": "आपणिकः",
+          "speakerEn": "Shopkeeper",
+          "sa": "एतत् मधुरम् आम्रम् अस्ति। एककिलोग्रामस्य मूल्यं शतं रूप्यकाणि।",
+          "iast": "etat madhuram āmram asti. ekakilogrāmasya mūlyaṃ śataṃ rūpyakāṇi.",
+          "en": "This is a sweet mango. The price of one kilogram is one hundred rupees.",
+          "grammarNote": "आम्रफलस्य / किलोग्रामस्य use Ṣaṣṭhī ('of ...')."
+        },
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Customer",
+          "sa": "किञ्चित् न्यूनं मूल्यं करोति वा? कृपया द्विकिलोग्रामं ददातु।",
+          "iast": "kiñcit nyūnaṃ mūlyaṃ karoti vā? kṛpayā dvikilogrāmaṃ dadātu.",
+          "en": "Could you make the price a little lower? Please give two kilograms.",
+          "grammarNote": "किञ्चित् न्यूनम् = 'a little less'; कृपया softens imperative ददातु."
+        },
+        {
+          "speakerSa": "आपणिकः",
+          "speakerEn": "Shopkeeper",
+          "sa": "अस्तु श्रीमन्, अत्र गृह्णातु। अन्यत् किमपि आवश्यकं वा?",
+          "iast": "astu śrīman, atra gṛhṇātu. anyat kimapi āvaśyakaṃ vā?",
+          "en": "All right sir, please take it here. Is anything else needed?",
+          "grammarNote": "अस्तु = 'Very well / Okay'; गृह्णातु is polite Loṭ 3rd sg. ('please take')."
+        },
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Customer",
+          "sa": "न हि, एतावदेव पर्याप्तम्। एतद् धनं स्वीकरोतु। धन्यवादः।",
+          "iast": "na hi, etāvadeva paryāptam. etad dhanaṃ svīkarotu. dhanyavādaḥ.",
+          "en": "No, just this much is enough. Please accept this payment. Thank you.",
+          "grammarNote": "एतावत् + एव = एतावदेव (vowel/consonant Sandhi: 'just this much')."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "एतस्य मूल्यं कियत्?",
+          "iast": "etasya mūlyaṃ kiyat?",
+          "en": "How much is this?",
+          "usage": "Asking price in any shop"
+        },
+        {
+          "sa": "क्षम्यताम् महोदय",
+          "iast": "kṣamyatām mahodaya",
+          "en": "Excuse me, sir",
+          "usage": "Polite attention-getter / apology"
+        },
+        {
+          "sa": "एतावदेव पर्याप्तम्",
+          "iast": "etāvadeva paryāptam",
+          "en": "This much is enough",
+          "usage": "Concluding an order"
+        }
+      ]
+    },
+    {
+      "id": "conv-phone",
+      "levelNum": 4,
+      "levelLabel": "Level 04 · Intermediate",
+      "title": "Phone Call & Making Plans",
+      "sanskritTitle": "दूरवाणीसंवादः",
+      "setting": "Calling a friend to coordinate an evening study group",
+      "lines": [
+        {
+          "speakerSa": "विश्वासः",
+          "speakerEn": "Viśvāsa",
+          "sa": "हरिः ओम्! विश्वासः वदामि। किं कार्तिकः अस्ति वा?",
+          "iast": "hariḥ om! viśvāsaḥ vadāmi. kiṃ kārtikaḥ asti vā?",
+          "en": "Hariḥ Om! Viśvāsa speaking. Is Kārtika there?",
+          "grammarNote": "हरिः ओम्! is a natural spoken opening for Sanskrit phone calls."
+        },
+        {
+          "speakerSa": "कार्तिकः",
+          "speakerEn": "Kārtika",
+          "sa": "आम् मित्र, कार्तिकः एव वदामि। अद्य सायं किम् अस्ति कार्यक्रमः?",
+          "iast": "ām mitra, kārtikaḥ eva vadāmi. adya sāyaṃ kim asti kāryakramaḥ?",
+          "en": "Yes friend, Kārtika himself speaking. What is the plan this evening?",
+          "grammarNote": "अद्य सायम् = 'today in the evening'."
+        },
+        {
+          "speakerSa": "विश्वासः",
+          "speakerEn": "Viśvāsa",
+          "sa": "पञ्चवादने पुस्तकालये गीतापाठः भविष्यति। किं भवान् आगमिष्यति?",
+          "iast": "pañcavādane pustakālaye gītāpāṭhaḥ bhaviṣyati. kiṃ bhavān āgamiṣyati?",
+          "en": "At five o'clock there will be a Gītā recitation at the library. Will you come?",
+          "grammarNote": "Both पञ्चवादने ('at 5:00') and पुस्तकालये ('at the library') use Saptamī."
+        },
+        {
+          "speakerSa": "कार्तिकः",
+          "speakerEn": "Kārtika",
+          "sa": "अवश्यम् आगमिष्यामि। मम मित्रं सुमितः अपि मया सह आगन्तुम् इच्छति।",
+          "iast": "avaśyam āgamiṣyāmi. mama mitraṃ sumitaḥ api mayā saha āgantum icchati.",
+          "en": "Certainly I will come. My friend Sumita also wants to come with me.",
+          "grammarNote": "मया सह ('with me', Tṛtīyā) + Tumun infinitive आगन्तुम् ('to come')."
+        },
+        {
+          "speakerSa": "विश्वासः",
+          "speakerEn": "Viśvāsa",
+          "sa": "उत्तमम्! तर्हि सायं पञ्चवादने पुस्तकालयद्वारे मिलामः।",
+          "iast": "uttamam! tarhi sāyaṃ pañcavādane pustakālayadvāre milāmaḥ.",
+          "en": "Wonderful! Then we meet at the library entrance at five this evening.",
+          "grammarNote": "मिलामः (1st plural present) works naturally for 'we meet / let's meet'."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "हरिः ओम्! ... वदामि",
+          "iast": "hariḥ om! ... vadāmi",
+          "en": "Hello! ... speaking",
+          "usage": "Answering or placing a phone call"
+        },
+        {
+          "sa": "मया सह आगन्तुम् इच्छति",
+          "iast": "mayā saha āgantum icchati",
+          "en": "wants to come with me",
+          "usage": "Inviting or bringing someone along"
+        },
+        {
+          "sa": "सायं पञ्चवादने मिलामः",
+          "iast": "sāyaṃ pañcavādane milāmaḥ",
+          "en": "Let's meet at 5 PM",
+          "usage": "Confirming a meetup time"
+        }
+      ]
+    },
+    {
+      "id": "conv-travel",
+      "levelNum": 7,
+      "levelLabel": "Level 07 · Intermediate",
+      "title": "Asking Directions & Hospitality",
+      "sanskritTitle": "मार्गपृच्छा आतिथ्यं च",
+      "setting": "Asking directions cleanly using absolutives and directional adverbs",
+      "lines": [
+        {
+          "speakerSa": "पथिकः",
+          "speakerEn": "Traveler",
+          "sa": "क्षम्यताम् बन्धो, अस्मात् स्थानात् मन्दिरं कियद्दूरे अस्ति?",
+          "iast": "kṣamyatām bandho, asmāt sthānāt mandiraṃ kiyaddūre asti?",
+          "en": "Excuse me friend, how far is the temple from this place?",
+          "grammarNote": "अस्मात् स्थानात् (Pañcamī) expresses 'from this place'; कियद्दूरे = 'how far'."
+        },
+        {
+          "speakerSa": "नागरिकः",
+          "speakerEn": "Local Resident",
+          "sa": "नातिदूरे एव। इत आरभ्य सरलं गत्वा दक्षिणतः परिवर्तताम्।",
+          "iast": "nātidūre eva. ita ārabhya saralaṃ gatvā dakṣiṇataḥ parivartatām.",
+          "en": "Not very far at all. Starting from here, go straight and turn to the right.",
+          "grammarNote": "गत्वा ('having gone', Ktvā) sequences steps; दक्षिणतः = right, वामतः = left."
+        },
+        {
+          "speakerSa": "पथिकः",
+          "speakerEn": "Traveler",
+          "sa": "कृपया वदतु, पादाभ्यां गन्तुं कति निमेषाः अपेक्षिताः?",
+          "iast": "kṛpayā vadatu, pādābhyāṃ gantuṃ kati nimeṣāḥ apekṣitāḥ?",
+          "en": "Please tell me, how many minutes does it take to walk?",
+          "grammarNote": "पादाभ्याम् is dual Tṛtīyā ('on two feet')."
+        },
+        {
+          "speakerSa": "नागरिकः",
+          "speakerEn": "Local Resident",
+          "sa": "केवलं दश निमेषाः। मार्गमध्ये विशालः वटवृक्षः दृश्यते।",
+          "iast": "kevalaṃ daśa nimeṣāḥ. mārgamadhye viśālaḥ vaṭavṛkṣaḥ dṛśyate.",
+          "en": "Only ten minutes. Mid-way along the road a large banyan tree is visible.",
+          "grammarNote": "दृश्यते (Karmaṇi passive) = 'is seen / is visible'."
+        },
+        {
+          "speakerSa": "पथिकः",
+          "speakerEn": "Traveler",
+          "sa": "महान् उपकारः भवतः। पन्थानः शिवाः सन्तु।",
+          "iast": "mahān upakāraḥ bhavataḥ. panthānaḥ śivāḥ santu.",
+          "en": "Your help is a great kindness. May your paths be auspicious.",
+          "grammarNote": "Traditional graceful farewell blessing."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "सरलं गत्वा दक्षिणतः परिवर्तताम्",
+          "iast": "saralaṃ gatvā dakṣiṇataḥ parivartatām",
+          "en": "Go straight and turn right",
+          "usage": "Giving walking directions"
+        },
+        {
+          "sa": "कियद्दूरे अस्ति?",
+          "iast": "kiyaddūre asti?",
+          "en": "How far is it?",
+          "usage": "Asking travel distance"
+        }
+      ]
+    },
+    {
+      "id": "conv-study",
+      "levelNum": 10,
+      "levelLabel": "Level 10 · Advanced",
+      "title": "Discussing a Classical Verse Together",
+      "sanskritTitle": "शास्त्रचर्चा विचारविमर्शश्च",
+      "setting": "Two advanced students comparing Anvaya and grammatical commentary",
+      "lines": [
+        {
+          "speakerSa": "प्रथमः",
+          "speakerEn": "Scholar 1",
+          "sa": "अस्य श्लोकस्य अन्वयः मया एवम् अवगतः — किं त्वं सहमतोऽसि?",
+          "iast": "asya ślokasya anvayaḥ mayā evam avagataḥ — kiṃ tvaṃ sahamato'si?",
+          "en": "I understood the prose order of this verse thus — do you agree?",
+          "grammarNote": "अवगतः (Kta past participle) pairs with Instrumental agent मया."
+        },
+        {
+          "speakerSa": "द्वितीयः",
+          "speakerEn": "Scholar 2",
+          "sa": "प्रायशः सत्यमेतत्, किन्तु द्वितीये पादे किञ्चित् सन्देहः वर्तते।",
+          "iast": "prāyaśaḥ satyam etat, kintu dvitīye pāde kiñcit sandehaḥ vartate.",
+          "en": "For the most part that is true, yet in the second quarter there is a slight doubt.",
+          "grammarNote": "प्रायशः ... किन्तु ... lets you agree respectfully before raising a point."
+        },
+        {
+          "speakerSa": "प्रथमः",
+          "speakerEn": "Scholar 1",
+          "sa": "अवश्यं वद। भवतः दृष्ट्या अत्र कर्तृपदं किम्?",
+          "iast": "avaśyaṃ vada. bhavataḥ dṛṣṭyā atra kartṛpadaṃ kim?",
+          "en": "By all means speak. In your view, what is the subject word here?",
+          "grammarNote": "दृष्ट्या (Instrumental of दृष्टि f.) means 'from the viewpoint of'."
+        },
+        {
+          "speakerSa": "द्वितीयः",
+          "speakerEn": "Scholar 2",
+          "sa": "मम मते प्रथमाविभक्त्यन्तं पदं विशेषणम् एव, मुख्यः कर्ता तु अध्याहृतः।",
+          "iast": "mama mate prathamāvibhaktyantaṃ padaṃ viśeṣaṇam eva, mukhyaḥ kartā tu adhyāhṛtaḥ.",
+          "en": "In my opinion the nominative word is only a modifier, while the main subject is understood from context.",
+          "grammarNote": "अध्याहृतः is the classical commentarial term for an ellipsis supplied mentally."
+        },
+        {
+          "speakerSa": "प्रथमः",
+          "speakerEn": "Scholar 1",
+          "sa": "साधु उक्तम्! इदानीं टीकायां व्याकरणटिप्पणीम् अपि पश्यावः।",
+          "iast": "sādhu uktam! idānīṃ ṭīkāyāṃ vyākaraṇaṭippaṇīm api paśyāvaḥ.",
+          "en": "Well said! Now let us also inspect the grammar note in the commentary.",
+          "grammarNote": "पश्यावः is 1st person dual ('we two look at')."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "प्रायशः सत्यमेतत्, किन्तु...",
+          "iast": "prāyaśaḥ satyam etat, kintu...",
+          "en": "That is mostly true, however...",
+          "usage": "Nuanced agreement and counter-point"
+        },
+        {
+          "sa": "मम मते / भवतः दृष्ट्या",
+          "iast": "mama mate / bhavataḥ dṛṣṭyā",
+          "en": "In my opinion / in your view",
+          "usage": "Framing analytical discussion"
+        }
+      ]
+    }
+  ],
+  "letters": [
+    {
+      "id": "letter-sms",
+      "levelNum": 2,
+      "register": "Informal Message · Beginner (Level 02+)",
+      "title": "Friendly Check-in Message (WhatsApp / SMS)",
+      "sanskritTitle": "मित्राय कुशलसन्देशः",
+      "context": "A short everyday text message checking in on a friend and scheduling study time together.",
+      "sections": [
+        {
+          "role": "salutation",
+          "roleLabel": "Greeting",
+          "sa": "प्रिय मित्र सुरेश, सप्रेम नमस्ते।",
+          "iast": "priya mitra sureśa, saprema namaste.",
+          "en": "Dear friend Sureśa, warm greetings.",
+          "grammarNote": "प्रिय मित्र + vocative name opens a warm informal message."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Well-being",
+          "sa": "अत्र मम गृहे सर्वे कुशलिनः सन्ति। आशासे भवान् अपि सपरिवारः कुशली अस्ति। ह्यः आरभ्य मम संस्कृताभ्यासः सम्यक् चलति।",
+          "iast": "atra mama gṛhe sarve kuśalinaḥ santi. āśāse bhavān api saparivāraḥ kuśalī asti. hyaḥ ārabhya mama saṃskṛtābhyāsaḥ samyak calati.",
+          "en": "Here at my home all are well. I hope you too with your family are well. Since yesterday my Sanskrit practice is going smoothly.",
+          "grammarNote": "कुशली (m.) / कुशलिनी (f.) means 'doing well'; ह्यः = yesterday."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Plan",
+          "sa": "आगामिनि रविवासरे सायं पञ्चवादने मम गृहम् आगन्तुं शक्नोति किम्? आवां मिलित्वा गीतायाः द्वितीयम् अध्यायं पठावः।",
+          "iast": "āgāmini ravivāsare sāyaṃ pañcavādane mama gṛham āgantuṃ śaknoti kim? āvāṃ militvā gītāyāḥ dvitīyam adhyāyaṃ paṭhāvaḥ.",
+          "en": "Can you come to my home this coming Sunday at 5 PM? Together the two of us will read Chapter 2 of the Gītā.",
+          "grammarNote": "रविवासरे (Sunday) and पञ्चवादने (5 PM) both stand in Saptamī for time."
+        },
+        {
+          "role": "closing",
+          "roleLabel": "Closing",
+          "sa": "भवतः उत्तरस्य प्रतीक्षायाम् अस्मि। शुभं भवतु।",
+          "iast": "bhavataḥ uttarasya pratīkṣāyām asmi. śubhaṃ bhavatu.",
+          "en": "I await your reply. May all be well.",
+          "grammarNote": "प्रतीक्षायाम् अस्मि = 'I am in expectation (waiting)'."
+        },
+        {
+          "role": "signature",
+          "roleLabel": "Sign-off",
+          "sa": "भवतः मित्रम्, आनन्दः।",
+          "iast": "bhavataḥ mitram, ānandaḥ.",
+          "en": "Your friend, Ānanda."
+        }
+      ],
+      "reusableFrames": [
+        {
+          "sa": "आशासे भवान् / भवती कुशली / कुशलिनी अस्ति।",
+          "iast": "āśāse bhavān / bhavatī kuśalī / kuśalinī asti.",
+          "en": "I hope you are well.",
+          "usage": "Opening any personal message"
+        },
+        {
+          "sa": "भवतः उत्तरस्य प्रतीक्षायाम् अस्मि।",
+          "iast": "bhavataḥ uttarasya pratīkṣāyām asmi.",
+          "en": "Looking forward to your reply.",
+          "usage": "Closing any message or email"
+        }
+      ]
+    },
+    {
+      "id": "letter-parents",
+      "levelNum": 7,
+      "register": "Personal Letter · Intermediate (Level 07)",
+      "title": "Personal Letter to Parents / Family",
+      "sanskritTitle": "पितृभ्यां वैयक्तिकं पत्रम्",
+      "context": "Complete traditional format for writing home with place header, blessings, family news, and warm sign-off.",
+      "sections": [
+        {
+          "role": "header",
+          "roleLabel": "Place & Date",
+          "sa": "पुण्यपत्तनतः · दिनाङ्कः १०-१२-२०२६",
+          "iast": "puṇyapattanataḥ · dināṅkaḥ 10-12-2026",
+          "en": "From Pune · Date: 10-12-2026",
+          "grammarNote": "Traditional Sanskrit letters put origin place + -तः suffix (ablative) at the top."
+        },
+        {
+          "role": "salutation",
+          "roleLabel": "Salutation",
+          "sa": "पूज्यमातृपितृचरणयोः सादरं प्रणामाः।",
+          "iast": "pūjyamātṛpitṛcaraṇayoḥ sādaraṃ praṇāmāḥ.",
+          "en": "Respectful salutations to revered Mother and Father.",
+          "grammarNote": "चरणयोः is dual Saptamī ('at the revered feet of both parents')."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Opening Formula",
+          "sa": "अत्र कुशलं तत्रास्तु। भवताम् आशीर्वादेन मम अध्ययनं स्वास्थ्यं च उत्तमम् अस्ति। अस्मिन् मासे परीक्षाः समाप्ताः भविष्यन्ति।",
+          "iast": "atra kuśalaṃ tatrāstu. bhavatāṃ āśīrvādena mama adhyayanaṃ svāsthyaṃ ca uttamam asti. asmin māse parīkṣāḥ samāptāḥ bhaviṣyanti.",
+          "en": "All is well here; may the same be there. By your blessings my studies and health are excellent. This month the exams will finish.",
+          "grammarNote": "अत्र कुशलं तत्रास्तु is the classic traditional letter opening."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Travel & Family",
+          "sa": "अवकाशे अहं निश्चितरूपेण ग्रामम् आगमिष्यामि। गृहे भ्रात्रे भगिन्यै च मम स्नेहं कथयन्तु।",
+          "iast": "avakāśe ahaṃ niścitarūpeṇa grāmam āgamiṣyāmi. gṛhe bhrātre bhaginyai ca mama snehaṃ kathayantu.",
+          "en": "During the break I will definitely come to the village. Convey my affection to brother and sister at home.",
+          "grammarNote": "भ्रात्रे and भगिन्यै use Caturthī (dative recipients of 'tell')."
+        },
+        {
+          "role": "closing",
+          "roleLabel": "Closing",
+          "sa": "पुनः पुनः प्रणामाः। पत्रोत्तरं शीघ्रं प्रेषयन्तु।",
+          "iast": "punaḥ punaḥ praṇāmāḥ. patrottaraṃ śīghraṃ preṣayantu.",
+          "en": "Repeated salutations. Please send a reply letter soon."
+        },
+        {
+          "role": "signature",
+          "roleLabel": "Sign-off",
+          "sa": "भवतां प्रियः पुत्रः / प्रिया पुत्री, विक्रमः / विद्या।",
+          "iast": "bhavatāṃ priyaḥ putraḥ / priyā putrī, vikramaḥ / vidyā.",
+          "en": "Your loving son / daughter, Vikrama / Vidyā."
+        }
+      ],
+      "reusableFrames": [
+        {
+          "sa": "अत्र कुशलं तत्रास्तु।",
+          "iast": "atra kuśalaṃ tatrāstu.",
+          "en": "All is well here; may it be well there.",
+          "usage": "Classic opening line in family correspondence"
+        },
+        {
+          "sa": "पत्रोत्तरं शीघ्रं प्रेषयन्तु।",
+          "iast": "patrottaraṃ śīghraṃ preṣayantu.",
+          "en": "Please send a reply soon.",
+          "usage": "Warm closing request for correspondence"
+        }
+      ]
+    },
+    {
+      "id": "letter-invite",
+      "levelNum": 7,
+      "register": "Invitation · Intermediate (Level 04–07)",
+      "title": "Friendly Event Invitation",
+      "sanskritTitle": "निमन्त्रणपत्रम्",
+      "context": "Inviting friends and families to a cultural or study gathering at home.",
+      "sections": [
+        {
+          "role": "header",
+          "roleLabel": "Origin & Occasion",
+          "sa": "वाराणसीतः · शारदीया गोष्ठी",
+          "iast": "vārāṇasītaḥ · śāradīyā goṣṭhī",
+          "en": "From Vārāṇasī · Autumn Gathering"
+        },
+        {
+          "role": "salutation",
+          "roleLabel": "Salutation",
+          "sa": "मान्याः मित्राणि सपरिवारं सादरं निमन्त्र्यन्ते।",
+          "iast": "mānyāḥ mitrāṇi saparivāraṃ sādaraṃ nimantryante.",
+          "en": "Respected friends with their families are warmly invited.",
+          "grammarNote": "निमन्त्र्यन्ते ('are invited') uses formal Karmaṇi plural."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Time & Venue",
+          "sa": "अस्माकं गृहे आगामिनि शनिवासरे सायं षड्वादने 'सुभाषित-सङ्गीत-गोष्ठी' आयोजिता अस्ति।",
+          "iast": "asmākaṃ gṛhe āgāmini śanivāsare sāyaṃ ṣaḍvādane 'subhāṣita-saṅgīta-goṣṭhī' āyojitā asti.",
+          "en": "At our home this coming Saturday at 6 PM, a 'Subhāṣita & Music Gathering' has been arranged.",
+          "grammarNote": "आगामिनि शनिवासरे ('on the coming Saturday') shows adjective+noun Saptamī agreement."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Hospitality",
+          "sa": "तदनन्तरं सर्वेषां कृते सात्त्विकं प्रीतिभोजनम् अपि भविष्यति। भवताम् उपस्थितिः अस्माकम् आनन्दं वर्धयिष्यति।",
+          "iast": "tadanantaraṃ sarveṣāṃ kṛte sāttvikaṃ prītibhojanam api bhaviṣyati. bhavatām upasthitiḥ asmākam ānandaṃ vardhayiṣyati.",
+          "en": "Afterwards a wholesome festive meal will also be served for all. Your presence will multiply our joy.",
+          "grammarNote": "सर्वेषां कृते ('for everyone') uses Ṣaṣṭhī with कृते."
+        },
+        {
+          "role": "closing",
+          "roleLabel": "RSVP",
+          "sa": "कृपया स्व-आगमनं पूर्वमेव सूचयन्तु।",
+          "iast": "kṛpayā sva-āgamanaṃ pūrvameva sūcayantu.",
+          "en": "Please let us know of your arrival in advance."
+        },
+        {
+          "role": "signature",
+          "roleLabel": "Hosts",
+          "sa": "विनीताः, शर्मा-परिवारः।",
+          "iast": "vinītāḥ, śarmā-parivāraḥ.",
+          "en": "Humbly yours, The Śarmā Family."
+        }
+      ],
+      "reusableFrames": [
+        {
+          "sa": "भवताम् उपस्थितिः अस्माकम् आनन्दं वर्धयिष्यति।",
+          "iast": "bhavatām upasthitiḥ asmākam ānandaṃ vardhayiṣyati.",
+          "en": "Your presence will increase our joy.",
+          "usage": "Gracious invitation line"
+        }
+      ]
+    },
+    {
+      "id": "letter-guru",
+      "levelNum": 10,
+      "register": "Formal Respectful Note · Advanced (Level 08–10)",
+      "title": "Respectful Letter to a Teacher / Scholar",
+      "sanskritTitle": "आचार्याय निवेदनपत्रम्",
+      "context": "Thanking a teacher for instruction and respectfully requesting time for a grammar question.",
+      "sections": [
+        {
+          "role": "header",
+          "roleLabel": "Place & Month",
+          "sa": "नवदेहलीतः · आश्विनमासः",
+          "iast": "navadehalītaḥ · āśvinamāsaḥ",
+          "en": "From New Delhi · Month of Āśvina"
+        },
+        {
+          "role": "salutation",
+          "roleLabel": "Salutation",
+          "sa": "आदरणीय आचार्यवर्य, सादरं प्रणमामि।",
+          "iast": "ādaraṇīya ācāryavarya, sādaraṃ praṇamāmi.",
+          "en": "Respected Noble Teacher, I offer my respectful salutations."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Gratitude",
+          "sa": "भवता प्रदत्तं व्याकरणपाठं पठित्वा मम बहु उपकारः अभवत्। इदानीं स्वतन्त्रतया लघुकाव्यानि अपि पठितुं शक्नोमि।",
+          "iast": "bhavatā pradattaṃ vyākaraṇapāṭhaṃ paṭhitvā mama bahu upakāraḥ abhavat. idānīṃ svatantratayā laghukāvyāni api paṭhituṃ śaknomi.",
+          "en": "Having studied the grammar lesson taught by you, I have benefitted greatly. Now I am able to read short classical poems independently.",
+          "grammarNote": "भवता (Instrumental of भवत्) marks the respected agent of प्रदत्तम् ('given by you')."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Request",
+          "sa": "यदि भवतां समयः स्यात्, तर्हि आगामिनि सप्ताहे एकं समाससम्बद्धं प्रश्नं प्रष्टुम् इच्छामि।",
+          "iast": "yadi bhavatāṃ samayaḥ syāt, tarhi āgāmini saptāhe ekaṃ samāsasambaddhaṃ praśnaṃ praṣṭum icchāmi.",
+          "en": "Should you have time, next week I wish to ask one question regarding compounds.",
+          "grammarNote": "यदि ... स्यात् ... तर्हि (Vidhiliṅ optative) softens a request formally."
+        },
+        {
+          "role": "closing",
+          "roleLabel": "Formal Closing",
+          "sa": "भवतः अनुग्रहकाङ्क्षी, सविनयं निवेद्यते।",
+          "iast": "bhavataḥ anugrahakāṅkṣī, savinayaṃ nivedyate.",
+          "en": "Seeking your blessing and guidance, this is humbly submitted."
+        },
+        {
+          "role": "signature",
+          "roleLabel": "Sign-off",
+          "sa": "भवदीयः शिष्यः / भवदीया शिष्या, राघवः / गौरी।",
+          "iast": "bhavadīyaḥ śiṣyaḥ / bhavadīyā śiṣyā, rāghavaḥ / gaurī.",
+          "en": "Yours obediently (student), Rāghava / Gaurī.",
+          "grammarNote": "भवदीयः (m.) / भवदीया (f.) corresponds to formal 'Yours sincerely'."
+        }
+      ],
+      "reusableFrames": [
+        {
+          "sa": "यदि भवतां समयः स्यात्, तर्हि...",
+          "iast": "yadi bhavatāṃ samayaḥ syāt, tarhi...",
+          "en": "If you should have time, then...",
+          "usage": "Polite formal request using Vidhiliṅ"
+        },
+        {
+          "sa": "भवदीयः / भवदीया",
+          "iast": "bhavadīyaḥ / bhavadīyā",
+          "en": "Sincerely yours (m./f.)",
+          "usage": "Standard formal letter sign-off"
+        }
+      ]
+    }
+  ]
+}

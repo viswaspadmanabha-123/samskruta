@@ -1,0 +1,1937 @@
+{
+  "level": 4,
+  "id": "level-04",
+  "tier": "intermediate",
+  "title": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+  "sanskritSubtitle": "तिङन्तप्रकरणम् (लकाराः · पुरुषाः)",
+  "description": "Conjugate present (Laṭ), past (Laṅ), future (Lṛṭ), imperative (Loṭ), and optative (Vidhiliṅ) verbs across all three persons.",
+  "lessons": [
+    {
+      "id": "l4-01",
+      "title": "What is a Dhātu?",
+      "intro": "A dhātu is a verbal root that carries the central meaning of an action or state.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "धातु (dhātu)",
+              "bold": true
+            },
+            {
+              "text": " is a verbal root. It is the starting point for many verb forms and related words. A root is conventionally cited in a compact form, often with the final consonant marked by virāma."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठ्",
+          "iast": "paṭh",
+          "meaning": "to read / study",
+          "extra": [
+            {
+              "text": "From this root we learn forms such as पठति (he/she reads), पठसि (you read) and पठामि (I read)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The root's meaning is a guide, but actual verb meaning depends on the derived stem, voice/pada, tense-mood form and sentence context."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Root vs. verb form:",
+              "bold": true
+            },
+            {
+              "text": " पठ् is the root; पठति is a finite verb form. The ending tells us person and number, while the stem carries the lexical meaning."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In Sanskrit grammar, finite verb forms are called "
+            },
+            {
+              "text": "तिङन्त (tiṅanta)",
+              "bold": true
+            },
+            {
+              "text": " because they take a tiṅ ending."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "√गम् → गच्छति · अगच्छत् · गमिष्यति",
+          "iast": "√gam → gacchati · agacchat · gamiṣyati",
+          "meaning": "One root √गम् (to go) generates present, past, and future stems.",
+          "pairs": [
+            {
+              "dev": "गच्छ-",
+              "gloss": "present stem"
+            },
+            {
+              "dev": "गम् + इष्य",
+              "gloss": "future stem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-02",
+      "title": "From root to verb stem",
+      "intro": "Understand the present stem and why roots do not all behave alike.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A finite verb is not always made by attaching an ending directly to the dictionary root. Sanskrit forms a stem according to the root's class and other grammatical rules."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठ् → पठ → पठति",
+          "iast": "paṭh → paṭha → paṭhati",
+          "meaning": "root → present stem → finite form"
+        },
+        {
+          "type": "example",
+          "dev": "गम् → गच्छ → गच्छति",
+          "iast": "gam → gaccha → gacchati",
+          "meaning": "go → present stem → he/she goes"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Notice that गम् does not simply become गमति in the present. Its common present stem is गच्छ-. This is why roots must be learnt with their principal forms."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Traditional grammar groups roots into ten gaṇas (classes). Each class has characteristic present-stem formation, but there are also irregular and special roots."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "At this level, learn the model roots shown in the conjugation lab. Later, expand the patterns across all ten gaṇas and study the technical derivation rules."
+            }
+          ],
+          "tone": "info"
+        }
+      ]
+    },
+    {
+      "id": "l4-03",
+      "title": "Person and number in verbs",
+      "intro": "Connect the three persons and three numbers to tiṅ endings.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Verb endings tell you who performs the action and whether the subject is singular, dual or plural. Sanskrit uses three persons:"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "heading": "प्रथमपुरुषः",
+              "sub": "third person · he / she / it / they"
+            },
+            {
+              "heading": "मध्यमपुरुषः",
+              "sub": "second person · you"
+            },
+            {
+              "heading": "उत्तमपुरुषः",
+              "sub": "first person · I / we"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Each person has singular, dual and plural forms. The table in the conjugation lab always follows the same reading order: third person, second person, first person; within each row, singular, dual, plural."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठति · पठतः · पठन्ति",
+          "iast": "paṭhati · paṭhataḥ · paṭhanti",
+          "meaning": "he/she reads · two read · they read"
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "The Sanskrit person labels differ from how some learners expect them. प्रथमपुरुष is third person; उत्तमपुरुष is first person."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "त्वं लिखसि। युवां लिखथः। यूयं लिखथ।",
+          "iast": "tvaṃ likhasi. yuvāṃ likhathaḥ. yūyaṃ likhatha.",
+          "meaning": "You (sg.) write. You two write. You (pl.) write.",
+          "pairs": [
+            {
+              "dev": "लिखसि / लिखथः / लिखथ",
+              "gloss": "Madhyama Puruṣa (2nd person) endings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-04",
+      "title": "Parasmaipada and Ātmanepada",
+      "intro": "Learn the two traditional pada patterns and their endings.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sanskrit finite verbs are commonly taught in two broad pada systems: "
+            },
+            {
+              "text": "परस्मैपदम् (parasmaipada)",
+              "bold": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "आत्मनेपदम् (ātmanepada)",
+              "bold": true
+            },
+            {
+              "text": ". Some roots take one, some the other, and some can take both with differences in usage or meaning."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठति",
+          "iast": "paṭhati",
+          "meaning": "parasmaipada · reads / studies"
+        },
+        {
+          "type": "example",
+          "dev": "लभते",
+          "iast": "labhate",
+          "meaning": "ātmanepada · obtains / receives"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The pada is a grammatical conjugation pattern. It is sometimes explained with active and middle voice as a first approximation, but those English labels do not capture every Sanskrit use. Do not infer the pada simply from whether an English translation sounds active or reflexive."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In the conjugation lab, compare पठ् (parasmaipada) and लभ् (ātmanepada) in the present tense."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-05",
+      "title": "लट् · Present tense",
+      "intro": "Use the present indicative for current, habitual or general actions.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "लट् लकार (laṭ)",
+              "bold": true
+            },
+            {
+              "text": " is the present indicative. It commonly expresses an action happening now, a habitual action or a general fact."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः पठति।",
+          "iast": "bālakaḥ paṭhati.",
+          "meaning": "The boy reads / studies."
+        },
+        {
+          "type": "example",
+          "dev": "अहं लिखामि।",
+          "iast": "ahaṃ likhāmi.",
+          "meaning": "I write."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Learn the complete पठ् present table in the conjugation lab. Then compare भू (भवति, becomes/is) and गम् (गच्छति, goes). These roots show that the present stem is not always identical to the bare root."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "The present forms in the table are finite verb forms. They are not infinitives; Sanskrit does not use an English-style “to read” ending for this purpose."
+            }
+          ],
+          "tone": "info"
+        }
+      ]
+    },
+    {
+      "id": "l4-06",
+      "title": "लङ् · Imperfect past",
+      "intro": "Recognise the common narrative past form and its augment.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "लङ् लकार (laṅ)",
+              "bold": true
+            },
+            {
+              "text": " is commonly used for past actions in narrative and description. In the basic parasmaipada forms taught here, an augment अ- appears before the verb stem."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सः अपठत्।",
+          "iast": "saḥ apaṭhat.",
+          "meaning": "He read / was reading."
+        },
+        {
+          "type": "example",
+          "dev": "ते अगच्छन्।",
+          "iast": "te agacchan.",
+          "meaning": "They went."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Compare पठति (he reads) with अपठत् (he read). Learn the whole table as a pattern, but remember that roots with irregular present stems or other classes may require special treatment."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "The imperfect is one of several Sanskrit past-tense formations. Later study will distinguish it from perfect and aorist forms, and explain their usage."
+            }
+          ],
+          "tone": "info"
+        }
+      ]
+    },
+    {
+      "id": "l4-07",
+      "title": "लृट् · Simple future",
+      "intro": "Express an action that will happen.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "लृट् लकार (lṛṭ)",
+              "bold": true
+            },
+            {
+              "text": " is the simple future. For the model parasmaipada forms here, the future stem is formed with -इष्य- before the person/number endings."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "रामः पठिष्यति।",
+          "iast": "rāmaḥ paṭhiṣyati.",
+          "meaning": "Rāma will read / study."
+        },
+        {
+          "type": "example",
+          "dev": "अहं गमिष्यामि।",
+          "iast": "ahaṃ gamiṣyāmi.",
+          "meaning": "I will go."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Notice पठिष्यति and गमिष्यति. The future stem is not always formed by the same visible sequence for every root; learn principal forms and exceptions as you meet them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-08",
+      "title": "लोट् and विधिलिङ् · command and possibility",
+      "intro": "Distinguish an instruction from a suggested or possible action.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "लोट् लकार (loṭ)",
+              "bold": true
+            },
+            {
+              "text": " expresses a command, request, instruction or wish. "
+            },
+            {
+              "text": "विधिलिङ् (vidhiliṅ)",
+              "bold": true
+            },
+            {
+              "text": " often expresses possibility, recommendation, obligation or “should/may” depending on context."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पठतु।",
+          "iast": "paṭhatu.",
+          "meaning": "Let him/her read. / May he/she read."
+        },
+        {
+          "type": "example",
+          "dev": "त्वं पठ।",
+          "iast": "tvaṃ paṭha.",
+          "meaning": "Read! (you, singular)"
+        },
+        {
+          "type": "example",
+          "dev": "सः पठेत्।",
+          "iast": "saḥ paṭhet.",
+          "meaning": "He should / may read."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "These are not interchangeable: an imperative directly urges or permits an action; an optative presents it as possible, advisable or appropriate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-09",
+      "title": "Upasargas · prefixes with verbs",
+      "intro": "See how prefixes combine with roots to form related meanings.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "उपसर्ग (upasarga)",
+              "bold": true
+            },
+            {
+              "text": " is a prefix placed before a root or verbal form. The traditional list contains twenty common upasargas. A prefix can add direction, intensity, completion or another shade of meaning."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For example, गम् means “go”; आगच्छति means “comes” and निर्गच्छति means “goes out”. The meaning is often idiomatic, so a prefix should not always be translated with one fixed English word."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "When a prefix meets a root, sound changes may occur at the junction. You will study these joining rules in Level 5 Sandhi."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "आ + √गम् → आगच्छति | निर् + √गम् → निर्गच्छति",
+          "iast": "ā + √gam → āgacchati | nir + √gam → nirgacchati",
+          "meaning": "Prefixes (Upasargas) reverse or specialize root direction",
+          "pairs": [
+            {
+              "dev": "आगच्छति",
+              "gloss": "comes (toward)"
+            },
+            {
+              "dev": "निर्गच्छति",
+              "gloss": "goes out (away)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्र + √विश् → प्रविशति | अनु + √सृ → अनुसरति",
+          "iast": "pra + √viś → praviśati | anu + √sṛ → anusarati",
+          "meaning": "enters (प्रविशति) · follows after (अनुसरति)",
+          "pairs": [
+            {
+              "dev": "प्र-",
+              "gloss": "forth/into"
+            },
+            {
+              "dev": "अनु-",
+              "gloss": "after/along"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-10",
+      "title": "Read and analyse finite verbs",
+      "intro": "Combine root, pada, lakāra, person and number in sentence analysis.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "When you analyse a finite verb, ask five questions:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Which dhātu is it based on?"
+              }
+            ],
+            [
+              {
+                "text": "Which present or derived stem is used?"
+              }
+            ],
+            [
+              {
+                "text": "Which pada pattern does it follow?"
+              }
+            ],
+            [
+              {
+                "text": "Which lakāra (tense/mood) is used?"
+              }
+            ],
+            [
+              {
+                "text": "Which person and number are shown by the ending?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकौ उद्याने क्रीडतः।",
+          "iast": "bālakau udyāne krīḍataḥ.",
+          "meaning": "Two boys play in the garden.",
+          "extra": [
+            {
+              "text": "क्रीडतः is third-person dual, present, parasmaipada. बालकौ is the dual subject."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In the later levels, you will learn to connect this verb analysis to kārakas, sentence structure, anvaya and independent reading."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सः सत्यम् अवदत्, अधुना च धर्मम् आचरिष्यति।",
+          "iast": "saḥ satyam avadat, adhunā ca dharmam ācariṣyati.",
+          "meaning": "He spoke the truth, and now he will practice righteousness.",
+          "pairs": [
+            {
+              "dev": "अवदत्",
+              "gloss": "Laṅ (Past Imperfect 3rd Sg.)"
+            },
+            {
+              "dev": "आचरिष्यति",
+              "gloss": "Lṛṭ (Future 3rd Sg.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-extra-1",
+      "title": "Present-tense verb families",
+      "intro": "Compare common present forms across persons and numbers.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "भू · भवति (become / be)"
+        },
+        {
+          "type": "example",
+          "extra": [
+            {
+              "text": "पुरुष / वचनरूपम्IASTप्रथम, एक"
+            },
+            {
+              "text": "भवति",
+              "dev": true
+            },
+            {
+              "text": "bhavatiप्रथम, द्वि"
+            },
+            {
+              "text": "भवतः",
+              "dev": true
+            },
+            {
+              "text": "bhavataḥप्रथम, बहु"
+            },
+            {
+              "text": "भवन्ति",
+              "dev": true
+            },
+            {
+              "text": "bhavantiमध्यम, एक"
+            },
+            {
+              "text": "भवसि",
+              "dev": true
+            },
+            {
+              "text": "bhavasiउत्तम, एक"
+            },
+            {
+              "text": "भवामि",
+              "dev": true
+            },
+            {
+              "text": "bhavāmi"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "These are present active (लट्) forms. Keep person terminology in the Sanskrit grammatical sense: प्रथमपुरुष means “he/she/they”."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "करोति (√कृ, Class 8) · ददाति (√दा, Class 3) · जानाति (√ज्ञा, Class 9)",
+          "iast": "karoti · dadāti · jānāti",
+          "meaning": "High-frequency verbs from non-Class-1 gaṇas",
+          "pairs": [
+            {
+              "dev": "करोति",
+              "gloss": "does/makes"
+            },
+            {
+              "dev": "ददाति",
+              "gloss": "gives"
+            },
+            {
+              "dev": "जानाति",
+              "gloss": "knows"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-extra-2",
+      "title": "Negation and commands",
+      "intro": "Read न with verbs and recognise simple imperative forms.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Short contrasts · constructed practice"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "सः न गच्छति।",
+                "dev": true
+              },
+              {
+                "text": " saḥ na gacchati. — He does not go."
+              }
+            ],
+            [
+              {
+                "text": "अहं न जानामि।",
+                "dev": true
+              },
+              {
+                "text": " ahaṃ na jānāmi. — I do not know."
+              }
+            ],
+            [
+              {
+                "text": "पठ।",
+                "dev": true
+              },
+              {
+                "text": " paṭha. — Read! (to one person)"
+              }
+            ],
+            [
+              {
+                "text": "लिखत।",
+                "dev": true
+              },
+              {
+                "text": " likhata. — Write! (to more than one / respectful plural)"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "न normally precedes the word or phrase it negates. Imperative forms vary by person and number."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "असत्यं मा वद। सदा सत्यं वद।",
+          "iast": "asatyaṃ mā vada. sadā satyaṃ vada.",
+          "meaning": "Do not speak falsehood. Always speak truth.",
+          "pairs": [
+            {
+              "dev": "मा",
+              "gloss": "prohibitive particle with imperative/injunctive"
+            },
+            {
+              "dev": "वद",
+              "gloss": "Loṭ 2nd Sg. command"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सः न गच्छति। शिष्याः न विस्मरन्तु।",
+          "iast": "saḥ na gacchati. śiṣyāḥ na vismarantu.",
+          "meaning": "He does not go. May students not forget.",
+          "pairs": [
+            {
+              "dev": "न",
+              "gloss": "standard sentence negation"
+            },
+            {
+              "dev": "विस्मरन्तु",
+              "gloss": "Loṭ 3rd Pl."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Grammar reference · quick identification"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start with the finite verb (तिङन्तम्).",
+              "bold": true
+            },
+            {
+              "text": " A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "extra": [
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " — masculine, nominative singular, subject. "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — neuter, accusative singular, object. "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — finite verb, third-person singular present."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gender clues (learn the dictionary gender)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुल्लिङ्गम्: देवः, बालकः, गुरुः"
+              }
+            ],
+            [
+              {
+                "text": "स्त्रीलिङ्गम्: लता, बालिका, नदी"
+              }
+            ],
+            [
+              {
+                "text": "नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Eight vibhaktis · quick function"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "प्रथमा — subject"
+              }
+            ],
+            [
+              {
+                "text": "द्वितीया — direct object / goal in common motion constructions"
+              }
+            ],
+            [
+              {
+                "text": "तृतीया — instrument / means / accompaniment"
+              }
+            ],
+            [
+              {
+                "text": "चतुर्थी — recipient / beneficiary"
+              }
+            ],
+            [
+              {
+                "text": "पञ्चमी — source / separation"
+              }
+            ],
+            [
+              {
+                "text": "षष्ठी — possession / relation"
+              }
+            ],
+            [
+              {
+                "text": "सप्तमी — location / time"
+              }
+            ],
+            [
+              {
+                "text": "सम्बोधन — direct address"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open the full Grammar Reference",
+              "href": "#grammarReference"
+            },
+            {
+              "text": " for declension patterns, verb tables and alternative sentence frames."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "लभते (Ātmanepada) vs. पठति (Parasmaipada)",
+          "iast": "labhate vs. paṭhati",
+          "meaning": "Ātmanepada uses -ते/-एते/-न्ते; Parasmaipada uses -ति/-तः/-न्ति",
+          "pairs": [
+            {
+              "dev": "लभते",
+              "gloss": "obtains (often for oneself)"
+            },
+            {
+              "dev": "पठति",
+              "gloss": "reads"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-conversation",
+      "title": "Conversational Sanskrit · दिनचर्या",
+      "intro": "Talk about daily routines using present-tense verbs and time expressions.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "संवादः · A daily routine"
+        },
+        {
+          "type": "example",
+          "dev": "भवान् प्रातः कदा उत्तिष्ठति?",
+          "iast": "bhavān prātaḥ kadā uttiṣṭhati?",
+          "meaning": "When do you get up in the morning? (polite masculine)",
+          "extra": [
+            {
+              "text": "अहं प्रातः षड्वादने उत्तिष्ठामि।",
+              "dev": true
+            },
+            {
+              "text": "I get up at six in the morning.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ततः अहं स्नानं करोमि, भोजनं च खादामि।",
+          "iast": "tataḥ ahaṃ snānaṃ karomi, bhojanaṃ ca khādāmi.",
+          "meaning": "Then I bathe and eat a meal."
+        },
+        {
+          "type": "example",
+          "dev": "भवान् कुत्र गच्छति?",
+          "meaning": "Where do you go?",
+          "extra": [
+            {
+              "text": "अहं विद्यालयं गच्छामि।",
+              "dev": true
+            },
+            {
+              "text": "I go to school.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Verb drill:",
+              "bold": true
+            },
+            {
+              "text": " उत्तिष्ठामि (I rise), उत्तिष्ठसि (you rise), उत्तिष्ठति (he/she rises); करोमि (I do), करोषि (you do), करोति (he/she does). Learn each as a form in its own paradigm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-correspondence",
+      "title": "Daily Transactions & Phone Notes · दैनन्दिनव्यवहारः",
+      "intro": "Use Loṭ imperatives, future verbs (Lṛṭ), and polite phrases for phone calls, errands, and shopping.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "With "
+            },
+            {
+              "text": "लोट् (command/request)",
+              "bold": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "लृट् (future)",
+              "bold": true
+            },
+            {
+              "text": " verbs mastered in Level 04, you can handle real-life phone calls, ask for prices, request help politely, and confirm times."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "हरिः ओम्! अहं राघवः वदामि। सायं पञ्चवादने पुस्तकालये मिलामः वा?",
+          "iast": "hariḥ om! ahaṃ rāghavaḥ vadāmi. sāyaṃ pañcavādane pustakālaye milāmaḥ vā?",
+          "meaning": "Hariḥ Om! Rāghava speaking. Shall we meet at the library at 5 PM?",
+          "pairs": [
+            {
+              "dev": "वदामि",
+              "gloss": "speaking (standard phone opening)"
+            },
+            {
+              "dev": "मिलामः वा?",
+              "gloss": "shall we meet?"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "क्षम्यताम् महोदय, एतस्य पुस्तकस्य मूल्यं कियत्? कृपया एकं ददातु।",
+          "iast": "kṣamyatām mahodaya, etasya pustakasya mūlyaṃ kiyat? kṛpayā ekaṃ dadātu.",
+          "meaning": "Excuse me sir, what is the price of this book? Please give one.",
+          "pairs": [
+            {
+              "dev": "क्षम्यताम्",
+              "gloss": "Excuse me / pardon me"
+            },
+            {
+              "dev": "मूल्यं कियत्?",
+              "gloss": "How much does it cost?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Everyday Need",
+            "Sanskrit Expression",
+            "Grammar Cue"
+          ],
+          "rows": [
+            [
+              "Opening a phone call",
+              "हरिः ओम्! ___ वदामि।",
+              "1st sg. Laṭ"
+            ],
+            [
+              "Confirming tomorrow",
+              "श्वः दशवादने आगमिष्यामि।",
+              "1st sg. Lṛṭ (future)"
+            ],
+            [
+              "Asking gently",
+              "कृपया शनैः वदतु।",
+              "कृपया + Loṭ imperative"
+            ],
+            [
+              "Saying thanks",
+              "धन्यवादः / महान् उपकारः।",
+              "Everyday gratitude"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l4-reading-expansion",
+      "title": "A short action sequence",
+      "intro": "क्रियापदानि · finite verbs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Constructed practice:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "सः उदेति। सूर्यः प्रकाशते। जनाः कार्यं कुर्वन्ति।",
+              "dev": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Meaning:",
+              "bold": true
+            },
+            {
+              "text": " He rises. The sun shines. People do their work."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Identify finite verbs: उदेति (third singular), प्रकाशते (third singular, ātmanepada form), कुर्वन्ति (third plural). A finite verb is not the same as an infinitive or participle."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः प्रातः उत्तिष्ठति, मुखं प्रक्षालयति, गुरुं च प्रणमति।",
+          "iast": "bālakaḥ prātaḥ uttiṣṭhati, mukhaṃ prakṣālayati, guruṃ ca praṇamati.",
+          "meaning": "The boy rises in the morning, washes his face, and bows to the teacher.",
+          "pairs": [
+            {
+              "dev": "उत्तिष्ठति / प्रक्षालयति / प्रणमति",
+              "gloss": "three prefixed present verbs in sequence"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ततः सः ध्यानम् अकरोत् पाठं च अपठत्।",
+          "iast": "tataḥ saḥ dhyānam akarot pāṭhaṃ ca apaṭhat.",
+          "meaning": "Then he practiced meditation and studied his lesson.",
+          "pairs": [
+            {
+              "dev": "अकरोत् / अपठत्",
+              "gloss": "past imperfect forms (Laṅ)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl4-l4q01",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is a dhātu?",
+      "options": [
+        "A noun ending",
+        "A verbal root",
+        "A case",
+        "A prefix"
+      ],
+      "answer": 1,
+      "explanation": "A dhātu is a verbal root."
+    },
+    {
+      "id": "lvl4-l4q02",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is tiṅanta?",
+      "options": [
+        "A finite verb form with a tiṅ ending",
+        "A compound noun",
+        "An adjective",
+        "A punctuation mark"
+      ],
+      "answer": 0,
+      "explanation": "Tiṅanta refers to finite verbal forms."
+    },
+    {
+      "id": "lvl4-l4q03",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which is the root for 'read / study'?",
+      "options": [
+        "गम्",
+        "भू",
+        "पठ्",
+        "लभ्"
+      ],
+      "answer": 2,
+      "explanation": "पठ् is the root for read/study."
+    },
+    {
+      "id": "lvl4-l4q04",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which is the common present stem of गम्?",
+      "options": [
+        "गम",
+        "गच्छ",
+        "गमि",
+        "गन्त"
+      ],
+      "answer": 1,
+      "explanation": "The common present stem is गच्छ-, as in गच्छति."
+    },
+    {
+      "id": "lvl4-l4q05",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "How many traditional gaṇas (verb classes) are there?",
+      "options": [
+        "Five",
+        "Eight",
+        "Ten",
+        "Twelve"
+      ],
+      "answer": 2,
+      "explanation": "Traditional Sanskrit grammar groups roots into ten classes."
+    },
+    {
+      "id": "lvl4-l4q06",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which person means the speaker: I / we?",
+      "options": [
+        "प्रथमपुरुष",
+        "मध्यमपुरुष",
+        "उत्तमपुरुष",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "उत्तमपुरुष is first person."
+    },
+    {
+      "id": "lvl4-l4q07",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which Sanskrit grammatical person label means third person?",
+      "options": [
+        "प्रथमपुरुष",
+        "मध्यमपुरुष",
+        "उत्तमपुरुष",
+        "द्विवचन"
+      ],
+      "answer": 0,
+      "explanation": "प्रथमपुरुष is third person."
+    },
+    {
+      "id": "lvl4-l4q08",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which number refers to exactly two?",
+      "options": [
+        "एकवचन",
+        "द्विवचन",
+        "बहुवचन",
+        "लकार"
+      ],
+      "answer": 1,
+      "explanation": "दvivacana is dual."
+    },
+    {
+      "id": "lvl4-l4q09",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which pada pattern does the model root पठ् use here?",
+      "options": [
+        "Ātmanepada",
+        "Parasmaipada",
+        "Both equally",
+        "No pada"
+      ],
+      "answer": 1,
+      "explanation": "The model conjugation of पठ् shown here is parasmaipada."
+    },
+    {
+      "id": "lvl4-l4q10",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which model root is shown in ātmanepada?",
+      "options": [
+        "पठ्",
+        "भू",
+        "गम्",
+        "लभ्"
+      ],
+      "answer": 3,
+      "explanation": "लभ् is presented as an ātmanepada model."
+    },
+    {
+      "id": "lvl4-l4q11",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is the present-tense lakāra?",
+      "options": [
+        "लङ्",
+        "लृट्",
+        "लट्",
+        "लोट्"
+      ],
+      "answer": 2,
+      "explanation": "लट् is the present indicative."
+    },
+    {
+      "id": "lvl4-l4q12",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is the imperfect past lakāra?",
+      "options": [
+        "लङ्",
+        "लट्",
+        "विधिलिङ्",
+        "लोट्"
+      ],
+      "answer": 0,
+      "explanation": "लङ् is the imperfect."
+    },
+    {
+      "id": "lvl4-l4q13",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is the simple future lakāra?",
+      "options": [
+        "लट्",
+        "लृट्",
+        "लङ्",
+        "लोट्"
+      ],
+      "answer": 1,
+      "explanation": "लृट् is the simple future."
+    },
+    {
+      "id": "lvl4-l4q14",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which lakāra commonly expresses commands?",
+      "options": [
+        "विधिलिङ्",
+        "लङ्",
+        "लोट्",
+        "लृट्"
+      ],
+      "answer": 2,
+      "explanation": "लोट् is the imperative."
+    },
+    {
+      "id": "lvl4-l4q15",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which lakāra commonly expresses 'should / may'?",
+      "options": [
+        "लोट्",
+        "विधिलिङ्",
+        "लट्",
+        "लङ्"
+      ],
+      "answer": 1,
+      "explanation": "विधिलिङ् is the optative."
+    },
+    {
+      "id": "lvl4-l4q16",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form means 'he reads'?",
+      "options": [
+        "पठसि",
+        "पठामि",
+        "पठति",
+        "पठन्ति"
+      ],
+      "answer": 2,
+      "explanation": "पठति is third-person singular present."
+    },
+    {
+      "id": "lvl4-l4q17",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form means 'you read' (one person)?",
+      "options": [
+        "पठति",
+        "पठसि",
+        "पठामि",
+        "पठथ"
+      ],
+      "answer": 1,
+      "explanation": "पठसि is second-person singular."
+    },
+    {
+      "id": "lvl4-l4q18",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form means 'I read'?",
+      "options": [
+        "पठति",
+        "पठसि",
+        "पठामि",
+        "पठन्ति"
+      ],
+      "answer": 2,
+      "explanation": "पठामि is first-person singular."
+    },
+    {
+      "id": "lvl4-l4q19",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form means 'they read'?",
+      "options": [
+        "पठतः",
+        "पठन्ति",
+        "पठथ",
+        "पठामः"
+      ],
+      "answer": 1,
+      "explanation": "पठन्ति is third-person plural."
+    },
+    {
+      "id": "lvl4-l4q20",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form means 'two read' (third person dual)?",
+      "options": [
+        "पठति",
+        "पठतः",
+        "पठन्ति",
+        "पठावः"
+      ],
+      "answer": 1,
+      "explanation": "पठतः is third-person dual."
+    },
+    {
+      "id": "lvl4-l4q21",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is the third-person singular present of भू?",
+      "options": [
+        "भवति",
+        "भवसि",
+        "भवामि",
+        "भवन्ति"
+      ],
+      "answer": 0,
+      "explanation": "भवति means he/she/it is or becomes."
+    },
+    {
+      "id": "lvl4-l4q22",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is the third-person singular present of गम्?",
+      "options": [
+        "गमति",
+        "गच्छति",
+        "गम्यति",
+        "गन्ति"
+      ],
+      "answer": 1,
+      "explanation": "गच्छति is the common present form."
+    },
+    {
+      "id": "lvl4-l4q23",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What does लभते mean in the model example?",
+      "options": [
+        "reads",
+        "goes",
+        "obtains / receives",
+        "becomes"
+      ],
+      "answer": 2,
+      "explanation": "लभते is third-person singular present ātmanepada of लभ्."
+    },
+    {
+      "id": "lvl4-l4q24",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is the third-person singular imperfect of पठ्?",
+      "options": [
+        "पठति",
+        "अपठत्",
+        "पठिष्यति",
+        "पठेत्"
+      ],
+      "answer": 1,
+      "explanation": "अपठत् is the imperfect past."
+    },
+    {
+      "id": "lvl4-l4q25",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What is the third-person singular future of पठ्?",
+      "options": [
+        "अपठत्",
+        "पठति",
+        "पठिष्यति",
+        "पठतु"
+      ],
+      "answer": 2,
+      "explanation": "पठिष्यति is the simple future."
+    },
+    {
+      "id": "lvl4-l4q26",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form is a third-person singular imperative?",
+      "options": [
+        "पठतु",
+        "पठेत्",
+        "पठति",
+        "पठिष्यति"
+      ],
+      "answer": 0,
+      "explanation": "पठतु is an imperative form."
+    },
+    {
+      "id": "lvl4-l4q27",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form is third-person singular optative?",
+      "options": [
+        "पठतु",
+        "पठेत्",
+        "अपठत्",
+        "पठति"
+      ],
+      "answer": 1,
+      "explanation": "पठेत् expresses should/may read."
+    },
+    {
+      "id": "lvl4-l4q28",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What does उपसर्ग mean?",
+      "options": [
+        "Case ending",
+        "Prefix",
+        "Root",
+        "Verb tense"
+      ],
+      "answer": 1,
+      "explanation": "An upasarga is a prefix."
+    },
+    {
+      "id": "lvl4-l4q29",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What does आगच्छति commonly mean?",
+      "options": [
+        "goes out",
+        "comes",
+        "reads",
+        "obtains"
+      ],
+      "answer": 1,
+      "explanation": "आ- with गम् gives आगच्छति, comes."
+    },
+    {
+      "id": "lvl4-l4q30",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What does निर्गच्छति commonly mean?",
+      "options": [
+        "comes",
+        "writes",
+        "goes out",
+        "sleeps"
+      ],
+      "answer": 2,
+      "explanation": "निर्- with गम् gives निर्गच्छति, goes out."
+    },
+    {
+      "id": "lvl4-l4q31",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which analysis is correct for पठति?",
+      "options": [
+        "First-person plural present",
+        "Third-person singular present parasmaipada",
+        "Second-person dual past",
+        "Third-person plural future"
+      ],
+      "answer": 1,
+      "explanation": "पठति is third-person singular present parasmaipada."
+    },
+    {
+      "id": "lvl4-l4q32",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form is first-person plural present of पठ्?",
+      "options": [
+        "पठामि",
+        "पठावः",
+        "पठामः",
+        "पठथ"
+      ],
+      "answer": 2,
+      "explanation": "पठामः means we (plural) read."
+    },
+    {
+      "id": "lvl4-l4q33",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form is second-person plural present of पठ्?",
+      "options": [
+        "पठथ",
+        "पठथः",
+        "पठसि",
+        "पठन्ति"
+      ],
+      "answer": 0,
+      "explanation": "पठथ is second-person plural."
+    },
+    {
+      "id": "lvl4-l4q34",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form is first-person dual present of पठ्?",
+      "options": [
+        "पठामि",
+        "पठावः",
+        "पठामः",
+        "पठतः"
+      ],
+      "answer": 1,
+      "explanation": "पठावः means we two read."
+    },
+    {
+      "id": "lvl4-l4q35",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What does a finite verb ending commonly indicate?",
+      "options": [
+        "Only gender",
+        "Person and number, among other grammatical features",
+        "Only noun case",
+        "Only root meaning"
+      ],
+      "answer": 1,
+      "explanation": "Verb endings mark person and number as well as belonging to a particular conjugation system."
+    },
+    {
+      "id": "lvl4-l4q36",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Does parasmaipada always translate as English active voice?",
+      "options": [
+        "Yes, without exception",
+        "No, English active/middle labels are only an approximation",
+        "It is always passive",
+        "It has no meaning"
+      ],
+      "answer": 1,
+      "explanation": "Pada is a Sanskrit grammatical category; simple English voice labels do not explain every use."
+    },
+    {
+      "id": "lvl4-l4q37",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which is a verbal root?",
+      "options": [
+        "पठति",
+        "पठ्",
+        "पठन्ति",
+        "पठामि"
+      ],
+      "answer": 1,
+      "explanation": "पठ् is the root; the others are finite forms."
+    },
+    {
+      "id": "lvl4-l4q38",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which is a past form?",
+      "options": [
+        "गच्छति",
+        "गमिष्यति",
+        "अगच्छत्",
+        "गच्छतु"
+      ],
+      "answer": 2,
+      "explanation": "अगच्छत् is imperfect past."
+    },
+    {
+      "id": "lvl4-l4q39",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which is a future form?",
+      "options": [
+        "भवति",
+        "भविष्यति",
+        "अभवत्",
+        "भवतु"
+      ],
+      "answer": 1,
+      "explanation": "भविष्यति is simple future."
+    },
+    {
+      "id": "lvl4-l4q40",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which question should you ask when analysing a finite verb?",
+      "options": [
+        "Only its English translation",
+        "Root, stem, pada, lakāra, person and number",
+        "Only the noun gender",
+        "Only word order"
+      ],
+      "answer": 1,
+      "explanation": "A complete beginner analysis identifies these core grammatical features."
+    },
+    {
+      "id": "lvl4-l4-extra-q1",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "भवति is which tense/mood form in this lesson?",
+      "options": [
+        "Present active (लट्)",
+        "Past passive",
+        "Future passive",
+        "Imperative"
+      ],
+      "answer": 0,
+      "explanation": "भवति is present active, third-person singular."
+    },
+    {
+      "id": "lvl4-l4-extra-q2",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "What does न गच्छति mean?",
+      "options": [
+        "Does not go",
+        "Will go",
+        "Went",
+        "Go!"
+      ],
+      "answer": 0,
+      "explanation": "न negates गच्छति."
+    },
+    {
+      "id": "lvl4-l4-extra-q3",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "पठ is addressed to whom?",
+      "options": [
+        "One person",
+        "Two people",
+        "Many people",
+        "First person"
+      ],
+      "answer": 0,
+      "explanation": "पठ is a singular imperative."
+    },
+    {
+      "id": "lvl4-l4-extra-q4",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "भवन्ति is which number?",
+      "options": [
+        "Plural",
+        "Singular",
+        "Dual",
+        "Infinitive"
+      ],
+      "answer": 0,
+      "explanation": "भवन्ति is third-person plural."
+    },
+    {
+      "id": "lvl4-l4-extra-q5",
+      "level": 4,
+      "levelTitle": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "tier": "intermediate",
+      "topicTag": "Lakāra",
+      "question": "Which form means “I become / am”?",
+      "options": [
+        "भवामि",
+        "भवसि",
+        "भवति",
+        "भवतः"
+      ],
+      "answer": 0,
+      "explanation": "भवामि is first-person singular."
+    }
+  ],
+  "passages": [
+    {
+      "id": "l4p1",
+      "title": "Yesterday, today, tomorrow",
+      "levelLabel": "Level 4 · Practice Example",
+      "dev": "ह्यः अहं ग्रामम् अगच्छम्। अद्य अत्र वसामि। श्वः पुनः नगरं गमिष्यामि।",
+      "iast": "hyaḥ ahaṃ grāmam agaccham. adya atra vasāmi. śvaḥ punaḥ nagaraṃ gamiṣyāmi.",
+      "translation": "Yesterday I went to the village. Today I stay here. Tomorrow I shall go again to the city.",
+      "words": [
+        [
+          "अगच्छम्",
+          "went (Laṅ 1st sg.)"
+        ],
+        [
+          "वसामि",
+          "stay (Laṭ 1st sg.)"
+        ],
+        [
+          "गमिष्यामि",
+          "shall go (Lṛṭ 1st sg.)"
+        ]
+      ],
+      "question": "Identify the three Lakāras (tenses) used in this mini-passage.",
+      "answer": "Laṅ (अगच्छम्, past), Laṭ (वसामि, present), and Lṛṭ (गमिष्यामि, future).",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "l4p2",
+      "title": "Teacher's counsel (Loṭ & Vidhiliṅ)",
+      "levelLabel": "Level 4 · Practice Example",
+      "dev": "सत्यं वदत, धर्मं चरत। नित्यं विद्वज्जनान् सेवेत।",
+      "iast": "satyaṃ vadata, dharmaṃ carata. nityaṃ vidvajjanān seveta.",
+      "translation": "Speak the truth, practice dharma! One should always serve the wise.",
+      "words": [
+        [
+          "वदत / चरत",
+          "Loṭ 2nd pl. imperatives"
+        ],
+        [
+          "सेवेत",
+          "Vidhiliṅ Ātmanepada 3rd sg. ('one should serve')"
+        ]
+      ],
+      "question": "Which verb gives wise advice rather than a plural command?",
+      "answer": "सेवेत (Vidhiliṅ / Optative).",
+      "isConstructedLearnerExample": true
+    }
+  ]
+}

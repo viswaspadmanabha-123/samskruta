@@ -1,0 +1,161 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "id": "level-01",
+      "tier": "beginner",
+      "title": "Level 01 · Script, Śikṣā & First Words",
+      "sanskritSubtitle": "वर्णमाला · उच्चारणम् · प्रथमशब्दाः",
+      "description": "Learn Devanāgarī vowels, consonant articulation places (स्थानम्), starter vocabulary, and two-word sentences from scratch.",
+      "lessonCount": 4,
+      "exerciseCount": 35,
+      "recommendedTextIds": [
+        "taittiriya",
+        "isha"
+      ],
+      "recommendationReason": "Try two-word imperatives like सत्यं वद in Taittirīya 1.11.1 and short mantras in Īśāvāsya."
+    },
+    {
+      "level": 2,
+      "id": "level-02",
+      "tier": "beginner",
+      "title": "Level 02 · Building Simple Sentences",
+      "sanskritSubtitle": "सरलवाक्यरचना (कर्तृ-कर्म-क्रिया)",
+      "description": "Combine subjects, direct objects, verbs, adjectives, and particles into natural Sanskrit clauses.",
+      "lessonCount": 14,
+      "exerciseCount": 35,
+      "recommendedTextIds": [
+        "ashtavakra",
+        "taittiriya"
+      ],
+      "recommendationReason": "Read short clear statements and direct questions in Aṣṭāvakra Gītā Ch. 1."
+    },
+    {
+      "level": 3,
+      "id": "level-03",
+      "tier": "beginner",
+      "title": "Level 03 · Subanta — Noun Forms & Cases",
+      "sanskritSubtitle": "सुबन्तप्रकरणम् (विभक्तिः · लिङ्गम् · वचनम्)",
+      "description": "Master Sanskrit genders, singular/dual/plural numbers, and all seven Vibhaktis plus Vocative endings.",
+      "lessonCount": 15,
+      "exerciseCount": 45,
+      "recommendedTextIds": [
+        "rudram_namakam",
+        "bhagavad_gita"
+      ],
+      "recommendationReason": "Notice Caturthī (नमः) in Śrī Rudram and nominative/accusative case endings in Bhagavad Gītā Ch. 2."
+    },
+    {
+      "level": 4,
+      "id": "level-04",
+      "tier": "intermediate",
+      "title": "Level 04 · Tiṅanta — Finite Verbs & Moods",
+      "sanskritSubtitle": "तिङन्तप्रकरणम् (लकाराः · पुरुषाः)",
+      "description": "Conjugate present (Laṭ), past (Laṅ), future (Lṛṭ), imperative (Loṭ), and optative (Vidhiliṅ) verbs across all three persons.",
+      "lessonCount": 16,
+      "exerciseCount": 45,
+      "recommendedTextIds": [
+        "kena",
+        "isha",
+        "bhagavad_gita"
+      ],
+      "recommendationReason": "Spot Vidhiliṅ (भुञ्जीथाः) in Īśā 1 and present/imperative forms in Kena Upaniṣad."
+    },
+    {
+      "level": 5,
+      "id": "level-05",
+      "tier": "intermediate",
+      "title": "Level 05 · Word Formation, Sandhi & Samāsa",
+      "sanskritSubtitle": "सन्धिः · समासः · कृदन्ताः",
+      "description": "Decode Vowel/Consonant/Visarga Sandhi, major compound patterns, and Ktvā/Lyap/Tumun verb derivatives.",
+      "lessonCount": 15,
+      "exerciseCount": 45,
+      "recommendedTextIds": [
+        "vishnu_sahasranama",
+        "kena"
+      ],
+      "recommendationReason": "Unpack compounds in Viṣṇu Sahasranāma and vowel/visarga joins in Kena."
+    },
+    {
+      "level": 6,
+      "id": "level-06",
+      "tier": "intermediate",
+      "title": "Level 06 · Sentence Analysis & Anvaya",
+      "sanskritSubtitle": "कारकसम्बन्धः · अन्वयक्रमः",
+      "description": "Map six Kārakas, correlate relative clauses (यत्... तत्...), and reorder metrical verses into clear prose Anvaya.",
+      "lessonCount": 15,
+      "exerciseCount": 45,
+      "recommendedTextIds": [
+        "bhagavad_gita",
+        "katha",
+        "mundaka"
+      ],
+      "recommendationReason": "Follow Anvaya prose order in Bhagavad Gītā and Kaṭha Upaniṣad."
+    },
+    {
+      "level": 7,
+      "id": "level-07",
+      "tier": "intermediate",
+      "title": "Level 07 · Sanskrit Prose Reading",
+      "sanskritSubtitle": "गद्यपठनम् · बोधः",
+      "description": "Read connected multi-sentence Sanskrit prose narratives and trace pronouns, participles, and narrative flow.",
+      "lessonCount": 16,
+      "exerciseCount": 45,
+      "recommendedTextIds": [
+        "chandogya",
+        "brihadaranyaka",
+        "prashna"
+      ],
+      "recommendationReason": "Experience philosophical dialogue and narrative prose in Chāndogya and Praśna Upaniṣad."
+    },
+    {
+      "level": 8,
+      "id": "level-08",
+      "tier": "advanced",
+      "title": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "sanskritSubtitle": "काव्य-नाटक-प्रवेशः",
+      "description": "Enter Meghadūta, Abhijñānaśākuntalam, Svapnavāsavadatta, Pañcatantra, and Hitopadeśa with compound vigraha and meter awareness.",
+      "lessonCount": 20,
+      "exerciseCount": 51,
+      "recommendedTextIds": [
+        "vivekachudamani",
+        "mandukya_karika"
+      ],
+      "recommendationReason": "Compare classical kāvya meter with Gauḍapāda Kārikā and Viveka-cūḍāmaṇi."
+    },
+    {
+      "level": 9,
+      "id": "level-09",
+      "tier": "advanced",
+      "title": "Level 09 · Authentic Texts & Independent Reading",
+      "sanskritSubtitle": "मूलग्रन्थस्वाध्यायः",
+      "description": "Read unsimplified verses directly using Padapāṭha, Anvaya verification, and Advaita/Dvaita/Viśiṣṭādvaita commentaries.",
+      "lessonCount": 16,
+      "exerciseCount": 45,
+      "recommendedTextIds": [
+        "brahma_sutra",
+        "mandukya",
+        "shvetashvatara"
+      ],
+      "recommendationReason": "Study aphoristic Sūtra style in Brahma Sūtras and Māṇḍūkya with Bhāṣya synthesis."
+    },
+    {
+      "level": 10,
+      "id": "level-10",
+      "tier": "advanced",
+      "title": "Level 10 · Sustained Reading of Literature",
+      "sanskritSubtitle": "दीर्घग्रन्थपठनम्",
+      "description": "Sustain comprehension across multi-chapter stories, Daṇḍin/Bāṇa prose, and full Upaniṣadic discourses without constant translation.",
+      "lessonCount": 25,
+      "exerciseCount": 51,
+      "recommendedTextIds": [
+        "brihadaranyaka",
+        "chandogya",
+        "rudram_chamakam"
+      ],
+      "recommendationReason": "Explore sustained Upaniṣadic debates in Bṛhadāraṇyaka and sasvara Vedic chanting in Taittirīya & Chamakam."
+    }
+  ],
+  "totalLessons": 156,
+  "totalExercises": 442
+}

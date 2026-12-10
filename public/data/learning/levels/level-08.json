@@ -1,0 +1,3305 @@
+{
+  "level": 8,
+  "id": "level-08",
+  "tier": "advanced",
+  "title": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+  "sanskritSubtitle": "काव्य-नाटक-प्रवेशः",
+  "description": "Enter Meghadūta, Abhijñānaśākuntalam, Svapnavāsavadatta, Pañcatantra, and Hitopadeśa with compound vigraha and meter awareness.",
+  "lessons": [
+    {
+      "id": "l8-01",
+      "title": "Entering classical prose",
+      "intro": "Use the grammar you know to read connected passages written in a more literary register.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Classical prose often places several ideas inside one long sentence. The reader must separate the main clause from descriptive and subordinate material."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Reading order:",
+              "bold": true
+            },
+            {
+              "text": " locate the finite verb, identify its subject, mark clause boundaries, then resolve compounds and modifiers."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "heading",
+          "text": "First reading routine"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the whole sentence without translating."
+              }
+            ],
+            [
+              {
+                "text": "Circle finite verbs and conjunctions."
+              }
+            ],
+            [
+              {
+                "text": "Bracket each compound and participial phrase."
+              }
+            ],
+            [
+              {
+                "text": "Identify the main clause before subordinate clauses."
+              }
+            ],
+            [
+              {
+                "text": "Write a prose-order anvaya and translate."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वनमध्ये स्थितः मुनिः शान्त्या तपः करोति।",
+          "extra": [
+            {
+              "text": "The sage who is situated in the forest performs austerities peacefully."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तस्मिन् महति तपोवने नानाविहगकूजिते मुनयः शान्तमनसः वेदान् अधीयते स्म।",
+          "iast": "tasmin mahati tapovane nānāvihagakūjite munayaḥ śāntamanasaḥ vedān adhīyate sma.",
+          "meaning": "In that great hermitage-grove resonant with diverse birds, calm-minded sages studied the Vedas.",
+          "pairs": [
+            {
+              "dev": "तस्मिन् महति ... कूजिते तपोवने",
+              "gloss": "locative frame opening the scene"
+            },
+            {
+              "dev": "शान्तमनसः",
+              "gloss": "Bahuvrīhi modifier of मुनयः"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-02",
+      "title": "Long compounds and vigraha",
+      "intro": "Break descriptive compounds into their underlying grammatical relationships.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Compounds (समास) compress relationships that would otherwise be expressed with case endings or connecting words. In reading, first identify the members, then state their relationship in a "
+            },
+            {
+              "text": "विग्रहवाक्य",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "columns": [
+            {
+              "title": "Compound",
+              "dev": "राजपुत्रः",
+              "text": "rājaputraḥ"
+            },
+            {
+              "title": "Vigraha",
+              "dev": "राज्ञः पुत्रः",
+              "text": "the king's son"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Do not assume every compound is a simple tatpuruṣa. Check whether the members express possession, apposition, coordination, an action-object relation or an adjective-like description."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "heading",
+          "text": "Practice method"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Mark the members."
+              }
+            ],
+            [
+              {
+                "text": "Identify the final member's gender and number."
+              }
+            ],
+            [
+              {
+                "text": "Try a literal vigraha."
+              }
+            ],
+            [
+              {
+                "text": "Check whether the context supports that analysis."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि... (Gītā 5.18)",
+          "iast": "vidyāvinayasampanne brāhmaṇe gavi hastini",
+          "meaning": "In a sage endowed with learning and humility...",
+          "pairs": [
+            {
+              "dev": "विद्या च विनयश्च",
+              "gloss": "Dvandva (learning & humility)"
+            },
+            {
+              "dev": "ताभ्यां सम्पन्नः (तस्मिन्)",
+              "gloss": "Tṛtīyā Tatpuruṣa agreeing with ब्राह्मणे"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सत्यधर्मपरः राजा",
+          "iast": "satyadharmaparaḥ rājā",
+          "meaning": "A king devoted to truth and righteousness",
+          "pairs": [
+            {
+              "dev": "सत्यं च धर्मश्च → तयोः परः",
+              "gloss": "nested Dvandva + Tatpuruṣa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-03",
+      "title": "Recognising compound types in context",
+      "intro": "Distinguish common compound relationships while reading.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Four useful patterns recur in classical reading:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "तत्पुरुष:",
+                "bold": true
+              },
+              {
+                "text": " one member qualifies or depends on the other, often recoverable through a case relation."
+              }
+            ],
+            [
+              {
+                "text": "कर्मधारय:",
+                "bold": true
+              },
+              {
+                "text": " the members describe the same referent, as in नीलकमलम् — नीलं कमलम्."
+              }
+            ],
+            [
+              {
+                "text": "द्वन्द्व:",
+                "bold": true
+              },
+              {
+                "text": " coordinated members, as in रामलक्ष्मणौ — रामः च लक्ष्मणः च."
+              }
+            ],
+            [
+              {
+                "text": "बहुव्रीहि:",
+                "bold": true
+              },
+              {
+                "text": " the compound describes something outside the compound, as in पीताम्बरः — पीतम् अम्बरं यस्य सः."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "The final interpretation depends on the sentence. Use the compound's role in the clause as evidence."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "यथाशक्ति · प्रतिदिनम् (Avyayībhāva) vs. त्रिलोकम् · पञ्चवटी (Dvigu)",
+          "iast": "yathāśakti · pratidinam vs. trilokam · pañcavaṭī",
+          "meaning": "Adverbial compounds vs. numeral-headed Dvigu compounds",
+          "pairs": [
+            {
+              "dev": "यथाशक्ति",
+              "gloss": "according to one's capacity (indeclinable)"
+            },
+            {
+              "dev": "त्रिलोकम्",
+              "gloss": "aggregate of the three worlds"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "चक्रपाणिः (चक्रं पाणौ यस्य सः)",
+          "iast": "cakrapāṇiḥ",
+          "meaning": "He who holds a discus in his hand (Bahuvrīhi epithet of Viṣṇu)",
+          "pairs": [
+            {
+              "dev": "Bahuvrīhi test",
+              "gloss": "compound is masculine even though पाणिः/चक्रम् refer externally to Viṣṇu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-04",
+      "title": "Participial clauses and layered actions",
+      "intro": "Read participles as compact clauses and identify their time and relation to the main verb.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Classical prose frequently uses participles to add background, cause, condition or accompanying action without introducing a separate finite verb."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गुरुणा उक्तं वचनं श्रुत्वा शिष्यः प्रत्युवाच।",
+          "extra": [
+            {
+              "text": "Having heard the statement spoken by the teacher, the student replied."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "श्रुत्वा",
+              "bold": true
+            },
+            {
+              "text": " gives the prior action; "
+            },
+            {
+              "text": "उक्तम्",
+              "bold": true
+            },
+            {
+              "text": " qualifies "
+            },
+            {
+              "text": "वचनम्",
+              "bold": true
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "प्रत्युवाच",
+              "bold": true
+            },
+            {
+              "text": " is the main finite verb."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ask three questions"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Which noun does the participle qualify?"
+              }
+            ],
+            [
+              {
+                "text": "Which action is completed or ongoing?"
+              }
+            ],
+            [
+              {
+                "text": "How does the participial phrase relate to the main event?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वने विचरन्तः मुनयः फलमूलानि आहृत्य आश्रमं प्रत्यागच्छन्।",
+          "iast": "vane vicarantaḥ munayaḥ phalamūlāni āhṛtya āśramaṃ pratyāgacchan.",
+          "meaning": "Wandering in the forest, the sages gathered fruits and roots and returned to the hermitage.",
+          "pairs": [
+            {
+              "dev": "विचरन्तः",
+              "gloss": "continuous action participle"
+            },
+            {
+              "dev": "आहृत्य",
+              "gloss": "completed prior action (Lyap)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-05",
+      "title": "Subordinate clauses and connectors",
+      "intro": "Separate cause, condition, purpose, time and contrast from the main statement.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Look for connectors such as यदा…तदा (when…then), यदि…तर्हि (if…then), यतः…ततः (because…therefore), यद्यपि…तथापि (although…nevertheless), and यथा…तथा (as…so)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यदा वर्षा भवति तदा कृषकः हृष्यति।",
+          "extra": [
+            {
+              "text": "When rain occurs, then the farmer is glad."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Mark the connector pair before translating. The first clause often sets the time, condition or reason; the second gives the result or main response."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यद्यपि सः दरिद्रः आसीत्, तथापि न कदापि असत्यम् अवदत्।",
+          "iast": "yadyapi saḥ daridraḥ āsīt, tathāpi na kadāpi asatyam avadat.",
+          "meaning": "Even though he was poor, still he never spoke an untruth.",
+          "pairs": [
+            {
+              "dev": "यद्यपि ... तथापि",
+              "gloss": "concessive correlatives ('although ... yet')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-06",
+      "title": "Indirect speech and reported thought",
+      "intro": "Recognise statements and thoughts embedded inside a larger sentence.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In Sanskrit prose, a speaker's words or a person's thought may be reported through a clause introduced by इति. The quoted or thought content may precede the reporting verb."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सः शीघ्रं गन्तव्यम् इति अमन्यत।",
+          "extra": [
+            {
+              "text": "He thought, “It is necessary to go quickly.”"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Treat इति as a boundary marker. Determine which words belong to the reported thought and which verb reports the thinking, saying or knowing."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Common reporting verbs include वदति (says), आह (said), मन्यते (thinks), चिन्तयति (considers) and जानाति (knows)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "“सत्यं सर्वत्र रक्षति” इति शास्त्रेषु श्रूयते।",
+          "iast": "“satyaṃ sarvatra rakṣati” iti śāstreṣu śrūyate.",
+          "meaning": "It is heard in the scriptures that “truth protects everywhere.”",
+          "pairs": [
+            {
+              "dev": "इति",
+              "gloss": "closes direct speech/thought in Sanskrit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-07",
+      "title": "Narrative sequence and reference tracking",
+      "intro": "Follow who is acting, who is being described and how events progress across sentences.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Longer narratives may omit a repeated subject or use pronouns such as सः, सा, तत्, तेन, तस्य and तत्र. Track each pronoun back to its likely antecedent."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Build a reference chain"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "List named people and things when first introduced."
+              }
+            ],
+            [
+              {
+                "text": "Underline each pronoun and its case."
+              }
+            ],
+            [
+              {
+                "text": "Check gender and number agreement."
+              }
+            ],
+            [
+              {
+                "text": "Use the surrounding events to resolve ambiguity."
+              }
+            ],
+            [
+              {
+                "text": "Keep a short timeline of the actions."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "A pronoun's nearest noun is not always its antecedent. Agreement and meaning must both fit."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "ततः प्रभाते उत्थाय स वणिग् देशान्तरं प्रतस्थे।",
+          "iast": "tataḥ prabhāte utthāya sa vaṇig deśāntaraṃ pratasthe.",
+          "meaning": "Then, rising at dawn, that merchant set out for another land.",
+          "pairs": [
+            {
+              "dev": "स वणिक्",
+              "gloss": "links back to the introduced merchant"
+            },
+            {
+              "dev": "देशान्तरम्",
+              "gloss": "अन्यः देशः (Mayūravyaṃsakādi compound)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कतिपयैरहोभिः स महाटवीं प्रविवेश।",
+          "iast": "katipayair ahobhiḥ sa mahāṭavīṃ praviveśa.",
+          "meaning": "Within a few days he entered a great forest.",
+          "pairs": [
+            {
+              "dev": "कतिपयैः अहोभिः",
+              "gloss": "Tṛtīyā expresses time taken for completion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-08",
+      "title": "Poetic expressions inside prose",
+      "intro": "Interpret figurative descriptions without losing the grammatical structure.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Classical prose may use elevated epithets, conventional images and poetic compounds. Separate literal grammar from figurative meaning."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "चन्द्र इव मुखं तस्य शोभते।",
+          "extra": [
+            {
+              "text": "His face shines like the moon."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "इव",
+              "bold": true
+            },
+            {
+              "text": " signals comparison. Words such as चन्द्र, कमल, सिंह and समुद्र may appear in conventional comparisons, but the exact force depends on context."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "First parse the sentence literally; then express the comparison naturally in English."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "मुखचन्द्रः (Karmadhāraya: face-moon) · करपल्लवः (hand-sprout)",
+          "iast": "mukhacandraḥ · karapallavaḥ",
+          "meaning": "Classical Upamita-samāsa poetic metaphors",
+          "pairs": [
+            {
+              "dev": "मुखम् इव चन्द्रः",
+              "gloss": "face like a moon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-09",
+      "title": "Anvaya and translation of extended passages",
+      "intro": "Turn complex word order into clear prose order while preserving every grammatical relationship.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Anvaya is not a licence to change the meaning. It is a method for making grammatical relationships visible."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Extended anvaya checklist"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Place the main subject and finite verb together."
+              }
+            ],
+            [
+              {
+                "text": "Attach each object and complement to its governing verb."
+              }
+            ],
+            [
+              {
+                "text": "Move adjectives and participles beside the nouns they qualify."
+              }
+            ],
+            [
+              {
+                "text": "Keep subordinate clauses with their connectors."
+              }
+            ],
+            [
+              {
+                "text": "Expand compounds only as far as needed."
+              }
+            ],
+            [
+              {
+                "text": "Translate in natural English without dropping details."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Keep a literal draft beside the natural translation. Compare them to ensure that tense, agency, negation and cause have not been lost."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशम्...",
+          "iast": "śāntākāraṃ bhujagaśayanaṃ padmanābhaṃ sureśam...",
+          "meaning": "All accusative adjectives wait across the entire stanza until the verb 'वन्दे' at the close",
+          "pairs": [
+            {
+              "dev": "Accusative chain",
+              "gloss": "read adjectives first, attach all to main object विष्णुम् + वन्दे"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अन्वयः: अहं शान्ताकारं ... विष्णुं वन्दे।",
+          "iast": "ahaṃ śāntākāraṃ ... viṣṇuṃ vande.",
+          "meaning": "Restoring implied कर्ता (अहम्) and finite verb brings instant clarity",
+          "pairs": [
+            {
+              "dev": "Adhyāhāra",
+              "gloss": "implied subject अहम् extracted from 1st Sg. -ए in वन्दे"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-10",
+      "title": "Independent classical reading workshop",
+      "intro": "Apply the complete method to a longer narrative with minimal scaffolding.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "This final lesson combines compound analysis, participial phrases, reported thought, clause connectors and narrative reference tracking."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Your independent workflow"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Read the passage once for its overall story."
+              }
+            ],
+            [
+              {
+                "text": "Divide it into sentences and clauses."
+              }
+            ],
+            [
+              {
+                "text": "Identify finite verbs and their subjects."
+              }
+            ],
+            [
+              {
+                "text": "Analyse compounds and participial constructions."
+              }
+            ],
+            [
+              {
+                "text": "Resolve pronouns and connectors."
+              }
+            ],
+            [
+              {
+                "text": "Write anvaya, then a fluent translation."
+              }
+            ],
+            [
+              {
+                "text": "Answer comprehension questions using evidence from the Sanskrit."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Do not reveal the translation until you have made a complete attempt. Record uncertain forms and revisit only those grammar points."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "न कश्चित् कस्यचिन्मित्रं न कश्चित् कस्यचिद्रिपुः । व्यवहारेण जायन्ते मित्राणि रिपवस्तथा ॥ (Hitopadeśa)",
+          "iast": "na kaścit kasyacin mitraṃ na kaścit kasyacid ripuḥ | vyavahāreṇa jāyante mitrāṇi ripavas tathā ||",
+          "meaning": "No one is inherently anyone's friend or enemy; through conduct friends and foes arise.",
+          "pairs": [
+            {
+              "dev": "कस्यचिन्मित्रम्",
+              "gloss": "Sandhi: कस्यचित् + मित्रम्"
+            },
+            {
+              "dev": "व्यवहारेण",
+              "gloss": "Karaṇa: by conduct"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "परित्यज्य विकल्पांस्त्वं सुखी भव।",
+          "iast": "parityajya vikalpāṃs tvaṃ sukhī bhava.",
+          "meaning": "Relinquishing mental doubts, be happy.",
+          "pairs": [
+            {
+              "dev": "परित्यज्य",
+              "gloss": "Lyap gerund"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-11-kalidasa-meghaduta",
+      "title": "Kālidāsa: Meghadūta — compounds and description",
+      "intro": "Read a short authentic kāvya passage and unpack its compounds, participles and descriptive syntax.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Text:",
+              "bold": true
+            },
+            {
+              "text": " Kālidāsa's "
+            },
+            {
+              "text": "Meghadūta",
+              "italic": true
+            },
+            {
+              "text": " opens by introducing an exiled yakṣa and the place where he lives during separation from his beloved."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कश्चित् कान्ताविरहगुरुणा स्वाधिकारात्प्रमत्तः शापेनास्तङ्गमितमहिमा वर्षभोग्येण भर्तुः । यक्षश्चक्रे जनकतनयास्नानपुण्योदकेषु स्निग्धच्छायातरुषु वसतिं रामगिर्याश्रमेषु ॥",
+          "extra": [
+            {
+              "text": "Meghadūta",
+              "italic": true
+            },
+            {
+              "text": ", Pūrvamegha 1.1. Text follows the linked Sanskrit Documents transcription; check the edition for variant readings."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "How to analyse"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Locate the subject: कश्चित् यक्षः."
+              }
+            ],
+            [
+              {
+                "text": "Find the main verbal expression: वसतिं चक्रे."
+              }
+            ],
+            [
+              {
+                "text": "Analyse the instrumental expressions: कान्ताविरहगुरुणा and शापेन."
+              }
+            ],
+            [
+              {
+                "text": "Unpack रामगिर्याश्रमेषु and the long descriptive compounds."
+              }
+            ],
+            [
+              {
+                "text": "Write an anvaya before translating."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Reader task:",
+              "bold": true
+            },
+            {
+              "text": " Explain how the instrumental and locative phrases contribute to the scene. Distinguish the grammatical analysis from the poetic effect."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Source:",
+              "bold": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Sanskrit Documents — Meghadūtam",
+              "href": "https://sanskritdocuments.org/doc_z_misc_major_works/meghanew.html"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वर्षभोग्येण भर्तुः शापेन अस्तङ्गमितमहिमा यक्षः",
+          "iast": "varṣabhogyeṇa bhartuḥ śāpena astaṅgamitamahimā yakṣaḥ",
+          "meaning": "A Yakṣa whose glory was eclipsed by his master's year-long curse",
+          "pairs": [
+            {
+              "dev": "अस्तङ्गमितः महिमा यस्य सः",
+              "gloss": "Bahuvrīhi describing यक्षः"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-12-kalidasa-shakuntala",
+      "title": "Kālidāsa: Abhijñānaśākuntalam — dramatic speech",
+      "intro": "Study an imperative, an infinitive and a statement of purpose in a dramatic exchange.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In Act 1, a hermit asks King Duṣyanta to withdraw an arrow aimed at a hermitage deer. The speech is concise but rich in verbal force and purpose expressions."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत्साधुकृतसन्धानं प्रतिसंहर सायकम् । आर्तत्राणाय वः शस्त्रं न प्रहर्तुमनागसि ॥",
+          "extra": [
+            {
+              "text": "Abhijñānaśākuntalam",
+              "italic": true
+            },
+            {
+              "text": ", Act 1, verse 11."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Grammar focus"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "प्रतिसंहर — imperative, second person singular."
+              }
+            ],
+            [
+              {
+                "text": "सायकम् — accusative object of the imperative."
+              }
+            ],
+            [
+              {
+                "text": "आर्तत्राणाय — dative expressing purpose."
+              }
+            ],
+            [
+              {
+                "text": "प्रहर्तुम् — infinitive in तुमुन्."
+              }
+            ],
+            [
+              {
+                "text": "न — negates the infinitive construction."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Reader task:",
+              "bold": true
+            },
+            {
+              "text": " Rewrite the sentence in prose order. Explain why the weapon is described as serving protection rather than harming the guiltless."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Source:",
+              "bold": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Sanskrit Documents — Abhijñānaśākuntalam",
+              "href": "https://sanskritdocuments.org/doc_z_misc_major_works/shaakuntala.html"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "आ परितोषाद्विदुषां न साधु मन्ये प्रयोगविज्ञानम् । (Śākuntala 1.2)",
+          "iast": "ā paritoṣād viduṣāṃ na sādhu manye prayogavijñānam |",
+          "meaning": "Until the wise are satisfied, I do not consider dramatic skill complete.",
+          "pairs": [
+            {
+              "dev": "आ परितोषात्",
+              "gloss": "आ + Pañcamī = 'until satisfaction'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-13-bhasa-svapnavasavadatta",
+      "title": "Bhāsa: Svapnavāsavadattam — descriptive dramatic prose",
+      "intro": "Read dramatic prose and learn to use grammatical agreement to identify the scene.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "This passage from Act 1 describes signs that reveal a hermitage: fearless deer, flourishing trees, cattle and smoke from fires. The available GRETIL record supplies this passage in IAST transliteration, not Devanāgarī; the reader therefore preserves that source form instead of manufacturing a script conversion."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "iast": "visrabdhaṃ hariṇāś caranty acakitā deśāgatapratyayā vṛkṣāḥ puṣpaphalaiḥ samṛddhaviṭapāḥ sarve dayārakṣitāḥ & bhūyiṣṭhaṃ kapilāni gokuladhanāny akṣetravatyo diśo niḥsandigdham idaṃ dhūmo hi bahvāśrayaḥ",
+          "extra": [
+            {
+              "text": "Svapnavāsavadattam",
+              "italic": true
+            },
+            {
+              "text": ", Act 1, passage BhSv_1.12."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Grammar focus"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "hariṇāḥ ... caranti — plural subject and finite verb."
+              }
+            ],
+            [
+              {
+                "text": "vṛkṣāḥ ... samṛddhaviṭapāḥ — nominative plural agreement."
+              }
+            ],
+            [
+              {
+                "text": "puṣpaphalaiḥ — instrumental plural."
+              }
+            ],
+            [
+              {
+                "text": "dayārakṣitāḥ — past passive participial adjective."
+              }
+            ],
+            [
+              {
+                "text": "diśaḥ ... akṣetravatyaḥ — feminine plural agreement."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Reader task:",
+              "bold": true
+            },
+            {
+              "text": " List the clues that identify the hermitage. Mark each adjective and the noun with which it agrees."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Source:",
+              "bold": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "GRETIL — Bhāsa, Svapnavāsavadatta",
+              "href": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAsa-svapnavAsavadatta.htm"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "उदयनवेन्दुसवर्णावासवदत्ताबलौ बलस्य त्वाम्... (Svapnavāsavadatta 1.1)",
+          "iast": "udayanavendusavarṇāv āsavadattābalau balasyatvām...",
+          "meaning": "Bhāsa's Nāndī puns on the names Udayana and Vāsavadattā inside blessing compounds",
+          "pairs": [
+            {
+              "dev": "Śleṣa",
+              "gloss": "compound splits two ways to bless both hero and audience"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-extra-1",
+      "title": "Kāvya compounds: unpack before translating",
+      "intro": "Practise identifying internal relations in poetic compounds.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Compound reading drill"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "नीलोत्पलम्",
+                "dev": true
+              },
+              {
+                "text": " nīlotpalam — blue lotus; analyse as नील + उत्पल."
+              }
+            ],
+            [
+              {
+                "text": "राजपुत्रः",
+                "dev": true
+              },
+              {
+                "text": " rājaputraḥ — king’s son; a relation expressed by a tatpuruṣa compound."
+              }
+            ],
+            [
+              {
+                "text": "चन्द्रमुखी",
+                "dev": true
+              },
+              {
+                "text": " candramukhī — moon-faced; a descriptive compound (often analysed as bahuvrīhi in context)."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Compound classification depends on the syntactic and semantic context. Do not assign a type from the surface form alone."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "जनकतनयास्नानपुण्योदकेषु (Meghadūta 1.1)",
+          "iast": "janakatanayāsnānapuṇyodakeṣu",
+          "meaning": "In [hermitages] whose waters were sanctified by Sītā's bathing",
+          "pairs": [
+            {
+              "dev": "जनकस्य तनया",
+              "gloss": "daughter of Janaka (Sītā)"
+            },
+            {
+              "dev": "तस्याः स्नानेन पुण्यानि उदकानि येषु तेषु",
+              "gloss": "locative plural Bahuvrīhi matching रामगिर्याश्रमेषु"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "स्निग्धच्छायातरुषु",
+          "iast": "snigdhacchāyātaruṣu",
+          "meaning": "Among trees with dense cool shade",
+          "pairs": [
+            {
+              "dev": "स्निग्धा छाया येषां ते तरवः (तेषु)",
+              "gloss": "Bahuvrīhi nested inside Karmadhāraya"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-extra-2",
+      "title": "Poetic word order and agreement",
+      "intro": "Use endings and agreement when kāvya order is non-prose.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Constructed kāvya-style example"
+        },
+        {
+          "type": "example",
+          "dev": "वनमध्ये सुन्दराणि पुष्पाणि बालः अपश्यत्।",
+          "iast": "vanamadhye sundarāṇi puṣpāṇi bālaḥ apaśyat.",
+          "extra": [
+            {
+              "text": "In the forest the boy saw beautiful flowers."
+            },
+            {
+              "text": "Find the anchors:",
+              "bold": true
+            },
+            {
+              "text": " अपश्यत् is the finite verb; बालः is its subject; पुष्पाणि is the object; सुन्दराणि agrees with पुष्पाणि; वनमध्ये gives the setting."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In poetry, modifiers and objects may be separated from the nouns they qualify. Agreement is a reliable clue."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये । (Raghuvaṃśa 1.1)",
+          "iast": "vāgarthāv iva sampṛktau vāgarthapratipattaye |",
+          "meaning": "United like word and meaning, for the attainment of speech and sense...",
+          "pairs": [
+            {
+              "dev": "वाक् च अर्थश्च → वागर्थौ",
+              "gloss": "Dvandva dual matching सम्पृक्तौ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-extra-16",
+      "title": "Pañcatantra: narrative verse and compounds",
+      "intro": "Read a short fable verse and use case endings to recover the relationships between its characters.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Source:",
+              "bold": true
+            },
+            {
+              "text": " Pañcatantra, Mitrabheda 1.1. The electronic edition is based on Ramchandra Jha (1991); the editor notes that readings vary between editions."
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "vardhamāno mahān snehaḥ siṃha-go-vṛṣayor vane / piśunenātilubdhena jambukena vināśitaḥ //"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reading sequence",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Find the head noun: "
+              },
+              {
+                "text": "snehaḥ",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Notice that "
+              },
+              {
+                "text": "vardhamānaḥ",
+                "italic": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "mahān",
+                "italic": true
+              },
+              {
+                "text": " agree with it."
+              }
+            ],
+            [
+              {
+                "text": "Read "
+              },
+              {
+                "text": "siṃha-go-vṛṣayoḥ",
+                "italic": true
+              },
+              {
+                "text": " as a genitive dual: “of the lion and bull”."
+              }
+            ],
+            [
+              {
+                "text": "Identify the instrumental agent phrase "
+              },
+              {
+                "text": "piśunenātilubdhena jambukena",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Match the nominative participle "
+              },
+              {
+                "text": "vināśitaḥ",
+                "italic": true
+              },
+              {
+                "text": " with "
+              },
+              {
+                "text": "snehaḥ",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Practice:",
+              "bold": true
+            },
+            {
+              "text": " Explain why the jackal is expressed in the instrumental and the friendship in the nominative."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Consult the source edition",
+              "href": "https://ignca.gov.in/sanskrit/pancatantra.pdf"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अजरामरवत् प्राज्ञो विद्यामर्थं च चिन्तयेत् । (Hitopadeśa / Pañcatantra)",
+          "iast": "ajarāmaravat prājño vidyām arthaṃ ca cintayet |",
+          "meaning": "A wise person should pursue learning and livelihood as though ageless and immortal.",
+          "pairs": [
+            {
+              "dev": "अजर + अमर + वत्",
+              "gloss": "-वत् means 'like one without old age or death'"
+            },
+            {
+              "dev": "चिन्तयेत्",
+              "gloss": "Vidhiliṅ: should cultivate"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गृहीत इव केशेषु मृत्युना धर्ममाचरेत् ।",
+          "iast": "gṛhīta iva keśeṣu mṛtyunā dharmam ācaret |",
+          "meaning": "And practice dharma as though seized by the hair by Death.",
+          "pairs": [
+            {
+              "dev": "मृत्युना गृहीतः",
+              "gloss": "passive participle + instrumental agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-extra-17",
+      "title": "Hitopadeśa: reading a maxim",
+      "intro": "A compact maxim offers practice with instrumental forms, genitive plurals and contrastive particles.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Source:",
+              "bold": true
+            },
+            {
+              "text": " Nārāyaṇa, Hitopadeśa, Mitralābha 1.1."
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "kāvya-śāstra-vinodena kālo gacchati dhīmatām / vyasanena tu mūrkhāṇāṃ nidrayā kalahena vā //"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Key structures",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "kālaḥ gacchati",
+                "italic": true
+              },
+              {
+                "text": " — subject and finite verb."
+              }
+            ],
+            [
+              {
+                "text": "dhīmatām",
+                "italic": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "mūrkhāṇām",
+                "italic": true
+              },
+              {
+                "text": " — genitive plurals."
+              }
+            ],
+            [
+              {
+                "text": "vinodena, vyasanena, nidrayā, kalahena",
+                "italic": true
+              },
+              {
+                "text": " — instrumental singular forms."
+              }
+            ],
+            [
+              {
+                "text": "tu",
+                "italic": true
+              },
+              {
+                "text": " marks contrast; "
+              },
+              {
+                "text": "vā",
+                "italic": true
+              },
+              {
+                "text": " marks alternatives."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Practice:",
+              "bold": true
+            },
+            {
+              "text": " Rewrite the maxim as two prose clauses, keeping the contrast clear."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Consult the text and translation",
+              "href": "https://indike.org/pramana/in.lit.short_stories.pancatantra-works.hitopadesa.1"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अयं निजः परो वेति गणना लघुचेतसाम् । उदारचरितानां तु वसुधैव कुटुम्बकम् ॥ (Hitopadeśa)",
+          "iast": "ayaṃ nijaḥ paro veti gaṇanā laghucetasām | udāracaritānāṃ tu vasudhaiva kuṭumbakam ||",
+          "meaning": "'This one is mine, that one is a stranger' is the reckoning of small minds; for the noble-hearted, the whole earth is one family.",
+          "pairs": [
+            {
+              "dev": "लघुचेतसाम्",
+              "gloss": "those of small mind (Bahuvrīhi gen. pl.)"
+            },
+            {
+              "dev": "वसुधा + एव",
+              "gloss": "the earth itself (Vṛddhi Sandhi)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "विद्या ददाति विनयं...",
+          "iast": "vidyā dadāti vinayaṃ...",
+          "meaning": "Knowledge yields humility (Subhāṣita maxim syntax)",
+          "pairs": [
+            {
+              "dev": "चैन (chain)",
+              "gloss": "ablative causes link each virtue to the next"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Grammar reference · quick identification"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start with the finite verb (तिङन्तम्).",
+              "bold": true
+            },
+            {
+              "text": " A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "extra": [
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " — masculine, nominative singular, subject. "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — neuter, accusative singular, object. "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — finite verb, third-person singular present."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gender clues (learn the dictionary gender)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुल्लिङ्गम्: देवः, बालकः, गुरुः"
+              }
+            ],
+            [
+              {
+                "text": "स्त्रीलिङ्गम्: लता, बालिका, नदी"
+              }
+            ],
+            [
+              {
+                "text": "नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Eight vibhaktis · quick function"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "प्रथमा — subject"
+              }
+            ],
+            [
+              {
+                "text": "द्वितीया — direct object / goal in common motion constructions"
+              }
+            ],
+            [
+              {
+                "text": "तृतीया — instrument / means / accompaniment"
+              }
+            ],
+            [
+              {
+                "text": "चतुर्थी — recipient / beneficiary"
+              }
+            ],
+            [
+              {
+                "text": "पञ्चमी — source / separation"
+              }
+            ],
+            [
+              {
+                "text": "षष्ठी — possession / relation"
+              }
+            ],
+            [
+              {
+                "text": "सप्तमी — location / time"
+              }
+            ],
+            [
+              {
+                "text": "सम्बोधन — direct address"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open the full Grammar Reference",
+              "href": "#grammarReference"
+            },
+            {
+              "text": " for declension patterns, verb tables and alternative sentence frames."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "मन्दं मन्दं नुदति पवनः (Meghadūta 1.9)",
+          "iast": "mandaṃ mandaṃ nudati pavanaḥ",
+          "meaning": "Gently, gently the breeze urges you onward (Āmreḍita repetition)",
+          "pairs": [
+            {
+              "dev": "मन्दं मन्दम्",
+              "gloss": "doubled adverb indicates gradualness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-conversation",
+      "title": "Conversational Sanskrit · काव्यविषये चर्चा",
+      "intro": "Discuss a poem, its imagery and your interpretation using complete sentences.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "संवादः · Talking about a poem"
+        },
+        {
+          "type": "example",
+          "dev": "भवता मेघदूतं पठितम्?",
+          "meaning": "Have you read the Meghadūta? (polite masculine form)",
+          "extra": [
+            {
+              "text": "आम्, मया कालिदासस्य काव्यं पठितम्।",
+              "dev": true
+            },
+            {
+              "text": "Yes, I have read Kālidāsa’s poem.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "काव्ये मेघः कस्य दूतः भवति?",
+          "meaning": "Whose messenger is the cloud in the poem?",
+          "extra": [
+            {
+              "text": "मेघः यक्षस्य दूतः भवति।",
+              "dev": true
+            },
+            {
+              "text": "The cloud becomes the yakṣa’s messenger.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Grammar:",
+              "bold": true
+            },
+            {
+              "text": " मया is instrumental; पठितम् is a past passive participle in a construction with instrumental agent. कस्य is genitive interrogative. यक्षस्य expresses possession/relationship."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Discussion prompt:",
+              "bold": true
+            },
+            {
+              "text": " मेघस्य वर्णनं भवतः रोचते वा? — Do you like the description of the cloud?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l8-reading-expansion",
+      "title": "Meghadūta 1.1: the opening image",
+      "intro": "कालिदासः · मेघदूतम् १.१",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Authentic source text · GRETIL, based on S. K. De / V. Raghavan edition:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "कश्चित् कान्ताविरहगुरुणा स्वाधिकारात्प्रमत्तः",
+              "dev": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "शापेनास्तङ्गमितमहिमा वर्षभोग्येण भर्तुः ।",
+              "dev": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "यक्षश्चक्रे जनकतनयास्नानपुण्योदकेषु",
+              "dev": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "स्निग्धच्छायातरुषु वसतिं रामगिर्याश्रमेषु ॥",
+              "dev": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "kaścit kāntāvirahaguruṇā svādhikārāt pramattaḥ\nśāpenāstaṃgamitamahimā varṣabhogyeṇa bhartuḥ |\nyakṣaś cakre janakatanayāsnānapuṇyodakeṣu\nsnigdhacchāyātaruṣu vasatiṃ rāmagiryāśrameṣu ||"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Study gloss:",
+              "bold": true
+            },
+            {
+              "text": " A certain yakṣa, negligent in his duty because of the weight of separation from his beloved, had his glory diminished by his lord’s year-long curse; he made his dwelling in the hermitages of Rāmagiri, whose waters were sanctified by Sītā’s bathing and whose trees gave pleasant shade."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Grammar focus:",
+              "bold": true
+            },
+            {
+              "text": " कान्ताविरहगुरुणा (instrumental singular compound); स्वाधिकारात् (ablative singular); शापेन (instrumental singular); यक्षः (nominative singular); वसतिम् (accusative singular object); आश्रमेषु (locative plural). Source: "
+            },
+            {
+              "text": "GRETIL text and edition notes",
+              "href": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यक्षः रामगिर्याश्रमेषु वसतिं चक्रे। (Meghadūta 1.1 Anvaya)",
+          "iast": "yakṣaḥ rāmagiryāśrameṣu vasatiṃ cakre.",
+          "meaning": "The Yakṣa made his dwelling in the hermitages of Rāmagiri.",
+          "pairs": [
+            {
+              "dev": "यक्षः",
+              "gloss": "subject (Prathamā)"
+            },
+            {
+              "dev": "वसतिम् चक्रे",
+              "gloss": "made his abode (Liṭ Perfect of √कृ)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कान्ताविरहगुरुणा स्वाधिकारात् प्रमत्तः",
+          "iast": "kāntāvirahaguruṇā svādhikārāt pramattaḥ",
+          "meaning": "Negligent of his duty, [punished] by a curse heavy through separation from his beloved",
+          "pairs": [
+            {
+              "dev": "प्रमत्तः",
+              "gloss": "takes ablative स्वाधिकारात् ('careless of one's post')"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl8-l8q01",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "What is the first useful step when approaching a long classical sentence?",
+      "options": [
+        "Translate every word in printed order",
+        "Locate finite verbs and clause boundaries",
+        "Ignore compounds",
+        "Find only the subject"
+      ],
+      "answer": 1,
+      "explanation": "Finite verbs and clause boundaries reveal the sentence structure."
+    },
+    {
+      "id": "lvl8-l8q02",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "What is a vigraha?",
+      "options": [
+        "A prose expansion explaining a compound",
+        "A verb tense",
+        "A metre",
+        "A pronoun"
+      ],
+      "answer": 0,
+      "explanation": "Vigraha states the relationship between the members of a compound."
+    },
+    {
+      "id": "lvl8-l8q03",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "राजपुत्रः is commonly expanded as:",
+      "options": [
+        "राजा पुत्रः",
+        "राज्ञः पुत्रः",
+        "राज्ञा पुत्रः",
+        "राजे पुत्रः"
+      ],
+      "answer": 1,
+      "explanation": "राज्ञः पुत्रः means the son of the king."
+    },
+    {
+      "id": "lvl8-l8q04",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "नीलकमलम् is a typical example of:",
+      "options": [
+        "द्वन्द्व",
+        "बहुव्रीहि",
+        "कर्मधारय",
+        "अव्ययीभाव"
+      ],
+      "answer": 2,
+      "explanation": "Both members describe the same lotus: a blue lotus."
+    },
+    {
+      "id": "lvl8-l8q05",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "रामलक्ष्मणौ most naturally expresses:",
+      "options": [
+        "Rama and Lakshmana",
+        "Rama’s Lakshmana",
+        "A person whose Lakshmana is Rama",
+        "A place"
+      ],
+      "answer": 0,
+      "explanation": "A dvandva compound coordinates its members."
+    },
+    {
+      "id": "lvl8-l8q06",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "पीताम्बरः can describe:",
+      "options": [
+        "A yellow garment only",
+        "One whose garment is yellow",
+        "A yellow flower",
+        "A king’s son"
+      ],
+      "answer": 1,
+      "explanation": "The compound can be bahuvrīhi: one who has a yellow garment."
+    },
+    {
+      "id": "lvl8-l8q07",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In वनमध्ये, the sense is:",
+      "options": [
+        "inside the forest",
+        "from the forest",
+        "towards the forest",
+        "without the forest"
+      ],
+      "answer": 0,
+      "explanation": "मध्ये with a genitive or compound expresses “in the middle of”."
+    },
+    {
+      "id": "lvl8-l8q08",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "The main verb is important because it:",
+      "options": [
+        "always comes first",
+        "anchors the clause and its arguments",
+        "is optional in every sentence",
+        "determines the script"
+      ],
+      "answer": 1,
+      "explanation": "The finite verb anchors the clause and helps identify its subject and complements."
+    },
+    {
+      "id": "lvl8-l8q09",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In गुरुणा उक्तं वचनम्, गुरुणा is:",
+      "options": [
+        "nominative",
+        "accusative",
+        "instrumental",
+        "locative"
+      ],
+      "answer": 2,
+      "explanation": "The instrumental marks the agent in this passive construction."
+    },
+    {
+      "id": "lvl8-l8q10",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "श्रुत्वा generally means:",
+      "options": [
+        "while hearing",
+        "having heard",
+        "will hear",
+        "is heard"
+      ],
+      "answer": 1,
+      "explanation": "The absolutive expresses an action completed before the main action."
+    },
+    {
+      "id": "lvl8-l8q11",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "गच्छन्तः is a:",
+      "options": [
+        "present active participle",
+        "past passive participle",
+        "infinitive",
+        "finite past verb"
+      ],
+      "answer": 0,
+      "explanation": "It is a present active participle, masculine nominative plural in this context."
+    },
+    {
+      "id": "lvl8-l8q12",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "आगतः in युवकः आगतः is:",
+      "options": [
+        "present participle",
+        "past passive participle used adjectivally",
+        "infinitive",
+        "indeclinable"
+      ],
+      "answer": 1,
+      "explanation": "आगतः qualifies युवकः and means “having come/arrived”."
+    },
+    {
+      "id": "lvl8-l8q13",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "प्राप्तुम् most often expresses:",
+      "options": [
+        "purpose or intention",
+        "completed past action",
+        "negation",
+        "comparison"
+      ],
+      "answer": 0,
+      "explanation": "The infinitive in -तुम् commonly expresses purpose or intended action."
+    },
+    {
+      "id": "lvl8-l8q14",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In यदा…तदा, the relationship is:",
+      "options": [
+        "cause and denial",
+        "when…then",
+        "although…nevertheless",
+        "either…or"
+      ],
+      "answer": 1,
+      "explanation": "यदा…तदा forms a temporal correlative pair."
+    },
+    {
+      "id": "lvl8-l8q15",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "यदि…तर्हि expresses:",
+      "options": [
+        "condition and result",
+        "comparison",
+        "reported speech",
+        "possession"
+      ],
+      "answer": 0,
+      "explanation": "The pair means “if…then”."
+    },
+    {
+      "id": "lvl8-l8q16",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "यतः…ततः commonly expresses:",
+      "options": [
+        "time",
+        "cause and consequence",
+        "coordination",
+        "location"
+      ],
+      "answer": 1,
+      "explanation": "The pair links a reason with its consequence."
+    },
+    {
+      "id": "lvl8-l8q17",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "यद्यपि…तथापि means:",
+      "options": [
+        "if…then",
+        "when…then",
+        "although…nevertheless",
+        "as…so"
+      ],
+      "answer": 2,
+      "explanation": "This is a concessive correlative construction."
+    },
+    {
+      "id": "lvl8-l8q18",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "What does इति often mark in reported speech?",
+      "options": [
+        "The end or boundary of quoted thought/words",
+        "A plural noun",
+        "The subject",
+        "A past tense"
+      ],
+      "answer": 0,
+      "explanation": "इति marks the quoted or reported expression."
+    },
+    {
+      "id": "lvl8-l8q19",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In “सः … इति अमन्यत”, अमन्यत means:",
+      "options": [
+        "he went",
+        "he thought",
+        "he gave",
+        "he saw"
+      ],
+      "answer": 1,
+      "explanation": "अमन्यत is a form of मन्यते: he thought/considered."
+    },
+    {
+      "id": "lvl8-l8q20",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "Which is a reporting verb?",
+      "options": [
+        "मन्यते",
+        "नीलः",
+        "वनम्",
+        "तत्र"
+      ],
+      "answer": 0,
+      "explanation": "मन्यते means thinks or considers."
+    },
+    {
+      "id": "lvl8-l8q21",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "A pronoun antecedent should be identified using:",
+      "options": [
+        "proximity alone",
+        "agreement and context",
+        "alphabetical order",
+        "word length"
+      ],
+      "answer": 1,
+      "explanation": "Gender, number, case and discourse meaning all help resolve reference."
+    },
+    {
+      "id": "lvl8-l8q22",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "तस्य most commonly means:",
+      "options": [
+        "to him",
+        "by him",
+        "of him / his",
+        "in him"
+      ],
+      "answer": 2,
+      "explanation": "तस्य is genitive or dative singular depending on context; commonly “his/of him”."
+    },
+    {
+      "id": "lvl8-l8q23",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "तेन can mean, depending on context:",
+      "options": [
+        "by/with that or him",
+        "to those",
+        "of these",
+        "from where"
+      ],
+      "answer": 0,
+      "explanation": "तेन is instrumental singular and its referent depends on context."
+    },
+    {
+      "id": "lvl8-l8q24",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "इव signals:",
+      "options": [
+        "negation",
+        "comparison",
+        "purpose",
+        "condition"
+      ],
+      "answer": 1,
+      "explanation": "इव means “like/as” and introduces comparison."
+    },
+    {
+      "id": "lvl8-l8q25",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In चन्द्र इव मुखम्, the comparison is:",
+      "options": [
+        "face like the moon",
+        "moon in the face",
+        "face from the moon",
+        "moon sees the face"
+      ],
+      "answer": 0,
+      "explanation": "इव compares the face with the moon."
+    },
+    {
+      "id": "lvl8-l8q26",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "A good anvaya should:",
+      "options": [
+        "remove subordinate clauses",
+        "make grammatical relations clear",
+        "change the tense",
+        "omit repeated words"
+      ],
+      "answer": 1,
+      "explanation": "Anvaya rearranges words for clarity without changing relationships or meaning."
+    },
+    {
+      "id": "lvl8-l8q27",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "A natural translation should preserve:",
+      "options": [
+        "only the nouns",
+        "agency, tense, negation and clause relations",
+        "only the main verb",
+        "word order exactly"
+      ],
+      "answer": 1,
+      "explanation": "These grammatical features carry essential meaning."
+    },
+    {
+      "id": "lvl8-l8q28",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "Instrumental with कारणार्थ often indicates:",
+      "options": [
+        "cause or means",
+        "direct object",
+        "possession",
+        "destination"
+      ],
+      "answer": 0,
+      "explanation": "An instrumental may express cause or means, depending on context."
+    },
+    {
+      "id": "lvl8-l8q29",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In प्रजाहिते रतः, रतः means:",
+      "options": [
+        "devoted/engaged",
+        "destroyed",
+        "forgotten",
+        "sent"
+      ],
+      "answer": 0,
+      "explanation": "रतः is a participial adjective meaning engaged or devoted."
+    },
+    {
+      "id": "lvl8-l8q30",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "हस्तलिखितानि ग्रन्थानि: हस्तलिखितानि agrees with ग्रन्थानि in:",
+      "options": [
+        "gender, number and case",
+        "person and tense",
+        "voice only",
+        "nothing"
+      ],
+      "answer": 0,
+      "explanation": "The adjective-like participle agrees with the neuter nominative/accusative plural noun."
+    },
+    {
+      "id": "lvl8-l8q31",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "अध्ययनार्थम् means:",
+      "options": [
+        "because of study",
+        "for the purpose of study",
+        "after studying",
+        "without study"
+      ],
+      "answer": 1,
+      "explanation": "अर्थम् compounds express purpose: for the sake/purpose of study."
+    },
+    {
+      "id": "lvl8-l8q32",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "छात्रेभ्यः is:",
+      "options": [
+        "dative plural",
+        "instrumental singular",
+        "genitive plural",
+        "nominative plural"
+      ],
+      "answer": 0,
+      "explanation": "The ending -ेभ्यः can mark dative or ablative plural; here “to the students”."
+    },
+    {
+      "id": "lvl8-l8q33",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "दृष्ट्वा in a narrative usually signals:",
+      "options": [
+        "an action prior to the main verb",
+        "a future command",
+        "a passive agent",
+        "a comparison"
+      ],
+      "answer": 0,
+      "explanation": "The absolutive commonly links a prior action to the main finite verb."
+    },
+    {
+      "id": "lvl8-l8q34",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "A participial phrase should be attached to:",
+      "options": [
+        "the noun or action its form and meaning support",
+        "the nearest punctuation mark",
+        "every noun in the sentence",
+        "the final word"
+      ],
+      "answer": 0,
+      "explanation": "Agreement and semantic fit determine its relationship."
+    },
+    {
+      "id": "lvl8-l8q35",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "What is the best way to handle an unfamiliar compound?",
+      "options": [
+        "Guess from the first member",
+        "Identify members and test a vigraha in context",
+        "Skip the whole sentence",
+        "Treat it as a verb"
+      ],
+      "answer": 1,
+      "explanation": "Analyse its members and relationship, then check the clause context."
+    },
+    {
+      "id": "lvl8-l8q36",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "A narrative reference chain helps track:",
+      "options": [
+        "pronouns and their antecedents",
+        "only verb endings",
+        "metre",
+        "sandhi rules alone"
+      ],
+      "answer": 0,
+      "explanation": "Reference tracking maintains continuity across sentences."
+    },
+    {
+      "id": "lvl8-l8q37",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "Which pair expresses “as…so”?",
+      "options": [
+        "यथा…तथा",
+        "यदा…तदा",
+        "यतः…ततः",
+        "यद्यपि…तथापि"
+      ],
+      "answer": 0,
+      "explanation": "यथा…तथा expresses correspondence: as…so."
+    },
+    {
+      "id": "lvl8-l8q38",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In a passive construction, the agent may appear in:",
+      "options": [
+        "instrumental",
+        "locative only",
+        "vocative",
+        "ablative only"
+      ],
+      "answer": 0,
+      "explanation": "The instrumental commonly marks the agent in Sanskrit passive constructions."
+    },
+    {
+      "id": "lvl8-l8q39",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "The best translation workflow is:",
+      "options": [
+        "natural English first without parsing",
+        "parse, make anvaya, draft literal meaning, then natural translation",
+        "replace every word with a dictionary meaning",
+        "omit compounds"
+      ],
+      "answer": 1,
+      "explanation": "A staged workflow protects grammatical accuracy and produces fluent English."
+    },
+    {
+      "id": "lvl8-l8q40",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "When the context does not support a compound analysis, you should:",
+      "options": [
+        "force the first interpretation",
+        "reconsider the vigraha and clause role",
+        "ignore the ending",
+        "change the text"
+      ],
+      "answer": 1,
+      "explanation": "Compound interpretation must fit the syntax and meaning of the passage."
+    },
+    {
+      "id": "lvl8-l8q41",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In Meghadūta 1.1, which expression gives the main action of the yakṣa?",
+      "options": [
+        "कान्ताविरहगुरुणा",
+        "वसतिं चक्रे",
+        "शापेन",
+        "रामगिर्याश्रमेषु"
+      ],
+      "answer": 1,
+      "explanation": "वसतिं चक्रे ('made a dwelling') is the main verbal expression."
+    },
+    {
+      "id": "lvl8-l8q42",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In Meghadūta 1.1, रामगिर्याश्रमेषु expresses:",
+      "options": [
+        "Instrumental means",
+        "Ablative cause",
+        "Locative place",
+        "Accusative object"
+      ],
+      "answer": 2,
+      "explanation": "The locative plural indicates where the yakṣa made his dwelling."
+    },
+    {
+      "id": "lvl8-l8q43",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In Abhijñānaśākuntalam 1.11, प्रतिसंहर is:",
+      "options": [
+        "A past tense, third person",
+        "An imperative, second person singular",
+        "An infinitive",
+        "A past passive participle"
+      ],
+      "answer": 1,
+      "explanation": "प्रतिसंहर is a लोट् imperative addressed to Duṣyanta."
+    },
+    {
+      "id": "lvl8-l8q44",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "What is the function of आर्तत्राणाय in Abhijñānaśākuntalam 1.11?",
+      "options": [
+        "Locative of place",
+        "Genitive possession",
+        "Dative of purpose",
+        "Instrumental agent"
+      ],
+      "answer": 2,
+      "explanation": "The dative expresses the purpose for which the weapon exists: protection of those in distress."
+    },
+    {
+      "id": "lvl8-l8q45",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "Which source form is supplied for the selected Svapnavāsavadattam passage in this reader?",
+      "options": [
+        "Devanāgarī only",
+        "IAST transliteration",
+        "A modern Sanskrit paraphrase",
+        "A reconstructed Vedic text"
+      ],
+      "answer": 1,
+      "explanation": "The cited GRETIL record supplies this passage in IAST transliteration; the reader explicitly preserves that and does not fabricate a Devanāgarī conversion."
+    },
+    {
+      "id": "lvl8-l8q46",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In the Bhāsa passage, which plural verb agrees with hariṇaḥ?",
+      "options": [
+        "caranti",
+        "samṛddhaviṭapāḥ",
+        "bahvāśrayaḥ",
+        "dhūmaḥ"
+      ],
+      "answer": 0,
+      "explanation": "hariṇaḥ is the plural subject of caranti."
+    },
+    {
+      "id": "lvl8-l8-extra-q1",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "नीलोत्पलम् means what?",
+      "options": [
+        "Blue lotus",
+        "White horse",
+        "King’s son",
+        "Moon-faced"
+      ],
+      "answer": 0,
+      "explanation": "नीलोत्पलम् is blue lotus."
+    },
+    {
+      "id": "lvl8-l8-extra-q2",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "What is a key clue in poetic word order?",
+      "options": [
+        "Agreement endings",
+        "English word order",
+        "Line length alone",
+        "Punctuation only"
+      ],
+      "answer": 0,
+      "explanation": "Agreement helps connect separated modifiers and nouns."
+    },
+    {
+      "id": "lvl8-l8-extra-q3",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "राजपुत्रः means what?",
+      "options": [
+        "King’s son",
+        "Blue lotus",
+        "Forest path",
+        "Cloud messenger"
+      ],
+      "answer": 0,
+      "explanation": "राजपुत्रः is king’s son."
+    },
+    {
+      "id": "lvl8-l8-extra-q4",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "In the constructed example, what is the finite verb?",
+      "options": [
+        "अपश्यत्",
+        "सुन्दराणि",
+        "वनमध्ये",
+        "बालः"
+      ],
+      "answer": 0,
+      "explanation": "अपश्यत् is the finite past verb."
+    },
+    {
+      "id": "lvl8-l8-extra-q5",
+      "level": 8,
+      "levelTitle": "Level 08 · Classical Reading: Kālidāsa & Bhāsa",
+      "tier": "advanced",
+      "topicTag": "Samāsa",
+      "question": "Should compound type be assigned from surface form alone?",
+      "options": [
+        "No, context matters",
+        "Yes, always",
+        "Only by syllable count",
+        "Only by translation"
+      ],
+      "answer": 0,
+      "explanation": "Compound analysis depends on syntax and semantics in context."
+    }
+  ],
+  "passages": [
+    {
+      "id": "hermit",
+      "title": "The sage and the visitor",
+      "levelLabel": "Classical reading · guided",
+      "dev": "वनस्य मध्ये प्राचीनः आश्रमः आसीत्। तत्र तपः कुर्वन् एकः वृद्धः मुनिः निवसति स्म। एकदा दूरदेशात् आगतः कश्चित् युवकः ज्ञानं प्राप्तुम् आश्रमम् अगच्छत्। मुनिना सः सत्कृतः। विनयेन उपविष्टः युवकः अवदत्— “भगवन्, कथं मनुष्यः शान्तिम् अवाप्नोति?” इति। मुनिः स्मितपूर्वकम् अवदत्— “यदा मनः संयम्यते, तदा शान्तिः जायते।” गुरोः वचनं श्रुत्वा सः युवकः कृतज्ञतया प्रणनाम।",
+      "iast": "vanasya madhye prācīnaḥ āśramaḥ āsīt. tatra tapaḥ kurvan ekaḥ vṛddhaḥ muniḥ nivasati sma. ekadā dūradeśāt āgataḥ kaścit yuvakaḥ jñānaṃ prāptum āśramam agacchat. muninā saḥ satkṛtaḥ. vinayena upaviṣṭaḥ yuvakaḥ avadat— “bhagavan, kathaṃ manuṣyaḥ śāntim avāpnoti?” iti. muniḥ smitapūrvakam avadat— “yadā manaḥ saṃyamyate, tadā śāntiḥ jāyate.” guroḥ vacanaṃ śrutvā saḥ yuvakaḥ kṛtajñatayā praṇanāma.",
+      "words": [
+        [
+          "आश्रमः",
+          "hermitage"
+        ],
+        [
+          "तपः कुर्वन्",
+          "practising austerities"
+        ],
+        [
+          "दूरदेशात्",
+          "from a distant country"
+        ],
+        [
+          "प्राप्तुम्",
+          "in order to obtain"
+        ],
+        [
+          "सत्कृतः",
+          "honoured; welcomed"
+        ],
+        [
+          "विनयेन",
+          "with humility"
+        ],
+        [
+          "संयम्यते",
+          "is restrained"
+        ],
+        [
+          "कृतज्ञतया",
+          "with gratitude"
+        ]
+      ],
+      "translation": "In the middle of a forest there was an ancient hermitage. There lived an old sage who was practising austerities. Once, a young man who had come from a distant country went to the hermitage in order to obtain knowledge. The sage welcomed him. The young man, seated respectfully, said, “Revered sir, how does a person attain peace?” The sage said with a smile, “When the mind is restrained, then peace arises.” Having heard the teacher’s words, the young man bowed with gratitude.",
+      "question": "Where was the hermitage situated?",
+      "answer": "तपः कुर्वन् — present active participle qualifying मुनिः | आगतः — past passive participle qualifying युवकः",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "king",
+      "title": "The king who listened",
+      "levelLabel": "Classical reading · guided",
+      "dev": "एकस्मिन् नगरे न्यायप्रियः राजा राज्यं पालयति स्म। प्रजाः सुखेन वसन्ति स्म, तथापि राजा प्रतिदिनं तासां स्थितिं ज्ञातुम् इच्छति स्म। एकदा वेशं परिवर्त्य सः नगरस्य मार्गेषु अटितवान्। तत्र कृषकं दुःखितं दृष्ट्वा तस्य कारणम् अपृच्छत्। कृषकः अवदत्— “वृष्ट्यभावेन क्षेत्राणि शुष्काणि जातानि।” इति। तद् वचनं श्रुत्वा राजा मन्त्रिभिः सह मन्त्रणां कृत्वा जलाशयान् निर्मापयितुं निश्चितवान्। किञ्चित्कालानन्तरं ग्रामेषु जलं सुलभम् अभवत्। प्रजाहिते रतः राजा सर्वैः प्रशंसितः।",
+      "iast": "ekasmin nagare nyāyapriyaḥ rājā rājyaṃ pālayati sma. prajāḥ sukhena vasanti sma, tathāpi rājā pratidinaṃ tāsāṃ sthitiṃ jñātum icchati sma. ekadā veśaṃ parivartya saḥ nagarasya mārgeṣu aṭitavān. tatra kṛṣakaṃ duḥkhitaṃ dṛṣṭvā tasya kāraṇam apṛcchat. kṛṣakaḥ avadat— “vṛṣṭyabhāvena kṣetrāṇi śuṣkāṇi jātāni.” iti. tad vacanaṃ śrutvā rājā mantribhiḥ saha mantraṇāṃ kṛtvā jalāśayān nirmāpayituṃ niścitavān. kiñcitkālānantaraṃ grāmeṣu jalaṃ sulabham abhavat. prajāhite rataḥ rājā sarvaiḥ praśaṃsitaḥ.",
+      "words": [
+        [
+          "न्यायप्रियः",
+          "fond of justice"
+        ],
+        [
+          "प्रजाः",
+          "subjects; people"
+        ],
+        [
+          "वेशं परिवर्त्य",
+          "having changed his appearance"
+        ],
+        [
+          "अटितवान्",
+          "wandered"
+        ],
+        [
+          "वृष्ट्यभावेन",
+          "because of lack of rain"
+        ],
+        [
+          "जलाशयान्",
+          "reservoirs"
+        ],
+        [
+          "निर्मापयितुम्",
+          "to cause to be built"
+        ],
+        [
+          "प्रजाहिते रतः",
+          "devoted to people’s welfare"
+        ]
+      ],
+      "translation": "In a certain city a justice-loving king ruled the kingdom. The people lived happily, yet the king wished every day to know their condition. Once, having changed his appearance, he wandered through the city streets. Seeing a distressed farmer there, he asked the reason. The farmer said, “Because of the lack of rain, the fields have become dry.” Having heard those words and having consulted with his ministers, the king decided to have reservoirs built. After some time water became readily available in the villages. The king, devoted to the welfare of the people, was praised by all.",
+      "question": "What kind of king ruled the city?",
+      "answer": "ज्ञातुम् — infinitive expressing desire/purpose | परिवर्त्य — absolutive, prior action",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "library",
+      "title": "The manuscript in the library",
+      "levelLabel": "Classical reading · independent",
+      "dev": "नगरस्य पुरातनायां पुस्तकशालायां बहूनि हस्तलिखितानि ग्रन्थानि सुरक्षितानि आसन्। तेषु एकः ग्रन्थः अत्यन्तं दुर्लभः आसीत्। ग्रन्थपालः प्रतिदिनं तस्य रक्षणं करोति स्म। एकदा अध्ययनार्थम् आगताः छात्राः तं ग्रन्थं द्रष्टुम् ऐच्छन्। ग्रन्थपालः अवदत्— “यः सावधानतया पठति, स एव ज्ञानस्य वास्तविकं मूल्यं जानाति।” इति। ततः सः स्वच्छहस्तेन पत्राणि उद्घाट्य छात्रेभ्यः दर्शितवान्। अक्षराणि अस्पष्टानि आसन्, तथापि अनुभवी आचार्यः तानि पठित्वा अर्थम् अवगच्छत्। छात्राः विस्मयेन तस्य व्याख्यानम् अशृण्वन्।",
+      "iast": "nagarasya purātanāyāṃ pustakaśālāyāṃ bahūni hastilikhitāni granthāni surakṣitāni āsan. teṣu ekaḥ granthaḥ atyantaṃ durlabhaḥ āsīt. granthapālaḥ pratidinaṃ tasya rakṣaṇaṃ karoti sma. ekadā adhyayanārtham āgatāḥ chātrāḥ taṃ granthaṃ draṣṭum aiṣan. granthapālaḥ avadat— “yaḥ sāvadhānatayā paṭhati, sa eva jñānasya vāstavikaṃ mūlyaṃ jānāti.” iti. tataḥ saḥ svacchahastena patrāṇi udghāṭya chātrebhyaḥ darśitavān. akṣarāṇi aspaṣṭāni āsan, tathāpi anubhavī ācāryaḥ tāni paṭhitvā artham avagacchat. chātrāḥ vismayena tasya vyākhyānam aśṛṇvan.",
+      "words": [
+        [
+          "पुस्तकशाला",
+          "library"
+        ],
+        [
+          "हस्तलिखितानि",
+          "handwritten"
+        ],
+        [
+          "ग्रन्थपालः",
+          "librarian"
+        ],
+        [
+          "अध्ययनार्थम्",
+          "for the purpose of study"
+        ],
+        [
+          "द्रष्टुम्",
+          "to see"
+        ],
+        [
+          "सावधानतया",
+          "attentively"
+        ],
+        [
+          "पत्राणि",
+          "leaves; pages"
+        ],
+        [
+          "विस्मयेन",
+          "with wonder"
+        ]
+      ],
+      "translation": "In the city’s old library many handwritten books were preserved. Among them one manuscript was extremely rare. The librarian protected it every day. Once students who had come to study wished to see that book. The librarian said, “Only the person who reads attentively knows the true value of knowledge.” Then, with clean hands, he opened the leaves and showed them to the students. The letters were unclear; nevertheless, an experienced teacher read them and understood the meaning. The students listened to his explanation with wonder.",
+      "question": "Where were the manuscripts kept?",
+      "answer": "पुरातनायां पुस्तकशालायाम् — locative singular phrase | हस्तलिखितानि — past passive participle agreeing with नपुंसकलिङ्ग plural ग्रन्थानि",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "journey",
+      "title": "A journey through the mountains",
+      "levelLabel": "Classical reading · challenge",
+      "dev": "वसन्तकाले यात्रिकाः पर्वतान् द्रष्टुं ग्रामात् निर्गतवन्तः। मार्गे घनैः वृक्षैः आच्छादितं वनं दृष्ट्वा ते विश्रान्तिम् अकुर्वन्। तदा मेघाः आकाशे समागताः, शनैः वर्षा च आरब्धा। मार्गः पङ्किलः जातः इति ज्ञात्वा मार्गदर्शकः अन्यं पन्थानम् उपादिशत्। तेन दर्शितेन मार्गेण गच्छन्तः यात्रिकाः सुरक्षितं स्थानम् अप्राप्नुवन्, अपितु समीपस्थं ग्रामम् अपि प्राप्तवन्तः। ग्रामवासिभिः आतिथ्येन सत्कृताः ते रात्रौ तत्र अवसन्। प्रातःकाले वर्षा निवृत्ता इति दृष्ट्वा पुनः यात्राम् आरभन्त।",
+      "iast": "vasantakāle yātrikāḥ parvatān draṣṭuṃ grāmāt nirgatavantaḥ. mārge ghanaiḥ vṛkṣaiḥ ācchāditaṃ vanaṃ dṛṣṭvā te viśrāntim akurvan. tadā meghāḥ ākāśe samāgatāḥ, śanaiḥ varṣā ca ārabdhā. mārgaḥ paṅkilaḥ jātaḥ iti jñātvā mārgadarśakaḥ anyaṃ panthānam upādiśat. tena darśitena mārgeṇa gacchantaḥ yātrikāḥ surakṣitaṃ sthānam aprāpnuvan, api tu samīpasthaṃ grāmam api prāptavantaḥ. grāmavāsibhiḥ ātithyena satkṛtāḥ te rātrau tatra avasan. prātaḥkāle varṣā nivṛttā iti dṛṣṭvā punaḥ yātrām ārabhanta.",
+      "words": [
+        [
+          "यात्रिकाः",
+          "travellers"
+        ],
+        [
+          "निर्गतवन्तः",
+          "set out"
+        ],
+        [
+          "आच्छादितम्",
+          "covered"
+        ],
+        [
+          "विश्रान्तिम्",
+          "rest"
+        ],
+        [
+          "पङ्किलः",
+          "muddy"
+        ],
+        [
+          "मार्गदर्शकः",
+          "guide"
+        ],
+        [
+          "उपादिशत्",
+          "recommended; instructed"
+        ],
+        [
+          "ग्रामवासिभिः",
+          "by the villagers"
+        ],
+        [
+          "निवृत्ता",
+          "ceased; stopped"
+        ]
+      ],
+      "translation": "In spring the travellers set out from the village to see the mountains. On the way, having seen a forest covered with dense trees, they rested. Then clouds gathered in the sky and rain slowly began. Knowing that the road had become muddy, the guide recommended another path. Travelling along the path shown by him, the travellers reached a safe place and also arrived at a nearby village. Welcomed hospitably by the villagers, they stayed there at night. In the morning, seeing that the rain had stopped, they began their journey again.",
+      "question": "Why did the travellers leave the village?",
+      "answer": "द्रष्टुम् — infinitive of purpose | दृष्ट्वा — absolutive",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "meghaduta11",
+      "title": "Meghadūta 1.1 · The exiled yakṣa",
+      "levelLabel": "Kālidāsa · Classical mahākāvya · Pūrvamegha 1.1",
+      "dev": "कश्चित् कान्ताविरहगुरुणा स्वाधिकारात्प्रमत्तः\nशापेनास्तङ्गमितमहिमा वर्षभोग्येण भर्तुः ।\nयक्षश्चक्रे जनकतनयास्नानपुण्योदकेषु\nस्निग्धच्छायातरुषु वसतिं रामगिर्याश्रमेषु ॥",
+      "iast": "kaścit kāntāvirahaguruṇā svādhikārāt pramattaḥ\nśāpenāstaṅgamitamahimā varṣabhogyeṇa bhartuḥ |\nyakṣaś cakre janakatanayāsnānapuṇyodakeṣu\nsnigdhacchāyātaruṣu vasatiṃ rāmagiryāśrameṣu ||",
+      "words": [
+        [
+          "कश्चित्",
+          "a certain one; nominative singular masculine"
+        ],
+        [
+          "कान्ताविरहगुरुणा",
+          "by the heaviness of separation from his beloved; instrumental singular"
+        ],
+        [
+          "स्वाधिकारात्",
+          "from his own duty / charge; ablative singular"
+        ],
+        [
+          "प्रमत्तः",
+          "negligent, heedless; past passive participle, nominative singular"
+        ],
+        [
+          "शापेन",
+          "by a curse; instrumental singular"
+        ],
+        [
+          "अस्तङ्गमितमहिमा",
+          "whose glory had been brought low; compound"
+        ],
+        [
+          "वर्षभोग्येण",
+          "to be endured for a year; instrumental singular agreeing with शापेन"
+        ],
+        [
+          "भर्तुः",
+          "of the lord / master; genitive singular"
+        ],
+        [
+          "यक्षः",
+          "yakṣa; nominative singular"
+        ],
+        [
+          "वसतिम्",
+          "dwelling; accusative singular"
+        ],
+        [
+          "रामगिर्याश्रमेषु",
+          "in the hermitages of Rāmagiri; locative plural"
+        ]
+      ],
+      "translation": "A certain yakṣa, negligent in his duty because of the weight of separation from his beloved, had his splendour diminished by his lord's curse, which was to be endured for a year. He made his dwelling in the hermitages of Rāmagiri, among trees with pleasant shade and waters made sacred by the bathing of Janaka's daughter.",
+      "question": "Identify the main subject and the main verbal expression.",
+      "answer": "कश्चित् यक्षः — The main subject is कश्चित् यक्षः; the adjective कश्चित् agrees with यक्षः. | कान्ताविरहगुरुणा — Instrumental singular; expresses the cause or burden associated with the yakṣa's negligence.",
+      "note": "Kālidāsa, Meghadūta, Pūrvamegha 1.1; Sanskrit text checked against Sanskrit Documents.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "meghaduta12",
+      "title": "Meghadūta 1.2 · The cloud appears",
+      "levelLabel": "Kālidāsa · Classical mahākāvya · Pūrvamegha 1.2",
+      "dev": "तस्मिन्नद्रौ कतिचिदबलाविप्रयुक्तः स कामी\nनीत्वा मासान् कनकवलयभ्रंशरिक्तप्रकोष्ठः ।\nआषाढस्य प्रथमदिवसे मेघमाश्लिष्टसानुं\nवप्रक्रीडापरिणतगजप्रेक्षणीयं ददर्श ॥",
+      "iast": "tasminn adrau katicid abalāviprayuktaḥ sa kāmī\nnītvā māsān kanakavalayabhraṃśariktaprakoṣṭhaḥ |\nāṣāḍhasya prathamadivase megham āśliṣṭasānuṃ\nvaprakrīḍāpariṇatagajaprekṣaṇīyaṃ dadarśa ||",
+      "words": [
+        [
+          "तस्मिन् अद्रौ",
+          "on that mountain; locative singular"
+        ],
+        [
+          "अबलाविप्रयुक्तः",
+          "separated from his wife; nominative singular masculine"
+        ],
+        [
+          "कामी",
+          "the lovesick one; nominative singular"
+        ],
+        [
+          "नीत्वा",
+          "having spent / passed; absolutive"
+        ],
+        [
+          "मासान्",
+          "months; accusative plural"
+        ],
+        [
+          "कनकवलयभ्रंशरिक्तप्रकोष्ठः",
+          "whose wrist was empty due to the loss of a golden bracelet; compound"
+        ],
+        [
+          "आषाढस्य प्रथमदिवसे",
+          "on the first day of Āṣāḍha; locative expression"
+        ],
+        [
+          "मेघम्",
+          "cloud; accusative singular"
+        ],
+        [
+          "ददर्श",
+          "saw; perfect, third person singular"
+        ]
+      ],
+      "translation": "On that mountain, the lovesick yakṣa, separated from his wife for some months and with his wrist empty because his golden bracelet had slipped away, saw on the first day of Āṣāḍha a cloud embracing the mountain peak, looking like an elephant playfully rubbing against an embankment.",
+      "question": "What is the finite verb, and what is its subject?",
+      "answer": "स कामी — Subject of ददर्श; सः is represented by स before क. | नीत्वा मासान् — क्त्वान्त absolutive नीत्वा relates the preceding period of separation to the main action.",
+      "note": "Kālidāsa, Meghadūta, Pūrvamegha 1.2; reading follows the Sanskrit Documents text, with normalised spacing.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "shakuntala11",
+      "title": "Abhijñānaśākuntalam · Act 1, verse 11",
+      "levelLabel": "Kālidāsa · Sanskrit drama · Prathamo'ṅkaḥ",
+      "dev": "तत्साधुकृतसन्धानं प्रतिसंहर सायकम् ।\nआर्तत्राणाय वः शस्त्रं न प्रहर्तुमनागसि ॥",
+      "iast": "tat sādhukṛtasaṃdhānaṃ pratisaṃhara sāyakam |\nārtatrāṇāya vaḥ śastraṃ na prahartum anāgasi ||",
+      "words": [
+        [
+          "तत्",
+          "therefore / then; discourse connector"
+        ],
+        [
+          "साधुकृतसन्धानम्",
+          "well-fitted / carefully prepared; compound adjective"
+        ],
+        [
+          "प्रतिसंहर",
+          "withdraw; imperative, second person singular"
+        ],
+        [
+          "सायकम्",
+          "arrow; accusative singular"
+        ],
+        [
+          "आर्तत्राणाय",
+          "for the protection of the distressed; dative singular"
+        ],
+        [
+          "वः",
+          "your / for you; enclitic pronoun"
+        ],
+        [
+          "शस्त्रम्",
+          "weapon; nominative singular neuter"
+        ],
+        [
+          "प्रहर्तुम्",
+          "to strike; infinitive"
+        ],
+        [
+          "अनागसि",
+          "on the guiltless / one who is not at fault; locative singular"
+        ]
+      ],
+      "translation": "Therefore, withdraw the arrow that has been carefully fitted to the bow. Your weapon is meant to protect the distressed, not to strike the guiltless.",
+      "question": "Identify the imperative verb and its person and number.",
+      "answer": "प्रतिसंहर — लोट्, मध्यमपुरुष, एकवचन; an imperative command. | सायकम् — Accusative object of प्रतिसंहर.",
+      "note": "Kālidāsa, Abhijñānaśākuntalam, Act 1, verse 11; Sanskrit Documents transcription.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "bhasa_svapna",
+      "title": "Svapnavāsavadattam · Act 1, verse 12",
+      "levelLabel": "Bhāsa · Sanskrit drama · First act · IAST source transcription",
+      "dev": "",
+      "iast": "visrabdhaṃ hariṇāś caranty acakitā deśāgatapratyayā vṛkṣāḥ puṣpaphalaiḥ samṛddhaviṭapāḥ sarve dayārakṣitāḥ |\nbhūyiṣṭhaṃ kapilāni gokuladhanāny akṣetravatyo diśo niḥsandigdham idaṃ dhūmo hi bahvāśrayaḥ ||",
+      "words": [
+        [
+          "visrabdham",
+          "confidently, without fear"
+        ],
+        [
+          "hariṇaḥ",
+          "deer; nominative plural"
+        ],
+        [
+          "acakitāḥ",
+          "unafraid; nominative plural"
+        ],
+        [
+          "vṛkṣāḥ",
+          "trees; nominative plural"
+        ],
+        [
+          "puṣpaphalaiḥ",
+          "with flowers and fruits; instrumental plural"
+        ],
+        [
+          "samṛddhaviṭapāḥ",
+          "having richly flourishing branches; nominative plural"
+        ],
+        [
+          "dayārakṣitāḥ",
+          "protected by compassion; nominative plural"
+        ],
+        [
+          "gokuladhanāni",
+          "whose wealth is cattle herds; neuter plural compound"
+        ],
+        [
+          "akṣetravatyaḥ diśaḥ",
+          "directions without fields; nominative plural feminine"
+        ],
+        [
+          "dhūmaḥ",
+          "smoke; nominative singular"
+        ]
+      ],
+      "translation": "The deer move about without fear; the trees, reassured by the place, are richly laden with flowers and fruits, all protected by compassion. The cattle herds are mostly tawny; the directions show no cultivated fields; and the smoke is unmistakably supported by many fires. These are signs of a hermitage.",
+      "question": "List two signs that the speaker uses to identify a hermitage.",
+      "answer": "hariṇāḥ ... caranti — The passage opens with a plural subject and finite verb: 'deer move about'. | vṛkṣāḥ ... samṛddhaviṭapāḥ — Nominative plural agreement between the trees and their descriptive compound.",
+      "note": "Bhāsa, Svapnavāsavadattam, Act 1, passage BhSv_1.12; IAST transcription from GRETIL. Devanāgarī has not been supplied here.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "pancatantra11",
+      "title": "Pañcatantra · Mitrabheda 1.1",
+      "levelLabel": "Classical fable · source text (IAST)",
+      "dev": "",
+      "iast": "vardhamāno mahān snehaḥ siṃha-go-vṛṣayor vane |\npiśunenātilubdhena jambukena vināśitaḥ ||",
+      "words": [
+        [
+          "vardhamānaḥ",
+          "growing, increasing; nominative singular masculine"
+        ],
+        [
+          "mahān snehaḥ",
+          "great affection/friendship; nominative singular"
+        ],
+        [
+          "siṃha-go-vṛṣayoḥ",
+          "of the lion and the bull; genitive dual compound"
+        ],
+        [
+          "vane",
+          "in the forest; locative singular"
+        ],
+        [
+          "piśunena",
+          "by a slanderous person; instrumental singular"
+        ],
+        [
+          "atilubdhena",
+          "by an exceedingly greedy one; instrumental singular"
+        ],
+        [
+          "jambukena",
+          "by a jackal; instrumental singular"
+        ],
+        [
+          "vināśitaḥ",
+          "destroyed; past passive participle, nominative singular"
+        ]
+      ],
+      "translation": "A great friendship between a lion and a bull, growing in the forest, was destroyed by a malicious and greedy jackal.",
+      "question": "What is the grammatical number of siṃha-go-vṛṣayoḥ?",
+      "answer": "siṃha-go-vṛṣayoḥ — Genitive dual: the friendship belongs to / exists between the lion and bull. | vane — Locative singular gives the setting.",
+      "note": "Pañcatantra, Mitrabheda, opening verse. Electronic text based on Ramchandra Jha, Vidyabhavan Sanskrit Grantha Mala 17, 6th ed. (1991); variants occur across editions.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "hitopadesha11",
+      "title": "Hitopadeśa · Mitralābha 1.1",
+      "levelLabel": "Classical fable literature · source text (IAST)",
+      "dev": "",
+      "iast": "kāvya-śāstra-vinodena kālo gacchati dhīmatām |\nvyasanena tu mūrkhāṇāṃ nidrayā kalahena vā ||",
+      "words": [
+        [
+          "kāvya-śāstra-vinodena",
+          "through enjoyment of poetry and treatises; instrumental singular"
+        ],
+        [
+          "kālaḥ",
+          "time; nominative singular"
+        ],
+        [
+          "gacchati",
+          "goes, passes; present, 3rd singular"
+        ],
+        [
+          "dhīmatām",
+          "of the wise; genitive plural"
+        ],
+        [
+          "vyasanena",
+          "through vice / addiction; instrumental singular"
+        ],
+        [
+          "mūrkhāṇām",
+          "of fools; genitive plural"
+        ],
+        [
+          "nidrayā",
+          "by sleep; instrumental singular"
+        ],
+        [
+          "kalahena",
+          "by quarrel; instrumental singular"
+        ]
+      ],
+      "translation": "The time of the wise passes in the enjoyment of poetry and treatises; that of fools, however, passes in vice, sleep, or quarrel.",
+      "question": "Find the subject and finite verb.",
+      "answer": "kālaḥ gacchati — Subject–verb agreement: nominative singular subject and 3rd person singular verb. | dhīmatām / mūrkhāṇām — Genitive plurals: ‘of the wise’ and ‘of fools’.",
+      "note": "Nārāyaṇa, Hitopadeśa, Mitralābha 1.1. Text and translation reference: Pramāṇa digital text; compare GRETIL’s Hitopadeśa listing.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "meghaduta13",
+      "title": "Kālidāsa · Meghadūta 1.3",
+      "levelLabel": "Authentic classical poetry · advanced guided reading",
+      "dev": "",
+      "iast": "tasya sthitvā katham api puraḥ ketakādhānahetor\nantarbāṣpaś ciram anucaro rājarājasya dadhyau |\nmeghāloke bhavati sukhino 'py anyathāvṛtti cetaḥ\nkaṇṭhāśleṣapraṇayini jane kiṃ punar dūrasaṃsthe ||",
+      "words": [
+        [
+          "sthitvā",
+          "having stood · absolutive"
+        ],
+        [
+          "anucaraḥ",
+          "attendant · nominative singular"
+        ],
+        [
+          "dadhyau",
+          "pondered · perfect, third singular"
+        ],
+        [
+          "meghāloke",
+          "at the sight of a cloud · locative"
+        ],
+        [
+          "cetaḥ",
+          "mind · neuter"
+        ],
+        [
+          "dūrasaṃsthe",
+          "being far away · locative"
+        ]
+      ],
+      "translation": "Having somehow stood before the cloud, the attendant of the Lord of the Yakṣas pondered for a long time, holding back tears. At the sight of a cloud even the mind of a happy person changes; how much more so when the beloved, eager for an embrace, is far away.",
+      "question": "Which form is the finite verb in this verse?",
+      "answer": "sthitvā — Absolutive; a non-finite form, not the main finite verb. | dadhyau — Perfect tense, third-person singular; main finite verb.",
+      "note": "GRETIL text, based on S. K. De / V. Raghavan edition. IAST source transcription.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "meghaduta14",
+      "title": "Kālidāsa · Meghadūta 1.4",
+      "levelLabel": "Authentic classical poetry · advanced guided reading",
+      "dev": "",
+      "iast": "pratyāsanne nabhasi dayitājīvitālambanārthī\njīmūtena svakuśalamayīṃ hārayiṣyan pravṛttim |\nsa pratyagraiḥ kuṭajakusumaiḥ kalpitārghāya tasmai\nprītaḥ prītipramukhavacanaṃ svāgataṃ vyājahāra ||",
+      "words": [
+        [
+          "pratyāsanne",
+          "having drawn near · locative form"
+        ],
+        [
+          "nabhasi",
+          "in the sky · locative singular"
+        ],
+        [
+          "jīmūtena",
+          "by/through the cloud · instrumental singular"
+        ],
+        [
+          "hārayiṣyan",
+          "intending to cause to be conveyed · future active participle"
+        ],
+        [
+          "pravṛttim",
+          "news/report · accusative singular"
+        ],
+        [
+          "vyājahāra",
+          "spoke/uttered · perfect, third singular"
+        ]
+      ],
+      "translation": "As the sky drew near, wishing to send through the cloud news that would sustain his beloved’s life, he gladly welcomed it with words beginning in affection, after preparing an offering of fresh kuṭaja flowers.",
+      "question": "Identify the main finite verb.",
+      "answer": "pratyāsanne nabhasi — Locative framing; the sky is described as having drawn near. | hārayiṣyan — Future active participle agreeing with the masculine subject.",
+      "note": "GRETIL text, based on S. K. De / V. Raghavan edition. IAST source transcription.",
+      "isConstructedLearnerExample": false
+    }
+  ]
+}

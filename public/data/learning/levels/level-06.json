@@ -1,0 +1,1895 @@
+{
+  "level": 6,
+  "id": "level-06",
+  "tier": "intermediate",
+  "title": "Level 06 · Sentence Analysis & Anvaya",
+  "sanskritSubtitle": "कारकसम्बन्धः · अन्वयक्रमः",
+  "description": "Map six Kārakas, correlate relative clauses (यत्... तत्...), and reorder metrical verses into clear prose Anvaya.",
+  "lessons": [
+    {
+      "id": "l6-01",
+      "title": "From noun cases to sentence roles",
+      "intro": "A case ending shows a grammatical relationship; kāraka analysis asks how a participant relates to the action expressed by the verb.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "कारक (kāraka)",
+              "bold": true
+            },
+            {
+              "text": " is a traditional way of describing the semantic relation of a nominal expression to the action or verbal process. Case endings ("
+            },
+            {
+              "text": "विभक्ति",
+              "bold": true
+            },
+            {
+              "text": ") are important clues, but kāraka and vibhakti are not simply identical: one is a relation to the action, the other is an inflectional form."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "रामः फलम् खादति।",
+          "iast": "rāmaḥ phalam khādati.",
+          "extra": [
+            {
+              "text": "रामः",
+              "bold": true
+            },
+            {
+              "text": " — the one who eats (agent); "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — what is eaten (object); "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — eats."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start every sentence by locating its finite verb. Then ask: who performs the action? What is affected? With what? To whom? From where? Where?"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Important:",
+              "bold": true
+            },
+            {
+              "text": " The same vibhakti can express different meanings in different contexts. Do not assign a kāraka by case ending alone."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "सः अङ्गुल्या मार्गं दर्शयति।",
+          "iast": "saḥ aṅgulyā mārgaṃ darśayati.",
+          "meaning": "He points out the path with his finger.",
+          "pairs": [
+            {
+              "dev": "अङ्गुल्या",
+              "gloss": "Karaṇa (instrument: Tṛtīyā)"
+            },
+            {
+              "dev": "मार्गम्",
+              "gloss": "Karma (object: Dvitīyā)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-02",
+      "title": "The main kārakas",
+      "intro": "Learn the core participant roles and the questions that help identify them.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Traditional grammar commonly explains six kārakas. Use the following questions as a first reading aid:"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "heading": "कर्ता · kartā",
+              "sub": "Who acts? · रामः पठति — Rāma reads."
+            },
+            {
+              "heading": "कर्म · karma",
+              "sub": "What is acted upon? · रामः पुस्तकं पठति — Rāma reads a book."
+            },
+            {
+              "heading": "करण · karaṇa",
+              "sub": "By/with what means? · लेखनीया लिखति — writes with a pen."
+            },
+            {
+              "heading": "सम्प्रदान · sampradāna",
+              "sub": "To/for whom? · बालकाय फलम् ददाति — gives fruit to the child."
+            },
+            {
+              "heading": "अपादान · apādāna",
+              "sub": "From where/what? · वृक्षात् पत्रं पतति — a leaf falls from a tree."
+            },
+            {
+              "heading": "अधिकरण · adhikaraṇa",
+              "sub": "Where/in what? · गृहे वसति — lives in the house."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "These are semantic roles in relation to an action. Sanskrit grammar also recognises relations that do not fit a simple one-word English question, so consult the sentence context."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "राजा विप्राय गां ददाति।",
+          "iast": "rājā viprāya gāṃ dadāti.",
+          "meaning": "The king gives a cow to the scholar.",
+          "pairs": [
+            {
+              "dev": "राजा",
+              "gloss": "Kartā (agent)"
+            },
+            {
+              "dev": "विप्राय",
+              "gloss": "Sampradāna (recipient)"
+            },
+            {
+              "dev": "गाम्",
+              "gloss": "Karma (given object)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गङ्गा हिमालयात् प्रवहति, सागरे च पतति।",
+          "iast": "gaṅgā himālayāt pravahati, sāgare ca patati.",
+          "meaning": "The Gaṅgā flows from the Himālaya and enters the ocean.",
+          "pairs": [
+            {
+              "dev": "हिमालयात्",
+              "gloss": "Apādāna (point of separation)"
+            },
+            {
+              "dev": "सागरे",
+              "gloss": "Adhikaraṇa (locus)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-03",
+      "title": "Vibhakti is not the same as kāraka",
+      "intro": "Separate the visible case form from the role it expresses.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "विभक्ति",
+              "bold": true
+            },
+            {
+              "text": " is the inflectional case form of a noun or pronoun. "
+            },
+            {
+              "text": "कारक",
+              "bold": true
+            },
+            {
+              "text": " names a participant relation to the verbal action. The two systems are closely connected in teaching, but should not be collapsed into one."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Form",
+            "Common use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "प्रथमा",
+              "often agent / subject",
+              "रामः पठति"
+            ],
+            [
+              "द्वितीया",
+              "often object / goal of motion",
+              "पुस्तकं पठति"
+            ],
+            [
+              "तृतीया",
+              "often instrument / means",
+              "लेखनीया लिखति"
+            ],
+            [
+              "चतुर्थी",
+              "often recipient / purpose",
+              "बालकाय ददाति"
+            ],
+            [
+              "पञ्चमी",
+              "often source / separation",
+              "ग्रामात् आगच्छति"
+            ],
+            [
+              "सप्तमी",
+              "often location",
+              "गृहे वसति"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "These are common patterns, not exclusive meanings. Genitive and other uses may express relationships outside the core kāraka list. A single form may have more than one syntactic or semantic function."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "रामेण रावणः हतः (Passive: कर्ता in 3rd, कर्म in 1st!)",
+          "iast": "rāmeṇa rāvaṇaḥ hataḥ",
+          "meaning": "Rāvaṇa was slain by Rāma.",
+          "pairs": [
+            {
+              "dev": "रामेण",
+              "gloss": "Tṛtīyā expresses the Kartā (agent) in passive voice"
+            },
+            {
+              "dev": "रावणः",
+              "gloss": "Prathamā expresses the Karma (object)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "शिष्यः गुरुं पृच्छति vs. गुरुः शिष्यं पृच्छति",
+          "iast": "śiṣyaḥ guruṃ pṛcchati vs. guruḥ śiṣyaṃ pṛcchati",
+          "meaning": "Meaning flips completely based on Vibhakti endings",
+          "pairs": [
+            {
+              "dev": "Prathamā vs. Dvitīyā",
+              "gloss": "case ending—not word order—decides Kāraka role"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-04",
+      "title": "Agreement: gender, number and person",
+      "intro": "Use agreement to connect words even when they are separated in the sentence.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Agreement provides clues that help a reader connect a subject and predicate. Finite verbs agree with their subject in "
+            },
+            {
+              "text": "person",
+              "bold": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "number",
+              "bold": true
+            },
+            {
+              "text": ". Adjectives and participles may agree with the nouns they qualify in gender, number and case."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः पठति। बालकौ पठतः। बालकाः पठन्ति।",
+          "extra": [
+            {
+              "text": "One boy reads · two boys read · boys read. The verb ending changes with number."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सुन्दरः बालकः। सुन्दरी बालिका। सुन्दरं फलम्।",
+          "extra": [
+            {
+              "text": "The adjective सुन्दर changes to agree with masculine, feminine and neuter nouns."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "When a sentence is long, mark the endings first. Matching number and gender can help identify which words belong together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-05",
+      "title": "Adjectives and modifiers",
+      "intro": "Identify which word a descriptive form qualifies and how it agrees.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "An adjective usually qualifies a noun and agrees with it in gender, number and case. A modifier may appear before or after the noun; Sanskrit word order is flexible, so agreement is often more reliable than position."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः सुन्दरं पुष्पं पश्यति।",
+          "iast": "bālakaḥ sundaraṃ puṣpaṃ paśyati.",
+          "extra": [
+            {
+              "text": "The boy sees a beautiful flower. "
+            },
+            {
+              "text": "सुन्दरं",
+              "bold": true
+            },
+            {
+              "text": " agrees with neuter accusative "
+            },
+            {
+              "text": "पुष्पम्",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Adverbs and indeclinables do not decline like adjectives. For example, शीघ्रम् can mean “quickly”; it modifies the action rather than agreeing with a noun."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "स्वच्छं शीतलं जलं पिबामः।",
+          "iast": "svacchaṃ śītalaṃ jalaṃ pibāmaḥ.",
+          "meaning": "We drink pure, cool water.",
+          "pairs": [
+            {
+              "dev": "स्वच्छम् · शीतलम्",
+              "gloss": "both adjectives agree with neuter accusative जलम्"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-06",
+      "title": "Sanskrit word order and the finite verb",
+      "intro": "Do not assume English word order; use endings and the verb to find the structure.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sanskrit often uses Subject–Object–Verb order, but word order is relatively flexible. Case endings, agreement, particles and context help establish the relationships."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "रामः सीतां पश्यति। सीतां रामः पश्यति।",
+          "extra": [
+            {
+              "text": "Both can mean “Rāma sees Sītā”; the emphasis or discourse context may differ. The accusative ending in सीताम् marks the object, while रामः is nominative."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reading strategy: locate the finite verb; identify its person and number; find a compatible subject; then use case endings to identify objects and other complements. Only after that, interpret emphasis and word order."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अपि वृद्धः मुनिः प्रतिदिनं ग्रन्थान् अपठत्।",
+          "iast": "api vṛddhaḥ muniḥ pratidinaṃ granthān apaṭhat.",
+          "meaning": "Even the aged sage studied texts every day.",
+          "pairs": [
+            {
+              "dev": "अपठत्",
+              "gloss": "locating finite verb first anchors every noun around it"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-07",
+      "title": "Anvaya: restore prose order",
+      "intro": "Rearrange verse or compact word order into a clear prose sequence.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "अन्वय (anvaya)",
+              "bold": true
+            },
+            {
+              "text": " is the syntactic connection and, in study practice, the rearrangement of words into a clear prose order. It helps show which words connect and how the sentence is understood."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वनं रामः गच्छति।",
+          "extra": [
+            {
+              "text": "रामः वनं गच्छति।",
+              "dev": true
+            },
+            {
+              "text": "Both express “Rāma goes to the forest.” The second order is a convenient prose arrangement: subject + destination + verb."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "A practical anvaya routine"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Locate the finite verb."
+              }
+            ],
+            [
+              {
+                "text": "Find the subject using verb agreement and case form."
+              }
+            ],
+            [
+              {
+                "text": "Identify the object, destination, instrument, recipient or source."
+              }
+            ],
+            [
+              {
+                "text": "Attach adjectives and genitives to the nouns they qualify."
+              }
+            ],
+            [
+              {
+                "text": "Rearrange into a clear prose order without changing the grammatical relationships."
+              }
+            ],
+            [
+              {
+                "text": "Translate only after the connections are clear."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वासुदेवसुतं देवं कंसचाणूरमर्दनम् । ... वन्दे कृष्णं जगद्गुरुम् ॥",
+          "iast": "vāsudevasutaṃ devaṃ ... vande kṛṣṇaṃ jagadgurum ||",
+          "meaning": "Anvaya: (अहम्) ... कृष्णं जगद्गुरुं वन्दे।",
+          "pairs": [
+            {
+              "dev": "वन्दे",
+              "gloss": "1st Sg. Ātmanepada main verb ('I bow to')"
+            },
+            {
+              "dev": "कृष्णम्",
+              "gloss": "main object preceded by agreeing accusative epithets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-08",
+      "title": "Sentence analysis step by step",
+      "intro": "Apply morphology, agreement and kāraka roles to a complete sentence.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Analyse the sentence "
+            },
+            {
+              "text": "बालकः लेखन्या पत्रं लिखति",
+              "bold": true
+            },
+            {
+              "text": " (“The boy writes a letter with a pen”)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "extra": [
+            {
+              "text": "लिखति",
+              "bold": true
+            },
+            {
+              "text": "finite verbthird person, singular, present"
+            },
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": "कर्ताnominative singular; agent"
+            },
+            {
+              "text": "पत्रम्",
+              "bold": true
+            },
+            {
+              "text": "कर्मaccusative singular; what is written"
+            },
+            {
+              "text": "लेखन्या",
+              "bold": true
+            },
+            {
+              "text": "करणinstrumental singular; means"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Notice how the verb is the anchor. The case forms then explain the roles of the other words. The English translation may use prepositions that are not separate Sanskrit words."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यदा मेघः वर्षति तदा मयूरः नृत्यति।",
+          "iast": "yadā meghaḥ varṣati tadā mayūraḥ nṛtyati.",
+          "meaning": "When the cloud rains, then the peacock dances.",
+          "pairs": [
+            {
+              "dev": "यदा ... तदा",
+              "gloss": "relative-correlative temporal pair linking two finite clauses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-09",
+      "title": "Clauses and connectors",
+      "intro": "Recognise how simple clauses combine to form longer prose.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A longer Sanskrit sentence may contain more than one finite verb and therefore more than one clause. Look for finite verbs, conjunctions, relative-correlative pairs and participial constructions."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यदा वर्षा भवति तदा कृषकाः हृष्यन्ति।",
+          "iast": "yadā varṣā bhavati tadā kṛṣakāḥ hṛṣyanti.",
+          "extra": [
+            {
+              "text": "When rain occurs, then farmers rejoice. "
+            },
+            {
+              "text": "यदा … तदा",
+              "bold": true
+            },
+            {
+              "text": " forms a “when … then” relationship."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "रामः पठति च सीता लिखति च।",
+          "extra": [
+            {
+              "text": "Rāma reads and Sītā writes. The particle च coordinates expressions; repeated use can connect clauses."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For a multi-clause sentence, first analyse each clause separately, then identify the connector and the relationship between clauses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-10",
+      "title": "Integrated prose reading and comprehension",
+      "intro": "Use all the tools from Levels 1–6 to read a short passage.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Read this short passage. First identify the verbs, then connect the nouns and modifiers, and finally write the anvaya and meaning."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "एकस्मिन् ग्रामे रामः नाम बालकः वसति। सः प्रतिदिनं विद्यालयं गच्छति। विद्यालये सः संस्कृतं पठति। तस्य गुरुः सरलानि वाक्यानि लिखति। रामः तानि वाक्यानि पठित्वा अर्थं जानाति।",
+          "iast": "ekasmin grāme rāmaḥ nāma bālakaḥ vasati. saḥ pratidinaṃ vidyālayaṃ gacchati. vidyālaye saḥ saṃskṛtaṃ paṭhati. tasya guruḥ saralāni vākyāni likhati. rāmaḥ tāni vākyāni paṭhitvā arthaṃ jānāti.",
+          "extra": [
+            {
+              "text": "Meaning:",
+              "bold": true
+            },
+            {
+              "text": " In a certain village lives a boy named Rāma. He goes to school every day. At school he studies Sanskrit. His teacher writes simple sentences. Having read those sentences, Rāma understands the meaning."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Comprehension prompts"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Where does Rāma live?"
+              }
+            ],
+            [
+              {
+                "text": "Where does he go every day?"
+              }
+            ],
+            [
+              {
+                "text": "What does he study?"
+              }
+            ],
+            [
+              {
+                "text": "Who writes simple sentences?"
+              }
+            ],
+            [
+              {
+                "text": "What does Rāma understand after reading?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Grammar focus:",
+              "bold": true
+            },
+            {
+              "text": " ग्रामे and विद्यालये are locative forms; विद्यालयम् is the destination; संस्कृतम् is the object of पठति; तस्य expresses “his”; तानि agrees with neuter plural वाक्यानि; पठित्वा is an absolutive form meaning “having read”."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "विद्या ददाति विनयं, विनयाद् याति पात्रताम्।",
+          "iast": "vidyā dadāti vinayaṃ, vinayād yāti pātratām.",
+          "meaning": "Knowledge gives humility; from humility one attains worthiness. (Hitopadeśa)",
+          "pairs": [
+            {
+              "dev": "विनयात्",
+              "gloss": "Pañcamī (from humility)"
+            },
+            {
+              "dev": "पात्रताम्",
+              "gloss": "Dvitīyā (worthiness)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-extra-1",
+      "title": "Analyse a sentence with two clauses",
+      "intro": "Identify verbs, participants and clause boundaries.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Worked sentence · constructed practice"
+        },
+        {
+          "type": "example",
+          "dev": "यदा वर्षा भवति तदा कृषकः क्षेत्रे कार्यं करोति।",
+          "iast": "yadā varṣā bhavati tadā kṛṣakaḥ kṣetre kāryaṃ karoti.",
+          "extra": [
+            {
+              "text": "Verbs:",
+              "bold": true
+            },
+            {
+              "text": " भवति, करोति. "
+            },
+            {
+              "text": "Time relation:",
+              "bold": true
+            },
+            {
+              "text": " यदा … तदा … (“when … then …”). "
+            },
+            {
+              "text": "Subject of main clause:",
+              "bold": true
+            },
+            {
+              "text": " कृषकः. "
+            },
+            {
+              "text": "Location:",
+              "bold": true
+            },
+            {
+              "text": " क्षेत्रे."
+            },
+            {
+              "text": "Read each clause first, then connect them through the paired adverbs."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यत्र धर्मः वर्तते, तत्र विजयः अस्ति।",
+          "iast": "yatra dharmaḥ vartate, tatra vijayaḥ asti.",
+          "meaning": "Where dharma abides, there victory is.",
+          "pairs": [
+            {
+              "dev": "यत्र ... तत्र",
+              "gloss": "locative relative-correlative clauses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-extra-2",
+      "title": "Participles as sentence modifiers",
+      "intro": "Recognise a participle agreeing with a noun.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Worked examples · constructed practice"
+        },
+        {
+          "type": "example",
+          "dev": "हसन् बालकः धावति।",
+          "iast": "hasan bālakaḥ dhāvati.",
+          "extra": [
+            {
+              "text": "The laughing boy runs. हसन् is a present active participle agreeing with बालकः."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "लिखितं पत्रं पठामि।",
+          "iast": "likhitaṃ patraṃ paṭhāmi.",
+          "extra": [
+            {
+              "text": "I read the written letter. लिखितम् is a past passive participle agreeing with पत्रम्."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Check gender, number and case agreement between the participle and the noun it qualifies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Grammar reference · quick identification"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start with the finite verb (तिङन्तम्).",
+              "bold": true
+            },
+            {
+              "text": " A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "extra": [
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " — masculine, nominative singular, subject. "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — neuter, accusative singular, object. "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — finite verb, third-person singular present."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gender clues (learn the dictionary gender)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुल्लिङ्गम्: देवः, बालकः, गुरुः"
+              }
+            ],
+            [
+              {
+                "text": "स्त्रीलिङ्गम्: लता, बालिका, नदी"
+              }
+            ],
+            [
+              {
+                "text": "नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Eight vibhaktis · quick function"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "प्रथमा — subject"
+              }
+            ],
+            [
+              {
+                "text": "द्वितीया — direct object / goal in common motion constructions"
+              }
+            ],
+            [
+              {
+                "text": "तृतीया — instrument / means / accompaniment"
+              }
+            ],
+            [
+              {
+                "text": "चतुर्थी — recipient / beneficiary"
+              }
+            ],
+            [
+              {
+                "text": "पञ्चमी — source / separation"
+              }
+            ],
+            [
+              {
+                "text": "षष्ठी — possession / relation"
+              }
+            ],
+            [
+              {
+                "text": "सप्तमी — location / time"
+              }
+            ],
+            [
+              {
+                "text": "सम्बोधन — direct address"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open the full Grammar Reference",
+              "href": "#grammarReference"
+            },
+            {
+              "text": " for declension patterns, verb tables and alternative sentence frames."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कस्मात् कारणात् सः न आगतः?",
+          "iast": "kasmāt kāraṇāt saḥ na āgataḥ?",
+          "meaning": "For what reason did he not come?",
+          "pairs": [
+            {
+              "dev": "कस्मात् कारणात्",
+              "gloss": "Pañcamī expressing cause (हेतुः)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-conversation",
+      "title": "Conversational Sanskrit · अनुभववर्णनम्",
+      "intro": "Describe what happened and explain actions using connected sentences.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "संवादः · Talking about yesterday"
+        },
+        {
+          "type": "example",
+          "dev": "ह्यः त्वं कुत्र अगच्छः?",
+          "iast": "hyaḥ tvaṃ kutra agacchaḥ?",
+          "meaning": "Where did you go yesterday?",
+          "extra": [
+            {
+              "text": "ह्यः अहं पुस्तकालयम् अगच्छम्।",
+              "dev": true
+            },
+            {
+              "text": "Yesterday I went to the library.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तत्र अहं मित्रेण सह पुस्तकं अपठम्।",
+          "meaning": "There I read a book with a friend."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Grammar focus:",
+              "bold": true
+            },
+            {
+              "text": " अगच्छम् is first-person singular imperfect; अगच्छः is second-person singular imperfect. मित्रेण is instrumental singular and सह expresses accompaniment. पुस्तकालयम् is accusative as goal of motion."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Reframe:",
+              "bold": true
+            },
+            {
+              "text": " मित्रेण सह अहं पुस्तकालयम् अगच्छम्। — “With a friend, I went to the library.” The constituent order changes emphasis; case marking preserves roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l6-reading-expansion",
+      "title": "Read a finite verb and a non-finite form",
+      "intro": "तिङन्त-कृदन्तभेदः · verbal forms",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Constructed pair:",
+              "bold": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "रामः वनं गच्छति। वनं गत्वा सः विश्राम्यति।",
+              "dev": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Meaning:",
+              "bold": true
+            },
+            {
+              "text": " Rāma goes to the forest. Having gone to the forest, he rests."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "गच्छति is finite (tiṅanta); गत्वा is an absolutive (avyaya-like non-finite verbal form), not the finite verb. विश्राम्यति is finite. Use this distinction when parsing narrative prose."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "फलानि आदाय बालकः गृहम् आगतवान्।",
+          "iast": "phalāni ādāya bālakaḥ gṛham āgatavān.",
+          "meaning": "Having taken the fruits, the boy returned home.",
+          "pairs": [
+            {
+              "dev": "आदाय",
+              "gloss": "non-finite Lyap gerund (prior action)"
+            },
+            {
+              "dev": "आगतवान्",
+              "gloss": "finite past participle verb (main action)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पुस्तकं पठन् सः आनन्दम् अनुभवति।",
+          "iast": "pustakaṃ paṭhan saḥ ānandam anubhavati.",
+          "meaning": "While reading the book, he experiences joy.",
+          "pairs": [
+            {
+              "dev": "पठन्",
+              "gloss": "Śatṛ present participle ('while reading')"
+            },
+            {
+              "dev": "अनुभवति",
+              "gloss": "main finite verb"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl6-l6q01",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What does kāraka describe?",
+      "options": [
+        "A noun's gender",
+        "A participant's relation to the verbal action",
+        "A verb tense",
+        "A metre"
+      ],
+      "answer": 1,
+      "explanation": "Kāraka describes the relation of a participant to the action."
+    },
+    {
+      "id": "lvl6-l6q02",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What does vibhakti refer to?",
+      "options": [
+        "An inflectional case form",
+        "A compound type",
+        "A verbal root",
+        "A conjunction"
+      ],
+      "answer": 0,
+      "explanation": "Vibhakti is the case inflection of a nominal form."
+    },
+    {
+      "id": "lvl6-l6q03",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Are kāraka and vibhakti exactly the same?",
+      "options": [
+        "Yes, always",
+        "No; one is a role relation and the other an inflectional form",
+        "Only in the plural",
+        "Only in poetry"
+      ],
+      "answer": 1,
+      "explanation": "They are related but conceptually distinct."
+    },
+    {
+      "id": "lvl6-l6q04",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "In रामः फलम् खादति, which word is the finite verb?",
+      "options": [
+        "रामः",
+        "फलम्",
+        "खादति",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "खादति is the finite verb 'eats'."
+    },
+    {
+      "id": "lvl6-l6q05",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "In रामः फलम् खादति, फलम् is commonly:",
+      "options": [
+        "कर्ता",
+        "कर्म",
+        "करण",
+        "अपादान"
+      ],
+      "answer": 1,
+      "explanation": "फलम् is what is eaten, the object."
+    },
+    {
+      "id": "lvl6-l6q06",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which kāraka asks 'by/with what means'?",
+      "options": [
+        "सम्प्रदान",
+        "करण",
+        "अधिकरण",
+        "अपादान"
+      ],
+      "answer": 1,
+      "explanation": "Karaṇa is the instrument or means."
+    },
+    {
+      "id": "lvl6-l6q07",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which kāraka asks 'to/for whom'?",
+      "options": [
+        "सम्प्रदान",
+        "कर्म",
+        "कर्ता",
+        "अधिकरण"
+      ],
+      "answer": 0,
+      "explanation": "Sampradāna identifies the recipient or beneficiary."
+    },
+    {
+      "id": "lvl6-l6q08",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which kāraka commonly expresses source or separation?",
+      "options": [
+        "करण",
+        "कर्ता",
+        "अपादान",
+        "कर्म"
+      ],
+      "answer": 2,
+      "explanation": "Apādāna expresses source, separation or point of departure."
+    },
+    {
+      "id": "lvl6-l6q09",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which kāraka commonly expresses location?",
+      "options": [
+        "अधिकरण",
+        "कर्म",
+        "सम्प्रदान",
+        "करण"
+      ],
+      "answer": 0,
+      "explanation": "Adhikaraṇa expresses locus or location."
+    },
+    {
+      "id": "lvl6-l6q10",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "In गृहे वसति, गृहे commonly indicates:",
+      "options": [
+        "Instrument",
+        "Location",
+        "Recipient",
+        "Agent"
+      ],
+      "answer": 1,
+      "explanation": "गृहे is locative and indicates where one lives."
+    },
+    {
+      "id": "lvl6-l6q11",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which case often marks the agent/subject in a simple active sentence?",
+      "options": [
+        "प्रथमा",
+        "द्वितीया",
+        "तृतीया",
+        "पञ्चमी"
+      ],
+      "answer": 0,
+      "explanation": "The nominative commonly marks the subject/agent."
+    },
+    {
+      "id": "lvl6-l6q12",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which case commonly marks a direct object?",
+      "options": [
+        "प्रथमा",
+        "द्वितीया",
+        "चतुर्थी",
+        "सप्तमी"
+      ],
+      "answer": 1,
+      "explanation": "The accusative commonly marks the object."
+    },
+    {
+      "id": "lvl6-l6q13",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which case commonly marks an instrument?",
+      "options": [
+        "द्वितीया",
+        "तृतीया",
+        "षष्ठी",
+        "सप्तमी"
+      ],
+      "answer": 1,
+      "explanation": "The instrumental often marks the means."
+    },
+    {
+      "id": "lvl6-l6q14",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which case commonly marks a recipient?",
+      "options": [
+        "चतुर्थी",
+        "पञ्चमी",
+        "षष्ठी",
+        "प्रथमा"
+      ],
+      "answer": 0,
+      "explanation": "The dative commonly marks the recipient or beneficiary."
+    },
+    {
+      "id": "lvl6-l6q15",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which case commonly marks a source?",
+      "options": [
+        "प्रथमा",
+        "द्वितीया",
+        "पञ्चमी",
+        "सप्तमी"
+      ],
+      "answer": 2,
+      "explanation": "The ablative commonly marks source or separation."
+    },
+    {
+      "id": "lvl6-l6q16",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which case commonly marks location?",
+      "options": [
+        "तृतीया",
+        "चतुर्थी",
+        "षष्ठी",
+        "सप्तमी"
+      ],
+      "answer": 3,
+      "explanation": "The locative commonly marks location."
+    },
+    {
+      "id": "lvl6-l6q17",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Finite verbs agree with their subject in:",
+      "options": [
+        "Person and number",
+        "Gender only",
+        "Case only",
+        "Accent only"
+      ],
+      "answer": 0,
+      "explanation": "Finite verbs agree in person and number."
+    },
+    {
+      "id": "lvl6-l6q18",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Adjectives commonly agree with nouns in:",
+      "options": [
+        "Person only",
+        "Gender, number and case",
+        "Tense and voice",
+        "Only number"
+      ],
+      "answer": 1,
+      "explanation": "Adjectives agree with the nouns they qualify in gender, number and case."
+    },
+    {
+      "id": "lvl6-l6q19",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "बालकः पठति; बालकौ पठतः; बालकाः पठन्ति illustrates:",
+      "options": [
+        "Tense change",
+        "Number agreement",
+        "Sandhi",
+        "Compound formation"
+      ],
+      "answer": 1,
+      "explanation": "The verb endings change for singular, dual and plural."
+    },
+    {
+      "id": "lvl6-l6q20",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "सुन्दरं पुष्पम्: सुन्दरं agrees with:",
+      "options": [
+        "बालकः",
+        "पुष्पम्",
+        "पश्यति",
+        "रामः"
+      ],
+      "answer": 1,
+      "explanation": "सुन्दरं is neuter accusative singular, matching पुष्पम्."
+    },
+    {
+      "id": "lvl6-l6q21",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which statement about Sanskrit word order is best?",
+      "options": [
+        "It is always English SVO",
+        "It is flexible; endings and agreement are key clues",
+        "The verb must always be first",
+        "Case endings are unimportant"
+      ],
+      "answer": 1,
+      "explanation": "Sanskrit word order can vary; morphology helps show relationships."
+    },
+    {
+      "id": "lvl6-l6q22",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "In रामः सीतां पश्यति, सीताम् is:",
+      "options": [
+        "Nominative",
+        "Accusative",
+        "Instrumental",
+        "Locative"
+      ],
+      "answer": 1,
+      "explanation": "सीताम् is accusative and marks the object."
+    },
+    {
+      "id": "lvl6-l6q23",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What does anvaya mean in study practice?",
+      "options": [
+        "A verb conjugation chart",
+        "Syntactic connection and prose-order arrangement",
+        "A sandhi rule",
+        "A noun gender"
+      ],
+      "answer": 1,
+      "explanation": "Anvaya connects words and often rearranges verse into prose order."
+    },
+    {
+      "id": "lvl6-l6q24",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What is the best first step in sentence analysis?",
+      "options": [
+        "Translate each word immediately",
+        "Locate the finite verb",
+        "Find the longest noun",
+        "Count syllables"
+      ],
+      "answer": 1,
+      "explanation": "The finite verb is a useful anchor for the sentence."
+    },
+    {
+      "id": "lvl6-l6q25",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "After finding the finite verb, what helps identify its subject?",
+      "options": [
+        "Only word order",
+        "Verb agreement and case form",
+        "Only the English translation",
+        "The first word"
+      ],
+      "answer": 1,
+      "explanation": "Person/number agreement and case endings provide clues."
+    },
+    {
+      "id": "lvl6-l6q26",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Why are modifiers matched to nouns?",
+      "options": [
+        "To identify which noun they describe",
+        "To find the sentence tense",
+        "To remove case endings",
+        "To identify a conjunction"
+      ],
+      "answer": 0,
+      "explanation": "Agreement helps connect a modifier with its noun."
+    },
+    {
+      "id": "lvl6-l6q27",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What is a finite verb?",
+      "options": [
+        "A form marked for person/number and tense/mood",
+        "Any noun ending in -a",
+        "A compound",
+        "An indeclinable"
+      ],
+      "answer": 0,
+      "explanation": "Finite verbs show person and number and are inflected for tense/mood."
+    },
+    {
+      "id": "lvl6-l6q28",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "A sentence with two finite verbs may contain:",
+      "options": [
+        "Two clauses",
+        "No subject",
+        "Only one noun",
+        "A single compound only"
+      ],
+      "answer": 0,
+      "explanation": "Multiple finite verbs often indicate multiple clauses."
+    },
+    {
+      "id": "lvl6-l6q29",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "यदा … तदा commonly means:",
+      "options": [
+        "although … because",
+        "when … then",
+        "either … or",
+        "neither … nor"
+      ],
+      "answer": 1,
+      "explanation": "Yadā-tadā forms a when-then relation."
+    },
+    {
+      "id": "lvl6-l6q30",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "च commonly functions as:",
+      "options": [
+        "A conjunction/particle meaning and",
+        "A case ending",
+        "A verb root",
+        "A feminine suffix"
+      ],
+      "answer": 0,
+      "explanation": "च is a coordinating particle commonly meaning 'and'."
+    },
+    {
+      "id": "lvl6-l6q31",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What is the best way to analyse a multi-clause sentence?",
+      "options": [
+        "Translate it as one block without parsing",
+        "Analyse each clause, then the connector",
+        "Ignore all verbs except the last",
+        "Remove conjunctions"
+      ],
+      "answer": 1,
+      "explanation": "First analyse clauses separately, then their relationship."
+    },
+    {
+      "id": "lvl6-l6q32",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "In ग्रामे, the ending commonly indicates:",
+      "options": [
+        "Locative singular",
+        "Accusative plural",
+        "Instrumental dual",
+        "Nominative singular"
+      ],
+      "answer": 0,
+      "explanation": "ग्रामे is a locative singular form."
+    },
+    {
+      "id": "lvl6-l6q33",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "विद्यालयं गच्छति: विद्यालयम् commonly expresses:",
+      "options": [
+        "The destination of motion",
+        "The instrument",
+        "The agent",
+        "The source"
+      ],
+      "answer": 0,
+      "explanation": "The accusative can mark a goal or destination of motion."
+    },
+    {
+      "id": "lvl6-l6q34",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "तस्य commonly means:",
+      "options": [
+        "to him",
+        "from him",
+        "his/of him",
+        "by him"
+      ],
+      "answer": 2,
+      "explanation": "तस्य is a genitive singular form meaning 'his/of him'."
+    },
+    {
+      "id": "lvl6-l6q35",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "तानि in तानि वाक्यानि agrees with:",
+      "options": [
+        "गुरुः",
+        "वाक्यानि",
+        "रामः",
+        "विद्यालयम्"
+      ],
+      "answer": 1,
+      "explanation": "तानि is neuter plural and agrees with वाक्यानि."
+    },
+    {
+      "id": "lvl6-l6q36",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "पठित्वा commonly means:",
+      "options": [
+        "while reading",
+        "having read",
+        "will read",
+        "reader"
+      ],
+      "answer": 1,
+      "explanation": "पठित्वा is an absolutive/gerund meaning 'having read'."
+    },
+    {
+      "id": "lvl6-l6q37",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which sequence best describes an anvaya workflow?",
+      "options": [
+        "Verb → subject → complements → modifiers → prose order",
+        "Translation → guess → stop",
+        "Noun → metre → rhyme → translation",
+        "Adjective → alphabet → tense"
+      ],
+      "answer": 0,
+      "explanation": "This sequence builds a reliable syntactic analysis."
+    },
+    {
+      "id": "lvl6-l6q38",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Which statement is correct about case meanings?",
+      "options": [
+        "Each case has exactly one meaning",
+        "A case can express several functions depending on context",
+        "Case endings never matter",
+        "All cases are interchangeable"
+      ],
+      "answer": 1,
+      "explanation": "Case forms have multiple uses; context is essential."
+    },
+    {
+      "id": "lvl6-l6q39",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What does the sentence बालकः लेखन्या पत्रं लिखति mean?",
+      "options": [
+        "The letter writes the boy",
+        "The boy writes a letter with a pen",
+        "The boy reads a letter",
+        "The pen gives a letter"
+      ],
+      "answer": 1,
+      "explanation": "बालकः is agent, पत्रम् object, लेखन्या instrument."
+    },
+    {
+      "id": "lvl6-l6q40",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What is a good final check after proposing a sentence analysis?",
+      "options": [
+        "Check case, agreement, verb form and context",
+        "Check only the first noun",
+        "Ignore number agreement",
+        "Assume English word order"
+      ],
+      "answer": 0,
+      "explanation": "A valid analysis should fit all the grammatical clues and context."
+    },
+    {
+      "id": "lvl6-l6-extra-q1",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "In हसन् बालकः धावति, हसन् is what?",
+      "options": [
+        "Present active participle",
+        "Finite past verb",
+        "Infinitive",
+        "Indeclinable noun"
+      ],
+      "answer": 0,
+      "explanation": "हसन् is a present active participle agreeing with बालकः."
+    },
+    {
+      "id": "lvl6-l6-extra-q2",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "In लिखितं पत्रं, लिखितम् agrees with what?",
+      "options": [
+        "पत्रम्",
+        "अहम्",
+        "पठामि",
+        "No noun"
+      ],
+      "answer": 0,
+      "explanation": "लिखितम् is neuter accusative singular, agreeing with पत्रम्."
+    },
+    {
+      "id": "lvl6-l6-extra-q3",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "What should be located first in a complex sentence?",
+      "options": [
+        "Finite verbs",
+        "Only adjectives",
+        "Punctuation alone",
+        "English word order"
+      ],
+      "answer": 0,
+      "explanation": "Finite verbs help establish clause structure."
+    },
+    {
+      "id": "lvl6-l6-extra-q4",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "यदा … तदा expresses what?",
+      "options": [
+        "When … then",
+        "Although … because",
+        "If … unless",
+        "Neither … nor"
+      ],
+      "answer": 0,
+      "explanation": "यदा and तदा form a temporal pair."
+    },
+    {
+      "id": "lvl6-l6-extra-q5",
+      "level": 6,
+      "levelTitle": "Level 06 · Sentence Analysis & Anvaya",
+      "tier": "intermediate",
+      "topicTag": "Anvaya & Syntax",
+      "question": "Why is kāraka not identical to vibhakti?",
+      "options": [
+        "One is semantic relation; one is inflectional form",
+        "They are identical",
+        "Both are verb tenses",
+        "Both are meters"
+      ],
+      "answer": 0,
+      "explanation": "Kāraka describes relation to the action; vibhakti is case inflection."
+    }
+  ],
+  "passages": [
+    {
+      "id": "l6p1",
+      "title": "Bhagavad Gītā 2.47 — Syntax & Anvaya",
+      "levelLabel": "Level 6 · Canonical Verse Study",
+      "dev": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+      "iast": "karmaṇy evādhikāras te mā phaleṣu kadācana |\nmā karmaphalahetur bhūr mā te saṅgo 'stv akarmaṇi ||",
+      "anvaya": "ते अधिकारः कर्मणि एव (अस्ति), फलेषु कदाचन मा (अस्तु)। कर्मफलहेतुः मा भूः, अकर्मणि ते सङ्गः मा अस्तु।",
+      "translation": "Your jurisdiction is in action alone, never in the fruits. Let not fruit be your motive, nor let your attachment be to inaction.",
+      "words": [
+        [
+          "अधिकारः",
+          "subject (Kartā, Prathamā)"
+        ],
+        [
+          "कर्मणि",
+          "locus (Adhikaraṇa, Saptamī)"
+        ],
+        [
+          "मा भूः",
+          "prohibitive aorist: 'do not become'"
+        ]
+      ],
+      "question": "What is the main subject (Prathamā) in the opening clause?",
+      "answer": "अधिकारः (right / jurisdiction).",
+      "note": "Canonical verse from Bhagavad Gītā 2.47."
+    }
+  ]
+}

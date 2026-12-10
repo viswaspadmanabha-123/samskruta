@@ -1,0 +1,2117 @@
+{
+  "level": 2,
+  "id": "level-02",
+  "tier": "beginner",
+  "title": "Level 02 · Building Simple Sentences",
+  "sanskritSubtitle": "सरलवाक्यरचना (कर्तृ-कर्म-क्रिया)",
+  "description": "Combine subjects, direct objects, verbs, adjectives, and particles into natural Sanskrit clauses.",
+  "lessons": [
+    {
+      "id": "l2-01",
+      "title": "A sentence has a subject and an action",
+      "intro": "Recognise who or what the sentence is about, and what is happening.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A simple sentence usually tells us "
+            },
+            {
+              "text": "who is doing something",
+              "bold": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "what they are doing",
+              "bold": true
+            },
+            {
+              "text": ". In grammar, the person or thing doing the action is called the "
+            },
+            {
+              "text": "subject",
+              "bold": true
+            },
+            {
+              "text": ". The action is expressed by the "
+            },
+            {
+              "text": "verb",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "रामः पठति।",
+          "iast": "rāmaḥ paṭhati.",
+          "meaning": "Rāma reads / studies.",
+          "pairs": [
+            {
+              "dev": "रामः",
+              "gloss": "Rāma — the subject; the person doing the action."
+            },
+            {
+              "dev": "पठति",
+              "gloss": "reads / studies — the verb; the action."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For now, learn to spot the two parts. Later you will learn the formal Sanskrit terms "
+            },
+            {
+              "text": "kartṛ",
+              "italic": true
+            },
+            {
+              "text": " (agent/subject) and "
+            },
+            {
+              "text": "kriyā",
+              "italic": true
+            },
+            {
+              "text": " (action/verb), and how case endings show the relationships between words."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " रामः is not the action; पठति is not the person. A sentence becomes meaningful when the words work together."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Try it:",
+              "bold": true
+            },
+            {
+              "text": " In "
+            },
+            {
+              "text": "सीता लिखति।",
+              "dev": true
+            },
+            {
+              "text": " (Sītā writes), which word tells you the action?"
+            }
+          ],
+          "tone": "task"
+        },
+        {
+          "type": "reveal",
+          "buttonLabel": "Reveal answer",
+          "dev": "लिखति",
+          "text": "लिखति means “writes”."
+        },
+        {
+          "type": "example",
+          "dev": "बालिका हसति। गुरुः वदति।",
+          "iast": "bālikā hasati. guruḥ vadati.",
+          "meaning": "The girl laughs. The teacher speaks.",
+          "pairs": [
+            {
+              "dev": "बालिका / गुरुः",
+              "gloss": "subjects performing the action"
+            },
+            {
+              "dev": "हसति / वदति",
+              "gloss": "intransitive finite verbs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-02",
+      "title": "Word order in a simple Sanskrit sentence",
+      "intro": "Meet the common subject–object–verb order, without assuming that every sentence must follow it.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A useful starting pattern for Sanskrit is:"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "items": [
+            "SUBJECT",
+            "+",
+            "OBJECT",
+            "+",
+            "VERB"
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "iast": "bālakaḥ phalam khādati.",
+          "meaning": "The boy eats a fruit.",
+          "pairs": [
+            {
+              "dev": "बालकः",
+              "gloss": "the boy — subject"
+            },
+            {
+              "dev": "फलम्",
+              "gloss": "a fruit — object"
+            },
+            {
+              "dev": "खादति",
+              "gloss": "eats — verb"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Notice that the verb comes at the end in this example. Sanskrit has flexible word order because grammatical endings help show how words relate. For now, use subject–object–verb as a reliable practice pattern."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Do not overgeneralise:",
+              "bold": true
+            },
+            {
+              "text": " SOV is a common teaching pattern, not an unbreakable rule. Word order can change for emphasis, style, metre or context."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Try it:",
+              "bold": true
+            },
+            {
+              "text": " Put these in the usual beginner order: “Rāma / a book / reads”."
+            }
+          ],
+          "tone": "task"
+        },
+        {
+          "type": "reveal",
+          "buttonLabel": "Reveal answer",
+          "dev": "रामः पुस्तकम् पठति।",
+          "text": "रामः पुस्तकम् पठति। — Rāma reads a book."
+        },
+        {
+          "type": "example",
+          "dev": "शिष्यः गुरुम् नमति।",
+          "iast": "śiṣyaḥ gurum namati.",
+          "meaning": "The student bows to the teacher.",
+          "pairs": [
+            {
+              "dev": "शिष्यः",
+              "gloss": "Subject (Kartā)"
+            },
+            {
+              "dev": "गुरुम्",
+              "gloss": "Object (Karma)"
+            },
+            {
+              "dev": "नमति",
+              "gloss": "Verb (Kriyā)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-03",
+      "title": "Grammatical gender",
+      "intro": "Understand masculine, feminine and neuter as grammatical categories.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sanskrit nouns belong to one of three grammatical genders: "
+            },
+            {
+              "text": "masculine",
+              "bold": true
+            },
+            {
+              "text": " (पुंलिङ्ग), "
+            },
+            {
+              "text": "feminine",
+              "bold": true
+            },
+            {
+              "text": " (स्त्रीलिङ्ग) or "
+            },
+            {
+              "text": "neuter",
+              "bold": true
+            },
+            {
+              "text": " (नपुंसकलिङ्ग)."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "heading": "bālakaḥ",
+              "dev": "बालकः",
+              "sub": "MASCULINE · पुंलिङ्ग · boy"
+            },
+            {
+              "heading": "bālikā",
+              "dev": "बालिका",
+              "sub": "FEMININE · स्त्रीलिङ्ग · girl"
+            },
+            {
+              "heading": "phalam",
+              "dev": "फलम्",
+              "sub": "NEUTER · नपुंसकलिङ्ग · fruit"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Gender is a property of the noun's grammar. It often corresponds to natural sex for people and animals, but not always. Inanimate things also have grammatical gender. You must learn the gender of a noun as part of learning that word."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः पठति। बालिका लिखति। फलम् अस्ति।",
+          "iast": "bālakaḥ paṭhati. bālikā likhati. phalam asti.",
+          "meaning": "The boy reads. The girl writes. There is a fruit."
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Important:",
+              "bold": true
+            },
+            {
+              "text": " Do not decide a noun's gender from its English meaning. Learn it from a reliable dictionary or a clearly taught paradigm. The ending can offer a clue, but it is not a universal guarantee."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "नदी वहति। फलम् पतति। वृक्षः तिष्ठति।",
+          "iast": "nadī vahati. phalam patati. vṛkṣaḥ tiṣṭhati.",
+          "meaning": "The river flows (f.). The fruit falls (n.). The tree stands (m.).",
+          "pairs": [
+            {
+              "dev": "नदी",
+              "gloss": "feminine ī-stem"
+            },
+            {
+              "dev": "फलम्",
+              "gloss": "neuter a-stem"
+            },
+            {
+              "dev": "वृक्षः",
+              "gloss": "masculine a-stem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-04",
+      "title": "Three numbers: singular, dual and plural",
+      "intro": "Sanskrit has a special dual form for exactly two.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "English mainly distinguishes one and more than one. Sanskrit has "
+            },
+            {
+              "text": "three grammatical numbers",
+              "bold": true
+            },
+            {
+              "text": ":"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "heading": "Singular",
+              "sub": "एकवचनम् · one"
+            },
+            {
+              "heading": "Dual",
+              "sub": "द्विवचनम् · exactly two"
+            },
+            {
+              "heading": "Plural",
+              "sub": "बहुवचनम् · three or more"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Here is a simple masculine subject pattern using राम:"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "extra": [
+            {
+              "text": "NumberSubjectMeaning",
+              "bold": true
+            },
+            {
+              "text": "Singular"
+            },
+            {
+              "text": "रामः",
+              "dev": true
+            },
+            {
+              "text": "one RāmaDual"
+            },
+            {
+              "text": "रामौ",
+              "dev": true
+            },
+            {
+              "text": "two RāmasPlural"
+            },
+            {
+              "text": "रामाः",
+              "dev": true
+            },
+            {
+              "text": "three or more Rāmas"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The dual is not optional decoration: when Sanskrit expresses exactly two, it can use a dual form. Nouns, pronouns and verbs can all show number. Their forms must be learned together, step by step."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "This is one example pattern, not the full noun declension. Level 3 will teach the complete case forms for different noun types."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "बालकः पठति। बालकौ पठतः। बालकाः पठन्ति।",
+          "iast": "bālakaḥ paṭhati. bālakau paṭhataḥ. bālakāḥ paṭhanti.",
+          "meaning": "One boy reads. Two boys read. Many boys read.",
+          "pairs": [
+            {
+              "dev": "-अः / -ति",
+              "gloss": "singular (एकवचनम्)"
+            },
+            {
+              "dev": "-औ / -तः",
+              "gloss": "dual (द्विवचनम्)"
+            },
+            {
+              "dev": "-आः / -न्ति",
+              "gloss": "plural (बहुवचनम्)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-05",
+      "title": "Pronouns: I, you, he, she and it",
+      "intro": "Use common Sanskrit pronouns as the subject of a sentence.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A pronoun stands in place of a noun. Learn these common subject forms. The table shows the nominative (subject) forms only; other cases come in Level 3."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Meaning",
+            "Devanāgarī",
+            "IAST"
+          ],
+          "rows": [
+            [
+              "I",
+              "अहम्",
+              "aham"
+            ],
+            [
+              "we two",
+              "आवाम्",
+              "āvām"
+            ],
+            [
+              "we",
+              "वयम्",
+              "vayam"
+            ],
+            [
+              "you (one person)",
+              "त्वम्",
+              "tvam"
+            ],
+            [
+              "you two",
+              "युवाम्",
+              "yuvām"
+            ],
+            [
+              "you (many)",
+              "यूयम्",
+              "yūyam"
+            ],
+            [
+              "he / that man",
+              "सः",
+              "saḥ"
+            ],
+            [
+              "she / that woman",
+              "सा",
+              "sā"
+            ],
+            [
+              "it / that (neuter)",
+              "तत्",
+              "tat"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अहं पठामि। त्वं पठसि। सः पठति।",
+          "iast": "ahaṃ paṭhāmi. tvaṃ paṭhasi. saḥ paṭhati.",
+          "meaning": "I read. You read. He reads."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Pronouns change according to person, number and case. You are learning only the basic subject forms here."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "In Devanāgarī, the final म् in अहम् and त्वम् is often written with the following sound in connected pronunciation: अहं पठामि, त्वं पठसि. This is a regular sandhi-related spelling convention in continuous text."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "अहम् वदामि। त्वम् शृणोषि। सा लिखति।",
+          "iast": "aham vadāmi. tvam śṛṇoṣi. sā likhati.",
+          "meaning": "I speak. You listen. She writes.",
+          "pairs": [
+            {
+              "dev": "अहम् + -मि",
+              "gloss": "1st person I"
+            },
+            {
+              "dev": "त्वम् + -सि/-षि",
+              "gloss": "2nd person you"
+            },
+            {
+              "dev": "सा + -ति",
+              "gloss": "3rd person she"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-06",
+      "title": "Verbs: who is doing the action?",
+      "intro": "Understand first, second and third person, then connect each to a verb form.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Verb forms change according to the person speaking about the action. Sanskrit grammar uses three persons:"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "heading": "First person",
+              "sub": "उत्तमपुरुषः · I / we"
+            },
+            {
+              "heading": "Second person",
+              "sub": "मध्यमपुरुषः · you"
+            },
+            {
+              "heading": "Third person",
+              "sub": "प्रथमपुरुषः · he / she / it / they"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "These labels can feel surprising: Sanskrit “third person” includes the person or thing being spoken about, while “first person” is the speaker. Learn the convention rather than translating the labels literally."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अहं पठामि। त्वं पठसि। रामः पठति।",
+          "iast": "ahaṃ paṭhāmi. tvaṃ paṭhasi. rāmaḥ paṭhati.",
+          "meaning": "I read. You read. Rāma reads."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The verb is not selected only by the noun's gender. The key agreement features introduced here are person and number. In a full sentence, the subject and verb need to fit each other."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Sanskrit verb systems include more distinctions than this beginner introduction. Later lessons will explain voice, lakāras and additional verb classes."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "पठामि · पठसि · पठति",
+          "iast": "paṭhāmi · paṭhasi · paṭhati",
+          "meaning": "Verb endings alone identify the actor even without pronouns.",
+          "pairs": [
+            {
+              "dev": "पठामि",
+              "gloss": "(I) read"
+            },
+            {
+              "dev": "पठसि",
+              "gloss": "(you) read"
+            },
+            {
+              "dev": "पठति",
+              "gloss": "(he/she) reads"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-07",
+      "title": "The present tense: पठ् (to read / study)",
+      "intro": "Learn a complete beginner present-tense pattern for one common verb.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "We will use the root "
+            },
+            {
+              "text": "पठ्",
+              "dev": true
+            },
+            {
+              "text": " (paṭh — read / study) to learn a regular present-tense pattern in the active voice (परस्मैपदम्). First learn the forms as a table."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Person",
+            "Singular",
+            "Dual",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Third person",
+              "पठति",
+              "पठतः",
+              "पठन्ति"
+            ],
+            [
+              "Second person",
+              "पठसि",
+              "पठथः",
+              "पठथ"
+            ],
+            [
+              "First person",
+              "पठामि",
+              "पठावः",
+              "पठामः"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Read the table across each row: one, two, more than two. Then read down each column: third, second, first person."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "pairs": [
+            {
+              "dev": "अहं पठामि।",
+              "gloss": "I read / study."
+            },
+            {
+              "dev": "आवां पठावः।",
+              "gloss": "We two read / study."
+            },
+            {
+              "dev": "वयं पठामः।",
+              "gloss": "We read / study."
+            },
+            {
+              "dev": "त्वं पठसि।",
+              "gloss": "You read / study."
+            },
+            {
+              "dev": "यूयं पठथ।",
+              "gloss": "You all read / study."
+            },
+            {
+              "dev": "ते पठन्ति।",
+              "gloss": "They read / study."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Scope:",
+              "bold": true
+            },
+            {
+              "text": " This is the present indicative parasmaipada pattern for पठ् taught at beginner level. Other roots may show stem changes or different patterns; do not assume every verb can be formed by mechanically replacing पठ्."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "वयं संस्कृतं पठामः।",
+          "iast": "vayaṃ saṃskṛtaṃ paṭhāmaḥ.",
+          "meaning": "We study Sanskrit.",
+          "pairs": [
+            {
+              "dev": "वयम्",
+              "gloss": "we (1st pl.)"
+            },
+            {
+              "dev": "संस्कृतम्",
+              "gloss": "Sanskrit (object)"
+            },
+            {
+              "dev": "पठामः",
+              "gloss": "read/study (1st pl.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-08",
+      "title": "Objects, simple questions and negation",
+      "intro": "Recognise a simple object, ask a basic question and make a sentence negative.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "object",
+              "bold": true
+            },
+            {
+              "text": " is the person or thing directly affected by an action. In many beginner examples, the object appears before the verb. The object often takes the accusative case (द्वितीया विभक्तिः)."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "iast": "bālakaḥ phalam khādati.",
+          "meaning": "The boy eats a fruit.",
+          "pairs": [
+            {
+              "dev": "बालकः",
+              "gloss": "subject: the boy"
+            },
+            {
+              "dev": "फलम्",
+              "gloss": "object: a fruit (neuter form)"
+            },
+            {
+              "dev": "खादति",
+              "gloss": "verb: eats"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For this first level of object practice, notice two familiar neuter forms:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "फलम्"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "fruit"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "पुस्तकम्"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "book"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In these neuter examples, the nominative and accusative singular forms look the same. Masculine and feminine nouns often show a different object form; for example, "
+            },
+            {
+              "text": "बालकः",
+              "dev": true
+            },
+            {
+              "text": " (subject) and "
+            },
+            {
+              "text": "बालकम्",
+              "dev": true
+            },
+            {
+              "text": " (object). Level 3 will explain this systematically."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ask a simple yes/no question"
+        },
+        {
+          "type": "example",
+          "dev": "किं त्वं पठसि?",
+          "iast": "kiṃ tvaṃ paṭhasi?",
+          "meaning": "Do you read / study?",
+          "extra": [
+            {
+              "text": "किम् (kim) can introduce a question. In connected writing it appears as किं before त्वम्."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Make a sentence negative"
+        },
+        {
+          "type": "example",
+          "dev": "अहं न पठामि।",
+          "iast": "ahaṃ na paṭhāmi.",
+          "meaning": "I do not read / study.",
+          "extra": [
+            {
+              "text": "न (na) is a common word for “not”."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "You now have the ingredients for short sentences: subject + (object) + verb, with a question word or न when needed."
+            }
+          ],
+          "tone": "info"
+        }
+      ]
+    },
+    {
+      "id": "l2-extra-1",
+      "title": "More subject–verb pairs",
+      "intro": "Practise matching a subject with a finite verb.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Worked examples · constructed practice sentences"
+        },
+        {
+          "type": "example",
+          "dev": "बालिका लिखति।",
+          "iast": "bālikā likhati.",
+          "meaning": "The girl writes.",
+          "extra": [
+            {
+              "text": "बालिका is the subject; लिखति is the verb."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकौ क्रीडतः।",
+          "iast": "bālakau krīḍataḥ.",
+          "meaning": "The two boys play.",
+          "extra": [
+            {
+              "text": "बालकौ is dual; क्रीडतः is third-person dual."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकाः धावन्ति।",
+          "iast": "bālakāḥ dhāvanti.",
+          "meaning": "The boys run.",
+          "extra": [
+            {
+              "text": "बालकाः is plural; धावन्ति is third-person plural."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Notice:",
+              "bold": true
+            },
+            {
+              "text": " the verb ending changes with the number of the subject."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-extra-2",
+      "title": "Questions and simple answers",
+      "intro": "Recognise question words and answer with a complete sentence.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Question and response · constructed practice"
+        },
+        {
+          "type": "example",
+          "dev": "कः पठति?",
+          "iast": "kaḥ paṭhati?",
+          "meaning": "Who reads?",
+          "extra": [
+            {
+              "text": "बालकः पठति।",
+              "dev": true
+            },
+            {
+              "text": " — The boy reads."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "का लिखति?",
+          "iast": "kā likhati?",
+          "meaning": "Who (feminine) writes?",
+          "extra": [
+            {
+              "text": "बालिका लिखति।",
+              "dev": true
+            },
+            {
+              "text": " — The girl writes."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "किम् अस्ति?",
+          "iast": "kim asti?",
+          "meaning": "What is there?",
+          "extra": [
+            {
+              "text": "फलम् अस्ति।",
+              "dev": true
+            },
+            {
+              "text": " — There is a fruit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Grammar reference · quick identification"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start with the finite verb (तिङन्तम्).",
+              "bold": true
+            },
+            {
+              "text": " A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "extra": [
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " — masculine, nominative singular, subject. "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — neuter, accusative singular, object. "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — finite verb, third-person singular present."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gender clues (learn the dictionary gender)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुल्लिङ्गम्: देवः, बालकः, गुरुः"
+              }
+            ],
+            [
+              {
+                "text": "स्त्रीलिङ्गम्: लता, बालिका, नदी"
+              }
+            ],
+            [
+              {
+                "text": "नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Eight vibhaktis · quick function"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "प्रथमा — subject"
+              }
+            ],
+            [
+              {
+                "text": "द्वितीया — direct object / goal in common motion constructions"
+              }
+            ],
+            [
+              {
+                "text": "तृतीया — instrument / means / accompaniment"
+              }
+            ],
+            [
+              {
+                "text": "चतुर्थी — recipient / beneficiary"
+              }
+            ],
+            [
+              {
+                "text": "पञ्चमी — source / separation"
+              }
+            ],
+            [
+              {
+                "text": "षष्ठी — possession / relation"
+              }
+            ],
+            [
+              {
+                "text": "सप्तमी — location / time"
+              }
+            ],
+            [
+              {
+                "text": "सम्बोधन — direct address"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open the full Grammar Reference",
+              "href": "#grammarReference"
+            },
+            {
+              "text": " for declension patterns, verb tables and alternative sentence frames."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पुस्तकम् अत्र अस्ति। छात्रः तत्र गच्छति।",
+          "iast": "pustakam atra asti. chātraḥ tatra gacchati.",
+          "meaning": "The book is here. The student goes there.",
+          "pairs": [
+            {
+              "dev": "अत्र / तत्र",
+              "gloss": "indeclinables (Avyaya) for place"
+            },
+            {
+              "dev": "अस्ति / गच्छति",
+              "gloss": "present tense verbs (Tiṅanta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-conversation",
+      "title": "Conversational Sanskrit · अभिवादनम् परिचयश्च",
+      "intro": "Use short greetings, introductions and classroom exchanges. These are constructed practice dialogues.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "संवादः · A first conversation"
+        },
+        {
+          "type": "example",
+          "dev": "नमस्ते। भवतः नाम किम्?",
+          "iast": "namaste. bhavataḥ nāma kim?",
+          "meaning": "Hello. What is your name? (addressing a man politely)"
+        },
+        {
+          "type": "example",
+          "dev": "मम नाम रामः। भवतः नाम किम्?",
+          "iast": "mama nāma rāmaḥ. bhavataḥ nāma kim?",
+          "meaning": "My name is Rāma. What is your name?"
+        },
+        {
+          "type": "example",
+          "dev": "मम नाम सीता। अहं छात्रा अस्मि।",
+          "iast": "mama nāma sītā. ahaṃ chātrā asmi.",
+          "meaning": "My name is Sītā. I am a student."
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Try changing the subject:",
+              "bold": true
+            },
+            {
+              "text": " अहं छात्रः अस्मि (I am a male student); अहं छात्रा अस्मि (I am a female student). The predicate अस्मि remains first-person singular."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Useful classroom phrases"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुनः वदतु।",
+                "dev": true
+              },
+              {
+                "text": " — Please say it again."
+              }
+            ],
+            [
+              {
+                "text": "कृपया शनैः वदतु।",
+                "dev": true
+              },
+              {
+                "text": " — Please speak slowly."
+              }
+            ],
+            [
+              {
+                "text": "अहं न जानामि।",
+                "dev": true
+              },
+              {
+                "text": " — I do not know."
+              }
+            ],
+            [
+              {
+                "text": "अहं अवगच्छामि।",
+                "dev": true
+              },
+              {
+                "text": " — I understand."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Practice:",
+              "bold": true
+            },
+            {
+              "text": " Read the dialogue aloud twice, then replace the names and student identity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-correspondence",
+      "title": "Day-to-Day Messages · लघुसन्देशलेखनम्",
+      "intro": "Write short everyday check-in messages, greetings, and simple plans in natural Sanskrit.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Everyday communication in Sanskrit begins with short text messages and notes to friends and family. Even with Level 02 present-tense verbs and pronouns ("
+            },
+            {
+              "text": "अहम्, भवान्, भवती, मम, भवतः",
+              "bold": true,
+              "dev": true
+            },
+            {
+              "text": "), you can greet someone warmly, ask how they are, and propose a meeting."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "प्रिय मित्र सुरेश, सप्रेम नमस्ते। अत्र मम गृहे सर्वे कुशलिनः सन्ति।",
+          "iast": "priya mitra sureśa, saprema namaste. atra mama gṛhe sarve kuśalinaḥ santi.",
+          "meaning": "Dear friend Sureśa, warm greetings. Here at my home everyone is well.",
+          "pairs": [
+            {
+              "dev": "सप्रेम नमस्ते",
+              "gloss": "affectionate hello (short message opening)"
+            },
+            {
+              "dev": "सर्वे कुशलिनः सन्ति",
+              "gloss": "everyone is doing well"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "आशासे भवान् अपि कुशली अस्ति। सायं पञ्चवादने मम गृहम् आगच्छतु।",
+          "iast": "āśāse bhavān api kuśalī asti. sāyaṃ pañcavādane mama gṛham āgacchatu.",
+          "meaning": "I hope you too are well. Please come to my house at five in the evening.",
+          "pairs": [
+            {
+              "dev": "आशासे",
+              "gloss": "I hope (first-person present)"
+            },
+            {
+              "dev": "आगच्छतु",
+              "gloss": "polite invitation: please come"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Situation",
+            "Sanskrit Phrase",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Morning greeting",
+              "सुप्रभातम्!",
+              "Good morning!"
+            ],
+            [
+              "Night farewell",
+              "शुभरात्रिः!",
+              "Good night!"
+            ],
+            [
+              "Closing a text",
+              "शुभं भवतु।",
+              "May all be auspicious."
+            ],
+            [
+              "Sign-off",
+              "भवतः मित्रम्, ___।",
+              "Your friend, ___."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "runs": [
+            {
+              "text": "Dialogue tab:",
+              "bold": true
+            },
+            {
+              "text": " Open the Dialogue tab in Learn anytime for audio pronunciation and full letter templates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2-reading-expansion",
+      "title": "A tiny story: the student and the book",
+      "intro": "लघुकथा · sentence pattern",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Constructed beginner prose:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "बालकः पुस्तकम् पश्यति। सः पुस्तकम् उद्घाटयति। ततः पठति।",
+              "dev": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "bālakaḥ pustakam paśyati. saḥ pustakam udghāṭayati. tataḥ paṭhati."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Meaning:",
+              "bold": true
+            },
+            {
+              "text": " The boy sees a book. He opens the book. Then he reads."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Notice:",
+              "bold": true
+            },
+            {
+              "text": " बालकः and सः are masculine nominative forms; पुस्तकम् is neuter accusative; पश्यति, उद्घाटयति and पठति are finite third-person singular verbs."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "छात्रः ग्रामे वसति। सः प्रातः पुस्तकं नयति।",
+          "iast": "chātraḥ grāme vasati. saḥ prātaḥ pustakaṃ nayati.",
+          "meaning": "The student lives in the village. In the morning he takes the book.",
+          "pairs": [
+            {
+              "dev": "ग्रामे",
+              "gloss": "in the village (locative)"
+            },
+            {
+              "dev": "प्रातः",
+              "gloss": "in the morning (indeclinable)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "गुरुः तं पश्यति च मधुरं वदति।",
+          "iast": "guruḥ taṃ paśyati ca madhuraṃ vadati.",
+          "meaning": "The teacher sees him and speaks kindly.",
+          "pairs": [
+            {
+              "dev": "तम्",
+              "gloss": "him (accusative pronoun)"
+            },
+            {
+              "dev": "च",
+              "gloss": "and (conjunction)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl2-l2q01",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which part of a sentence tells what is happening?",
+      "options": [
+        "Subject",
+        "Verb",
+        "Adjective",
+        "Pronoun"
+      ],
+      "answer": 1,
+      "explanation": "The verb expresses the action or state."
+    },
+    {
+      "id": "lvl2-l2q02",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "In रामः पठति।, which word is the subject?",
+      "options": [
+        "रामः",
+        "पठति",
+        "Both",
+        "Neither"
+      ],
+      "answer": 0,
+      "explanation": "रामः names the person doing the action."
+    },
+    {
+      "id": "lvl2-l2q03",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "In रामः पठति।, what does पठति mean?",
+      "options": [
+        "Rāma",
+        "reads / studies",
+        "book",
+        "fruit"
+      ],
+      "answer": 1,
+      "explanation": "पठति is the verb 'reads / studies'."
+    },
+    {
+      "id": "lvl2-l2q04",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which is a common beginner word order for Sanskrit?",
+      "options": [
+        "Verb–subject–object",
+        "Object–verb–subject",
+        "Subject–object–verb",
+        "Adjective–verb–subject"
+      ],
+      "answer": 2,
+      "explanation": "Subject–object–verb is a useful starting pattern."
+    },
+    {
+      "id": "lvl2-l2q05",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Is Sanskrit word order completely fixed?",
+      "options": [
+        "Yes, always SOV",
+        "No, it can vary",
+        "Only questions vary",
+        "Only poetry varies"
+      ],
+      "answer": 1,
+      "explanation": "Case endings and context allow word order variation."
+    },
+    {
+      "id": "lvl2-l2q06",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which is a masculine noun in the examples?",
+      "options": [
+        "फलम्",
+        "बालकः",
+        "बालिका",
+        "पुस्तकम्"
+      ],
+      "answer": 1,
+      "explanation": "बालकः (boy) is masculine."
+    },
+    {
+      "id": "lvl2-l2q07",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which is a feminine noun in the examples?",
+      "options": [
+        "बालिका",
+        "फलम्",
+        "जलम्",
+        "पुस्तकम्"
+      ],
+      "answer": 0,
+      "explanation": "बालिका (girl) is feminine."
+    },
+    {
+      "id": "lvl2-l2q08",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which is a neuter noun in the examples?",
+      "options": [
+        "रामः",
+        "सीता",
+        "फलम्",
+        "बालकः"
+      ],
+      "answer": 2,
+      "explanation": "फलम् (fruit) is neuter."
+    },
+    {
+      "id": "lvl2-l2q09",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "How many grammatical genders does Sanskrit have?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "One"
+      ],
+      "answer": 1,
+      "explanation": "Sanskrit has masculine, feminine and neuter genders."
+    },
+    {
+      "id": "lvl2-l2q10",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Does grammatical gender always match biological sex?",
+      "options": [
+        "Yes",
+        "No",
+        "Only for objects",
+        "Only in plural"
+      ],
+      "answer": 1,
+      "explanation": "Gender is a grammatical category; inanimate nouns also have gender."
+    },
+    {
+      "id": "lvl2-l2q11",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "How many grammatical numbers does Sanskrit have?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 1,
+      "explanation": "Sanskrit has singular, dual and plural."
+    },
+    {
+      "id": "lvl2-l2q12",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which number is used for exactly two?",
+      "options": [
+        "Singular",
+        "Dual",
+        "Plural",
+        "Collective"
+      ],
+      "answer": 1,
+      "explanation": "The dual is a distinct grammatical number."
+    },
+    {
+      "id": "lvl2-l2q13",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "What is the dual subject form in the example रामः / रामौ / रामाः?",
+      "options": [
+        "रामः",
+        "रामौ",
+        "रामाः",
+        "रामम्"
+      ],
+      "answer": 1,
+      "explanation": "रामौ is the dual form in this example pattern."
+    },
+    {
+      "id": "lvl2-l2q14",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which pronoun means 'I'?",
+      "options": [
+        "त्वम्",
+        "वयम्",
+        "अहम्",
+        "सः"
+      ],
+      "answer": 2,
+      "explanation": "अहम् means I."
+    },
+    {
+      "id": "lvl2-l2q15",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which pronoun means 'you' (one person)?",
+      "options": [
+        "अहम्",
+        "त्वम्",
+        "सः",
+        "वयम्"
+      ],
+      "answer": 1,
+      "explanation": "त्वम् means you, singular."
+    },
+    {
+      "id": "lvl2-l2q16",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which pronoun means 'we'?",
+      "options": [
+        "वयम्",
+        "यूयम्",
+        "युवाम्",
+        "त्वम्"
+      ],
+      "answer": 0,
+      "explanation": "वयम् means we (plural)."
+    },
+    {
+      "id": "lvl2-l2q17",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which is the feminine pronoun 'she' in the basic subject forms?",
+      "options": [
+        "सः",
+        "सा",
+        "तत्",
+        "अहम्"
+      ],
+      "answer": 1,
+      "explanation": "सा means she / that woman."
+    },
+    {
+      "id": "lvl2-l2q18",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "In Sanskrit grammar, first person refers to whom?",
+      "options": [
+        "The person spoken about",
+        "The listener",
+        "The speaker",
+        "An object"
+      ],
+      "answer": 2,
+      "explanation": "First person is the speaker: I / we."
+    },
+    {
+      "id": "lvl2-l2q19",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "In Sanskrit grammar, second person refers to whom?",
+      "options": [
+        "The listener",
+        "The speaker",
+        "The person spoken about",
+        "A thing"
+      ],
+      "answer": 0,
+      "explanation": "Second person is the person addressed: you."
+    },
+    {
+      "id": "lvl2-l2q20",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "In Sanskrit grammar, third person refers to whom?",
+      "options": [
+        "The speaker",
+        "The listener",
+        "The person or thing spoken about",
+        "Only a man"
+      ],
+      "answer": 2,
+      "explanation": "Third person includes he, she, it and they."
+    },
+    {
+      "id": "lvl2-l2q21",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "What is the root used for the beginner verb pattern 'read / study'?",
+      "options": [
+        "गम्",
+        "पठ्",
+        "लिख्",
+        "खाद्"
+      ],
+      "answer": 1,
+      "explanation": "पठ् is the root associated with reading / studying."
+    },
+    {
+      "id": "lvl2-l2q22",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which form means 'I read / study'?",
+      "options": [
+        "पठति",
+        "पठसि",
+        "पठामि",
+        "पठन्ति"
+      ],
+      "answer": 2,
+      "explanation": "पठामि is first-person singular."
+    },
+    {
+      "id": "lvl2-l2q23",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which form means 'you read / study' (one person)?",
+      "options": [
+        "पठसि",
+        "पठामि",
+        "पठति",
+        "पठथ"
+      ],
+      "answer": 0,
+      "explanation": "पठसि is second-person singular."
+    },
+    {
+      "id": "lvl2-l2q24",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which form means 'they read / study'?",
+      "options": [
+        "पठति",
+        "पठतः",
+        "पठन्ति",
+        "पठामः"
+      ],
+      "answer": 2,
+      "explanation": "पठन्ति is third-person plural."
+    },
+    {
+      "id": "lvl2-l2q25",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which is third-person dual of पठ्?",
+      "options": [
+        "पठति",
+        "पठतः",
+        "पठन्ति",
+        "पठथः"
+      ],
+      "answer": 1,
+      "explanation": "पठतः is third-person dual."
+    },
+    {
+      "id": "lvl2-l2q26",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which is first-person plural of पठ्?",
+      "options": [
+        "पठावः",
+        "पठामि",
+        "पठामः",
+        "पठथ"
+      ],
+      "answer": 2,
+      "explanation": "पठामः means we (more than two) read / study."
+    },
+    {
+      "id": "lvl2-l2q27",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "In बालकः फलम् खादति।, what is फलम्?",
+      "options": [
+        "Subject",
+        "Object",
+        "Verb",
+        "Pronoun"
+      ],
+      "answer": 1,
+      "explanation": "फलम् is the object, the thing eaten."
+    },
+    {
+      "id": "lvl2-l2q28",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which word means 'not'?",
+      "options": [
+        "किम्",
+        "न",
+        "च",
+        "अहम्"
+      ],
+      "answer": 1,
+      "explanation": "न is a common negation particle."
+    },
+    {
+      "id": "lvl2-l2q29",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which word can introduce a simple question?",
+      "options": [
+        "न",
+        "फलम्",
+        "किम्",
+        "पठति"
+      ],
+      "answer": 2,
+      "explanation": "किम् can introduce a question."
+    },
+    {
+      "id": "lvl2-l2q30",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "What does किं त्वं पठसि? mean?",
+      "options": [
+        "I read a book.",
+        "Do you read / study?",
+        "Rāma reads.",
+        "You do not read."
+      ],
+      "answer": 1,
+      "explanation": "किं introduces the yes/no question; त्वं पठसि means you read / study."
+    },
+    {
+      "id": "lvl2-l2-extra-q1",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "In बालिका लिखति, which word is the subject?",
+      "options": [
+        "बालिका",
+        "लिखति",
+        "Both are verbs",
+        "Neither"
+      ],
+      "answer": 0,
+      "explanation": "बालिका is the nominative subject."
+    },
+    {
+      "id": "lvl2-l2-extra-q2",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "बालकौ क्रीडतः uses which number?",
+      "options": [
+        "Dual",
+        "Singular",
+        "Plural",
+        "No number"
+      ],
+      "answer": 0,
+      "explanation": "बालकौ and क्रीडतः are dual."
+    },
+    {
+      "id": "lvl2-l2-extra-q3",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "What does कः पठति? ask?",
+      "options": [
+        "Who reads?",
+        "What is read?",
+        "Where is the book?",
+        "Who writes?"
+      ],
+      "answer": 0,
+      "explanation": "कः is the masculine nominative interrogative “who?”."
+    },
+    {
+      "id": "lvl2-l2-extra-q4",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "Which verb agrees with बालकाः?",
+      "options": [
+        "धावन्ति",
+        "धावति",
+        "धावतः",
+        "धावसि"
+      ],
+      "answer": 0,
+      "explanation": "धावन्ति is third-person plural."
+    },
+    {
+      "id": "lvl2-l2-extra-q5",
+      "level": 2,
+      "levelTitle": "Level 02 · Building Simple Sentences",
+      "tier": "beginner",
+      "topicTag": "Simple Sentences",
+      "question": "What does न do before a verb?",
+      "options": [
+        "Negates it",
+        "Makes it plural",
+        "Marks location",
+        "Forms a question"
+      ],
+      "answer": 0,
+      "explanation": "न is the common negative particle."
+    }
+  ],
+  "passages": [
+    {
+      "id": "l2p1",
+      "title": "Morning in the āśrama",
+      "levelLabel": "Level 2 · Practice Example",
+      "dev": "प्रातः सूर्यः उदयति। गुरुः आश्रमे तिष्ठति। शिष्याः तत्र आगच्छन्ति च वदन्ति।",
+      "iast": "prātaḥ sūryaḥ udayati. guruḥ āśrame tiṣṭhati. śiṣyāḥ tatra āgacchanti ca vadanti.",
+      "anvaya": "प्रातः सूर्यः उदयति। गुरुः आश्रमे तिष्ठति। शिष्याः तत्र आगच्छन्ति च वदन्ति।",
+      "translation": "In the morning the sun rises. The teacher stands in the hermitage. The students come there and speak.",
+      "words": [
+        [
+          "प्रातः",
+          "in the morning (avyaya)"
+        ],
+        [
+          "सूर्यः",
+          "sun (masc. sg.)"
+        ],
+        [
+          "उदयति",
+          "rises (3rd sg.)"
+        ],
+        [
+          "शिष्याः",
+          "students (masc. pl.)"
+        ],
+        [
+          "आगच्छन्ति",
+          "come (3rd pl.)"
+        ]
+      ],
+      "question": "How many students are acting in the third sentence?",
+      "answer": "Plural (many students) — indicated by शिष्याः and -न्ति in आगच्छन्ति / वदन्ति.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "l2p2",
+      "title": "Two girls reading",
+      "levelLabel": "Level 2 · Practice Example",
+      "dev": "सीता रमा च पुस्तकालयं गच्छतः। ते द्वे पुस्तके पठतः।",
+      "iast": "sītā ramā ca pustakālayaṃ gacchataḥ. te dve pustake paṭhataḥ.",
+      "translation": "Sītā and Ramā go to the library. The two of them read two books.",
+      "words": [
+        [
+          "ते",
+          "they two (feminine dual)"
+        ],
+        [
+          "द्वे पुस्तके",
+          "two books (neuter dual)"
+        ],
+        [
+          "पठतः",
+          "two read (dual verb)"
+        ]
+      ],
+      "question": "Why does the verb end in -तः (gacchataḥ, paṭhataḥ)?",
+      "answer": "Because there are two subjects (Sītā and Ramā), taking Dvivacana (dual).",
+      "isConstructedLearnerExample": true
+    }
+  ]
+}

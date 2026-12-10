@@ -23,6 +23,7 @@ import type {
   VerseEntry,
   WordBreakdown,
 } from '../types/sanskrit';
+import HighlightedSelect from './HighlightedSelect';
 
 interface ScriptureReaderProps {
   texts: ScriptureText[];
@@ -805,7 +806,7 @@ export default function ScriptureReader({
               className={`inline-flex items-center justify-between gap-2.5 px-3.5 py-2 text-sm font-medium rounded-xl border transition-colors min-w-0 max-w-full ${
                 showLibraryDrawer
                   ? 'border-[#1E3A8A] dark:border-[#4F7DF3] bg-[#1E3A8A] dark:bg-[#2D4D9A] text-white'
-                  : 'border-[#1E3A8A]/25 dark:border-[#6B96FF]/35 bg-[#EEF2FA] dark:bg-[#1A243B] text-[#1E3A8A] dark:text-[#93B4FF] hover:bg-[#E2E9F7] dark:hover:bg-[#202D49]'
+                  : 'border-[#1E3A8A]/40 dark:border-[#6B96FF]/45 bg-[#EEF2FA]/85 dark:bg-[#1A243B] text-[#1E3A8A] dark:text-[#93B4FF] hover:border-[#1E3A8A]/70 dark:hover:border-[#6B96FF]/75 hover:bg-[#E2E9F7] dark:hover:bg-[#202D49]'
               }`}
             >
               <span className="inline-flex items-center gap-2 min-w-0">
@@ -815,8 +816,8 @@ export default function ScriptureReader({
                   {activeText.sanskritTitle}
                 </span>
               </span>
-              <span className="inline-flex items-center gap-1 text-xs font-medium opacity-85 shrink-0 tabular-nums">
-                <span>· {texts.length} Texts</span>
+              <span className="inline-flex items-center gap-1 text-xs font-semibold shrink-0 tabular-nums">
+                <span>All {texts.length} Texts</span>
                 <ChevronDown
                   className={`w-3.5 h-3.5 transition-transform ${
                     showLibraryDrawer ? 'rotate-180' : ''
@@ -828,24 +829,24 @@ export default function ScriptureReader({
 
           <div className="flex flex-wrap items-center gap-2 min-w-0">
             {availableChapters.length > 1 && (
-              <select
-                aria-label="Filter by chapter or section"
+              <HighlightedSelect
+                ariaLabel="Filter by chapter or section"
                 value={selectedChapter}
-                onChange={(e) => {
-                  setSelectedChapter(e.target.value);
+                onChange={(val) => {
+                  setSelectedChapter(val);
                   setFocusIndex(0);
                   setListPage(1);
                   setSelectedWordState(null);
                 }}
-                className="px-2.5 py-1.5 text-xs font-medium rounded-xl border border-[#E6E1D6] dark:border-white/12 bg-[#F6F4EF] dark:bg-[#1D2026] text-[#1C1917] dark:text-[#F2EFE9] tabular-nums focus:outline-none focus:ring-2 focus:ring-[#1E3A8A] dark:focus:ring-[#6B96FF]"
+                selectClassName="py-1.5 text-xs"
               >
-                <option value="all">All sections ({availableChapters.length})</option>
+                <option value="all">All {availableChapters.length} sections</option>
                 {availableChapters.map((ch) => (
                   <option key={ch} value={ch}>
                     Section {ch}
                   </option>
                 ))}
-              </select>
+              </HighlightedSelect>
             )}
 
             <div className="inline-flex items-center p-0.5 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl shrink-0">
@@ -1148,13 +1149,22 @@ export default function ScriptureReader({
                 <button
                   type="button"
                   onClick={() => setShowVersePicker((p) => !p)}
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium rounded-xl border border-[#E6E1D6] dark:border-white/12 text-[#44403C] dark:text-[#D5D1C8] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026] tabular-nums"
-                  title="Jump to verse number"
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium rounded-xl border transition-colors tabular-nums ${
+                    showVersePicker
+                      ? 'border-[#1E3A8A] dark:border-[#6B96FF] bg-[#1E3A8A] dark:bg-[#2D4D9A] text-white'
+                      : 'border-[#1E3A8A]/35 dark:border-[#6B96FF]/40 bg-[#EEF2FA]/70 dark:bg-[#1A243B]/65 text-[#1E3A8A] dark:text-[#93B4FF] hover:border-[#1E3A8A]/65 dark:hover:border-[#6B96FF]/75'
+                  }`}
+                  title="Jump to any verse"
                 >
-                  <Grid2x2 className="w-3.5 h-3.5 text-[#78716C] dark:text-[#8C877E]" />
+                  <Grid2x2 className="w-3.5 h-3.5 shrink-0" />
                   <span>
                     {safeFocusIndex + 1} / {filteredVerses.length}
                   </span>
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 shrink-0 transition-transform ${
+                      showVersePicker ? 'rotate-180' : ''
+                    }`}
+                  />
                 </button>
 
                 <button

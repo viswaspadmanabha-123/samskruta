@@ -1,0 +1,2662 @@
+{
+  "level": 9,
+  "id": "level-09",
+  "tier": "advanced",
+  "title": "Level 09 · Authentic Texts & Independent Reading",
+  "sanskritSubtitle": "मूलग्रन्थस्वाध्यायः",
+  "description": "Read unsimplified verses directly using Padapāṭha, Anvaya verification, and Advaita/Dvaita/Viśiṣṭādvaita commentaries.",
+  "lessons": [
+    {
+      "id": "l9-01",
+      "title": "Reading an authentic text",
+      "intro": "Move from learner-created prose to carefully selected passages from the Sanskrit tradition.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "An authentic text was composed for its own literary, philosophical or devotional purpose, not written as a language exercise. It may contain compressed syntax, poetic word order, compounds and meanings shaped by its wider context."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Read in layers:",
+              "bold": true
+            },
+            {
+              "text": " (1) establish the text and source, (2) read the whole passage, (3) identify finite verbs, (4) resolve sandhi, (5) prepare padapāṭha and anvaya, (6) translate, (7) interpret in context."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "heading",
+          "text": "Keep three things separate"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Text:",
+                "bold": true
+              },
+              {
+                "text": " the words actually present in the source."
+              }
+            ],
+            [
+              {
+                "text": "Grammar:",
+                "bold": true
+              },
+              {
+                "text": " what the forms and syntax permit."
+              }
+            ],
+            [
+              {
+                "text": "Interpretation:",
+                "bold": true
+              },
+              {
+                "text": " what the passage means in its literary or philosophical setting."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Do not silently insert a word into the Sanskrit. If English needs an understood subject or verb, mark it as supplied by context."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् । (Īśāvāsya 1)",
+          "iast": "īśā vāsyam idaṃ sarvaṃ yat kiñca jagatyāṃ jagat |",
+          "meaning": "All this, whatever moves in this moving universe, is enveloped by the Lord.",
+          "pairs": [
+            {
+              "dev": "ईशा",
+              "gloss": "Instrumental Sg. of ईश् ('by the Lord')"
+            },
+            {
+              "dev": "वास्यम्",
+              "gloss": "Gerundive: 'fit to be clothed/indwelt'"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । (Gītā 2.47)",
+          "iast": "karmaṇy evādhikāras te mā phaleṣu kadācana |",
+          "meaning": "Your right is to action alone, never to the fruits thereof.",
+          "pairs": [
+            {
+              "dev": "कर्मणि",
+              "gloss": "Saptamī (in action)"
+            },
+            {
+              "dev": "मा ... कदाचन",
+              "gloss": "never"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-02",
+      "title": "Establishing the source and context",
+      "intro": "Identify the work, speaker, audience and immediate context before interpreting a difficult line.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A short quotation can be misunderstood when detached from its surrounding dialogue. Record the work, chapter or mantra, speaker, addressee and the question being answered."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "श्रीमद्भगवद्गीता — द्वितीयोऽध्यायः",
+          "extra": [
+            {
+              "text": "Bhagavad Gītā, Chapter 2.",
+              "bold": true
+            },
+            {
+              "text": " The dialogue is between Kṛṣṇa and Arjuna; the immediate context is Arjuna's grief and confusion."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Context checklist"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Who speaks?"
+              }
+            ],
+            [
+              {
+                "text": "To whom?"
+              }
+            ],
+            [
+              {
+                "text": "What prompted the statement?"
+              }
+            ],
+            [
+              {
+                "text": "Does the passage continue an earlier sentence or argument?"
+              }
+            ],
+            [
+              {
+                "text": "Which words are technical terms in this work?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Context guides interpretation; it does not override the actual grammar."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "अथातो ब्रह्मजिज्ञासा ॥ (Brahma Sūtra 1.1.1)",
+          "iast": "athāto brahmajijñāsā ||",
+          "meaning": "Now, therefore, the inquiry into Brahman.",
+          "pairs": [
+            {
+              "dev": "अथ",
+              "gloss": "now (after cultivating the four qualifications)"
+            },
+            {
+              "dev": "अतः",
+              "gloss": "therefore (because Vedic fruits are impermanent)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-03",
+      "title": "Sandhi resolution in continuous text",
+      "intro": "Separate joined forms carefully and preserve the original reading alongside your analysis.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Printed Sanskrit commonly joins words by external sandhi. A reader should be able to move between the continuous text and a separated word sequence (पदच्छेद / पदपाठ)."
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "columns": [
+            {
+              "title": "Continuous text",
+              "dev": "अशोच्यानन्वशोचस्त्वम्"
+            },
+            {
+              "title": "Separated reading",
+              "dev": "अशोच्यान् अन्वशोचः त्वम्"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In a careful analysis, identify each boundary and then check the resulting form against morphology and syntax. Sandhi resolution can have more than one theoretical possibility; the sentence determines the viable reading."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Method"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Mark likely word boundaries."
+              }
+            ],
+            [
+              {
+                "text": "Reverse vowel, consonant and visarga changes."
+              }
+            ],
+            [
+              {
+                "text": "Check each proposed word in a dictionary or paradigm."
+              }
+            ],
+            [
+              {
+                "text": "Confirm agreement and case relations."
+              }
+            ],
+            [
+              {
+                "text": "Keep the source text unchanged in your notes."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अशोच्यानन्वशोचस्त्वम् ← अशोच्यान् अन्वशोचः त्वम् (Gītā 2.11)",
+          "iast": "aśocyān anvaśocas tvam",
+          "meaning": "You have grieved for those who should not be grieved for",
+          "pairs": [
+            {
+              "dev": "अशोच्यान्",
+              "gloss": "Acc. Pl. ending in न्"
+            },
+            {
+              "dev": "अन्वशोचः",
+              "gloss": "Laṅ 2nd Sg. (ः → स् before त्)"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वासांसि जीर्णानि यथा विहाय ← ...नराणि अपरानि (Gītā 2.22)",
+          "iast": "vāsāṃsi jīrṇāni yathā vihāya",
+          "meaning": "Splitting Sandhi restores exact case endings for meter verses",
+          "pairs": [
+            {
+              "dev": "विहाय",
+              "gloss": "Lyap gerund ('having cast off')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-04",
+      "title": "Padapāṭha and word-level morphology",
+      "intro": "Analyse each separated word by stem, inflection, person, number, tense or voice as appropriate.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Padapāṭha is not merely a translation list. It makes the individual lexical units visible. For every inflected form, record the lemma or stem, grammatical category and syntactic role."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पण्डिताः",
+          "extra": [
+            {
+              "text": "पण्डित",
+              "bold": true
+            },
+            {
+              "text": " — masculine nominative plural; “the wise”. In the sentence it is the subject of न अनुशोचन्ति."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Useful analysis columns"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Text form and separated form"
+              }
+            ],
+            [
+              {
+                "text": "Dictionary form / verbal root"
+              }
+            ],
+            [
+              {
+                "text": "Gender, case, number or verbal features"
+              }
+            ],
+            [
+              {
+                "text": "Literal gloss"
+              }
+            ],
+            [
+              {
+                "text": "Function in the sentence"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Do not assign a case only from the English translation. Establish it from the Sanskrit form and its construction."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तेन त्यक्तेन भुञ्जीथाः → तेन | त्यक्तेन | भुञ्जीथाः |",
+          "iast": "tena | tyaktena | bhuñjīthāḥ",
+          "meaning": "Padapāṭha reveals passive participle agreement (तेन त्यक्तेन) + 2nd Sg. Vidhiliṅ",
+          "pairs": [
+            {
+              "dev": "तेन त्यक्तेन",
+              "gloss": "by that renounced [world] (Instrumental)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-05",
+      "title": "Anvaya: reconstructing prose order",
+      "intro": "Use anvaya to expose the grammatical relationships hidden by poetic word order.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sanskrit verse often places words in an order chosen for metre, emphasis or style. Anvaya rearranges them into a transparent syntactic sequence without changing their forms or meaning."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Rule:",
+              "bold": true
+            },
+            {
+              "text": " connect each adjective with its noun, each case form with its governing word, and each verb with its subject and complements. Preserve particles, negation and contrast."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "heading",
+          "text": "Anvaya workflow"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Find the finite verb or verbs."
+              }
+            ],
+            [
+              {
+                "text": "Find the subject by agreement and meaning."
+              }
+            ],
+            [
+              {
+                "text": "Attach objects and oblique cases."
+              }
+            ],
+            [
+              {
+                "text": "Move modifiers beside the words they qualify."
+              }
+            ],
+            [
+              {
+                "text": "Resolve ellipsis only where context requires it."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Write a literal gloss before producing fluent English. This helps prevent a polished translation from concealing a mistaken parse."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च । (Gītā 2.27)",
+          "iast": "jātasya hi dhruvo mṛtyur dhruvaṃ janma mṛtasya ca |",
+          "meaning": "Anvaya: हि जातस्य मृत्युः ध्रुवः (अस्ति), च मृतस्य जन्म ध्रुवम् (अस्ति)।",
+          "pairs": [
+            {
+              "dev": "जातस्य / मृतस्य",
+              "gloss": "Genitive participles paired cleanly in parallel clauses"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि ।",
+          "iast": "tasmād aparihārye 'rthe na tvaṃ śocitum arhasi |",
+          "meaning": "Anvaya: तस्मात् अपरिहार्ये अर्थे त्वं शोचितुं न अर्हसि।",
+          "pairs": [
+            {
+              "dev": "शोचितुम्",
+              "gloss": "Tumun infinitive with अर्हसि ('you ought not to grieve')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-06",
+      "title": "Compounds and compressed expressions",
+      "intro": "Expand compounds only as far as the syntax and context justify.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Authentic texts use compounds to compress descriptions and relations. A compound may function as a noun, adjective or adverb. Its final member often indicates its external inflection, but the internal relation must be interpreted."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "देहिनः",
+          "extra": [
+            {
+              "text": "“of the embodied one” — a genitive singular form of देहिन्, not a compound in this example."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "When a compound occurs, identify its members, possible samāsa type, vigraha and role in the larger sentence. Do not force every long expression into a familiar compound category if the evidence is insufficient."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Translation principle"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Expand the compound in your working notes; in the final translation, choose a natural phrase that preserves the relation."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "आत्मन्यनारोपितदोषजालः (Ātma-svarūpa compound)",
+          "iast": "ātmany anāropitadoṣajālaḥ",
+          "meaning": "One in whom the web of flaws is not superimposed upon the Self",
+          "pairs": [
+            {
+              "dev": "न आरोपितः दोषजालः यस्मिन्",
+              "gloss": "Bahuvrīhi inside Saptamī context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-07",
+      "title": "Particles, emphasis and discourse",
+      "intro": "Notice small words that organise argument, contrast, emphasis and comparison.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Particles are easy to overlook because they may not have a single English equivalent. Yet they can change the force of a statement."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "तु",
+                "bold": true
+              },
+              {
+                "text": " — but, however; often marks contrast."
+              }
+            ],
+            [
+              {
+                "text": "च",
+                "bold": true
+              },
+              {
+                "text": " — and, also."
+              }
+            ],
+            [
+              {
+                "text": "हि",
+                "bold": true
+              },
+              {
+                "text": " — indeed, for; often gives emphasis or explanation."
+              }
+            ],
+            [
+              {
+                "text": "एव",
+                "bold": true
+              },
+              {
+                "text": " — indeed, only, precisely; focus depends on position."
+              }
+            ],
+            [
+              {
+                "text": "यथा…तथा",
+                "bold": true
+              },
+              {
+                "text": " — as…so."
+              }
+            ],
+            [
+              {
+                "text": "न",
+                "bold": true
+              },
+              {
+                "text": " — not; determine its scope carefully."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Ask what a particle connects or contrasts. Avoid translating it mechanically without checking its scope."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "example",
+          "dev": "अपि खलु · एव हि · ननु · तथापि",
+          "iast": "api khalu · eva hi · nanu · tathāpi",
+          "meaning": "Bhāṣya & dialogue discourse particles signal objections, emphasis, and concessions",
+          "pairs": [
+            {
+              "dev": "ननु",
+              "gloss": "signals an objector's question ('Surely, isn't it...')"
+            },
+            {
+              "dev": "उच्यते / नैवम्",
+              "gloss": "signals the reply ('It is answered / Not so')"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "एवं सति न कश्चिद् दोषः।",
+          "iast": "evaṃ sati na kaścid doṣaḥ.",
+          "meaning": "This being so, there is no fault whatsoever.",
+          "pairs": [
+            {
+              "dev": "एवं सति",
+              "gloss": "Locative Absolute summing up a philosophical point"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-08",
+      "title": "Interpreting words in context",
+      "intro": "Distinguish dictionary meaning from the sense required by the passage.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A Sanskrit word may have several senses. Choose the sense that fits its grammar, collocations, genre and immediate argument. A dictionary gives possibilities, not an automatic translation."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Evidence hierarchy"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Inflection and syntax"
+              }
+            ],
+            [
+              {
+                "text": "Meaning of the whole sentence"
+              }
+            ],
+            [
+              {
+                "text": "Usage elsewhere in the same work"
+              }
+            ],
+            [
+              {
+                "text": "Genre and historical usage"
+              }
+            ],
+            [
+              {
+                "text": "Commentarial interpretation, clearly identified as such"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For philosophical terms such as आत्मन्, धर्म, योग or बुद्धि, note when a simple English equivalent is inadequate. Retain the Sanskrit term where needed and explain its contextual sense."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अर्थः (wealth / meaning / purpose / object)",
+          "iast": "arthaḥ",
+          "meaning": "Polysemous words demand context before choosing an English gloss",
+          "pairs": [
+            {
+              "dev": "वागर्थौ",
+              "gloss": "meaning (semantic sense)"
+            },
+            {
+              "dev": "अर्थकामौ",
+              "gloss": "material prosperity (Puruṣārtha)"
+            },
+            {
+              "dev": "परमार्थः",
+              "gloss": "ultimate truth"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "धर्मः (law / virtue / nature / duty)",
+          "iast": "dharmaḥ",
+          "meaning": "From cosmic order to inner attribute (गुणाधर्म)",
+          "pairs": [
+            {
+              "dev": "स्वधर्मः",
+              "gloss": "one's own duty (Gītā)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-09",
+      "title": "Using commentaries responsibly",
+      "intro": "Use a commentary to test and deepen your reading, not as a substitute for parsing the base text.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Traditional commentaries may explain a difficult construction, identify an implied word, distinguish competing meanings or place a passage in a larger argument."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "Two-column practice:",
+              "bold": true
+            },
+            {
+              "text": " first write your own grammatical analysis; then record the commentator's explanation separately. Mark agreement, disagreement and unresolved questions."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "heading",
+          "text": "When consulting a commentary"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Check which exact word or construction is being explained."
+              }
+            ],
+            [
+              {
+                "text": "Distinguish grammatical explanation from philosophical interpretation."
+              }
+            ],
+            [
+              {
+                "text": "Note whether the commentator supplies an implied word."
+              }
+            ],
+            [
+              {
+                "text": "Do not present one commentary's interpretation as the only possible translation."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "ईशा वास्यम् — Śaṅkara: ईशित्री परमात्मा तेन स्वभूतेन आच्छादनीयम्",
+          "iast": "īśā vāsyam — Śaṅkara Bhāṣya gloss",
+          "meaning": "Notice how Śaṅkara glosses वास्यम् ('to be enveloped') as आच्छादनीयम् using a synonym gerundive",
+          "pairs": [
+            {
+              "dev": "व्याख्यानपद्धतिः",
+              "gloss": "commentaries clarify implicit case & root nuances first"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वादिविप्रतिपत्तिः — Rāmānuja vs. Śaṅkara on कर्म vs. ज्ञान",
+          "iast": "Comparative Bhāṣya reading",
+          "meaning": "Compare how different Ācāryas supply ellipsis words (अध्याहारः)",
+          "pairs": [
+            {
+              "dev": "Text vs. Bhāṣya",
+              "gloss": "separate primary śruti grammar from doctrinal extension"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-10",
+      "title": "Independent text study and translation",
+      "intro": "Produce a defensible reading with evidence, not merely a fluent paraphrase.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Your final reading record should allow another student to see how you reached the translation."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Independent reading sheet"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Source and passage reference"
+              }
+            ],
+            [
+              {
+                "text": "Original text, copied accurately"
+              }
+            ],
+            [
+              {
+                "text": "Sandhi split / padapāṭha"
+              }
+            ],
+            [
+              {
+                "text": "Word-by-word morphology and gloss"
+              }
+            ],
+            [
+              {
+                "text": "Anvaya"
+              }
+            ],
+            [
+              {
+                "text": "Literal translation"
+              }
+            ],
+            [
+              {
+                "text": "Fluent translation"
+              }
+            ],
+            [
+              {
+                "text": "Contextual or interpretive notes"
+              }
+            ],
+            [
+              {
+                "text": "Questions and alternative readings"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "runs": [
+            {
+              "text": "A good translation is both readable and accountable to the Sanskrit. Every important choice should be traceable to a form, construction or contextual clue."
+            }
+          ],
+          "tone": "info"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For the passages below, attempt your own analysis before revealing the supplied translation and notes."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यत्र त्वस्य सर्वमात्मैवाभूत् तत् केन कं पश्येत्? (Bṛhadāraṇyaka 2.4.14)",
+          "iast": "yatra tv asya sarvam ātmaivābhūt tat kena kaṃ paśyet?",
+          "meaning": "Where everything has become the Self alone, then by what and whom could one see?",
+          "pairs": [
+            {
+              "dev": "केन कम्",
+              "gloss": "Instrumental & Accusative interrogatives"
+            },
+            {
+              "dev": "पश्येत्",
+              "gloss": "Vidhiliṅ: could one see?"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यतो वा इमानि भूतानि जायन्ते... तद् विजिज्ञासस्व। (Taittirīya 3.1)",
+          "iast": "yato vā imāni bhūtāni jāyante... tad vijijñāsasva |",
+          "meaning": "That from which all these beings are born... seek to know That.",
+          "pairs": [
+            {
+              "dev": "विजिज्ञासस्व",
+              "gloss": "Desiderative imperative: desire to know!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-extra-1",
+      "title": "Compare text, grammar and interpretation",
+      "intro": "Keep the received wording separate from your grammatical inference.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Three-column reading discipline"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Text:",
+                "bold": true
+              },
+              {
+                "text": " copy the exact words and punctuation from the edition you are using."
+              }
+            ],
+            [
+              {
+                "text": "Grammar:",
+                "bold": true
+              },
+              {
+                "text": " record the form, case, number, gender, verbal category and syntactic relation."
+              }
+            ],
+            [
+              {
+                "text": "Interpretation:",
+                "bold": true
+              },
+              {
+                "text": " explain what the passage communicates in its literary or philosophical context."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "For a compound, record a possible vigraha separately from the text. For an ambiguous form, preserve alternatives until context resolves them."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "न जायते म्रियते वा कदाचित् (Gītā 2.20)",
+          "iast": "na jāyate mriyate vā kadācit",
+          "meaning": "It is never born, nor does it ever die.",
+          "pairs": [
+            {
+              "dev": "जायते / म्रियते",
+              "gloss": "Ātmanepada present verbs"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "अजो नित्यः शाश्वतोऽयं पुराणः",
+          "iast": "ajo nityaḥ śāśvato 'yaṃ purāṇaḥ",
+          "meaning": "Unborn, eternal, perpetual, primeval is this [Self].",
+          "pairs": [
+            {
+              "dev": "अजः ← अ + जः",
+              "gloss": "unborn (Avagraha ऽ marks elided अ after ओ)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-extra-2",
+      "title": "Build a padapāṭha and anvaya",
+      "intro": "Practise a repeatable analysis sequence on a short constructed verse-like sentence.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Constructed practice sentence"
+        },
+        {
+          "type": "example",
+          "dev": "गुरुः शिष्याय ज्ञानं ददाति।",
+          "iast": "guruḥ śiṣyāya jñānaṃ dadāti.",
+          "extra": [
+            {
+              "text": "Padapāṭha:",
+              "bold": true
+            },
+            {
+              "text": " गुरुः । शिष्याय । ज्ञानम् । ददाति ।"
+            },
+            {
+              "text": "Anvaya:",
+              "bold": true
+            },
+            {
+              "text": " गुरुः शिष्याय ज्ञानं ददाति।"
+            },
+            {
+              "text": "Grammar:",
+              "bold": true
+            },
+            {
+              "text": " गुरुः — nominative singular, agent; शिष्याय — dative singular, recipient; ज्ञानम् — accusative singular, object; ददाति — present, third-person singular."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "This is a learner-created example, not a quotation from a śāstra or kāvya."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत । (Gītā 4.7)",
+          "iast": "yadā yadā hi dharmasya glānir bhavati bhārata |",
+          "meaning": "Whenever there is a decline of dharma, O Bhārata...",
+          "pairs": [
+            {
+              "dev": "ग्लानिर्भवति",
+              "gloss": "Padapāṭha: ग्लानिः | भवति (Visarga-repha sandhi)"
+            },
+            {
+              "dev": "अन्वयः",
+              "gloss": "भारत, यदा यदा हि धर्मस्य ग्लानिः भवति"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-extra-13",
+      "title": "Pañcatantra and Hitopadeśa: prose and verse together",
+      "intro": "Narrative collections alternate prose framing with verse maxims. Learn to switch reading strategies between the two.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "Pañcatantra",
+              "italic": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "Hitopadeśa",
+              "italic": true
+            },
+            {
+              "text": " are not simply collections of isolated verses: prose introduces speakers and situations, while verse often condenses a judgement or principle."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "In the reader, compare "
+            },
+            {
+              "text": "Mitrabheda 1.1",
+              "bold": true
+            },
+            {
+              "text": " with "
+            },
+            {
+              "text": "Mitralābha 1.1",
+              "bold": true
+            },
+            {
+              "text": ". In each, identify the finite verb first, then the case endings that explain who or what is related to it."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Mark each nominative subject."
+              }
+            ],
+            [
+              {
+                "text": "Circle each instrumental phrase."
+              }
+            ],
+            [
+              {
+                "text": "Underline genitive forms and state what noun or idea they qualify."
+              }
+            ],
+            [
+              {
+                "text": "Translate the verse only after identifying its syntax."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember that the selected source editions may differ in readings; retain the cited edition when recording a textual observation."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "किं तेन जातु जातेन मातुर्यौवनहारिणा (Pañcatantra)",
+          "iast": "kiṃ tena jātu jātena mātur yauvanahāriṇā",
+          "meaning": "What use is a son who merely took away his mother's youth?",
+          "pairs": [
+            {
+              "dev": "किं तेन",
+              "gloss": "Idiomatic 'What is the use of X?' takes Instrumental"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "पुत्रः स येन पितुरेष यशःप्रदीपः",
+          "iast": "putraḥ sa yena pitur eṣa yaśaḥpradīpaḥ",
+          "meaning": "He is truly a son through whom the father's lamp of renown shines.",
+          "pairs": [
+            {
+              "dev": "यशःप्रदीपः",
+              "gloss": "Metaphorical Karmadhāraya ('lamp of fame')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Grammar reference · quick identification"
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Start with the finite verb (तिङन्तम्).",
+              "bold": true
+            },
+            {
+              "text": " A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "बालकः फलम् खादति।",
+          "extra": [
+            {
+              "text": "बालकः",
+              "bold": true
+            },
+            {
+              "text": " — masculine, nominative singular, subject. "
+            },
+            {
+              "text": "फलम्",
+              "bold": true
+            },
+            {
+              "text": " — neuter, accusative singular, object. "
+            },
+            {
+              "text": "खादति",
+              "bold": true
+            },
+            {
+              "text": " — finite verb, third-person singular present."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gender clues (learn the dictionary gender)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "पुल्लिङ्गम्: देवः, बालकः, गुरुः"
+              }
+            ],
+            [
+              {
+                "text": "स्त्रीलिङ्गम्: लता, बालिका, नदी"
+              }
+            ],
+            [
+              {
+                "text": "नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Eight vibhaktis · quick function"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "प्रथमा — subject"
+              }
+            ],
+            [
+              {
+                "text": "द्वितीया — direct object / goal in common motion constructions"
+              }
+            ],
+            [
+              {
+                "text": "तृतीया — instrument / means / accompaniment"
+              }
+            ],
+            [
+              {
+                "text": "चतुर्थी — recipient / beneficiary"
+              }
+            ],
+            [
+              {
+                "text": "पञ्चमी — source / separation"
+              }
+            ],
+            [
+              {
+                "text": "षष्ठी — possession / relation"
+              }
+            ],
+            [
+              {
+                "text": "सप्तमी — location / time"
+              }
+            ],
+            [
+              {
+                "text": "सम्बोधन — direct address"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remember:",
+              "bold": true
+            },
+            {
+              "text": " an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Open the full Grammar Reference",
+              "href": "#grammarReference"
+            },
+            {
+              "text": " for declension patterns, verb tables and alternative sentence frames."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "सन्निहितः — सन् + निहितः (Parā-ścutva / Anunāsika Sandhi)",
+          "iast": "sannihitaḥ ← sat + nihitaḥ",
+          "meaning": "Final त् before nasal न् turns into nasal न् (यरोऽनुनासिकेऽनुनासिको वा)",
+          "pairs": [
+            {
+              "dev": "त् + न् → न्न्",
+              "gloss": "halant dental becomes dental nasal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-conversation",
+      "title": "Conversational Sanskrit · मतं प्रमाणं च",
+      "intro": "Express an opinion, give a reason and refer to a passage.",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "संवादः · Giving an opinion"
+        },
+        {
+          "type": "example",
+          "dev": "अस्य श्लोकस्य भावः कः?",
+          "meaning": "What is the sense of this verse?",
+          "extra": [
+            {
+              "text": "मम मते, अत्र विरहस्य वर्णनम् अस्ति।",
+              "dev": true
+            },
+            {
+              "text": "In my view, separation is being described here.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "कस्मात् एवं मन्यसे?",
+          "meaning": "Why do you think so?",
+          "extra": [
+            {
+              "text": "यतः कविः मेघं दूतत्वेन कल्पयति।",
+              "dev": true
+            },
+            {
+              "text": "Because the poet imagines the cloud as a messenger.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Useful discourse markers:",
+              "bold": true
+            },
+            {
+              "text": " मम मते (in my opinion), यतः (because), अतः (therefore), तथापि (nevertheless), उदाहरणार्थम् (for example), अस्मिन् श्लोके (in this verse)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Speaking task:",
+              "bold": true
+            },
+            {
+              "text": " State one interpretation, support it with a word or phrase from the passage, and acknowledge one alternative interpretation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l9-reading-expansion",
+      "title": "Meghadūta 1.2: compounds and narrative time",
+      "intro": "मेघदूतम् १.२ · समासः",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Authentic source text · same GRETIL edition:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "तस्मिन्नद्रौ कतिचिदबलाविप्रयुक्तः स कामी",
+              "dev": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "नीत्वा मासान् कनकवलयभ्रंशरिक्तप्रकोष्ठः ।",
+              "dev": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "आषाढस्य प्रथमदिवसे मेघमाश्लिष्टसानुं",
+              "dev": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "वप्रक्रीडापरिणतगजप्रेक्षणीयं ददर्श ॥",
+              "dev": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "tasminn adrau kati cid abalāviprayuktaḥ sa kāmī\nnītvā māsān kanakavalayabhraṃśariktaprakoṣṭhaḥ |\nāṣāḍhasya prathamadivase megham āśliṣṭasānuṃ\nvaprakrīḍāpariṇatagajaprekṣaṇīyaṃ dadarśa ||"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Study gloss:",
+              "bold": true
+            },
+            {
+              "text": " Having spent some months separated from his beloved on that mountain, the lovesick yakṣa, his wrist empty from the slipping off of his golden bracelet, saw on the first day of Āṣāḍha a cloud embracing the mountain peak, beautiful like an elephant at play on a slope."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Grammar focus:",
+              "bold": true
+            },
+            {
+              "text": " नीत्वा is absolutive; मासान् is accusative plural; आषाढस्य and प्रथमदिवसे mark time; मेघम् is the object of ददर्श; ददर्श is perfect third singular. Long compounds are adjective forms agreeing with the noun they describe. "
+            },
+            {
+              "text": "Source edition",
+              "href": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "आषाढस्य प्रथमदिवसे मेघमाश्लिष्टसानुम् (Meghadūta 1.2)",
+          "iast": "āṣāḍhasya prathamadivase megham āśliṣṭasānum",
+          "meaning": "On the first day of Āṣāḍha, [he saw] a cloud clinging to the mountain peak...",
+          "pairs": [
+            {
+              "dev": "आश्लिष्टः सानुः येन तम्",
+              "gloss": "Bahuvrīhi epithet agreeing with मेघम्"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "dev": "वप्रक्रीडापरिणतगजप्रेक्षणीयं ददर्श ॥",
+          "iast": "vaprakrīḍāpariṇatagajaprekṣaṇīyaṃ dadarśa ||",
+          "meaning": "...lovely to behold like an elephant stooping in play against a bank.",
+          "pairs": [
+            {
+              "dev": "ददर्श",
+              "gloss": "Liṭ (Reduplicated Perfect of √दृश्): 'he saw'"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lvl9-l9q01",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "In Bhagavad Gītā 2.11, which form means “you speak” and addresses Arjuna?",
+      "options": [
+        "त्वम्",
+        "पण्डिताः",
+        "प्रज्ञावादान्",
+        "भाषसे"
+      ],
+      "answer": 1,
+      "explanation": "भाषसे is ātmanepada, second-person singular: “you speak”."
+    },
+    {
+      "id": "lvl9-l9q02",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "भाषसे is which person and number?",
+      "options": [
+        "First singular",
+        "Second singular",
+        "Third singular",
+        "Second plural"
+      ],
+      "answer": 1,
+      "explanation": "भाषसे is ātmanepada, second-person singular."
+    },
+    {
+      "id": "lvl9-l9q03",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What is the function of च in प्रज्ञावादांश्च?",
+      "options": [
+        "Negation",
+        "And",
+        "Because",
+        "Only"
+      ],
+      "answer": 1,
+      "explanation": "च is the coordinating particle “and”."
+    },
+    {
+      "id": "lvl9-l9q04",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "गतासून् and अगतासून् are",
+      "options": [
+        "Nominative singulars",
+        "Accusative plurals in contrast",
+        "Finite verbs",
+        "Locatives"
+      ],
+      "answer": 1,
+      "explanation": "Both are accusative plural forms, contrasted by the negative prefix अ-."
+    },
+    {
+      "id": "lvl9-l9q05",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "In Gītā 2.13, यथा…तथा expresses",
+      "options": [
+        "Cause and result",
+        "If and then",
+        "Just as and so",
+        "Neither nor"
+      ],
+      "answer": 2,
+      "explanation": "यथा…तथा is a correlative comparison."
+    },
+    {
+      "id": "lvl9-l9q06",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "अस्मिन् देहे means",
+      "options": [
+        "In this body",
+        "From this body",
+        "To another body",
+        "By the body"
+      ],
+      "answer": 0,
+      "explanation": "अस्मिन् and देहे are locative singular forms."
+    },
+    {
+      "id": "lvl9-l9q07",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "धीरः is the subject of which verb?",
+      "options": [
+        "प्राप्तिः",
+        "मुह्यति",
+        "जरा",
+        "यौवनम्"
+      ],
+      "answer": 1,
+      "explanation": "धीरः is nominative singular and मुह्यति is third-person singular."
+    },
+    {
+      "id": "lvl9-l9q08",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "देहान्तरप्राप्तिः is best understood as",
+      "options": [
+        "A finite verb",
+        "Attainment of another body",
+        "The old body",
+        "A locative phrase"
+      ],
+      "answer": 1,
+      "explanation": "The compound expresses attainment of another body."
+    },
+    {
+      "id": "lvl9-l9q09",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "In Gītā 2.22, विहाय is",
+      "options": [
+        "A finite present verb",
+        "An absolutive",
+        "A pronoun",
+        "A nominative noun"
+      ],
+      "answer": 1,
+      "explanation": "विहाय is a ल्यबन्त absolutive, expressing a prior action."
+    },
+    {
+      "id": "lvl9-l9q10",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Who is the subject of संयाति in Gītā 2.22?",
+      "options": [
+        "वासांसि",
+        "शरीराणि",
+        "देही",
+        "नवानि"
+      ],
+      "answer": 2,
+      "explanation": "देही is nominative singular and is the subject of संयाति."
+    },
+    {
+      "id": "lvl9-l9q11",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What does जीर्णानि qualify in the first quarter of Gītā 2.22?",
+      "options": [
+        "वासांसि",
+        "नरः",
+        "गृह्णाति",
+        "देही"
+      ],
+      "answer": 0,
+      "explanation": "जीर्णानि agrees with the neuter plural वासांसि."
+    },
+    {
+      "id": "lvl9-l9q12",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "In Īśā 1, मा is",
+      "options": [
+        "A prohibitive particle",
+        "A conjunction meaning and",
+        "A relative pronoun",
+        "A past tense marker"
+      ],
+      "answer": 0,
+      "explanation": "मा introduces a prohibition."
+    },
+    {
+      "id": "lvl9-l9q13",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "जगत्याम् is",
+      "options": [
+        "Nominative plural",
+        "Locative singular",
+        "Accusative singular",
+        "Instrumental plural"
+      ],
+      "answer": 1,
+      "explanation": "जगत्याम् is locative singular: in the world."
+    },
+    {
+      "id": "lvl9-l9q14",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "तेन and त्यक्तेन are",
+      "options": [
+        "Instrumental forms",
+        "Finite verbs",
+        "Accusative plurals",
+        "Vocatives"
+      ],
+      "answer": 0,
+      "explanation": "Both forms are instrumental singular; their precise relation is interpreted in context."
+    },
+    {
+      "id": "lvl9-l9q15",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Why are multiple translations of ईशावास्यमिदम् possible?",
+      "options": [
+        "The text has no grammar",
+        "The compact expression admits interpretive and commentarial discussion",
+        "It is a proper name",
+        "It is a verb"
+      ],
+      "answer": 1,
+      "explanation": "The opening expression is compact and has been interpreted in different ways."
+    },
+    {
+      "id": "lvl9-l9q16",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What should be done before translating an authentic passage?",
+      "options": [
+        "Guess its meaning",
+        "Establish source and context",
+        "Ignore the speaker",
+        "Replace difficult words"
+      ],
+      "answer": 1,
+      "explanation": "Source, speaker, audience and immediate context frame a responsible reading."
+    },
+    {
+      "id": "lvl9-l9q17",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Padapāṭha primarily helps the reader",
+      "options": [
+        "Hide word boundaries",
+        "Make individual lexical units visible",
+        "Change the source text",
+        "Choose a metre"
+      ],
+      "answer": 1,
+      "explanation": "It exposes the separated words for grammatical analysis."
+    },
+    {
+      "id": "lvl9-l9q18",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Anvaya should",
+      "options": [
+        "Change inflections",
+        "Rearrange syntax without changing meaning",
+        "Remove particles",
+        "Add a new subject freely"
+      ],
+      "answer": 1,
+      "explanation": "Anvaya makes syntactic relations visible while preserving the text's meaning."
+    },
+    {
+      "id": "lvl9-l9q19",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "A commentary should be recorded",
+      "options": [
+        "As the base text itself",
+        "Separately from one's own grammatical analysis",
+        "Without naming the commentator",
+        "As a replacement for padapāṭha"
+      ],
+      "answer": 1,
+      "explanation": "Keep one's parse and the commentary's interpretation distinguishable."
+    },
+    {
+      "id": "lvl9-l9q20",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "A fluent translation should remain",
+      "options": [
+        "Unconnected to the forms",
+        "Accountable to grammar and context",
+        "Word-for-word even when unclear",
+        "Free to omit negation"
+      ],
+      "answer": 1,
+      "explanation": "A readable translation must still be traceable to Sanskrit evidence."
+    },
+    {
+      "id": "lvl9-l9q21",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What is the safest first step when a continuous text seems difficult?",
+      "options": [
+        "Identify likely word boundaries and test sandhi",
+        "Translate by guessing",
+        "Delete particles",
+        "Assume every ending is nominative"
+      ],
+      "answer": 0,
+      "explanation": "Resolve sandhi systematically and confirm forms through morphology and syntax."
+    },
+    {
+      "id": "lvl9-l9q22",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Which evidence is strongest when choosing a case analysis?",
+      "options": [
+        "English word order",
+        "Inflection and syntax",
+        "A preferred translation",
+        "The nearest English cognate"
+      ],
+      "answer": 1,
+      "explanation": "The Sanskrit form and its syntactic role provide primary evidence."
+    },
+    {
+      "id": "lvl9-l9q23",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "A compound's vigraha should",
+      "options": [
+        "List unrelated synonyms",
+        "State the relation between its members",
+        "Always use a genitive",
+        "Ignore context"
+      ],
+      "answer": 1,
+      "explanation": "Vigraha explains the internal relation, guided by context."
+    },
+    {
+      "id": "lvl9-l9q24",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What is the role of एव?",
+      "options": [
+        "Always means only",
+        "Can mark focus or emphasis depending on context",
+        "Always marks past tense",
+        "Always means because"
+      ],
+      "answer": 1,
+      "explanation": "एव has context-sensitive focus and emphatic force."
+    },
+    {
+      "id": "lvl9-l9q25",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What should you do with a technical term such as धर्म?",
+      "options": [
+        "Force one English equivalent everywhere",
+        "Consider its contextual sense and note its range",
+        "Remove it from translation",
+        "Treat it as a verb"
+      ],
+      "answer": 1,
+      "explanation": "Technical terms may not have one fixed English equivalent across contexts."
+    },
+    {
+      "id": "lvl9-l9q26",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "When does a pronoun's nearest noun fail as its antecedent?",
+      "options": [
+        "Never",
+        "When agreement and meaning point elsewhere",
+        "Only in verse",
+        "Only with neuter nouns"
+      ],
+      "answer": 1,
+      "explanation": "Resolve pronouns by agreement and sense, not proximity alone."
+    },
+    {
+      "id": "lvl9-l9q27",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What does an absolutive typically express?",
+      "options": [
+        "A prior action linked to a main verb",
+        "A future command",
+        "A noun's gender",
+        "A comparison only"
+      ],
+      "answer": 0,
+      "explanation": "Absolutives commonly express an action completed before the main action."
+    },
+    {
+      "id": "lvl9-l9q28",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Why preserve the original text in notes?",
+      "options": [
+        "To avoid checking it",
+        "To make analysis traceable and prevent silent alteration",
+        "To replace translation",
+        "To hide sandhi"
+      ],
+      "answer": 1,
+      "explanation": "Keeping the source intact lets readers verify every analytical step."
+    },
+    {
+      "id": "lvl9-l9q29",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What is the difference between grammar and interpretation?",
+      "options": [
+        "There is none",
+        "Grammar analyses forms and syntax; interpretation explains contextual meaning",
+        "Interpretation is always literal",
+        "Grammar depends on English"
+      ],
+      "answer": 1,
+      "explanation": "Grammar establishes structure; interpretation situates it in context."
+    },
+    {
+      "id": "lvl9-l9q30",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "If two readings are grammatically possible, what should you consult next?",
+      "options": [
+        "Random preference",
+        "Sentence meaning, work usage and context",
+        "A modern paraphrase only",
+        "Ignore the ambiguity"
+      ],
+      "answer": 1,
+      "explanation": "Use context and usage evidence, and record unresolved alternatives."
+    },
+    {
+      "id": "lvl9-l9q31",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Which is a useful reading sequence?",
+      "options": [
+        "Translation, then guess source",
+        "Whole passage, verbs, sandhi, morphology, anvaya, translation",
+        "Dictionary only",
+        "Commentary only"
+      ],
+      "answer": 1,
+      "explanation": "The sequence builds from global reading to grammatical and interpretive detail."
+    },
+    {
+      "id": "lvl9-l9q32",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What is the function of न in न मुह्यति?",
+      "options": [
+        "Negates the verb",
+        "Marks a question",
+        "Means and",
+        "Marks the subject"
+      ],
+      "answer": 0,
+      "explanation": "न negates मुह्यति: is not deluded."
+    },
+    {
+      "id": "lvl9-l9q33",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Why should particles not be translated mechanically?",
+      "options": [
+        "They have no meaning",
+        "Their scope and discourse function depend on context",
+        "They are always optional",
+        "They are all nouns"
+      ],
+      "answer": 1,
+      "explanation": "Particles organise emphasis, contrast and relations; context determines their force."
+    },
+    {
+      "id": "lvl9-l9q34",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What should an independent reading record include?",
+      "options": [
+        "Only a fluent translation",
+        "Source, text, padapāṭha, morphology, anvaya and translations",
+        "Only a dictionary list",
+        "Only a commentary"
+      ],
+      "answer": 1,
+      "explanation": "A complete record makes the reading transparent and checkable."
+    },
+    {
+      "id": "lvl9-l9q35",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What does a relative-correlative construction do?",
+      "options": [
+        "Connects a relative clause with its corresponding clause",
+        "Marks only past time",
+        "Forms a compound",
+        "Indicates a vocative"
+      ],
+      "answer": 0,
+      "explanation": "Pairs such as यथा…तथा connect two related clauses."
+    },
+    {
+      "id": "lvl9-l9q36",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "Why identify the speaker and addressee?",
+      "options": [
+        "To determine metre",
+        "To understand dialogue context and reference",
+        "To avoid morphology",
+        "To infer a missing verse"
+      ],
+      "answer": 1,
+      "explanation": "Speaker and addressee clarify the immediate discourse situation."
+    },
+    {
+      "id": "lvl9-l9q37",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "A literal draft is useful because it",
+      "options": [
+        "Is always the final translation",
+        "Helps check that grammatical details survive fluent translation",
+        "Removes ambiguity",
+        "Replaces anvaya"
+      ],
+      "answer": 1,
+      "explanation": "A literal draft helps catch lost tense, agency, negation or cause."
+    },
+    {
+      "id": "lvl9-l9q38",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "When a commentary supplies an implied word, you should",
+      "options": [
+        "Insert it into the quoted base text",
+        "Mark it as supplied in the explanation",
+        "Ignore the base text",
+        "Call it sandhi"
+      ],
+      "answer": 1,
+      "explanation": "Distinguish what is present in the text from what is supplied by interpretation."
+    },
+    {
+      "id": "lvl9-l9q39",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What is the best response to an unresolved ambiguity?",
+      "options": [
+        "Conceal it",
+        "Record plausible readings and the evidence for each",
+        "Choose the longest translation",
+        "Change the Sanskrit"
+      ],
+      "answer": 1,
+      "explanation": "A transparent reading notes alternatives and the evidence supporting them."
+    },
+    {
+      "id": "lvl9-l9q40",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What makes a translation defensible?",
+      "options": [
+        "It sounds elegant only",
+        "Its choices can be traced to forms, syntax and context",
+        "It avoids all technical terms",
+        "It follows English word order"
+      ],
+      "answer": 1,
+      "explanation": "A defensible translation is readable and accountable to the Sanskrit."
+    },
+    {
+      "id": "lvl9-l9-extra-q1",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What should be kept distinct in textual analysis?",
+      "options": [
+        "Text, grammar and interpretation",
+        "Only text and translation",
+        "Only grammar",
+        "Only author biography"
+      ],
+      "answer": 0,
+      "explanation": "The wording, grammatical analysis and interpretation are separate layers."
+    },
+    {
+      "id": "lvl9-l9-extra-q2",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What does padaccheda provide?",
+      "options": [
+        "Word division",
+        "Free translation",
+        "Meter only",
+        "Historical context"
+      ],
+      "answer": 0,
+      "explanation": "Padaccheda separates the words."
+    },
+    {
+      "id": "lvl9-l9-extra-q3",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "In गुरुः शिष्याय ज्ञानं ददाति, शिष्याय is what?",
+      "options": [
+        "Dative recipient",
+        "Nominative agent",
+        "Accusative object",
+        "Locative place"
+      ],
+      "answer": 0,
+      "explanation": "शिष्याय is dative singular, the recipient."
+    },
+    {
+      "id": "lvl9-l9-extra-q4",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What does a gerundive often express?",
+      "options": [
+        "Obligation / what is to be done",
+        "Past habitual action only",
+        "A question",
+        "A location"
+      ],
+      "answer": 0,
+      "explanation": "Gerundives commonly express obligation or necessity."
+    },
+    {
+      "id": "lvl9-l9-extra-q5",
+      "level": 9,
+      "levelTitle": "Level 09 · Authentic Texts & Independent Reading",
+      "tier": "advanced",
+      "topicTag": "Authentic Texts",
+      "question": "What is a safe approach to ambiguous readings?",
+      "options": [
+        "Preserve alternatives until context resolves them",
+        "Silently choose one",
+        "Delete the difficult word",
+        "Replace it with a synonym"
+      ],
+      "answer": 0,
+      "explanation": "Record uncertainty and resolve it with evidence."
+    }
+  ],
+  "passages": [
+    {
+      "id": "gita211",
+      "title": "Bhagavad Gītā 2.11 — The wise and grief",
+      "levelLabel": "Authentic text · Bhagavad Gītā 2.11",
+      "dev": "अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।\nगतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥",
+      "iast": "aśocyān anvaśocas tvaṃ prajñāvādāṃś ca bhāṣase |\ngatāsūn agatāsūṃś ca nānuśocanti paṇḍitāḥ ||",
+      "words": [
+        [
+          "अशोच्यान्",
+          "those who should not be grieved for; accusative plural"
+        ],
+        [
+          "अन्वशोचः",
+          "you grieved; 2nd person singular, imperfect"
+        ],
+        [
+          "त्वम्",
+          "you; nominative singular"
+        ],
+        [
+          "प्रज्ञावादान्",
+          "words of wisdom; accusative plural"
+        ],
+        [
+          "भाषसे",
+          "you speak; 2nd person singular, ātmanepada"
+        ],
+        [
+          "गतासून्",
+          "those whose life has departed; accusative plural"
+        ],
+        [
+          "अगतासून्",
+          "those whose life has not departed; accusative plural"
+        ],
+        [
+          "अनुशोचन्ति",
+          "they grieve; 3rd person plural"
+        ],
+        [
+          "पण्डिताः",
+          "the wise; nominative plural"
+        ]
+      ],
+      "translation": "You grieve for those who should not be grieved for, yet you speak words of wisdom. The wise do not grieve for the dead or for the living.",
+      "question": "Which verb addresses Arjuna directly? Give its person and number.",
+      "answer": "अशोच्यान् + अन्वशोचः — Padaccheda: अशोच्यान् + अन्वशोचः + त्वम्. The visarga of अन्वशोचः becomes स् before त्वम्, producing अन्वशोचस्त्वम्. | प्रज्ञावादान् च — च joins the phrase to the preceding statement: “and words of wisdom”.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "gita213",
+      "title": "Bhagavad Gītā 2.13 — The embodied self and change",
+      "levelLabel": "Authentic text · Bhagavad Gītā 2.13",
+      "dev": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥",
+      "iast": "dehino 'smin yathā dehe kaumāraṃ yauvanaṃ jarā |\ntathā dehāntaraprāptir dhīras tatra na muhyati ||",
+      "words": [
+        [
+          "देहिनः",
+          "of the embodied one; genitive singular"
+        ],
+        [
+          "अस्मिन्",
+          "in this; locative singular"
+        ],
+        [
+          "देहे",
+          "in the body; locative singular"
+        ],
+        [
+          "कौमारम्",
+          "childhood; neuter singular"
+        ],
+        [
+          "यौवनम्",
+          "youth; neuter singular"
+        ],
+        [
+          "जरा",
+          "old age; feminine nominative singular"
+        ],
+        [
+          "तथा",
+          "in the same way; so"
+        ],
+        [
+          "देहान्तरप्राप्तिः",
+          "attainment of another body; feminine nominative singular compound"
+        ],
+        [
+          "धीरः",
+          "the steadfast person; nominative singular"
+        ],
+        [
+          "मुह्यति",
+          "is deluded; 3rd person singular"
+        ]
+      ],
+      "translation": "Just as the embodied one passes through childhood, youth and old age in this body, so too comes the attainment of another body. The steadfast person is not deluded by this.",
+      "question": "Which two words form the correlative pair?",
+      "answer": "देहिनः अस्मिन् — Sandhi: देहिनः + अस्मिन् becomes देहिनोऽस्मिन्. | यथा…तथा — Correlative construction: “just as…so”.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "gita222",
+      "title": "Bhagavad Gītā 2.22 — The garment comparison",
+      "levelLabel": "Authentic text · Bhagavad Gītā 2.22",
+      "dev": "वासांसि जीर्णानि यथा विहाय\nनवानि गृह्णाति नरोऽपराणि ।\nतथा शरीराणि विहाय जीर्णान्यन्यानि\nसंयाति नवानि देही ॥",
+      "iast": "vāsāṃsi jīrṇāni yathā vihāya\nnavāni gṛhṇāti naro 'parāṇi |\ntathā śarīrāṇi vihāya jīrṇāny anyāni\nsaṃyāti navāni dehī ||",
+      "words": [
+        [
+          "वासांसि",
+          "garments; neuter accusative plural"
+        ],
+        [
+          "जीर्णानि",
+          "worn-out; neuter accusative plural"
+        ],
+        [
+          "विहाय",
+          "having abandoned; absolutive"
+        ],
+        [
+          "नवानि",
+          "new; neuter accusative plural"
+        ],
+        [
+          "गृह्णाति",
+          "takes; 3rd person singular"
+        ],
+        [
+          "नरः",
+          "a person; nominative singular"
+        ],
+        [
+          "अपराणि",
+          "other; neuter accusative plural"
+        ],
+        [
+          "शरीराणि",
+          "bodies; neuter accusative plural"
+        ],
+        [
+          "अन्यानि",
+          "other; neuter accusative plural"
+        ],
+        [
+          "संयाति",
+          "goes / proceeds; 3rd person singular"
+        ],
+        [
+          "देही",
+          "the embodied one; nominative singular"
+        ]
+      ],
+      "translation": "Just as a person, having discarded worn-out garments, takes other new ones, so the embodied one, having discarded worn-out bodies, goes to other new ones.",
+      "question": "What is the function of विहाय?",
+      "answer": "यथा…तथा — The comparison links the garment example with the embodied one's change of bodies. | विहाय — Absolutive (ल्यबन्त); the action is prior to गृह्णाति and संयाति respectively.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "isha1",
+      "title": "Īśā Upaniṣad 1 — The opening mantra",
+      "levelLabel": "Authentic text · Īśā Upaniṣad 1",
+      "dev": "ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥",
+      "iast": "īśāvāsyam idaṃ sarvaṃ yat kiñca jagatyāṃ jagat |\nten tyaktena bhuñjīthā mā gṛdhaḥ kasyasvid dhanam ||",
+      "words": [
+        [
+          "ईशावास्यम्",
+          "to be pervaded or enveloped by the Lord; interpretive compound/expression"
+        ],
+        [
+          "इदम्",
+          "this; neuter singular"
+        ],
+        [
+          "सर्वम्",
+          "all; neuter singular"
+        ],
+        [
+          "यत्किञ्च",
+          "whatever; यत् + किञ्चित् (sandhi/contracted form)"
+        ],
+        [
+          "जगत्याम्",
+          "in the world; locative singular"
+        ],
+        [
+          "जगत्",
+          "the moving world / that which moves"
+        ],
+        [
+          "तेन",
+          "by that / through that; instrumental singular"
+        ],
+        [
+          "त्यक्तेन",
+          "by what is renounced; instrumental singular"
+        ],
+        [
+          "भुञ्जीथाः",
+          "you should enjoy, partake of or protect; 2nd person singular, ātmanepada form"
+        ],
+        [
+          "मा",
+          "prohibitive particle"
+        ],
+        [
+          "गृधः",
+          "covet; prohibitive construction"
+        ],
+        [
+          "धनम्",
+          "wealth; neuter accusative singular"
+        ]
+      ],
+      "translation": "All this—whatever moves in this moving world—is to be enveloped by the Lord. Through renunciation, enjoy (or protect/use); do not covet anyone’s wealth.",
+      "question": "Which word introduces the relative expression “whatever”? ",
+      "answer": "ईशावास्यम् इदम् — A compact opening expression; its interpretation is discussed differently by translators and commentators. | यत्किञ्च…जगत् — Relative expression: “whatever…”; जगत् is repeated with a broad sense of the moving world.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "l9p1",
+      "title": "Short analytical passage: the student and the teacher",
+      "levelLabel": "Advanced · original study prose",
+      "dev": "शिष्यः गुरुम् उपसृत्य विनयेन अपृच्छत्—“भगवन्, कथं शास्त्रार्थः अवगन्तव्यः?” गुरुः अवदत्—“प्रथमं पदानि परीक्षस्व, ततः वाक्यस्य सम्बन्धान् विचारय, अनन्तरं प्रसङ्गम् अवलोकय।”",
+      "iast": "śiṣyaḥ gurum upasṛtya vinayena apṛcchat—“bhagavan, kathaṃ śāstrārthaḥ avagantavyaḥ?” guruḥ avadat—“prathamaṃ padāni parīkṣasva, tataḥ vākyasya sambandhān vicāraya, anantaraṃ prasaṅgam avalokaya.”",
+      "words": [
+        [
+          "उपसृत्य",
+          "having approached; absolutive"
+        ],
+        [
+          "विनयेन",
+          "respectfully; instrumental singular"
+        ],
+        [
+          "अपृच्छत्",
+          "asked; imperfect, third person singular"
+        ],
+        [
+          "अवगन्तव्यः",
+          "to be understood; gerundive, nominative singular masculine"
+        ],
+        [
+          "परीक्षस्व",
+          "examine; imperative, 2nd singular middle"
+        ],
+        [
+          "सम्बन्धान्",
+          "relations; accusative plural"
+        ],
+        [
+          "प्रसङ्गम्",
+          "context; accusative singular"
+        ]
+      ],
+      "translation": "Having approached the teacher, the student respectfully asked: “Revered sir, how should the meaning of a treatise be understood?” The teacher said: “First examine the words, then consider the relations within the sentence, and afterwards observe the context.”",
+      "question": "What three stages of reading does the teacher recommend?",
+      "answer": "शिष्यः — nominative singular, subject of अपृच्छत् | गुरुम् — accusative singular, object of उपसृत्य",
+      "note": "Original advanced learner prose composed for this course; not an attributed classical quotation.",
+      "isConstructedLearnerExample": true
+    },
+    {
+      "id": "pancatantra11",
+      "title": "Pañcatantra · Mitrabheda 1.1",
+      "levelLabel": "Authentic narrative literature · Pañcatantra",
+      "dev": "",
+      "iast": "vardhamāno mahān snehaḥ siṃha-go-vṛṣayor vane |\npiśunenātilubdhena jambukena vināśitaḥ ||",
+      "words": [
+        [
+          "vardhamānaḥ",
+          "growing, increasing; nominative singular masculine"
+        ],
+        [
+          "mahān snehaḥ",
+          "great affection/friendship; nominative singular"
+        ],
+        [
+          "siṃha-go-vṛṣayoḥ",
+          "of the lion and the bull; genitive dual compound"
+        ],
+        [
+          "vane",
+          "in the forest; locative singular"
+        ],
+        [
+          "piśunena",
+          "by a slanderous person; instrumental singular"
+        ],
+        [
+          "atilubdhena",
+          "by an exceedingly greedy one; instrumental singular"
+        ],
+        [
+          "jambukena",
+          "by a jackal; instrumental singular"
+        ],
+        [
+          "vināśitaḥ",
+          "destroyed; past passive participle, nominative singular"
+        ]
+      ],
+      "translation": "A great friendship between a lion and a bull, growing in the forest, was destroyed by a malicious and greedy jackal.",
+      "question": "What is the grammatical number of siṃha-go-vṛṣayoḥ?",
+      "answer": "siṃha-go-vṛṣayoḥ — Genitive dual: the friendship belongs to / exists between the lion and bull. | vane — Locative singular gives the setting.",
+      "note": "Pañcatantra, Mitrabheda, opening verse. Electronic text based on Ramchandra Jha, Vidyabhavan Sanskrit Grantha Mala 17, 6th ed. (1991); variants occur across editions.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "hitopadesha11",
+      "title": "Hitopadeśa · Mitralābha 1.1",
+      "levelLabel": "Authentic narrative literature · Hitopadeśa",
+      "dev": "",
+      "iast": "kāvya-śāstra-vinodena kālo gacchati dhīmatām |\nvyasanena tu mūrkhāṇāṃ nidrayā kalahena vā ||",
+      "words": [
+        [
+          "kāvya-śāstra-vinodena",
+          "through enjoyment of poetry and treatises; instrumental singular"
+        ],
+        [
+          "kālaḥ",
+          "time; nominative singular"
+        ],
+        [
+          "gacchati",
+          "goes, passes; present, 3rd singular"
+        ],
+        [
+          "dhīmatām",
+          "of the wise; genitive plural"
+        ],
+        [
+          "vyasanena",
+          "through vice / addiction; instrumental singular"
+        ],
+        [
+          "mūrkhāṇām",
+          "of fools; genitive plural"
+        ],
+        [
+          "nidrayā",
+          "by sleep; instrumental singular"
+        ],
+        [
+          "kalahena",
+          "by quarrel; instrumental singular"
+        ]
+      ],
+      "translation": "The time of the wise passes in the enjoyment of poetry and treatises; that of fools, however, passes in vice, sleep, or quarrel.",
+      "question": "Find the subject and finite verb.",
+      "answer": "kālaḥ gacchati — Subject–verb agreement: nominative singular subject and 3rd person singular verb. | dhīmatām / mūrkhāṇām — Genitive plurals: ‘of the wise’ and ‘of fools’.",
+      "note": "Nārāyaṇa, Hitopadeśa, Mitralābha 1.1. Text and translation reference: Pramāṇa digital text; compare GRETIL’s Hitopadeśa listing.",
+      "isConstructedLearnerExample": false
+    },
+    {
+      "id": "panchatantra-guided",
+      "title": "The lion, the bull and the two jackals — guided narrative",
+      "levelLabel": "Teaching adaptation · based on the Mitrabheda narrative pattern",
+      "dev": "एकस्मिन् वने पिङ्गलको नाम सिंहः निवसति स्म। तस्य वने अनेकानि मृगाणि आसन्। एकदा सः नदीतीरं गतवान्। तत्र सः वृषभस्य गम्भीरं शब्दम् अशृणोत्। सिंहः तं शब्दं श्रुत्वा भयम् अनुभवति स्म।\nतस्य समीपे करटकः दमनकश्च नाम्ना द्वौ शृगालौ आस्ताम्। दमनकः स्वामिनः भयस्य कारणं ज्ञातुम् इच्छति स्म। सः करटकम् अवदत्—“आवां गच्छावः। कारणं ज्ञात्वा स्वामिनः साहाय्यं कुर्यावः।”\nकरटकः अवदत्—“अनाहूतः परकार्ये प्रवेष्टुं न उचितम्।” दमनकः तथापि सिंहस्य समीपम् अगच्छत्। सः विनयेन अभिवाद्य अवदत्—“देव, किमर्थं भवान् चिन्तितः?” सिंहः सर्वं वृत्तान्तम् अकथयत्। दमनकः वृषभस्य शब्दस्य कारणं ज्ञातुं नदीतीरम् अगच्छत्।",
+      "iast": "",
+      "words": [
+        [
+          "एकस्मिन् वने",
+          "in a certain forest; locative singular"
+        ],
+        [
+          "निवसति स्म",
+          "used to live; present verb with स्म expressing past habitual action"
+        ],
+        [
+          "नदीतीरम्",
+          "riverbank; accusative singular, goal of motion"
+        ],
+        [
+          "गम्भीरं शब्दम्",
+          "deep / resonant sound; accusative singular"
+        ],
+        [
+          "अशृणोत्",
+          "heard; imperfect, 3rd person singular of √श्रु"
+        ],
+        [
+          "भयम् अनुभवति स्म",
+          "experienced fear; habitual past construction"
+        ],
+        [
+          "द्वौ शृगालौ",
+          "two jackals; nominative dual"
+        ],
+        [
+          "ज्ञातुम्",
+          "to know / discover; infinitive"
+        ],
+        [
+          "गच्छावः",
+          "let us two go; 1st person dual"
+        ],
+        [
+          "अनाहूतः",
+          "not invited; past passive participle"
+        ],
+        [
+          "अभिवाद्य",
+          "having greeted; absolutive"
+        ],
+        [
+          "अकथयत्",
+          "told; imperfect, 3rd person singular"
+        ],
+        [
+          "ज्ञातुं ... अगच्छत्",
+          "went in order to discover; infinitive of purpose"
+        ]
+      ],
+      "translation": "A lion named Piṅgalaka lived in a forest. Many animals lived in his forest. One day he went to the riverbank. There he heard the deep sound of a bull. Hearing that sound, the lion became afraid.\nNear him were two jackals named Karaṭaka and Damanaka. Damanaka wished to discover the cause of his master’s fear. He said to Karaṭaka, “Let us both go. Having discovered the cause, let us help our master.”\nKaraṭaka said, “It is not proper to enter another matter when one has not been invited.” Nevertheless, Damanaka went near the lion. Having respectfully greeted him, he asked, “My lord, why are you troubled?” The lion told him the whole story. Damanaka went to the riverbank to discover the cause of the bull’s sound.",
+      "question": "Who is afraid, and what causes the fear?",
+      "answer": "निवसति स्म — The particle स्म with a present form commonly conveys a past habitual sense in narrative prose. | तत्र ... अशृणोत् — तत्र is an adverb of place; अशृणोत् is the finite verb governing शब्दम्.",
+      "note": "Original teaching adaptation based on the character and narrative situation of the Pañcatantra, Mitrabheda. Not a verbatim quotation from the Sanskrit edition.",
+      "isConstructedLearnerExample": false
+    }
+  ]
+}

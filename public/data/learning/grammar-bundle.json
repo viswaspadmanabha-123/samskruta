@@ -1,0 +1,2046 @@
+{
+  "paradigms": {
+    "nouns": [
+      {
+        "id": "rama",
+        "label": "राम — masculine a-stem",
+        "stem": "राम",
+        "gender": "पुल्लिङ्गम् · masculine",
+        "pattern": "अकारान्त पुल्लिङ्ग",
+        "forms": [
+          [
+            "प्रथमा",
+            "रामः",
+            "रामौ",
+            "रामाः"
+          ],
+          [
+            "द्वितीया",
+            "रामम्",
+            "रामौ",
+            "रामान्"
+          ],
+          [
+            "तृतीया",
+            "रामेण",
+            "रामाभ्याम्",
+            "रामैः"
+          ],
+          [
+            "चतुर्थी",
+            "रामाय",
+            "रामाभ्याम्",
+            "रामेभ्यः"
+          ],
+          [
+            "पञ्चमी",
+            "रामात्",
+            "रामाभ्याम्",
+            "रामेभ्यः"
+          ],
+          [
+            "षष्ठी",
+            "रामस्य",
+            "रामयोः",
+            "रामाणाम्"
+          ],
+          [
+            "सप्तमी",
+            "रामे",
+            "रामयोः",
+            "रामेषु"
+          ],
+          [
+            "सम्बोधन",
+            "हे राम",
+            "हे रामौ",
+            "हे रामाः"
+          ]
+        ]
+      },
+      {
+        "id": "phala",
+        "label": "फल — neuter a-stem",
+        "stem": "फल",
+        "gender": "नपुंसकलिङ्गम् · neuter",
+        "pattern": "अकारान्त नपुंसकलिङ्ग",
+        "forms": [
+          [
+            "प्रथमा",
+            "फलम्",
+            "फले",
+            "फलानि"
+          ],
+          [
+            "द्वितीया",
+            "फलम्",
+            "फले",
+            "फलानि"
+          ],
+          [
+            "तृतीया",
+            "फलेन",
+            "फलाभ्याम्",
+            "फलैः"
+          ],
+          [
+            "चतुर्थी",
+            "फलाय",
+            "फलाभ्याम्",
+            "फलेभ्यः"
+          ],
+          [
+            "पञ्चमी",
+            "फलात्",
+            "फलाभ्याम्",
+            "फलेभ्यः"
+          ],
+          [
+            "षष्ठी",
+            "फलस्य",
+            "फलयोः",
+            "फलानाम्"
+          ],
+          [
+            "सप्तमी",
+            "फले",
+            "फलयोः",
+            "फलेषु"
+          ],
+          [
+            "सम्बोधन",
+            "हे फल",
+            "हे फले",
+            "हे फलानि"
+          ]
+        ]
+      },
+      {
+        "id": "lata",
+        "label": "लता — feminine ā-stem",
+        "stem": "लता",
+        "gender": "स्त्रीलिङ्गम् · feminine",
+        "pattern": "आकारान्त स्त्रीलिङ्ग",
+        "forms": [
+          [
+            "प्रथमा",
+            "लता",
+            "लते",
+            "लताः"
+          ],
+          [
+            "द्वितीया",
+            "लताम्",
+            "लते",
+            "लताः"
+          ],
+          [
+            "तृतीया",
+            "लतया",
+            "लताभ्याम्",
+            "लताभिः"
+          ],
+          [
+            "चतुर्थी",
+            "लतायै",
+            "लताभ्याम्",
+            "लताभ्यः"
+          ],
+          [
+            "पञ्चमी",
+            "लतायाः",
+            "लताभ्याम्",
+            "लताभ्यः"
+          ],
+          [
+            "षष्ठी",
+            "लतायाः",
+            "लतयोः",
+            "लतानाम्"
+          ],
+          [
+            "सप्तमी",
+            "लतायाम्",
+            "लतयोः",
+            "लतासु"
+          ],
+          [
+            "सम्बोधन",
+            "हे लते",
+            "हे लते",
+            "हे लताः"
+          ]
+        ]
+      },
+      {
+        "id": "nadi",
+        "label": "नदी — feminine ī-stem",
+        "stem": "नदी",
+        "gender": "स्त्रीलिङ्गम् · feminine",
+        "pattern": "ईकारान्त स्त्रीलिङ्ग",
+        "forms": [
+          [
+            "प्रथमा",
+            "नदी",
+            "नद्यौ",
+            "नद्यः"
+          ],
+          [
+            "द्वितीया",
+            "नदीम्",
+            "नद्यौ",
+            "नदीः"
+          ],
+          [
+            "तृतीया",
+            "नद्या",
+            "नदीभ्याम्",
+            "नदीभिः"
+          ],
+          [
+            "चतुर्थी",
+            "नद्यै",
+            "नदीभ्याम्",
+            "नदीभ्यः"
+          ],
+          [
+            "पञ्चमी",
+            "नद्याः",
+            "नदीभ्याम्",
+            "नदीभ्यः"
+          ],
+          [
+            "षष्ठी",
+            "नद्याः",
+            "नद्योः",
+            "नदीनाम्"
+          ],
+          [
+            "सप्तमी",
+            "नद्याम्",
+            "नद्योः",
+            "नदीषु"
+          ],
+          [
+            "सम्बोधन",
+            "हे नदि",
+            "हे नद्यौ",
+            "हे नद्यः"
+          ]
+        ]
+      },
+      {
+        "id": "guru",
+        "label": "गुरु — masculine u-stem",
+        "stem": "गुरु",
+        "gender": "पुल्लिङ्गम् · masculine",
+        "pattern": "उकारान्त पुल्लिङ्ग",
+        "forms": [
+          [
+            "प्रथमा",
+            "गुरुः",
+            "गुरू",
+            "गुरवः"
+          ],
+          [
+            "द्वितीया",
+            "गुरुम्",
+            "गुरू",
+            "गुरून्"
+          ],
+          [
+            "तृतीया",
+            "गुरुणा",
+            "गुरुभ्याम्",
+            "गुरुभिः"
+          ],
+          [
+            "चतुर्थी",
+            "गुरवे",
+            "गुरुभ्याम्",
+            "गुरुभ्यः"
+          ],
+          [
+            "पञ्चमी",
+            "गुरोः",
+            "गुरुभ्याम्",
+            "गुरुभ्यः"
+          ],
+          [
+            "षष्ठी",
+            "गुरोः",
+            "गुर्वोः",
+            "गुरूणाम्"
+          ],
+          [
+            "सप्तमी",
+            "गुरौ",
+            "गुर्वोः",
+            "गुरुषु"
+          ],
+          [
+            "सम्बोधन",
+            "हे गुरो",
+            "हे गुरू",
+            "हे गुरवः"
+          ]
+        ]
+      }
+    ],
+    "verbs": [
+      {
+        "id": "bhu",
+        "label": "भू — भवति · to be / become",
+        "dhatu": "भू",
+        "meaning": "to be, become",
+        "class": "भ्वादिगणः · class 1",
+        "pada": "परस्मैपदम्",
+        "lakara": "लट् · present indicative",
+        "forms": [
+          [
+            "प्रथमपुरुषः · 3rd person",
+            "भवति",
+            "भवतः",
+            "भवन्ति"
+          ],
+          [
+            "मध्यमपुरुषः · 2nd person",
+            "भवसि",
+            "भवथः",
+            "भवथ"
+          ],
+          [
+            "उत्तमपुरुषः · 1st person",
+            "भवामि",
+            "भवावः",
+            "भवामः"
+          ]
+        ],
+        "forms_by_lakara": {
+          "लट् · present indicative": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "भवति",
+              "भवतः",
+              "भवन्ति"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "भवसि",
+              "भवथः",
+              "भवथ"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "भवामि",
+              "भवावः",
+              "भवामः"
+            ]
+          ],
+          "लङ् · imperfect (past)": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "अभवत्",
+              "अभवताम्",
+              "अभवन्"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "अभवः",
+              "अभवतम्",
+              "अभवत"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "अभवम्",
+              "अभवाव",
+              "अभवाम"
+            ]
+          ],
+          "लोट् · imperative": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "भवतु",
+              "भवताम्",
+              "भवन्तु"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "भव",
+              "भवतम्",
+              "भवत"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "भवानि",
+              "भवाव",
+              "भवाम"
+            ]
+          ]
+        },
+        "formation_notes": {
+          "लट् · present indicative": "Present-tense forms use the present stem and personal endings. For गम्, the present stem is गच्छ-, so the surface forms are गच्छति, गच्छतः and गच्छन्ति.",
+          "लङ् · imperfect (past)": "The imperfect commonly has an augment अ- before the present stem and past-tense endings. These are curated parasmaipada forms for the selected root.",
+          "लोट् · imperative": "The imperative expresses a command, request or injunction. The second-person singular form is commonly used for a direct instruction."
+        }
+      },
+      {
+        "id": "path",
+        "label": "पठ् — पठति · to read",
+        "dhatu": "पठ्",
+        "meaning": "to read, recite",
+        "class": "भ्वादिगणः · class 1",
+        "pada": "परस्मैपदम्",
+        "lakara": "लट् · present indicative",
+        "forms": [
+          [
+            "प्रथमपुरुषः · 3rd person",
+            "पठति",
+            "पठतः",
+            "पठन्ति"
+          ],
+          [
+            "मध्यमपुरुषः · 2nd person",
+            "पठसि",
+            "पठथः",
+            "पठथ"
+          ],
+          [
+            "उत्तमपुरुषः · 1st person",
+            "पठामि",
+            "पठावः",
+            "पठामः"
+          ]
+        ],
+        "forms_by_lakara": {
+          "लट् · present indicative": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "पठति",
+              "पठतः",
+              "पठन्ति"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "पठसि",
+              "पठथः",
+              "पठथ"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "पठामि",
+              "पठावः",
+              "पठामः"
+            ]
+          ],
+          "लङ् · imperfect (past)": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "अपठत्",
+              "अपठताम्",
+              "अपठन्"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "अपठः",
+              "अपठतम्",
+              "अपठत"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "अपठम्",
+              "अपठाव",
+              "अपठाम"
+            ]
+          ],
+          "लोट् · imperative": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "पठतु",
+              "पठताम्",
+              "पठन्तु"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "पठ",
+              "पठतम्",
+              "पठत"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "पठानि",
+              "पठाव",
+              "पठाम"
+            ]
+          ]
+        },
+        "formation_notes": {
+          "लट् · present indicative": "Present-tense forms use the present stem and personal endings. For गम्, the present stem is गच्छ-, so the surface forms are गच्छति, गच्छतः and गच्छन्ति.",
+          "लङ् · imperfect (past)": "The imperfect commonly has an augment अ- before the present stem and past-tense endings. These are curated parasmaipada forms for the selected root.",
+          "लोट् · imperative": "The imperative expresses a command, request or injunction. The second-person singular form is commonly used for a direct instruction."
+        }
+      },
+      {
+        "id": "gam",
+        "label": "गम् — गच्छति · to go",
+        "dhatu": "गम्",
+        "meaning": "to go",
+        "class": "भ्वादिगणः · class 1 (present stem गच्छ-) ",
+        "pada": "परस्मैपदम्",
+        "lakara": "लट् · present indicative",
+        "forms": [
+          [
+            "प्रथमपुरुषः · 3rd person",
+            "गच्छति",
+            "गच्छतः",
+            "गच्छन्ति"
+          ],
+          [
+            "मध्यमपुरुषः · 2nd person",
+            "गच्छसि",
+            "गच्छथः",
+            "गच्छथ"
+          ],
+          [
+            "उत्तमपुरुषः · 1st person",
+            "गच्छामि",
+            "गच्छावः",
+            "गच्छामः"
+          ]
+        ],
+        "forms_by_lakara": {
+          "लट् · present indicative": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "गच्छति",
+              "गच्छतः",
+              "गच्छन्ति"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "गच्छसि",
+              "गच्छथः",
+              "गच्छथ"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "गच्छामि",
+              "गच्छावः",
+              "गच्छामः"
+            ]
+          ],
+          "लङ् · imperfect (past)": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "अगच्छत्",
+              "अगच्छताम्",
+              "अगच्छन्"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "अगच्छः",
+              "अगच्छतम्",
+              "अगच्छत"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "अगच्छम्",
+              "अगच्छाव",
+              "अगच्छाम"
+            ]
+          ],
+          "लोट् · imperative": [
+            [
+              "प्रथमपुरुषः · 3rd person",
+              "गच्छतु",
+              "गच्छताम्",
+              "गच्छन्तु"
+            ],
+            [
+              "मध्यमपुरुषः · 2nd person",
+              "गच्छ",
+              "गच्छतम्",
+              "गच्छत"
+            ],
+            [
+              "उत्तमपुरुषः · 1st person",
+              "गच्छानि",
+              "गच्छाव",
+              "गच्छाम"
+            ]
+          ]
+        },
+        "formation_notes": {
+          "लट् · present indicative": "Present-tense forms use the present stem and personal endings. For गम्, the present stem is गच्छ-, so the surface forms are गच्छति, गच्छतः and गच्छन्ति.",
+          "लङ् · imperfect (past)": "The imperfect commonly has an augment अ- before the present stem and past-tense endings. These are curated parasmaipada forms for the selected root.",
+          "लोट् · imperative": "The imperative expresses a command, request or injunction. The second-person singular form is commonly used for a direct instruction."
+        }
+      }
+    ],
+    "notes": [
+      "These are reference paradigms for the named stems and the present parasmaipada forms shown; do not generalise one paradigm to every noun or verb.",
+      "The noun table columns are एकवचनम् (singular), द्विवचनम् (dual), बहुवचनम् (plural). Rows follow the eight traditional case categories.",
+      "The verb table rows are प्रथमपुरुषः, मध्यमपुरुषः and उत्तमपुरुषः; columns are singular, dual and plural. Traditional Sanskrit person labels differ from English grammatical person labels.",
+      "These reference tables are curated learning material, not analyses of every token in the Upanishads corpus. A source word must be interpreted in its sentence and textual context."
+    ],
+    "verb_laboratory_scope": "Selected teaching paradigms: parasmaipada only, with लट्, लङ् and लोट् for भू, पठ् and गम्. Not a complete generator for all roots, classes, padas or lakāras."
+  },
+  "reference": {
+    "title": "Sanskrit Grammar Reference · व्याकरणसहायिका",
+    "intro": "A practical reference to identify word types, distinguish nouns from finite verbs, recognise gender and number, choose vibhakti, and reframe the same idea in more than one grammatical construction.",
+    "word_types": [
+      {
+        "name": "सुबन्तम् · Subanta",
+        "what": "A nominal form: noun, pronoun, adjective or participle declined for case, number and (where applicable) gender.",
+        "test": "Ask whether the form belongs to a nominal stem and carries a सुप् ending. A word naming an action is not automatically a finite verb.",
+        "examples": [
+          [
+            "रामः",
+            "rāmaḥ",
+            "masculine noun, nominative singular"
+          ],
+          [
+            "फलम्",
+            "phalam",
+            "neuter noun, nominative/accusative singular"
+          ],
+          [
+            "सुन्दरः",
+            "sundaraḥ",
+            "masculine adjective, nominative singular"
+          ],
+          [
+            "गच्छन्",
+            "gacchan",
+            "present participle, masculine nominative singular"
+          ]
+        ]
+      },
+      {
+        "name": "तिङन्तम् · Tiṅanta",
+        "what": "A finite verb form built from a verbal root (धातु) and a finite ending; it expresses person and number, and belongs to a lakāra/voice pattern.",
+        "test": "Find the predicate. Check its ending for person and number; identify the dhātu and lakāra when possible.",
+        "examples": [
+          [
+            "गच्छति",
+            "gacchati",
+            "he/she/it goes · third person singular"
+          ],
+          [
+            "गच्छतः",
+            "gacchataḥ",
+            "two go · third person dual"
+          ],
+          [
+            "गच्छन्ति",
+            "gacchanti",
+            "they go · third person plural"
+          ],
+          [
+            "पठामि",
+            "paṭhāmi",
+            "I read · first person singular"
+          ]
+        ]
+      },
+      {
+        "name": "अव्ययम् · Avyaya",
+        "what": "An indeclinable form that does not change for case, gender or number.",
+        "test": "Look for words such as न, च, अपि, अत्र, तत्र, यदा, तदा, इति.",
+        "examples": [
+          [
+            "न",
+            "na",
+            "not"
+          ],
+          [
+            "च",
+            "ca",
+            "and"
+          ],
+          [
+            "अत्र",
+            "atra",
+            "here"
+          ],
+          [
+            "यदा…तदा",
+            "yadā…tadā",
+            "when…then"
+          ]
+        ]
+      }
+    ],
+    "noun_detection": {
+      "steps": [
+        "Locate the finite predicate first; it is often the clearest anchor of a sentence.",
+        "Ask which word or phrase supplies the subject: who/what performs or is described by the predicate?",
+        "Find other nominal forms and ask their relation to the action: object, instrument, recipient, source, possession or location.",
+        "Check the word ending against a known stem pattern; then determine gender, number and case from form plus context.",
+        "Do not classify every action-related word as a finite verb: infinitives, absolutives and participles are non-finite forms with different behaviour."
+      ],
+      "example": {
+        "sentence": "बालकः फलम् खादति।",
+        "iast": "bālakaḥ phalam khādati.",
+        "translation": "The boy eats a fruit.",
+        "analysis": [
+          [
+            "बालकः",
+            "subanta · masculine · nominative singular · subject"
+          ],
+          [
+            "फलम्",
+            "subanta · neuter · accusative singular · object (same form as nominative singular for this neuter a-stem pattern)"
+          ],
+          [
+            "खादति",
+            "tiṅanta · खा/खाद् root family · present · third person singular"
+          ]
+        ]
+      }
+    },
+    "genders": [
+      {
+        "name": "पुल्लिङ्गम् · Masculine",
+        "clue": "Gender is grammatical, not always biological. Learn each noun with its gender; do not infer it from meaning alone.",
+        "examples": [
+          [
+            "देवः",
+            "devaḥ",
+            "god"
+          ],
+          [
+            "बालकः",
+            "bālakaḥ",
+            "boy"
+          ],
+          [
+            "गुरुः",
+            "guruḥ",
+            "teacher"
+          ]
+        ]
+      },
+      {
+        "name": "स्त्रीलिङ्गम् · Feminine",
+        "clue": "Common feminine patterns include ā-stems and ī-stems, but there are other classes and exceptions.",
+        "examples": [
+          [
+            "लता",
+            "latā",
+            "creeper"
+          ],
+          [
+            "बालिका",
+            "bālikā",
+            "girl"
+          ],
+          [
+            "नदी",
+            "nadī",
+            "river"
+          ]
+        ]
+      },
+      {
+        "name": "नपुंसकलिङ्गम् · Neuter",
+        "clue": "Many neuter a-stems have identical nominative and accusative forms in the singular and plural; learn the full paradigm.",
+        "examples": [
+          [
+            "फलम्",
+            "phalam",
+            "fruit"
+          ],
+          [
+            "वनम्",
+            "vanam",
+            "forest"
+          ],
+          [
+            "मित्रम्",
+            "mitram",
+            "friend"
+          ]
+        ]
+      }
+    ],
+    "vibhaktis": [
+      [
+        "प्रथमा",
+        "Nominative",
+        "subject / what is being described",
+        "रामः पठति।",
+        "Rāma reads."
+      ],
+      [
+        "द्वितीया",
+        "Accusative",
+        "direct object / goal of motion",
+        "रामः पुस्तकम् पठति।",
+        "Rāma reads a book."
+      ],
+      [
+        "तृतीया",
+        "Instrumental",
+        "means, instrument, accompaniment; agent in some constructions",
+        "रामः लेखन्या लिखति।",
+        "Rāma writes with a pen."
+      ],
+      [
+        "चतुर्थी",
+        "Dative",
+        "recipient, beneficiary, purpose",
+        "रामः बालकाय फलम् ददाति।",
+        "Rāma gives a fruit to the boy."
+      ],
+      [
+        "पञ्चमी",
+        "Ablative",
+        "source, separation, cause",
+        "बालकः ग्रामात् आगच्छति।",
+        "The boy comes from the village."
+      ],
+      [
+        "षष्ठी",
+        "Genitive",
+        "possession or relation",
+        "रामस्य पुस्तकम्।",
+        "Rāma’s book."
+      ],
+      [
+        "सप्तमी",
+        "Locative",
+        "location, time or setting",
+        "गृहे बालकः पठति।",
+        "The boy reads in the house."
+      ],
+      [
+        "सम्बोधन",
+        "Vocative",
+        "direct address",
+        "हे राम, आगच्छ।",
+        "O Rāma, come."
+      ]
+    ],
+    "sentence_frames": [
+      {
+        "meaning": "The boy reads a book.",
+        "forms": [
+          [
+            "बालकः पुस्तकम् पठति।",
+            "bālakaḥ pustakam paṭhati.",
+            "Neutral subject–object–verb order."
+          ],
+          [
+            "पुस्तकं बालकः पठति।",
+            "pustakaṃ bālakaḥ paṭhati.",
+            "Object first; the case ending keeps the roles clear."
+          ],
+          [
+            "पठति बालकः पुस्तकम्।",
+            "paṭhati bālakaḥ pustakam.",
+            "Verb first; possible when context or emphasis supports it."
+          ]
+        ],
+        "note": "Sanskrit word order is relatively flexible because case endings mark relationships. Word order still affects emphasis, information flow and style; these are not always perfectly interchangeable."
+      },
+      {
+        "meaning": "Rāma goes to the village.",
+        "forms": [
+          [
+            "रामः ग्रामं गच्छति।",
+            "rāmaḥ grāmaṃ gacchati.",
+            "Accusative marks the goal of motion in this construction."
+          ],
+          [
+            "ग्रामं रामः गच्छति।",
+            "grāmaṃ rāmaḥ gacchati.",
+            "Same core roles with the goal foregrounded."
+          ]
+        ],
+        "note": "The accusative marks the destination in this motion construction. Word order can foreground the goal; do not substitute dative mechanically."
+      },
+      {
+        "meaning": "The teacher teaches the students.",
+        "forms": [
+          [
+            "गुरुः छात्रान् पाठयति।",
+            "guruḥ chātrān pāṭhayati.",
+            "Teacher as subject; students as object."
+          ],
+          [
+            "छात्रान् गुरुः पाठयति।",
+            "chātrān guruḥ pāṭhayati.",
+            "Object is foregrounded; endings still identify roles."
+          ],
+          [
+            "गुरुणा छात्राः पाठिताः।",
+            "guruṇā chātrāḥ pāṭhitāḥ.",
+            "Passive/participial framing: ‘The students were taught by the teacher.’"
+          ]
+        ],
+        "note": "The third example changes voice and structure, not merely word order."
+      }
+    ],
+    "study_cautions": [
+      "Gender, case and number are properties of grammatical forms; semantic meaning alone is not a reliable guide.",
+      "A finite verb (tiṅanta) is different from an infinitive, absolutive, participle or verbal noun.",
+      "A single surface ending can have more than one analysis. Use syntax and context, not endings alone.",
+      "The tables are reference patterns, not a claim that all nouns or verbs follow one paradigm."
+    ]
+  },
+  "sentenceLab": {
+    "title": "Sentence Laboratory · वाक्यविश्लेषणप्रयोगशाला",
+    "examples": [
+      {
+        "id": "boy-fruit",
+        "label": "The boy eats a fruit",
+        "meaning": "The boy eats a fruit.",
+        "sentences": [
+          {
+            "sa": "बालकः फलम् खादति।",
+            "iast": "bālakaḥ phalam khādati.",
+            "note": "Neutral subject–object–verb order."
+          },
+          {
+            "sa": "फलम् बालकः खादति।",
+            "iast": "phalam bālakaḥ khādati.",
+            "note": "The object is placed first for emphasis; case endings retain the roles."
+          },
+          {
+            "sa": "खादति बालकः फलम्।",
+            "iast": "khādati bālakaḥ phalam.",
+            "note": "Verb-first order; possible in context, with emphasis shaped by discourse."
+          }
+        ],
+        "words": {
+          "बालकः": {
+            "iast": "bālakaḥ",
+            "type": "noun",
+            "detail": "masculine · nominative singular · subject"
+          },
+          "फलम्": {
+            "iast": "phalam",
+            "type": "noun",
+            "detail": "neuter · accusative singular · object"
+          },
+          "खादति": {
+            "iast": "khādati",
+            "type": "finite verb",
+            "detail": "√खाद् · present · third person singular · parasmaipada"
+          }
+        }
+      },
+      {
+        "id": "girl-book",
+        "label": "The girl reads a book",
+        "meaning": "The girl reads a book.",
+        "sentences": [
+          {
+            "sa": "बालिका पुस्तकम् पठति।",
+            "iast": "bālikā pustakam paṭhati.",
+            "note": "Subject in nominative; object in accusative."
+          },
+          {
+            "sa": "पुस्तकम् बालिका पठति।",
+            "iast": "pustakam bālikā paṭhati.",
+            "note": "Object-fronted construction; the case ending identifies the object."
+          },
+          {
+            "sa": "बालिकया पुस्तकम् पठ्यते।",
+            "iast": "bālikayā pustakam paṭhyate.",
+            "note": "Passive construction: the book is read by the girl. The agent is instrumental."
+          }
+        ],
+        "words": {
+          "बालिका": {
+            "iast": "bālikā",
+            "type": "noun",
+            "detail": "feminine · nominative singular · subject"
+          },
+          "पुस्तकम्": {
+            "iast": "pustakam",
+            "type": "noun",
+            "detail": "neuter · accusative singular · object"
+          },
+          "पठति": {
+            "iast": "paṭhati",
+            "type": "finite verb",
+            "detail": "√पठ् · present · third person singular · active"
+          },
+          "बालिकया": {
+            "iast": "bālikayā",
+            "type": "noun",
+            "detail": "feminine · instrumental singular · agent in passive construction"
+          },
+          "पठ्यते": {
+            "iast": "paṭhyate",
+            "type": "finite verb",
+            "detail": "√पठ् · present · third person singular · passive"
+          }
+        }
+      },
+      {
+        "id": "teacher-student",
+        "label": "The teacher gives knowledge to the student",
+        "meaning": "The teacher gives knowledge to the student.",
+        "sentences": [
+          {
+            "sa": "आचार्यः छात्राय ज्ञानम् ददाति।",
+            "iast": "ācāryaḥ chātrāya jñānam dadāti.",
+            "note": "Dative marks the recipient."
+          },
+          {
+            "sa": "छात्राय आचार्यः ज्ञानम् ददाति।",
+            "iast": "chātrāya ācāryaḥ jñānam dadāti.",
+            "note": "Recipient first; case endings preserve the roles."
+          }
+        ],
+        "words": {
+          "आचार्यः": {
+            "iast": "ācāryaḥ",
+            "type": "noun",
+            "detail": "masculine · nominative singular · giver/subject"
+          },
+          "छात्राय": {
+            "iast": "chātrāya",
+            "type": "noun",
+            "detail": "masculine · dative singular · recipient"
+          },
+          "ज्ञानम्": {
+            "iast": "jñānam",
+            "type": "noun",
+            "detail": "neuter · accusative singular · thing given"
+          },
+          "ददाति": {
+            "iast": "dadāti",
+            "type": "finite verb",
+            "detail": "√दा · present · third person singular · active"
+          }
+        }
+      }
+    ],
+    "limits": [
+      "This laboratory recognises forms in its built-in examples and offers cautious ending-based hints for unfamiliar words; it is not a complete Sanskrit morphological parser.",
+      "A Sanskrit form can have more than one analysis. Context, stem class, sandhi and the surrounding sentence must be considered.",
+      "Word order can change emphasis, but not every rearrangement is equally natural in every context. Passive and active constructions may change case roles."
+    ]
+  },
+  "stage9": {
+    "title": "Stage 9 — Sandhi and Samāsa",
+    "title_sa": "सन्धिः समासश्च",
+    "note": "This is a curated introductory teaching set. Examples illustrate common patterns; actual analysis of a source passage must be checked against its padapāṭha, context and a reliable grammar reference.",
+    "sandhi": [
+      {
+        "joined": "देवेन्द्रः",
+        "parts": "देव + इन्द्रः",
+        "rule": "गुण-सन्धिः",
+        "explanation": "अ + इ combine as ए in this example: देव + इन्द्रः → देवेन्द्रः.",
+        "question": "Which two words form देवेन्द्रः?",
+        "options": [
+          "देव + इन्द्रः",
+          "देवी + इन्द्रः",
+          "देव + इन्द्रम्"
+        ],
+        "answer": 0
+      },
+      {
+        "joined": "महेश्वरः",
+        "parts": "महा + ईश्वरः",
+        "rule": "स्वर-सन्धि",
+        "explanation": "आ + ई combine as ए in this commonly taught form: महा + ईश्वरः → महेश्वरः.",
+        "question": "Which combination is represented by महेश्वरः?",
+        "options": [
+          "महा + ईश्वरः",
+          "महि + ईश्वरः",
+          "मह + ईश्वरः"
+        ],
+        "answer": 0
+      },
+      {
+        "joined": "नरोऽस्ति",
+        "parts": "नरः + अस्ति",
+        "rule": "विसर्ग-सन्धि with अवग्रह",
+        "explanation": "In this environment, final अः before अ may appear as ओऽ: नरः + अस्ति → नरोऽस्ति.",
+        "question": "What does the अवग्रह indicate here?",
+        "options": [
+          "An elided initial अ of अस्ति",
+          "A nasal sound",
+          "A plural ending"
+        ],
+        "answer": 0
+      },
+      {
+        "joined": "हरिरस्ति",
+        "parts": "हरिः + अस्ति",
+        "rule": "विसर्ग-सन्धि",
+        "explanation": "After इ, visarga before a following vowel may be represented as र्: हरिः + अस्ति → हरिरस्ति.",
+        "question": "Which original form precedes अस्ति?",
+        "options": [
+          "हरिः",
+          "हरम्",
+          "हरे"
+        ],
+        "answer": 0
+      },
+      {
+        "joined": "तदपि",
+        "parts": "तत् + अपि",
+        "rule": "व्यञ्जन-सन्धि / voicing",
+        "explanation": "The final त् is voiced before the following vowel in this form: तत् + अपि → तदपि.",
+        "question": "Which pair produces तदपि?",
+        "options": [
+          "तत् + अपि",
+          "तदा + अपि",
+          "तद् + पि"
+        ],
+        "answer": 0
+      },
+      {
+        "joined": "सङ्गच्छति",
+        "parts": "सम् + गच्छति",
+        "rule": "अनुस्वार / nasal assimilation",
+        "explanation": "The nasal assimilates to the following velar consonant: सम् + गच्छति → सङ्गच्छति.",
+        "question": "Which initial element is present before गच्छति?",
+        "options": [
+          "सम्",
+          "सत्",
+          "सः"
+        ],
+        "answer": 0
+      }
+    ],
+    "samasa": [
+      {
+        "form": "राजपुरुषः",
+        "vigraha": "राज्ञः पुरुषः",
+        "type": "षष्ठी-तत्पुरुषः",
+        "explanation": "The second member is primary; the relation is expressed as ‘the king’s man’.",
+        "question": "Which compound type is राजपुरुषः in this analysis?",
+        "options": [
+          "षष्ठी-तत्पुरुषः",
+          "द्वन्द्वः",
+          "बहुव्रीहिः"
+        ],
+        "answer": 0
+      },
+      {
+        "form": "नीलकमलम्",
+        "vigraha": "नीलं कमलम्",
+        "type": "कर्मधारयः",
+        "explanation": "The members stand in an adjective–noun relation and refer to one blue lotus.",
+        "question": "Which relation is expressed?",
+        "options": [
+          "Adjective + noun describing one thing",
+          "Two coordinated nouns",
+          "A person possessing a blue lotus"
+        ],
+        "answer": 0
+      },
+      {
+        "form": "मातापितरौ",
+        "vigraha": "माता च पिता च",
+        "type": "द्वन्द्वः",
+        "explanation": "Both members are coordinated and jointly expressed; the dual form refers to mother and father.",
+        "question": "What is the relation between the members?",
+        "options": [
+          "Mother and father together",
+          "The father’s mother",
+          "A person whose parents are present"
+        ],
+        "answer": 0
+      },
+      {
+        "form": "पीताम्बरः",
+        "vigraha": "पीतम् अम्बरं यस्य सः",
+        "type": "बहुव्रीहिः",
+        "explanation": "The compound describes an external possessor: one whose garment is yellow.",
+        "question": "Does the compound directly name the garment or its possessor?",
+        "options": [
+          "Its possessor",
+          "Only the garment",
+          "Two garments"
+        ],
+        "answer": 0
+      },
+      {
+        "form": "ग्राममार्गः",
+        "vigraha": "ग्रामस्य मार्गः",
+        "type": "षष्ठी-तत्पुरुषः",
+        "explanation": "The relation is ‘the road of / belonging to the village’. The second member is primary.",
+        "question": "Which vigraha matches ग्राममार्गः?",
+        "options": [
+          "ग्रामस्य मार्गः",
+          "ग्रामः च मार्गः च",
+          "ग्रामे मार्गः"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "stage10": {
+    "title": "Stage 10 — Dhātu and Kṛdanta",
+    "title_sa": "धातुः कृदन्तं च",
+    "note": "Introductory curated examples for four common kṛt formations: क्त (past passive participle), क्त्वा (absolutive), तुमुन् (infinitive) and शतृ (present active participle). These examples illustrate selected forms only; derivational details and usage must be checked against a full Sanskrit grammar. The examples are not claimed to occur in the selected source mantra.",
+    "categories": [
+      {
+        "id": "kta",
+        "name": "क्त — past passive participle",
+        "suffix": "क्त",
+        "description": "Often expresses a completed action or resulting state. Its form agrees with the noun it qualifies where it is used adjectivally.",
+        "prompt": "Which form is the क्त participle?"
+      },
+      {
+        "id": "ktva",
+        "name": "क्त्वा — absolutive",
+        "suffix": "क्त्वा",
+        "description": "Usually expresses an action completed before the main verb by the same understood subject: ‘having …’. It is indeclinable.",
+        "prompt": "Which form is the क्त्वा absolutive?"
+      },
+      {
+        "id": "tumun",
+        "name": "तुमुन् — infinitive",
+        "suffix": "तुमुन् (तुम्)",
+        "description": "Commonly expresses purpose or intention: ‘to …’. The surface form often ends in तुम्.",
+        "prompt": "Which form is the तुमुन् infinitive?"
+      },
+      {
+        "id": "satṛ",
+        "name": "शतृ — present active participle",
+        "suffix": "शतृ (अत्)",
+        "description": "Forms a present active participle from a present stem. The participle is declined like an adjective; the masculine nominative singular commonly ends in अन्.",
+        "prompt": "Which form is the present active participle?"
+      }
+    ],
+    "roots": [
+      {
+        "id": "gam",
+        "dhatu": "गम्",
+        "meaning": "to go",
+        "class": "भ्वादिगणः · class 1",
+        "present": "गच्छ-",
+        "forms": {
+          "kta": {
+            "form": "गतः",
+            "base": "गत-",
+            "gloss": "gone; having gone (as an adjectival participle, according to context)",
+            "analysis": "गम् → गत- (क्त) · masculine nominative singular example",
+            "options": [
+              "गतः",
+              "गत्वा",
+              "गन्तुम्"
+            ],
+            "answer": 0
+          },
+          "ktva": {
+            "form": "गत्वा",
+            "base": "गत्वा",
+            "gloss": "having gone",
+            "analysis": "गम् → गत्वा (क्त्वा) · absolutive",
+            "options": [
+              "गच्छन्",
+              "गत्वा",
+              "गतः"
+            ],
+            "answer": 1
+          },
+          "tumun": {
+            "form": "गन्तुम्",
+            "base": "गन्तुम्",
+            "gloss": "to go",
+            "analysis": "गम् → गन्तुम् (तुमुन्) · infinitive",
+            "options": [
+              "गन्तुम्",
+              "गत्वा",
+              "गच्छति"
+            ],
+            "answer": 0
+          },
+          "satṛ": {
+            "form": "गच्छन्",
+            "base": "गच्छत्-",
+            "gloss": "going (masculine nominative singular)",
+            "analysis": "Present stem गच्छ- + शतृ; masculine nominative singular गच्छन्",
+            "options": [
+              "गतः",
+              "गच्छन्",
+              "गन्तुम्"
+            ],
+            "answer": 1
+          }
+        }
+      },
+      {
+        "id": "kr",
+        "dhatu": "कृ",
+        "meaning": "to do, make",
+        "class": "तनादिगणः · class 8",
+        "present": "कुरु-/करो- (present forms vary by formation)",
+        "forms": {
+          "kta": {
+            "form": "कृतः",
+            "base": "कृत-",
+            "gloss": "done; made",
+            "analysis": "कृ → कृत- (क्त) · masculine nominative singular example",
+            "options": [
+              "कृत्वा",
+              "कृतः",
+              "कुर्वन्"
+            ],
+            "answer": 1
+          },
+          "ktva": {
+            "form": "कृत्वा",
+            "base": "कृत्वा",
+            "gloss": "having done",
+            "analysis": "कृ → कृत्वा (क्त्वा) · absolutive",
+            "options": [
+              "कर्तुम्",
+              "कुर्वन्",
+              "कृत्वा"
+            ],
+            "answer": 2
+          },
+          "tumun": {
+            "form": "कर्तुम्",
+            "base": "कर्तुम्",
+            "gloss": "to do; to make",
+            "analysis": "कृ → कर्तुम् (तुमुन्) · infinitive",
+            "options": [
+              "कर्तुम्",
+              "कृतः",
+              "कृत्वा"
+            ],
+            "answer": 0
+          },
+          "satṛ": {
+            "form": "कुर्वन्",
+            "base": "कुर्वत्-",
+            "gloss": "doing (masculine nominative singular)",
+            "analysis": "Present participial stem कुर्वत्-; masculine nominative singular कुर्वन्",
+            "options": [
+              "कृतः",
+              "कुर्वन्",
+              "कर्तुम्"
+            ],
+            "answer": 1
+          }
+        }
+      },
+      {
+        "id": "bhu",
+        "dhatu": "भू",
+        "meaning": "to be, become",
+        "class": "भ्वादिगणः · class 1",
+        "present": "भव-",
+        "forms": {
+          "kta": {
+            "form": "भूतः",
+            "base": "भूत-",
+            "gloss": "become; been (context-dependent)",
+            "analysis": "भू → भूत- (क्त) · masculine nominative singular example",
+            "options": [
+              "भवन्",
+              "भूत्वा",
+              "भूतः"
+            ],
+            "answer": 2
+          },
+          "ktva": {
+            "form": "भूत्वा",
+            "base": "भूत्वा",
+            "gloss": "having become; having been",
+            "analysis": "भू → भूत्वा (क्त्वा) · absolutive",
+            "options": [
+              "भूत्वा",
+              "भूतः",
+              "भवितुम्"
+            ],
+            "answer": 0
+          },
+          "tumun": {
+            "form": "भवितुम्",
+            "base": "भवितुम्",
+            "gloss": "to be; to become",
+            "analysis": "भू → भवितुम् (तुमुन्) · infinitive",
+            "options": [
+              "भूतः",
+              "भवितुम्",
+              "भवन्"
+            ],
+            "answer": 1
+          },
+          "satṛ": {
+            "form": "भवन्",
+            "base": "भवत्-",
+            "gloss": "being; becoming (masculine nominative singular)",
+            "analysis": "Present stem भव- + शतृ; masculine nominative singular भवन्",
+            "options": [
+              "भूत्वा",
+              "भवन्",
+              "भूतः"
+            ],
+            "answer": 1
+          }
+        }
+      },
+      {
+        "id": "path",
+        "dhatu": "पठ्",
+        "meaning": "to read, recite",
+        "class": "भ्वादिगणः · class 1",
+        "present": "पठ-",
+        "forms": {
+          "kta": {
+            "form": "पठितः",
+            "base": "पठित-",
+            "gloss": "read; recited",
+            "analysis": "पठ् → पठित- (क्त) · masculine nominative singular example",
+            "options": [
+              "पठित्वा",
+              "पठितः",
+              "पठन्"
+            ],
+            "answer": 1
+          },
+          "ktva": {
+            "form": "पठित्वा",
+            "base": "पठित्वा",
+            "gloss": "having read; having recited",
+            "analysis": "पठ् → पठित्वा (क्त्वा) · absolutive",
+            "options": [
+              "पठन्",
+              "पठितः",
+              "पठित्वा"
+            ],
+            "answer": 2
+          },
+          "tumun": {
+            "form": "पठितुम्",
+            "base": "पठितुम्",
+            "gloss": "to read; to recite",
+            "analysis": "पठ् → पठितुम् (तुमुन्) · infinitive",
+            "options": [
+              "पठितुम्",
+              "पठित्वा",
+              "पठति"
+            ],
+            "answer": 0
+          },
+          "satṛ": {
+            "form": "पठन्",
+            "base": "पठत्-",
+            "gloss": "reading; reciting (masculine nominative singular)",
+            "analysis": "Present stem पठ- + शतृ; masculine nominative singular पठन्",
+            "options": [
+              "पठितः",
+              "पठन्",
+              "पठितुम्"
+            ],
+            "answer": 1
+          }
+        }
+      }
+    ]
+  },
+  "sentenceConstruction": {
+    "title": "Stage 11 · Sanskrit Sentence Construction — वाक्यरचना",
+    "description": "A guided bridge from grammatical analysis to composing simple Sanskrit sentences. The model sentences are original learner examples, not quotations from the Upanishads.",
+    "note": "The construction patterns and model sentences in this stage are teaching examples. Source words shown in the selected text panel are drawn from the chosen Upanishad or companion-text entry; learners may use them as vocabulary prompts, but should not assume that every word can be combined without checking gender, number, case, syntax and meaning.",
+    "patterns": [
+      {
+        "id": "intransitive",
+        "name": "Subject + intransitive verb",
+        "formula": "कर्तृ + अकर्मकक्रिया",
+        "explanation": "Begin with a subject in the nominative and a verb that does not take a direct object.",
+        "example": "बालकः हसति।",
+        "iast": "bālakaḥ hasati.",
+        "meaning": "The boy laughs.",
+        "focus": "बालकः is the subject; हसति is the finite verb."
+      },
+      {
+        "id": "transitive",
+        "name": "Subject + object + transitive verb",
+        "formula": "कर्तृ + कर्म + सकर्मकक्रिया",
+        "explanation": "A transitive verb may take an object, commonly expressed in the accusative in a simple active sentence.",
+        "example": "बालकः फलम् खादति।",
+        "iast": "bālakaḥ phalam khādati.",
+        "meaning": "The boy eats a fruit.",
+        "focus": "बालकः is nominative; फलम् is accusative; खादति is the verb."
+      },
+      {
+        "id": "adjective",
+        "name": "Adjective agreement",
+        "formula": "विशेषणम् + विशेष्यम्",
+        "explanation": "An adjective agrees with the noun it qualifies in gender, number and case.",
+        "example": "बालकः सुन्दरं फलम् खादति।",
+        "iast": "bālakaḥ sundaraṃ phalam khādati.",
+        "meaning": "The boy eats a beautiful fruit.",
+        "focus": "सुन्दरम् agrees with फलम्: neuter, accusative singular."
+      },
+      {
+        "id": "locative",
+        "name": "Location with locative case",
+        "formula": "अधिकरणे सप्तमी",
+        "explanation": "A place where an action occurs can be expressed with the locative case.",
+        "example": "बालकः उद्याने क्रीडति।",
+        "iast": "bālakaḥ udyāne krīḍati.",
+        "meaning": "The boy plays in the garden.",
+        "focus": "उद्याने is locative singular."
+      },
+      {
+        "id": "instrumental",
+        "name": "Means with instrumental case",
+        "formula": "करणे तृतीया",
+        "explanation": "The instrumental can express the means or instrument used for an action.",
+        "example": "छात्रः लेखन्या लिखति।",
+        "iast": "chātraḥ lekhanyā likhati.",
+        "meaning": "The student writes with a pen.",
+        "focus": "लेखन्या is instrumental singular of लेखनी."
+      },
+      {
+        "id": "genitive",
+        "name": "Possession or relation",
+        "formula": "सम्बन्धे षष्ठी",
+        "explanation": "The genitive commonly expresses possession or a relationship between two nouns.",
+        "example": "गुरोः पुस्तकम् अस्ति।",
+        "iast": "guroḥ pustakam asti.",
+        "meaning": "There is the teacher’s book.",
+        "focus": "गुरोः is genitive singular; पुस्तकम् is the thing possessed."
+      },
+      {
+        "id": "absolutive",
+        "name": "Prior action with an absolutive",
+        "formula": "क्त्वान्तम् + मुख्यक्रिया",
+        "explanation": "An absolutive in क्त्वा commonly expresses an action completed before the main action when the understood agent is shared.",
+        "example": "रामः ग्रामं गत्वा मित्रं पश्यति।",
+        "iast": "rāmaḥ grāmaṃ gatvā mitraṃ paśyati.",
+        "meaning": "Having gone to the village, Rāma sees a friend.",
+        "focus": "गत्वा expresses the prior action; पश्यति is the main finite verb."
+      },
+      {
+        "id": "infinitive",
+        "name": "Purpose with तुमुन् infinitive",
+        "formula": "तुमुनन्तम् + इच्छ् / प्रयत्",
+        "explanation": "An infinitive can express an intended action or purpose with verbs such as इच्छति.",
+        "example": "विद्यार्थी ज्ञानं प्राप्तुम् इच्छति।",
+        "iast": "vidyārthī jñānaṃ prāptum icchati.",
+        "meaning": "The student wishes to attain knowledge.",
+        "focus": "प्राप्तुम् is an infinitive expressing the intended action."
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task1",
+        "prompt": "Translate: The boy laughs.",
+        "hint": "Use a nominative subject and an intransitive present-tense verb.",
+        "model": "बालकः हसति।",
+        "iast": "bālakaḥ hasati.",
+        "meaning": "The boy laughs.",
+        "check": "Does your sentence have a nominative subject? Is the verb singular and third person?"
+      },
+      {
+        "id": "task2",
+        "prompt": "Translate: The student reads a book.",
+        "hint": "Use छात्रः, पुस्तकम् and पठति. The object is accusative.",
+        "model": "छात्रः पुस्तकं पठति।",
+        "iast": "chātraḥ pustakaṃ paṭhati.",
+        "meaning": "The student reads a book.",
+        "check": "Is छात्रः the subject? Is पुस्तकम् the object? Does पठति agree with a singular subject?"
+      },
+      {
+        "id": "task3",
+        "prompt": "Translate: The boy plays in the garden.",
+        "hint": "Use बालकः, उद्यानम् in the locative, and क्रीडति.",
+        "model": "बालकः उद्याने क्रीडति।",
+        "iast": "bālakaḥ udyāne krīḍati.",
+        "meaning": "The boy plays in the garden.",
+        "check": "Does the place appear in the locative? Is the verb appropriate for the subject?"
+      },
+      {
+        "id": "task4",
+        "prompt": "Translate: The student writes with a pen.",
+        "hint": "Use छात्रः, लेखनी in the instrumental, and लिखति.",
+        "model": "छात्रः लेखन्या लिखति।",
+        "iast": "chātraḥ lekhanyā likhati.",
+        "meaning": "The student writes with a pen.",
+        "check": "Does लेखन्या express the instrument?"
+      },
+      {
+        "id": "task5",
+        "prompt": "Translate: Having gone to the village, Rāma sees a friend.",
+        "hint": "Use ग्रामम्, गत्वा, मित्रम् and पश्यति.",
+        "model": "रामः ग्रामं गत्वा मित्रं पश्यति।",
+        "iast": "rāmaḥ grāmaṃ gatvā mitraṃ paśyati.",
+        "meaning": "Having gone to the village, Rāma sees a friend.",
+        "check": "Is गत्वा the prior action? Is पश्यति the main finite verb?"
+      },
+      {
+        "id": "task6",
+        "prompt": "Translate: The student wishes to attain knowledge.",
+        "hint": "Use विद्यार्थी, ज्ञानम्, प्राप्तुम् and इच्छति.",
+        "model": "विद्यार्थी ज्ञानं प्राप्तुम् इच्छति।",
+        "iast": "vidyārthī jñānaṃ prāptum icchati.",
+        "meaning": "The student wishes to attain knowledge.",
+        "check": "Does प्राप्तुम् express the intended action? Is इच्छति the finite verb?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "In बालकः फलम् खादति, which word is the object?",
+        "options": [
+          "बालकः",
+          "फलम्",
+          "खादति"
+        ],
+        "answer": 1,
+        "why": "फलम् is the accusative object of खादति."
+      },
+      {
+        "q": "Which case commonly expresses the place where an action occurs?",
+        "options": [
+          "प्रथमा",
+          "तृतीया",
+          "सप्तमी"
+        ],
+        "answer": 2,
+        "why": "The locative (सप्तमी) can express location."
+      },
+      {
+        "q": "In छात्रः लेखन्या लिखति, what does लेखन्या express?",
+        "options": [
+          "The instrument",
+          "The subject",
+          "The location"
+        ],
+        "answer": 0,
+        "why": "लेखन्या is instrumental singular and expresses the means."
+      },
+      {
+        "q": "In रामः ग्रामं गत्वा मित्रं पश्यति, which is the main finite verb?",
+        "options": [
+          "गत्वा",
+          "ग्रामम्",
+          "पश्यति"
+        ],
+        "answer": 2,
+        "why": "पश्यति is finite; गत्वा is an absolutive expressing the prior action."
+      },
+      {
+        "q": "In विद्यार्थी ज्ञानं प्राप्तुम् इच्छति, what is the function of प्राप्तुम्?",
+        "options": [
+          "A locative noun",
+          "An infinitive expressing intended action",
+          "A finite past verb"
+        ],
+        "answer": 1,
+        "why": "प्राप्तुम् is a तुमुन् infinitive."
+      },
+      {
+        "q": "What must an adjective agree with?",
+        "options": [
+          "Only the sound of the verb",
+          "Its noun in gender, number and case",
+          "The word order only"
+        ],
+        "answer": 1,
+        "why": "An adjective agrees with the noun it qualifies in gender, number and case."
+      },
+      {
+        "q": "Which case commonly marks possession or relation?",
+        "options": [
+          "षष्ठी",
+          "द्वितीया",
+          "सप्तमी"
+        ],
+        "answer": 0,
+        "why": "The genitive (षष्ठी) commonly expresses possession or relation."
+      },
+      {
+        "q": "Which statement about Sanskrit word order is safest for a beginner?",
+        "options": [
+          "Every sentence must use English SVO order",
+          "Word order is flexible, but case endings and verb forms carry grammatical information",
+          "Word order alone always identifies the subject"
+        ],
+        "answer": 1,
+        "why": "Sanskrit word order is relatively flexible; morphology and context are essential."
+      }
+    ]
+  },
+  "vedicPrinciples": {
+    "title": "Stage 15 · Vedic Text Reading and Accent Awareness — वैदिकपाठः",
+    "description": "A source-led introduction to reading Vedic text transcriptions while preserving accent notation. The exercise reports visible marks in the selected source entry but does not infer a recitation tradition, pitch contour or exact svara value from typography alone.",
+    "principles": [
+      {
+        "title": "Preserve the source exactly",
+        "body": "Keep the selected Sanskrit line unchanged. Do not remove accent signs, punctuation, avagraha, Vedic extensions or other editorial marks when making a study copy."
+      },
+      {
+        "title": "Check the edition's notation key",
+        "body": "Before assigning a technical value to any accent sign, consult the notation key and editorial conventions of the edition being used. Similar-looking marks can be used differently across publications and digital transcriptions."
+      },
+      {
+        "title": "Distinguish visible marks from spoken recitation",
+        "body": "A written accent mark is evidence about the transcription. It is not, by itself, a recording of pitch, duration, intonation or the complete oral recitation tradition."
+      },
+      {
+        "title": "Compare Saṃhitā and Padapāṭha where supplied",
+        "body": "Use the source's own word division when it is available. Do not manufacture a Padapāṭha from the continuous text or assume that every collection provides one."
+      },
+      {
+        "title": "Learn recitation from a qualified tradition",
+        "body": "Use an authorised recitation recording or teacher for pronunciation and svara practice. This reading lab is a text-inspection aid and does not generate or certify Vedic recitation."
+      },
+      {
+        "title": "Record uncertainty",
+        "body": "If the source does not explain a mark, write that its interpretation is unverified. Do not label a symbol Udatta, Anudatta or Svarita solely from an unverified guess."
+      }
+    ],
+    "markNotes": [
+      {
+        "mark": "॑",
+        "unicode": "U+0951",
+        "note": "A Vedic accent-related Devanāgarī sign present in some source transcriptions. Verify its intended function against the edition's notation key before assigning a recitational label."
+      },
+      {
+        "mark": "॒",
+        "unicode": "U+0952",
+        "note": "A Vedic accent-related Devanāgarī sign present in some source transcriptions. Verify its intended function against the edition's notation key before assigning a recitational label."
+      },
+      {
+        "mark": "᳚",
+        "unicode": "U+1CDA",
+        "note": "A Vedic tone-related combining mark supported by Unicode. Its practical interpretation still depends on the transcription and editorial convention."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What should you check before assigning a technical svara name to a printed accent sign?",
+        "options": [
+          "The edition's notation key and source convention",
+          "Only the English translation",
+          "The number of syllables in the line"
+        ],
+        "answer": 0,
+        "why": "Accent notation is edition-dependent. The notation key is needed before interpreting a mark."
+      },
+      {
+        "q": "If an entry has no visible accent marks, what can you safely conclude?",
+        "options": [
+          "The original recitation definitely had no svara",
+          "This transcription does not display visible accent marks in that entry",
+          "The Sanskrit is not Vedic"
+        ],
+        "answer": 1,
+        "why": "A digital transcription may omit accents. Absence of a visible mark is not proof about the original recitation."
+      },
+      {
+        "q": "Should the learner remove accent signs when copying a Vedic source line for analysis?",
+        "options": [
+          "Yes, they are decorative",
+          "Only if the translation is difficult",
+          "No, preserve the source and make a separate normalised copy only when clearly labelled"
+        ],
+        "answer": 2,
+        "why": "Preserving the source prevents loss of editorial information. Any normalised copy should be labelled as such."
+      },
+      {
+        "q": "Does a written accent mark alone teach the complete oral recitation?",
+        "options": [
+          "Yes, it fully specifies pitch and tradition",
+          "No, consult a qualified teacher or authorised recitation source",
+          "Yes, if IAST is also present"
+        ],
+        "answer": 1,
+        "why": "A transcription is not a complete oral model. Recitation includes tradition-specific phonetic and melodic knowledge."
+      },
+      {
+        "q": "What should you do when the selected entry contains a mark whose meaning is not explained?",
+        "options": [
+          "Guess its svara name",
+          "Delete it",
+          "Record it as an observed mark and leave its interpretation unverified"
+        ],
+        "answer": 2,
+        "why": "Distinguish what is visibly present from what has been interpreted or verified."
+      }
+    ],
+    "note": "This stage is an orthographic inspection and study workflow, not a Vedic phonetics course or recitation certification. It reports the exact marks found in the selected source transcription. The source library contains visibly accented entries in Śrī Rudram Namakam and Chamakam; other entries may have no accent marks in this digital transcription. That does not establish whether accents are absent in the underlying oral tradition or printed editions."
+  },
+  "shiksha": {
+    "title": "Stage 16 · Sanskrit Phonetics and Pronunciation — शिक्षा",
+    "description": "A practical introduction to Sanskrit sound systems: vowel length, articulation places, stop-consonant contrasts, semivowels, sibilants, anusvāra and visarga. Use this as a text-based study guide; it does not replace listening to a qualified teacher or a reliable pronunciation model.",
+    "principles": [
+      {
+        "title": "Short and long vowels",
+        "body": "Sanskrit distinguishes vowel quantity. In basic teaching, ह्रस्व (short) vowels are typically one mātrā and दीर्घ (long) vowels two mātrās. Do not treat length as optional decoration: it can distinguish forms and affect metre. Pluta (protracted) vowels occur in specialised contexts and are not simply ordinary long vowels."
+      },
+      {
+        "title": "Place of articulation — स्थानम्",
+        "body": "Traditional descriptions classify sounds by their principal place of articulation: kaṇṭhya (throat/velar region), tālavya (palatal), mūrdhanya (retroflex/cerebral), dantya (dental) and oṣṭhya (labial). Some vowels and consonants are described as having combined places."
+      },
+      {
+        "title": "Effort and consonant contrasts — प्रयत्नः",
+        "body": "The five stop rows each contrast unvoiced unaspirated, unvoiced aspirated, voiced unaspirated, voiced aspirated and nasal sounds. For example: क ख ग घ ङ. Aspiration is an audible breath release, not merely speaking more loudly."
+      },
+      {
+        "title": "Dental and retroflex distinction",
+        "body": "For dental त थ द ध न, the tongue approaches the teeth. For retroflex ट ठ ड ढ ण, the tongue tip is curled or retracted towards the postalveolar/retroflex region. Avoid replacing this contrast with the English alveolar t/d distinction."
+      },
+      {
+        "title": "Semivowels and sibilants",
+        "body": "The traditional group य र ल व contains semivowels. The sibilants श ष स are distinct: palatal ś, retroflex ṣ and dental s. Their articulation should be learned by listening and guided repetition, not by relying on English spelling alone."
+      },
+      {
+        "title": "Anusvāra and visarga",
+        "body": "ं (anusvāra) and ः (visarga) are not interchangeable punctuation marks. Their realised sounds can depend on phonetic context and recitation convention. Study them in the relevant word and sandhi context; do not impose one universal pronunciation rule on every text tradition."
+      },
+      {
+        "title": "IAST is a transliteration aid",
+        "body": "IAST helps represent Sanskrit contrasts consistently, for example ā, ī, ū, ṛ, ṅ, ñ, ṭ, ḍ, ṇ, ś and ṣ. It is not an audio transcription and does not by itself teach accent, timing or recitation melody."
+      },
+      {
+        "title": "Vedic recitation is a separate discipline",
+        "body": "Vedic svara, pāṭha methods, tonal contours and lineage-specific practice require an edition-specific notation key and a qualified recitation source. This stage teaches general phonetic awareness; it does not certify Vedic pronunciation."
+      }
+    ],
+    "vowels": [
+      {
+        "group": "ह्रस्व — short vowels",
+        "items": [
+          [
+            "अ",
+            "a",
+            "kaṇṭhya",
+            "short a"
+          ],
+          [
+            "इ",
+            "i",
+            "tālavya",
+            "short i"
+          ],
+          [
+            "उ",
+            "u",
+            "oṣṭhya",
+            "short u"
+          ],
+          [
+            "ऋ",
+            "ṛ",
+            "mūrdhanya",
+            "vocalic r"
+          ],
+          [
+            "ऌ",
+            "ḷ",
+            "dantya",
+            "vocalic l; uncommon"
+          ]
+        ]
+      },
+      {
+        "group": "दीर्घ — long vowels",
+        "items": [
+          [
+            "आ",
+            "ā",
+            "kaṇṭhya",
+            "long ā"
+          ],
+          [
+            "ई",
+            "ī",
+            "tālavya",
+            "long ī"
+          ],
+          [
+            "ऊ",
+            "ū",
+            "oṣṭhya",
+            "long ū"
+          ],
+          [
+            "ॠ",
+            "ṝ",
+            "mūrdhanya",
+            "long vocalic r; uncommon"
+          ]
+        ]
+      },
+      {
+        "group": "संयुक्तस्थान — combined articulation",
+        "items": [
+          [
+            "ए",
+            "e",
+            "kaṇṭhatālavya",
+            "throat–palate"
+          ],
+          [
+            "ऐ",
+            "ai",
+            "kaṇṭhatālavya",
+            "throat–palate"
+          ],
+          [
+            "ओ",
+            "o",
+            "kaṇṭhoṣṭhya",
+            "throat–lips"
+          ],
+          [
+            "औ",
+            "au",
+            "kaṇṭhoṣṭhya",
+            "throat–lips"
+          ]
+        ]
+      }
+    ],
+    "consonantRows": [
+      {
+        "place": "कण्ठ्य · kaṇṭhya",
+        "row": "क ख ग घ ङ",
+        "labels": "ka kha ga gha ṅa",
+        "detail": "Velar / throat-region stops"
+      },
+      {
+        "place": "तालव्य · tālavya",
+        "row": "च छ ज झ ञ",
+        "labels": "ca cha ja jha ña",
+        "detail": "Palatal stops"
+      },
+      {
+        "place": "मूर्धन्य · mūrdhanya",
+        "row": "ट ठ ड ढ ण",
+        "labels": "ṭa ṭha ḍa ḍha ṇa",
+        "detail": "Retroflex stops"
+      },
+      {
+        "place": "दन्त्य · dantya",
+        "row": "त थ द ध न",
+        "labels": "ta tha da dha na",
+        "detail": "Dental stops"
+      },
+      {
+        "place": "ओष्ठ्य · oṣṭhya",
+        "row": "प फ ब भ म",
+        "labels": "pa pha ba bha ma",
+        "detail": "Labial stops"
+      }
+    ],
+    "otherSounds": [
+      {
+        "category": "अन्तःस्थाः — semivowels",
+        "forms": "य र ल व",
+        "iast": "ya ra la va",
+        "notes": "Traditionally associated with palate, retroflex region, teeth and teeth/lips respectively."
+      },
+      {
+        "category": "ऊष्माणः — sibilants and breath sound",
+        "forms": "श ष स ह",
+        "iast": "śa ṣa sa ha",
+        "notes": "Palatal ś, retroflex ṣ, dental s and throat h."
+      },
+      {
+        "category": "अयोगवाहाः — additional signs",
+        "forms": "ं ः",
+        "iast": "ṃ ḥ",
+        "notes": "Anusvāra and visarga. Their phonetic realisation is context- and tradition-sensitive."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which feature distinguishes त from ट in the traditional articulation scheme?",
+        "options": [
+          "त is dental; ट is retroflex",
+          "त is labial; ट is palatal",
+          "त is voiced; ट is nasal",
+          "There is no distinction"
+        ],
+        "answer": 0,
+        "why": "त is dental (dantya); ट is retroflex (mūrdhanya)."
+      },
+      {
+        "q": "Which sequence gives the five stop classes in the traditional order?",
+        "options": [
+          "क ख ग घ ङ",
+          "क ग ख ङ घ",
+          "च छ ट ठ प",
+          "य र ल व ह"
+        ],
+        "answer": 0,
+        "why": "Each varga follows unvoiced, aspirated unvoiced, voiced, aspirated voiced and nasal."
+      },
+      {
+        "q": "What does aspiration distinguish in ख compared with क?",
+        "options": [
+          "A stronger breath release",
+          "A longer vowel",
+          "A different grammatical case",
+          "A Vedic accent mark"
+        ],
+        "answer": 0,
+        "why": "ख is the aspirated counterpart of क; aspiration involves a breath release."
+      },
+      {
+        "q": "Which pair represents short and long i?",
+        "options": [
+          "इ and ई",
+          "अ and आ",
+          "उ and ऊ",
+          "ऋ and ॠ"
+        ],
+        "answer": 0,
+        "why": "इ is short i and ई is long ī."
+      },
+      {
+        "q": "Which is the dental sibilant?",
+        "options": [
+          "स",
+          "श",
+          "ष",
+          "ह"
+        ],
+        "answer": 0,
+        "why": "स is dental; श is palatal and ष is retroflex."
+      },
+      {
+        "q": "What does IAST provide?",
+        "options": [
+          "A consistent transliteration system",
+          "A recording of pronunciation",
+          "A complete Vedic recitation method",
+          "An automatic grammatical analysis"
+        ],
+        "answer": 0,
+        "why": "IAST represents Sanskrit characters and distinctions in Latin script; it is not audio."
+      },
+      {
+        "q": "What is the safest approach to anusvāra and visarga pronunciation?",
+        "options": [
+          "Consider phonetic context and the text's recitation convention",
+          "Always pronounce both as m",
+          "Always omit them",
+          "Treat them as punctuation only"
+        ],
+        "answer": 0,
+        "why": "Their realisation can vary with context and tradition."
+      },
+      {
+        "q": "Does this stage certify Vedic svara recitation?",
+        "options": [
+          "No; that requires appropriate tradition-specific instruction",
+          "Yes, after the quiz",
+          "Yes, if IAST is known",
+          "Yes, if the text is in Devanāgarī"
+        ],
+        "answer": 0,
+        "why": "General phonetics and Vedic recitation are related but distinct learning tasks."
+      }
+    ]
+  }
+}
