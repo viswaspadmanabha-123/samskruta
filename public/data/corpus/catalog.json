@@ -1,0 +1,389 @@
+[
+  {
+    "id": "aitareya",
+    "title": "Aitareya Upaniṣad",
+    "sanskritTitle": "ऐतरेयोपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Ṛgveda",
+    "subTitle": "3 adhyāyas · 33 mantras",
+    "description": "Aitareya Upaniṣad (Ṛgveda) — 3 adhyāyas · 33 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ वाङ् मे मनसि प्रतिष्ठिता मनो मे वाचि प्रतिष्ठितम्।\nआविरावीर्म एधि॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 33,
+    "chapters": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "kaushitaki",
+    "title": "Kauṣītaki Upaniṣad",
+    "sanskritTitle": "कौशीतकि उपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Ṛgveda",
+    "subTitle": "4 adhyāyas",
+    "description": "Kauṣītaki Upaniṣad (Ṛgveda) — 4 adhyāyas with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ वाङ् मे मनसि प्रतिष्ठिता मनो मे वाचि प्रतिष्ठितम्।\nआविरावीर्म एधि॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 51,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": "isha",
+    "title": "Īśā Upaniṣad",
+    "sanskritTitle": "ईशावास्योपनिषत्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Śukla Yajurveda",
+    "subTitle": "18 mantras",
+    "description": "Īśā Upaniṣad (Śukla Yajurveda) — 18 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 18,
+    "chapters": [
+      "1"
+    ]
+  },
+  {
+    "id": "brihadaranyaka",
+    "title": "Bṛhadāraṇyaka Upaniṣad",
+    "sanskritTitle": "बृहदारण्यकोपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Śukla Yajurveda",
+    "subTitle": "6 adhyāyas · 433 mantras",
+    "description": "Bṛhadāraṇyaka Upaniṣad (Śukla Yajurveda) — 6 adhyāyas · 433 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 433,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": "taittiriya",
+    "title": "Taittirīya Upaniṣad",
+    "sanskritTitle": "तैत्तिरीयोपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Kṛṣṇa Yajurveda",
+    "subTitle": "3 vallīs · 31 anuvākas",
+    "description": "Taittirīya Upaniṣad (Kṛṣṇa Yajurveda) — 3 vallīs · 31 anuvākas with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 31,
+    "chapters": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "katha",
+    "title": "Kaṭha Upaniṣad",
+    "sanskritTitle": "कठोपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Kṛṣṇa Yajurveda",
+    "subTitle": "2 adhyāyas · 6 vallīs · 119 mantras",
+    "description": "Kaṭha Upaniṣad (Kṛṣṇa Yajurveda) — 2 adhyāyas · 6 vallīs · 119 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 119,
+    "chapters": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "id": "shvetashvatara",
+    "title": "Śvetāśvatara Upaniṣad",
+    "sanskritTitle": "श्वेताश्वतरोपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Kṛṣṇa Yajurveda",
+    "subTitle": "6 adhyāyas · 113 mantras",
+    "description": "Śvetāśvatara Upaniṣad (Kṛṣṇa Yajurveda) — 6 adhyāyas · 113 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 113,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": "maitrayani",
+    "title": "Maitrāyaṇī Upaniṣad",
+    "sanskritTitle": "मैत्रायणी उपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Kṛṣṇa Yajurveda",
+    "subTitle": "7 prapāṭhakas",
+    "description": "Maitrāyaṇī Upaniṣad (Kṛṣṇa Yajurveda) — 7 prapāṭhakas with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 73,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "id": "chandogya",
+    "title": "Chāndogya Upaniṣad",
+    "sanskritTitle": "छान्दोग्योपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Sāmaveda",
+    "subTitle": "8 prapāṭhakas · 626 mantras",
+    "description": "Chāndogya Upaniṣad (Sāmaveda) — 8 prapāṭhakas · 626 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि।\nसर्वं ब्रह्मौपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोत्।\nअनिराकरणमस्त्वनिराकरणं मेऽस्तु। तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 626,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "id": "kena",
+    "title": "Kena Upaniṣad",
+    "sanskritTitle": "केनोपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Sāmaveda",
+    "subTitle": "4 khaṇḍas · 35 mantras",
+    "description": "Kena Upaniṣad (Sāmaveda) — 4 khaṇḍas · 35 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि।\nसर्वं ब्रह्मौपनिषदम्॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 35,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": "mundaka",
+    "title": "Muṇḍaka Upaniṣad",
+    "sanskritTitle": "मुण्डकोपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Atharvaveda",
+    "subTitle": "3 muṇḍakas · 64 mantras",
+    "description": "Muṇḍaka Upaniṣad (Atharvaveda) — 3 muṇḍakas · 64 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः। भद्रं पश्येमाक्षभिर्यजत्राः।\nस्थिरैरङ्गैस्तुष्टुवांसस्तनूभिः व्यशेम देवहितं यदायुः॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 64,
+    "chapters": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "mandukya",
+    "title": "Māṇḍūkya Upaniṣad",
+    "sanskritTitle": "माण्डूक्योपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Atharvaveda",
+    "subTitle": "12 mantras",
+    "description": "Māṇḍūkya Upaniṣad (Atharvaveda) — 12 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः। भद्रं पश्येमाक्षभिर्यजत्राः।\nस्थिरैरङ्गैस्तुष्टुवांसस्तनूभिः व्यशेम देवहितं यदायुः॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 12,
+    "chapters": [
+      "1"
+    ]
+  },
+  {
+    "id": "mandukya_karika",
+    "title": "Gauḍapāda's Māṇḍūkya Kārikā",
+    "sanskritTitle": "माण्डूक्यकारिका",
+    "category": "Advaita",
+    "vedaTradition": "Atharvaveda",
+    "subTitle": "4 prakaraṇas · 215 kārikās · companion to the Māṇḍūkya",
+    "description": "Gauḍapāda's Māṇḍūkya Kārikā (Atharvaveda) — 4 prakaraṇas · 215 kārikās · companion to the Māṇḍūkya with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः। भद्रं पश्येमाक्षभिर्यजत्राः।\nस्थिरैरङ्गैस्तुष्टुवांसस्तनूभिः व्यशेम देवहितं यदायुः॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 215,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": "prashna",
+    "title": "Praśna Upaniṣad",
+    "sanskritTitle": "प्रश्नोपनिषद्",
+    "category": "Upaniṣad",
+    "vedaTradition": "Atharvaveda",
+    "subTitle": "6 praśnas · 67 mantras",
+    "description": "Praśna Upaniṣad (Atharvaveda) — 6 praśnas · 67 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः। भद्रं पश्येमाक्षभिर्यजत्राः।\nस्थिरैरङ्गैस्तुष्टुवांसस्तनूभिः व्यशेम देवहितं यदायुः॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "verseCount": 67,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": "ashtavakra",
+    "title": "Aṣṭāvakra Gītā",
+    "sanskritTitle": "अष्टावक्रगीता",
+    "category": "Advaita",
+    "vedaTradition": "Companion Text",
+    "subTitle": "20 chapters · 298 verses · dialogue of Aṣṭāvakra and Janaka",
+    "description": "Aṣṭāvakra Gītā (Companion Text) — 20 chapters · 298 verses · dialogue of Aṣṭāvakra and Janaka with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "verseCount": 298,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ]
+  },
+  {
+    "id": "bhagavad_gita",
+    "title": "Bhagavad Gītā",
+    "sanskritTitle": "श्रीमद्भगवद्गीता",
+    "category": "Itihāsa / Gītā",
+    "vedaTradition": "Companion Text",
+    "subTitle": "18 chapters · 700 verses",
+    "description": "Bhagavad Gītā (Companion Text) — 18 chapters · 700 verses with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ पार्थाय प्रतिबोधितां भगवता नारायणेन स्वयं व्यासेन ग्रथितां पुराणमुनिना मध्येमहाभारतम्।\nअद्वैतामृतवर्षिणीं भगवतीमष्टादशाध्यायिनीम् अम्ब त्वामनुसन्दधामि भगवद्गीते भवद्वेषिणीम्॥",
+    "verseCount": 701,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ]
+  },
+  {
+    "id": "rudram_namakam",
+    "title": "Śrī Rudram · Namakam",
+    "sanskritTitle": "श्रीरुद्रप्रश्नः (नमकम्)",
+    "category": "Veda (Yajurveda)",
+    "vedaTradition": "Kṛṣṇa Yajurveda",
+    "subTitle": "11 anuvākas · complete (153 + 23 verses)",
+    "description": "Śrī Rudram · Namakam (Kṛṣṇa Yajurveda) — 11 anuvākas · complete (153 + 23 verses) with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": true,
+    "verseCount": 176,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "id": "rudram_chamakam",
+    "title": "Śrī Rudram · Chamakam",
+    "sanskritTitle": "चमकप्रश्नः",
+    "category": "Veda (Yajurveda)",
+    "vedaTradition": "Kṛṣṇa Yajurveda",
+    "subTitle": "11 anuvākas · complete, with the closing Śānti",
+    "description": "Śrī Rudram · Chamakam (Kṛṣṇa Yajurveda) — 11 anuvākas · complete, with the closing Śānti with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": true,
+    "verseCount": 167,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "id": "vishnu_sahasranama",
+    "title": "Śrī Viṣṇu Sahasranāma",
+    "sanskritTitle": "श्रीविष्णुसहस्रनामस्तोत्रम्",
+    "category": "Stotra",
+    "vedaTradition": "Companion Text",
+    "subTitle": "6 opening verses · 7 dhyāna verses · 107 nāma stanzas · 22 phalaśruti verses · 10 supplementary · 4 closing",
+    "description": "Śrī Viṣṇu Sahasranāma (Companion Text) — 6 opening verses · 7 dhyāna verses · 107 nāma stanzas · 22 phalaśruti verses · 10 supplementary · 4 closing with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+    "hasVedicAccents": false,
+    "verseCount": 156,
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  }
+]

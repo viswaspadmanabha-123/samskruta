@@ -1,0 +1,6 @@
+{
+  "name": "Vākya — Sanskrit Study & Validation",
+  "description": "Classical Sanskrit scripture reader with word-by-word padārtha, Devanāgarī and grammar validation for GitHub/Render pages, spaced-repetition flashcards, and daily vyākaraṇa practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
