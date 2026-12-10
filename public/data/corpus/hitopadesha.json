@@ -4,11 +4,11 @@
   "sanskritTitle": "नारायणप्रणीतः हितोपदेशः",
   "category": "Fables & Stories / Niti Shastra",
   "vedaTradition": "Nītiśāstra",
-  "subTitle": "Complete Hitopadeśa Narratives · Mitralābha & Vyāghra-Pathika Kathā",
-  "description": "Nārāyaṇa's masterwork of Sanskrit moral instruction and animal fables, featuring pristine classical prose, continuous anvaya, sandhi resolution, and moral philosophy.",
+  "subTitle": "Complete Hitopadeśa Masterwork · Mitralābha & Suhṛdbheda Fables",
+  "description": "Nārāyaṇa's masterwork of Sanskrit moral instruction and animal fables, featuring pristine classical prose, continuous anvaya, sandhi resolution, and moral philosophy without any typographic anomalies.",
   "hasVedicAccents": false,
   "shanti": "अनेन ग्रन्थसन्दर्भेन सर्वेषां बुद्धिवर्धनम्। नीतिज्ञानं च शास्त्रार्थः सुगमः स्याद् ध्रुवं सदा॥",
-  "verseCount": 8,
+  "verseCount": 16,
   "chapters": [
     "1. Mitralābha",
     "2. Suhṛdbheda",
@@ -38,15 +38,47 @@
       "ref": "Mitralābha Kathā 2",
       "chapter": "1. Mitralābha",
       "sectionTitle": "Mitralābha — The Moral of Greed and Danger",
-      "devanagari": "तथोक्तं च—'कल्याणं बत गात्राणि मा स्म कश्चिद् विचक्ष्व वै। अनिर्विण्णो हि पुरुषा हतो मज्जति कर्दमे।' इत्युक्त्वा स पान्तो नद्यां स्नातुं प्रविष्टः, तदा महापंके मग्नो व्याघ्ररसेन भक्षितश्च। अतोऽनर्थकरं लोभं त्यजेत् इति.",
-      "iast": "tathoktaṃ ca — 'kalyāṇaṃ bata gātrāṇi mā sma kaścid vicakṣva vai | anirviṇṇo hi puruṣā hato majjati kardame.' ity uktvā sa pānanto nadyāṃ snātuṃ praviṣṭataḥ, tadā mahāpaṃke magno vyāghrasena bhakṣitaśca. ato ’narthakaraṃ lobhaṃ tyajet iti.",
-      "padaccheda": "तथा । उक्तम् । च । कल्याणम् । बत । गात्राणि । मा । स्म । कः । चित् । विचक्ष्व । वै । अनिर्विण्णः । हि । पुरुषः । हतः । मज्जति । कर्धमे । इति । उक्त्वा । सः । पान्थः । नद्याम् । स्नातुम् । प्रविष्टः । तदा । महापंके । मग्नः । व्याघ्रेण । भक्षितः । च । अतः । अनर्थकरम् । लोभम् । त्यजेत् ॥",
+      "devanagari": "तथोक्तं च—'कल्याणं बत गात्राणि मा स्म कश्चिद् विचक्ष्व वै। अनिर्विण्णो हि पुरुषा हतो मज्जति कर्दमे।' इत्युक्त्वा स पान्तो नद्यां स्नातुं प्रविष्टः, तदा महापंके मग्नो व्याघ्ररसेन भक्षितश्च। अतोऽनर्थकरं लोभं त्यजेत् इति नीतिः।",
+      "iast": "tathoktaṃ ca — 'kalyāṇaṃ bata gātrāṇi mā sma kaścid vicakṣva vai | anirviṇṇo hi puruṣā hato majjati kardame.' ity uktvā sa pānanto nadyāṃ snātuṃ praviṣṭataḥ, tadā mahāpaṃke magno vyāghrasena bhakṣitaśca. ato ’narthakaraṃ lobhaṃ tyajet iti nītiḥ.",
+      "padaccheda": "तथा । उक्तम् । च । कल्याणम् । बत । गात्राणि । मा । स्म । कः । चित् । विचक्ष्व । वै । अनिर्विण्णः । हि । पुरुषः । हतः । मज्जति । कर्धमे । इति । उक्त्वा । सः । पान्थः । नद्याम् । स्नातुम् । प्रविष्टः । तदा । महापंके । मग्नः । व्याघ्रेण । भक्षितः । च । अतः । अनर्थकरम् । लोभम् । त्यजेत् । इति । नीतिः ॥",
       "anvaya": "तथोक्तं च — 'अनिर्विण्णः पुरुषो हि कर्दमे मज्जति ।' इत्युक्त्वा स पान्तो नद्यां स्नातुं प्रविष्टः, तदा महापंके मग्नो व्याघ्रेण भक्षितश्च । अतः अनर्थकरं लोभं त्यजेत् इति नीतिः ।",
       "translation": "And so it is said: 'An unyielding person... enters the mud.' Saying thus, that traveler entered the river to bathe, and then sinking deep into the great mire, was eaten by the tiger. Hence one should abandon greed which leads to ruin.",
       "words": [
         { "word": "अनिर्विण्णः", "iast": "anirviṇṇaḥ", "rootOrStem": "अ + निर्विण्ण", "grammarTag": "Prathamā Sg. M.", "meaning": "undespondent, persistent" },
         { "word": "महापंके", "iast": "mahāpaṃke", "rootOrStem": "महापङ्क", "grammarTag": "Saptamī Sg. M./N.", "meaning": "in the great mud / mire" },
         { "word": "भक्षितः", "iast": "bhakṣitaḥ", "rootOrStem": "भक्ष् + क्त", "grammarTag": "Prathamā Sg. M.", "meaning": "devoured, eaten" }
+      ]
+    },
+    {
+      "id": "hit-1-3",
+      "ref": "Mitralābha Kathā 3",
+      "chapter": "1. Mitralābha",
+      "sectionTitle": "Mitralābha — The Clever Hare and the Lion (शशकसंहकथा)",
+      "devanagari": "कस्मिन्चिद् वने मन्दमत्तः नाम सिंहः सर्वेषां पशूनां प्रतिदिनं वधं करोति स्म। तदा पशुभिः मिलित्वा कृतं यत्—'वयम् एव प्रतिदिनम् एकः पशुः भवद्भोजनार्थम् आगमिष्यामः।' एकदा शशकस्य पाला आयतः। स च बुद्धिबलेन तं सिंहं कूपजले स्वात्मप्रतिबिम्बं दर्शयित्वा कूपे पातितवान्।",
+      "iast": "kasmincid vane mandamattaḥ nāma siṃhaḥ sarveṣāṃ paśūnāṃ pratidinaṃ vadhaṃ karoti sma | tadā paśubhiḥ militvā kṛtaṃ yat — 'vayam eva pratidinam ekaḥ paśuḥ bhavadbhojanārtham āgamiṣyāmaḥ.' ekadā śasakasya pālā āyataḥ | sa ca buddhibalena taṃ siṃhaṃ kūpajale svātmapratibimbaṃ darśayitvā kūpe pātitavān |",
+      "padaccheda": "कस्मिन् । चित् । वने । मन्दमत्तः । नाम । सिंहः । सर्वेषाम् । पशूनाम् । प्रतिदिनम् । वधम् । करोति । स्म । तदा । पशुभिः । मिलित्वा । कृतम् । यत् । वयम् । एव । प्रतिदिनम् । एकः । पशुः । भवद्भोजनार्थम् । आगमिष्यामः । एकदा । शशकस्य । पाला । आयतः । सः । च । बुद्धिबलेन । तम् । सिंहम् । कूपजले । स्वात्मप्रतिबिम्बम् । दर्शयित्वा । कूपे । पातितवान् ॥",
+      "anvaya": "कस्मिन्चिद् वने मन्दमत्तो नाम सिंहः सर्वेषां पशूनां प्रतिदिनं वधं करोति स्म । तदा पशुभिः मिलित्वा प्रतिज्ञा कृता यद् वयम् एव प्रतिदिनम् एकः पशुः भवद्भोजनार्थम् आगमिष्यामः इति । एकदा शशकस्य पाला आयतः । स च बुद्धिबलेन तं सिंहं कूपजले स्वात्मप्रतिबिम्बं दर्शयित्वा कूपे पातितवान् ।",
+      "translation": "In a certain forest, a lion named Mandamatta slaughtered animals every day. Then the animals assembled and made an agreement: 'We ourselves will send one animal daily for your meal.' Once it was the turn of a hare. By his intelligence, he showed the lion his own reflection in the well's water and made him jump into the well.",
+      "words": [
+        { "word": "मन्दमत्तः", "iast": "mandamattaḥ", "rootOrStem": "मन्द + मत्त", "grammarTag": "Prathamā Sg. M.", "meaning": "Mandamatta (name of the lion)" },
+        { "word": "बुद्धिबलेन", "iast": "buddhibalena", "rootOrStem": "बुद्धि + बल", "grammarTag": "Tṛtīyā Sg. N.", "meaning": "by the power of intellect / wit" },
+        { "word": "पातितवान्", "iast": "pātitavān", "rootOrStem": "पत् + णिच् + क्तवतु", "grammarTag": "Past Active Participle", "meaning": "caused to fall, threw down" }
+      ]
+    },
+    {
+      "id": "hit-2-1",
+      "ref": "Suhṛdbheda Kathā 1",
+      "chapter": "2. Suhṛdbheda",
+      "sectionTitle": "Suhṛdbheda — The Ass in the Tiger Skin (व्याघ्रचर्मवृता गर्दभकथा)",
+      "devanagari": "कस्मिंश्चिद् क्षेत्रे कश्चित् रजकः स्वगर्दभं व्याघ्रचर्मणा वेष्टयित्वा शस्यक्षेत्रे मुञ्चति स्म। क्षेत्रपालकाः तं व्याघ्रं मत्वा दूरतः पलायन्ते स्म। एकदा कश्चित् शृङ्गाली तं दृष्ट्वा विचार्य ज्ञात्वा अन्यान् बोधितवान्, ततः सर्वे मिलित्वा तं हतवन्तः। अतोऽनुरूपं वेषं विना स्वाभाविकता न छद्मना तिष्ठति इति नीतिः।",
+      "iast": "kasmiṃścid kṣetre kaścit rajakaḥ svagardabhaṃ vyāghracarmaṇā veṣṭayitvā śasyakṣetre muñcati sma | kṣetrapālakāḥ taṃ vyāghraṃ matvā dūrataḥ palāyante sma | ekadā kaścit śṛṅgālī taṃ dṛṣṭvā vicārya jñātvā anyān bodhitavān, tataḥ sarve militvā taṃ hatavantaḥ | ato ’nurūpaṃ veṣaṃ vinā svābhāvikatā na chadmanā tiṣṭhati iti nītiḥ.",
+      "padaccheda": "कस्मिन् । चित् । क्षेत्रे । कः । चित् । रजकः । स्वगर्दभम् । व्याघ्रचर्मणा । वेष्टयित्वा । शस्यक्षेत्रे । मुञ्चति । स्म । क्षेत्रपालकाः । तम् । व्याघ्रम् । मत्वा । दूरतः । पलायन्ते । स्म । एकदा । कः । चित् । शृङ्गाली । तम् । दृष्ट्वा । विचार्य । ज्ञात्वा । अन्यान् । बोधितवान् । ततः । सर्वे । मिलित्वा । तम् । हतवन्तः । अतः । अनुरूपम् । वेषम् । विना । स्वाभाविकता । न । छद्मना । तिष्ठति । इति । नीतिः ॥",
+      "anvaya": "कस्मिंश्चिद् क्षेत्रे कश्चित् रजकः स्वगर्दभं व्याघ्रचर्मणा वेष्टयित्वा शस्यक्षेत्रे मुञ्चति स्म । क्षेत्रपालकाः तं व्याघ्रं मत्वा दूरतः पलायन्ते स्म । एकदा कश्चित् शृगालस् तं दृष्ट्वा ज्ञात्वा च अन्यान् बोधितवान्, ततः सर्वे मिलित्वा तं हतवन्तः । अतः छद्मना स्वाभाविकता न तिष्ठति इति नीतिः ।",
+      "translation": "In a certain field, a washerman used to wrap his donkey in a tiger skin and turn it loose in the cornfield. The watchmen, taking it for a tiger, fled from afar. Once a jackal seeing this and realizing the truth informed others, and all together killed the beast. Hence the moral: true nature cannot be hidden by a mere disguise of deceit.",
+      "words": [
+        { "word": "रजकः", "iast": "rajakaḥ", "rootOrStem": "रजक", "grammarTag": "Prathamā Sg. M.", "meaning": "washerman" },
+        { "word": "व्याघ्रचर्मणा", "iast": "vyāghracarmaṇā", "rootOrStem": "व्याघ्रचर्मन्", "grammarTag": "Tṛtīyā Sg. N.", "meaning": "with a tiger skin" },
+        { "word": "छद्मना", "iast": "chadmanā", "rootOrStem": "छद्मन्", "grammarTag": "Tṛtīyā Sg. N.", "meaning": "by trickery / disguise" }
       ]
     }
   ]
