@@ -7,7 +7,7 @@ import {GoogleGenAI, Type} from '@google/genai';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const app = express();
 app.use(express.json({limit: '1mb'}));
 
@@ -184,7 +184,7 @@ app.post('/api/fetch-url', async (req, res) => {
 
         if (!branch) {
           const repoMetaRes = await fetch(`https://api.github.com/repos/${owner}/${repo}`, {
-            headers: {'User-Agent': 'Vakya-Sanskrit-Validator/1.0', Accept: 'application/vnd.github+json'},
+            headers: {'User-Agent': 'Prajna-Sanskrit-Reader/1.0', Accept: 'application/vnd.github+json'},
           });
           if (!repoMetaRes.ok) {
             res.status(repoMetaRes.status).json({
@@ -199,7 +199,7 @@ app.post('/api/fetch-url', async (req, res) => {
         const treeRes = await fetch(
           `https://api.github.com/repos/${owner}/${repo}/git/trees/${encodeURIComponent(branch)}?recursive=1`,
           {
-            headers: {'User-Agent': 'Vakya-Sanskrit-Validator/1.0', Accept: 'application/vnd.github+json'},
+            headers: {'User-Agent': 'Prajna-Sanskrit-Reader/1.0', Accept: 'application/vnd.github+json'},
           },
         );
         if (!treeRes.ok) {
@@ -245,7 +245,7 @@ app.post('/api/fetch-url', async (req, res) => {
     const response = await fetch(targetUrl, {
       signal: controller.signal,
       headers: {
-        'User-Agent': 'Vakya-Sanskrit-Validator/1.0',
+        'User-Agent': 'Prajna-Sanskrit-Reader/1.0',
         Accept: 'text/html,text/plain,application/json,text/markdown;q=0.9,*/*;q=0.8',
       },
     });
@@ -288,7 +288,7 @@ app.post('/api/fetch-url', async (req, res) => {
           try {
             const scriptUrl = new URL(src, targetUrl).toString();
             const scriptRes = await fetch(scriptUrl, {
-              headers: {'User-Agent': 'Vakya-Sanskrit-Validator/1.0'},
+              headers: {'User-Agent': 'Prajna-Sanskrit-Reader/1.0'},
             });
             if (scriptRes.ok) {
               const jsText = await scriptRes.text();

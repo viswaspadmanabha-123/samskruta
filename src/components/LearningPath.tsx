@@ -95,11 +95,11 @@ export default function LearningPath({
   const isCompleted = completedModuleIds.includes(activeModule.id);
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 min-w-0">
       {/* Header & Progression Selector */}
-      <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-6 md:p-7 space-y-5">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div className="space-y-2 max-w-3xl">
+      <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-4 sm:p-6 md:p-7 space-y-5 min-w-0 overflow-hidden">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 min-w-0">
+          <div className="space-y-2 max-w-3xl min-w-0">
             <p className="text-xs font-medium text-[#78716C] dark:text-[#A4A097] tabular-nums">
               Structured Curriculum · {completedCount} of {totalCount} lessons completed
             </p>
@@ -114,8 +114,8 @@ export default function LearningPath({
             </p>
           </div>
 
-          {/* 3-Tier Level Tabs */}
-          <div className="inline-flex items-center p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl self-start lg:self-auto">
+          {/* 3-Tier Level Tabs (wraps cleanly on narrow mobile viewports) */}
+          <div className="flex flex-wrap items-center gap-1 p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl self-start lg:self-auto max-w-full">
             {(['beginner', 'intermediate', 'advanced'] as const).map((lvl) => {
               const info = LEVEL_LABELS[lvl];
               const lvlDone = CURRICULUM_MODULES.filter(
@@ -128,7 +128,7 @@ export default function LearningPath({
                   key={lvl}
                   type="button"
                   onClick={() => handleSelectLevel(lvl)}
-                  className={`px-3.5 py-2 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 tabular-nums ${
+                  className={`px-3 sm:px-3.5 py-2 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 tabular-nums ${
                     isActive
                       ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
                       : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
@@ -153,9 +153,9 @@ export default function LearningPath({
       </section>
 
       {/* Two-Zone Curriculum Stage */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start min-w-0">
         {/* Module List */}
-        <div className="lg:col-span-4 space-y-3">
+        <div className="lg:col-span-4 space-y-3 min-w-0">
           {levelModules.map((mod) => {
             const active = mod.id === activeModule.id;
             const done = completedModuleIds.includes(mod.id);
@@ -196,7 +196,7 @@ export default function LearningPath({
         </div>
 
         {/* Active Lesson Workspace */}
-        <div className="lg:col-span-8 bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-6 md:p-8 space-y-6">
+        <div className="lg:col-span-8 bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-4 sm:p-6 md:p-8 space-y-6 min-w-0 overflow-hidden">
           {/* Lesson Header */}
           <div className="flex flex-wrap items-start justify-between gap-4 pb-5 border-b border-[#E6E1D6] dark:border-white/[0.08]">
             <div className="space-y-1">
@@ -373,9 +373,9 @@ export default function LearningPath({
             <button
               type="button"
               onClick={() => onPracticeTopic(activeModule.practiceTopic, activeModule.level)}
-              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium rounded-xl bg-[#1E3A8A] hover:bg-[#172D6B] dark:bg-[#2D4D9A] dark:hover:bg-[#3B6FD9] text-white transition-colors"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium rounded-xl bg-[#1E3A8A] hover:bg-[#172D6B] dark:bg-[#2D4D9A] dark:hover:bg-[#3B6FD9] text-white transition-colors text-left max-w-full"
             >
-              <Sparkles className="w-3.5 h-3.5" />
+              <Sparkles className="w-3.5 h-3.5 shrink-0" />
               <span>
                 Practice {activeModule.practiceTopic} Drills ({LEVEL_LABELS[activeModule.level].title})
               </span>

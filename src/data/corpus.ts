@@ -16,7 +16,7 @@ export const CORPUS_TEXTS: ScriptureText[] = [
         ref: 'Īśāvāsya 1',
         sectionTitle: 'Īśāvāsya Upaniṣad — Pervasion of the Supreme',
         devanagari:
-          'ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥ १ ॥',
+          'ई॒शा वा॒स्य॑मि॒दग्ं सर्वं॒ यत्किं च॒ जग॑त्यां॒ जग॑त् ।\nतेन॑ त्य॒क्तेन॑ भुञ्जीथा॒ मा गृ॑धः॒ कस्य॑ स्वि॒द्धनम्᳚ ॥ १ ॥',
         iast: 'īśā vāsyam idaṃ sarvaṃ yat kiñca jagatyāṃ jagat |\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasya svid dhanam || 1 ||',
         padaccheda:
           'ईशा । वास्यम् । इदम् । सर्वम् । यत् । किञ्च । जगत्याम् । जगत् । तेन । त्यक्तेन । भुञ्जीथाः । मा । गृधः । कस्य । स्वित् । धनम् ॥',
@@ -308,7 +308,7 @@ export const CORPUS_TEXTS: ScriptureText[] = [
         id: 'taittiriya-1-11-1',
         ref: 'Taittirīya 1.11.1',
         sectionTitle: 'Taittirīya Upaniṣad — Śikṣāvallī Convocation',
-        devanagari: 'सत्यं वद । धर्मं चर । स्वाध्यायान्मा प्रमदः ।',
+        devanagari: 'सत्यं॒ वद । धर्मं॒ चर । स्वाध्याया᳚न्मा प्र॒मदः ।',
         iast: 'satyaṃ vada | dharmaṃ cara | svādhyāyān mā pramadaḥ |',
         padaccheda: 'सत्यम् । वद । धर्मम् । चर । स्वाध्यायात् । मा । प्रमदः ।',
         anvaya: 'सत्यं वद । धर्मं चर । स्वाध्यायात् मा प्रमदः ।',
@@ -1052,5 +1052,5 @@ export const CORPUS_TEXTS: ScriptureText[] = [
 ];
 
 export function stripVedicAccents(text: string): string {
-  return text.replace(/[\u0951\u0952\u1CD0-\u1CFF]/g, '');
+  return text.replace(/[\u0951-\u0954\u1CD0-\u1CFF]/g, '');
 }

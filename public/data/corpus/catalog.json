@@ -42,7 +42,7 @@
     "vedaTradition": "Śukla Yajurveda",
     "subTitle": "18 mantras",
     "description": "Īśā Upaniṣad (Śukla Yajurveda) — 18 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
-    "hasVedicAccents": false,
+    "hasVedicAccents": true,
     "shanti": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते॥ ॐ शान्तिः शान्तिः शान्तिः॥",
     "verseCount": 18,
     "chapters": [
@@ -77,7 +77,7 @@
     "vedaTradition": "Kṛṣṇa Yajurveda",
     "subTitle": "3 vallīs · 31 anuvākas",
     "description": "Taittirīya Upaniṣad (Kṛṣṇa Yajurveda) — 3 vallīs · 31 anuvākas with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
-    "hasVedicAccents": false,
+    "hasVedicAccents": true,
     "shanti": "ॐ सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै॥ ॐ शान्तिः शान्तिः शान्तिः॥",
     "verseCount": 31,
     "chapters": [

@@ -334,15 +334,18 @@ export default function App() {
           <button
             type="button"
             onClick={() => setActiveView('reader')}
-            className="font-display text-xl sm:text-2xl font-semibold text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap shrink-0 text-left"
+            className="font-display text-lg sm:text-2xl font-semibold text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap shrink-0 text-left inline-flex items-baseline gap-1.5"
           >
-            Vākya
+            <span>Prajñā</span>
+            <span className="font-devanagari text-sm sm:text-base font-normal text-[#57534E] dark:text-[#A4A097]">
+              (प्रज्ञा)
+            </span>
           </button>
 
           {/* Zone 2: 4 concise single-line text links */}
           <nav
             aria-label="Primary workspace navigation"
-            className="flex items-center gap-3 sm:gap-7"
+            className="flex items-center gap-2 sm:gap-7"
           >
             {(
               [
@@ -358,7 +361,7 @@ export default function App() {
                   key={view}
                   type="button"
                   onClick={() => setActiveView(view)}
-                  className={`py-1 text-xs sm:text-sm font-medium border-b-2 transition-colors whitespace-nowrap shrink-0 ${
+                  className={`py-1 text-[11px] sm:text-sm font-medium border-b-2 transition-colors whitespace-nowrap shrink-0 ${
                     isActive
                       ? 'border-[#1E3A8A] dark:border-[#6B96FF] text-[#1C1917] dark:text-[#F2EFE9]'
                       : 'border-transparent text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
@@ -483,7 +486,8 @@ export default function App() {
                       className="accent-[#1E3A8A] dark:accent-[#6B96FF]"
                     />
                   </label>
-                  {activeText?.hasVedicAccents && (
+                  {(activeText?.hasVedicAccents ||
+                    /[\u0951-\u0954\u1CD0-\u1CFF]/.test(activeText?.shanti ?? '')) && (
                     <label className="flex items-center justify-between cursor-pointer">
                       <span className="text-[#44403C] dark:text-[#D5D1C8]">Vedic Svara marks</span>
                       <input
@@ -610,7 +614,7 @@ export default function App() {
       {/* Quiet Editorial Footer */}
       <footer className="border-t border-[#E6E1D6] dark:border-white/[0.08] py-5 mt-10">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#78716C] dark:text-[#8C877E]">
-          <p>Vākya · Classical Sanskrit Scripture Study</p>
+          <p>Prajñā (प्रज्ञा) · Classical Sanskrit Scripture Study</p>
           <p>Devanāgarī · IAST · Padapāṭha · Anvaya · Bhāṣya</p>
         </div>
       </footer>

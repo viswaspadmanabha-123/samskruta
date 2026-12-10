@@ -408,7 +408,7 @@ export default function ScriptureReader({
   };
 
   const formatDevanagari = (text: string) =>
-    activeText.hasVedicAccents && !showVedicAccents ? stripVedicAccents(text) : text;
+    !showVedicAccents ? stripVedicAccents(text) : text;
 
   const getChapterArcInfo = useCallback(
     (verse: VerseEntry) => {
@@ -997,7 +997,7 @@ export default function ScriptureReader({
             Śānti Pāṭha · {activeText.title}
           </p>
           <p className="font-devanagari text-base sm:text-[17px] whitespace-pre-line text-[#1C1917] dark:text-[#F2EFE9] leading-relaxed break-words">
-            {activeText.shanti}
+            {formatDevanagari(activeText.shanti)}
           </p>
         </section>
       )}

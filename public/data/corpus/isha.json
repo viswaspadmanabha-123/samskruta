@@ -1,1 +1,2686 @@
-{"id":"isha","title":"Īśā Upaniṣad","sanskritTitle":"ईशावास्योपनिषत्","category":"Upaniṣad","vedaTradition":"Śukla Yajurveda","subTitle":"18 mantras","description":"Īśā Upaniṣad (Śukla Yajurveda) — 18 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.","hasVedicAccents":false,"shanti":"ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते॥ ॐ शान्तिः शान्तिः शान्तिः॥","verseCount":18,"chapters":["1"],"verses":[{"id":"isha-1","ref":"Īśā Upaniṣad 1","shortRef":"1","chapter":"1","sectionTitle":"Īśā Upaniṣad · 1","devanagari":"ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्॥","iast":"īśā vāsyamidaṃ sarvaṃ yatkiñca jagatyāṃ jagat|\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam||","padaccheda":"ईशा । वास्यम् । इदम् । सर्वम् । यत् । किञ्च । जगत्याम् । जगत् । तेन । त्यक्तेन । भुञ्जीथाः । मा । गृधः । कस्यस्वित् । धनम् ॥","anvaya":"इदं सर्वं यत्किञ्च जगत्यां जगत् (तत्) ईशा वास्यम्। तेन त्यक्तेन भुञ्जीथाः। कस्यस्वित् धनं मा गृधः॥","anvayartha":"All this, whatever moves in this moving world, is to be enveloped by the Lord. Enjoy through renunciation; do not covet anyone's wealth.","translation":"All that moves here, and all that seems still, is to be seen as dwelt in and clothed by the One Lord. Let go, and you will truly enjoy. Grasp at nothing — whose is wealth, after all?","philologicalNote":"Mantra 1 sets out the highest path, jñāna-niṣṭhā: see all as the Lord, renounce, and covet nothing. It's meant for the qualified renunciant (saṃnyāsin).","commentaries":{"shankara":"Śaṅkara: the mantras are not subordinate to ritual action; they reveal the Self. 'Vāsyam' means to be covered — the world of names and forms is covered over by seeing it as the Self, the inner ruler. The renunciant of three desires (son, wealth, worlds) protects the Self by this renunciation; 'do not covet' — for wealth belongs to no one.","ramanuja":"Rāmānuja's school (Viśiṣṭādvaita, via Vedānta Deśika): the whole universe of conscious and non-conscious beings is the body (śarīra) of the Lord, Nārāyaṇa. 'Vāsyam' means it is pervaded and controlled by Him, as a body is by its soul. Enjoy what He gives, recognising His ownership, and covet nothing.","madhva":"Madhva (Dvaita) wrote the Īśāvāsya Bhāṣya and holds the Lord, Viṣṇu (here as Hari, the Lord of Lakṣmī), to be wholly independent (svatantra), while everything else is dependent. All this is to be inhabited and ruled by Him. Enjoy what He apportions, and don't covet: even Lakṣmī and Brahmā depend on Him.","advaitaDeep":"The opening states the whole teaching. 'Īśā vāsyam' means covering the world with the Lord. The seeker doesn't change the world; they change how they see it. The names and forms we take as solid and separate are 'covered over' by seeing them as Brahman, the one Self. Seen that way, the sense of being a separate doer and owner falls away, and renunciation (tyāga) follows naturally. 'Enjoy through renunciation' means the Self, which is already whole (pūrṇa), protects and fulfils itself; it needs nothing. 'Whose is wealth?' shows the mistake behind greed: if everything is the Self, nothing is someone else's to grab, and nothing is missing.","advaitaThread":"Mantra 1 sets out the highest path, jñāna-niṣṭhā: see all as the Lord, renounce, and covet nothing. It's meant for the qualified renunciant (saṃnyāsin)."},"wheels":[{"kriya":"भुञ्जीथाः","kartr":"त्वम् (implied)","karma":"","karana":"तेन त्यक्तेन","sampradana":"","apadana":"","adhikarana":""},{"kriya":"वास्यम् (अस्ति)","kartr":"इदं सर्वम्","karma":"","karana":"","sampradana":"","apadana":"","adhikarana":"जगत्याम्"}],"words":[{"word":"ईशा","iast":"īśā","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"by the Lord"},{"word":"वास्यम्","iast":"vāsyam","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"to be clothed/inhabited"},{"word":"इदम्","iast":"idam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"this"},{"word":"सर्वम्","iast":"sarvam","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"all"},{"word":"यत्","iast":"yat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"whatever"},{"word":"किञ्च","iast":"kiñca","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"anything"},{"word":"जगत्याम्","iast":"jagatyām","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"in the moving world"},{"word":"जगत्","iast":"jagat","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"moving thing"},{"word":"तेन","iast":"tena","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"by that"},{"word":"त्यक्तेन","iast":"tyaktena","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"renounced"},{"word":"भुञ्जीथाः","iast":"bhuñjīthāḥ","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"you should enjoy"},{"word":"मा","iast":"mā","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"do not"},{"word":"गृधः","iast":"gṛdhaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"covet"},{"word":"कस्यस्वित्","iast":"kasyasvit","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"of anyone"},{"word":"धनम्","iast":"dhanam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"wealth"}]},{"id":"isha-2","ref":"Īśā Upaniṣad 2","shortRef":"2","chapter":"1","sectionTitle":"Īśā Upaniṣad · 2","devanagari":"कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः।\nएवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे॥","iast":"kurvanneveha karmāṇi jijīviṣecchataṃ samāḥ|\nevaṃ tvayi nānyatheto'sti na karma lipyate nare||","padaccheda":"कुर्वन् । एव । इह । कर्माणि । जिजीविषेत् । शतम् । समाः । एवम् । त्वयि । न । अन्यथा । इतः । अस्ति । न । कर्म । लिप्यते । नरे ॥","anvaya":"इह कर्माणि कुर्वन् एव शतं समाः जिजीविषेत्। एवं त्वयि नरे कर्म न लिप्यते; इतः अन्यथा न अस्ति॥","anvayartha":"Doing works here, one should wish to live a hundred years. Thus — and not otherwise — action does not cling to you, a human being.","translation":"If you would live long, live working. In this way only does action leave no stain on one who is truly human.","philologicalNote":"Mantras 1–2: two paths are now on the table. Knowledge and renunciation are for the ready; lifelong selfless action is for those still bound to the sense of doership, as preparation.","commentaries":{"shankara":"Śaṅkara: for one unable to take up the path of knowledge of mantra 1, this mantra prescribes performance of enjoined rites (agnihotra etc.) throughout life; thus evil karma does not adhere. Knowledge and ritual are distinct paths, for two kinds of seekers.","ramanuja":"Action isn't opposed to knowledge. Lifelong action done as worship of the Lord, without attachment to its results, is an aid to devotional meditation (upāsanā), so it doesn't bind. Knowledge and works are combined, not ranked as rival paths.","madhva":"Act throughout life, offering everything to Viṣṇu. Action done as His worship, with the understanding that He alone is the independent doer, doesn't bind the soul (jīva).","advaitaDeep":"Śaṅkara reads this as a second path, offered by concession. Not everyone can stay in the vision of mantra 1, since the identification with body and mind is strong. For such a person the Upaniṣad says: live your full span doing your enjoined duties. Action done this way purifies the mind (citta-śuddhi) and 'does not cling'. It doesn't add new bondage and it prepares the ground for knowledge. Advaita doesn't treat knowledge and ritual as equal partners. They suit different seekers, and karma is a stepping-stone.","advaitaThread":"Mantras 1–2: two paths are now on the table. Knowledge and renunciation are for the ready; lifelong selfless action is for those still bound to the sense of doership, as preparation."},"wheels":[{"kriya":"जिजीविषेत्","kartr":"(सः)","karma":"कर्माणि कुर्वन्","karana":"","sampradana":"","apadana":"","adhikarana":"इह"},{"kriya":"लिप्यते","kartr":"कर्म","karma":"","karana":"","sampradana":"","apadana":"","adhikarana":"त्वयि नरे"}],"words":[{"word":"कुर्वन्","iast":"kurvan","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"doing"},{"word":"एव","iast":"eva","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"indeed"},{"word":"इह","iast":"iha","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"here"},{"word":"कर्माणि","iast":"karmāṇi","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"works"},{"word":"जिजीविषेत्","iast":"jijīviṣet","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"one should wish to live"},{"word":"शतम्","iast":"śatam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"a hundred"},{"word":"समाः","iast":"samāḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"years"},{"word":"एवम्","iast":"evam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"thus"},{"word":"त्वयि","iast":"tvayi","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"in you"},{"word":"न","iast":"na","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"not"},{"word":"अन्यथा","iast":"anyathā","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"otherwise"},{"word":"इतः","iast":"itaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"than this"},{"word":"अस्ति","iast":"asti","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"is"},{"word":"न","iast":"na","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"not"},{"word":"कर्म","iast":"karma","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"action"},{"word":"लिप्यते","iast":"lipyate","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"clings"},{"word":"नरे","iast":"nare","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"to the man"}]},{"id":"isha-3","ref":"Īśā Upaniṣad 3","shortRef":"3","chapter":"1","sectionTitle":"Īśā Upaniṣad · 3","devanagari":"असुर्या नाम ते लोका अन्धेन तमसावृताः।\nतांस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः॥","iast":"asuryā nāma te lokā andhena tamasāvṛtāḥ|\ntāṃste pretyābhigacchanti ye ke cātmahano janāḥ||","padaccheda":"असुर्याः । नाम । ते । लोकाः । अन्धेन । तमसा । आवृताः । तान् । ते । प्रेत्य । अभिगच्छन्ति । ये । के । च । आत्महनः । जनाः ॥","anvaya":"ते लोकाः असुर्याः नाम अन्धेन तमसा आवृताः। ये के च आत्महनः जनाः, ते प्रेत्य तान् अभिगच्छन्ति॥","anvayartha":"Sunless are those worlds, covered in blind darkness; to them go after death all who slay the Self.","translation":"There are worlds without light, wrapped in a blind dark. Those who deny their own Self walk into them when they leave the body.","philologicalNote":"Mantras 1–3: the ideal (see all as the Lord), the preparatory path (selfless works), and now the cost of ignoring both: endless wandering in darkness. That sets up the question of what this Self actually is.","commentaries":{"shankara":"Śaṅkara: 'ātmahanaḥ' are the ignorant who, through not knowing the Self, as it were kill it — they obscure its immortal nature. 'Asuryāḥ' — even the gods are asuras compared to the non-dual Self.","ramanuja":"'Ātmahanaḥ' are those who 'kill' the soul by not knowing it as dependent on the Lord, ignoring its real nature as the Lord's servant (śeṣa). They go to joyless births.","madhva":"Madhva gives 'asuryāḥ' a strong reading: the demonic worlds of blind darkness (andhatamas, eternal hell) are reached by those who deny the Lord or misread the Self. For Madhva this includes equating the soul with God.","advaitaDeep":"Now the warning. 'Slayers of the Self' doesn't mean people who commit suicide. It means everyone who lives in ignorance of the Self, because ignorance hides the Self's immortal nature as if it had been killed. Those 'sunless worlds' are every state of birth and experience lived without Self-knowledge, even heavenly ones. This mantra makes clear why the Upaniṣad matters: only knowledge ends saṃsāra.","advaitaThread":"Mantras 1–3: the ideal (see all as the Lord), the preparatory path (selfless works), and now the cost of ignoring both: endless wandering in darkness. That sets up the question of what this Self actually is."},"wheels":[{"kriya":"अभिगच्छन्ति","kartr":"ते आत्महनः जनाः","karma":"","karana":"","sampradana":"","apadana":"","adhikarana":"तान् लोकान् (प्रेत्य)"}],"words":[{"word":"असुर्याः","iast":"asuryāḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"sunless/demonic"},{"word":"नाम","iast":"nāma","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"indeed"},{"word":"ते","iast":"te","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"those"},{"word":"लोकाः","iast":"lokāḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"worlds"},{"word":"अन्धेन","iast":"andhena","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"blind"},{"word":"तमसा","iast":"tamasā","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"by darkness"},{"word":"आवृताः","iast":"āvṛtāḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"covered"},{"word":"तान्","iast":"tān","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"to them"},{"word":"ते","iast":"te","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"they"},{"word":"प्रेत्य","iast":"pretya","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"having departed"},{"word":"अभिगच्छन्ति","iast":"abhigacchanti","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"go"},{"word":"ये","iast":"ye","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"who"},{"word":"के","iast":"ke","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"whoever"},{"word":"च","iast":"ca","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"and"},{"word":"आत्महनः","iast":"ātmahanaḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"slayers of the Self"},{"word":"जनाः","iast":"janāḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"people"}]},{"id":"isha-4","ref":"Īśā Upaniṣad 4","shortRef":"4","chapter":"1","sectionTitle":"Īśā Upaniṣad · 4","devanagari":"अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन्पूर्वमर्षत्।\nतद्धावतोऽन्यानत्येति तिष्ठत्तस्मिन्नपो मातरिश्वा दधाति॥","iast":"anejadekaṃ manaso javīyo nainaddevā āpnuvanpūrvamarṣat|\ntaddhāvato'nyānatyeti tiṣṭhattasminnapo mātariśvā dadhāti||","padaccheda":"अनेजत् । एकम् । मनसः । जवीयः । न । एनत् । देवाः । आप्नुवन् । पूर्वम् । अर्षत् । तत् । धावतः । अन्यान् । अत्येति । तिष्ठत् । तस्मिन् । अपः । मातरिश्वा । दधाति ॥","anvaya":"तत् एकम् अनेजत् मनसः जवीयः। देवाः पूर्वम् अर्षत् एनत् न आप्नुवन्। तत् तिष्ठत् धावतः अन्यान् अत्येति। तस्मिन् मातरिश्वा अपः दधाति॥","anvayartha":"The One, unmoving, is swifter than mind; the senses never reached it, for it ran ahead. Standing, it outstrips all runners. In it the life-breath sets the waters (of action).","translation":"It does not move, yet the mind cannot catch it. The powers of sense chase and never arrive — it is already there. Within it, the cosmic breath arranges every activity.","philologicalNote":"Mantras 1–4: having stated the vision, its alternative and its stakes, the Upaniṣad now turns to the nature of the Self it has been pointing at. It is the still awareness behind all movement.","commentaries":{"shankara":"Śaṅkara: the Self is motionless, yet by its upādhis appears to move; the mind reaching anywhere finds the Self already present. Mātariśvā is the cosmic vital force (sūtrātmā) sustaining all activities.","ramanuja":"The Supreme Brahman, Nārāyaṇa, is unmoving in essence yet faster than mind because of His infinite power. Mātariśvā (Vāyu) carries out his functions under His command.","madhva":"Viṣṇu is unmoving yet swifter than mind, outrunning all the deities (devāḥ). Vāyu, the chief of the souls (jīvottama), carries out actions on His command.","advaitaDeep":"The description of the Self begins, through paradox. It is 'unmoving' because it is all-pervading and has nowhere to go. It is 'swifter than mind' because wherever the mind arrives, the Self is already there as the light of awareness that lets the mind go anywhere. The senses (devāḥ) can't reach it, because they are its objects-in-reverse: awareness can't be an object of what depends on it. Mātariśvā, the cosmic life-force, organises all activity only because it rests in the Self. Movement belongs to the upādhis (limiting adjuncts); stillness belongs to the Self.","advaitaThread":"Mantras 1–4: having stated the vision, its alternative and its stakes, the Upaniṣad now turns to the nature of the Self it has been pointing at. It is the still awareness behind all movement."},"wheels":[{"kriya":"अत्येति","kartr":"तत् (तिष्ठत्)","karma":"धावतः अन्यान्","karana":"","sampradana":"","apadana":"","adhikarana":""},{"kriya":"दधाति","kartr":"मातरिश्वा","karma":"अपः","karana":"","sampradana":"","apadana":"","adhikarana":"तस्मिन्"}],"words":[{"word":"अनेजत्","iast":"anejat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"unmoving"},{"word":"एकम्","iast":"ekam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"one"},{"word":"मनसः","iast":"manasaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"than mind"},{"word":"जवीयः","iast":"javīyaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"swifter"},{"word":"न","iast":"na","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"not"},{"word":"एनत्","iast":"enat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"this"},{"word":"देवाः","iast":"devāḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"the senses/gods"},{"word":"आप्नुवन्","iast":"āpnuvan","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"reached"},{"word":"पूर्वम्","iast":"pūrvam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"ahead"},{"word":"अर्षत्","iast":"arṣat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"going"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"that"},{"word":"धावतः","iast":"dhāvataḥ","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"running"},{"word":"अन्यान्","iast":"anyān","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"others"},{"word":"अत्येति","iast":"atyeti","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"outstrips"},{"word":"तिष्ठत्","iast":"tiṣṭhat","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"standing"},{"word":"तस्मिन्","iast":"tasmin","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"in it"},{"word":"अपः","iast":"apaḥ","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"works/waters"},{"word":"मातरिश्वा","iast":"mātariśvā","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"the life-breath"},{"word":"दधाति","iast":"dadhāti","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"places"}]},{"id":"isha-5","ref":"Īśā Upaniṣad 5","shortRef":"5","chapter":"1","sectionTitle":"Īśā Upaniṣad · 5","devanagari":"तदेजति तन्नैजति तद्दूरे तद्वन्तिके।\nतदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः॥","iast":"tadejati tannaijati taddūre tadvantike|\ntadantarasya sarvasya tadu sarvasyāsya bāhyataḥ||","padaccheda":"तत् । एजति । तत् । न । एजति । तत् । दूरे । तत् । उ । अन्तिके । तत् । अन्तः । अस्य । सर्वस्य । तत् । उ । सर्वस्य । अस्य । बाह्यतः ॥","anvaya":"तत् एजति, तत् न एजति। तत् दूरे, तत् उ अन्तिके। तत् अस्य सर्वस्य अन्तः, तत् उ अस्य सर्वस्य बाह्यतः॥","anvayartha":"That moves, and That moves not; That is far, and That is near; That is within all this, and That is outside all this.","translation":"It moves and it is still. It is far off and very close. It is inside everything, and it surrounds everything.","philologicalNote":"Mantras 4–5 together describe the Self by paradox: still yet swift, far yet near, inside yet outside. The mind has to let go of every image of it.","commentaries":{"shankara":"Śaṅkara: the mantra repeats in another way what was said before. Far to the ignorant, even across hundreds of millions of ages; near to the wise, being their very Self.","ramanuja":"He is far from those who turn away and near to devotees. He is inside all things as their inner controller (antaryāmin) and outside as pervader, while staying distinct from them.","madhva":"Far for the godless, near to the devotee. He is inside and outside all things, yet always distinct from them (bheda).","advaitaDeep":"This mantra goes deeper into the paradox. 'Moves and moves not' means it seems to move with the body and mind, yet in truth it doesn't. 'Far and near' means it's far for the ignorant, who look for it outside across ages of seeking, and nearest of all for the knower, being their own Self. 'Within and without' means it's like space: inside the pot and outside the pot at once, with no real division. The contradictions are deliberate. They break any attempt to picture the Self as an object.","advaitaThread":"Mantras 4–5 together describe the Self by paradox: still yet swift, far yet near, inside yet outside. The mind has to let go of every image of it."},"wheels":[{"kriya":"एजति / न एजति","kartr":"तत्","karma":"","karana":"","sampradana":"","apadana":"","adhikarana":"दूरे · अन्तिके"}],"words":[{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"that"},{"word":"एजति","iast":"ejati","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"moves"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"that"},{"word":"न","iast":"na","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"not"},{"word":"एजति","iast":"ejati","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"moves"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"that"},{"word":"दूरे","iast":"dūre","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"far"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"that"},{"word":"उ","iast":"u","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"and"},{"word":"अन्तिके","iast":"antike","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"near"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"that"},{"word":"अन्तः","iast":"antaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"within"},{"word":"अस्य","iast":"asya","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"of this"},{"word":"सर्वस्य","iast":"sarvasya","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"of all"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"that"},{"word":"उ","iast":"u","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"and"},{"word":"सर्वस्य","iast":"sarvasya","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"of all"},{"word":"अस्य","iast":"asya","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"this"},{"word":"बाह्यतः","iast":"bāhyataḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"outside"}]},{"id":"isha-6","ref":"Īśā Upaniṣad 6","shortRef":"6","chapter":"1","sectionTitle":"Īśā Upaniṣad · 6","devanagari":"यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति।\nसर्वभूतेषु चात्मानं ततो न विजुगुप्सते॥","iast":"yastu sarvāṇi bhūtānyātmanyevānupaśyati|\nsarvabhūteṣu cātmānaṃ tato na vijugupsate||","padaccheda":"यः । तु । सर्वाणि । भूतानि । आत्मनि । एव । अनुपश्यति । सर्वभूतेषु । च । आत्मानम् । ततः । न । विजुगुप्सते ॥","anvaya":"यः तु सर्वाणि भूतानि आत्मनि एव अनुपश्यति, सर्वभूतेषु च आत्मानम्, ततः (सः) न विजुगुप्सते॥","anvayartha":"One who sees all beings in the Self, and the Self in all beings, shrinks from nothing thereafter.","translation":"See every creature within your own Self and your Self in every creature — and there is nothing left to recoil from.","philologicalNote":"Mantras 1–6: we've gone from the vision (1), to the nature of the Self (4–5), to the knower's transformed relationship with all beings (6). Seeing all in the Self ends hatred.","commentaries":{"shankara":"Śaṅkara: the seeker of liberation sees all beings from the unmanifest to the immovable as not different from the Self; one who so sees feels no aversion, for aversion arises only on seeing something other.","ramanuja":"One who sees all beings as the body of the Lord, abiding in Him, and the Lord as the inner Self of all, hates no one. Everything is the Lord's body, so it deserves reverence.","madhva":"One who sees all beings as resting in the Lord, the Supreme Self, and the Lord within all beings, doesn't despise anyone. This is seeing the Lord's presence, not identity.","advaitaDeep":"Now the result of seeing that Self. The knower sees every being, from Hiraṇyagarbha (the cosmic mind) down to a blade of grass, as resting in their own Self. They also see their Self as the Self of every being. 'Ataḥ na vijugupsate': such a person recoils from nothing and hates nothing. Aversion needs a 'second' that is other and threatening. When there is no second, aversion has nowhere to stand. This isn't a moral rule. It's what non-duality looks like in someone's life.","advaitaThread":"Mantras 1–6: we've gone from the vision (1), to the nature of the Self (4–5), to the knower's transformed relationship with all beings (6). Seeing all in the Self ends hatred."},"wheels":[{"kriya":"अनुपश्यति","kartr":"यः","karma":"सर्वाणि भूतानि · आत्मानम्","karana":"","sampradana":"","apadana":"","adhikarana":"आत्मनि · सर्वभूतेषु"},{"kriya":"विजुगुप्सते (न)","kartr":"(सः)","karma":"","karana":"","sampradana":"","apadana":"ततः","adhikarana":""}],"words":[{"word":"यः","iast":"yaḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"who"},{"word":"तु","iast":"tu","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"but"},{"word":"सर्वाणि","iast":"sarvāṇi","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"all"},{"word":"भूतानि","iast":"bhūtāni","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"beings"},{"word":"आत्मनि","iast":"ātmani","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"in the Self"},{"word":"एव","iast":"eva","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"alone"},{"word":"अनुपश्यति","iast":"anupaśyati","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"sees"},{"word":"सर्वभूतेषु","iast":"sarvabhūteṣu","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"in all beings"},{"word":"च","iast":"ca","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"and"},{"word":"आत्मानम्","iast":"ātmānam","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"the Self"},{"word":"ततः","iast":"tataḥ","rootOrStem":"Padapāṭha","grammarTag":"Apādāna (Ablative / Source)","meaning":"therefore"},{"word":"न","iast":"na","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"not"},{"word":"विजुगुप्सते","iast":"vijugupsate","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"shrinks/hates"}]},{"id":"isha-7","ref":"Īśā Upaniṣad 7","shortRef":"7","chapter":"1","sectionTitle":"Īśā Upaniṣad · 7","devanagari":"यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः।\nतत्र को मोहः कः शोक एकत्वमनुपश्यतः॥","iast":"yasminsarvāṇi bhūtānyātmaivābhūdvijānataḥ|\ntatra ko mohaḥ kaḥ śoka ekatvamanupaśyataḥ||","padaccheda":"यस्मिन् । सर्वाणि । भूतानि । आत्मा । एव । अभूत् । विजानतः । तत्र । कः । मोहः । कः । शोकः । एकत्वम् । अनुपश्यतः ॥","anvaya":"यस्मिन् विजानतः सर्वाणि भूतानि आत्मा एव अभूत्, तत्र एकत्वम् अनुपश्यतः कः मोहः कः शोकः॥","anvayartha":"When, for the knower, all beings have become the Self alone — what delusion, what grief, for one who sees oneness?","translation":"When everything has become your own Self, where can confusion or sorrow come from, for one who sees only the One?","philologicalNote":"Mantras 6–7: from 'seeing all in the Self' to 'all has become the Self'. The progression ends in freedom from grief and delusion, the fruit of the path of mantra 1.","commentaries":{"shankara":"Śaṅkara: grief and delusion arise from ignorance of the seed of desire and action; for one who sees the oneness of the Self, pure as the sky, how can they remain? — ignorance with its effects is uprooted.","ramanuja":"'Have become the Self' means all beings are seen as having the Lord as their Self (ātmaka), the same in essential nature as pure knowers. Oneness means a sameness of kind and an inseparability, not absolute identity. With this understanding, sorrow ends.","madhva":"'Ātmaiva abhūt' is read as 'all beings have the Lord as their support'. For the one who sees the Lord's unity, His singularity and supremacy, there is no delusion or sorrow. There is no merging of the soul into God.","advaitaDeep":"This goes a step further than mantra 6. There, all beings were seen in the Self; here, they have become the Self (ātmaivābhūt). Even the subtle seeing of 'beings in me' is gone, and only oneness (ekatvam) remains. Śaṅkara points out that sorrow and delusion are the effects of ignorance together with desire and action. When their root is cut, they can't survive. This is jīvanmukti, liberation while living: the questions 'what delusion, what grief?' answer themselves.","advaitaThread":"Mantras 6–7: from 'seeing all in the Self' to 'all has become the Self'. The progression ends in freedom from grief and delusion, the fruit of the path of mantra 1."},"wheels":[{"kriya":"अभूत्","kartr":"सर्वाणि भूतानि","karma":"आत्मा (एव)","karana":"","sampradana":"","apadana":"","adhikarana":"यस्मिन् (विजानतः)"}],"words":[{"word":"यस्मिन्","iast":"yasmin","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"when/in whom"},{"word":"सर्वाणि","iast":"sarvāṇi","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"all"},{"word":"भूतानि","iast":"bhūtāni","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"beings"},{"word":"आत्मा","iast":"ātmā","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"the Self"},{"word":"एव","iast":"eva","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"alone"},{"word":"अभूत्","iast":"abhūt","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"have become"},{"word":"विजानतः","iast":"vijānataḥ","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"of the knower"},{"word":"तत्र","iast":"tatra","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"there"},{"word":"कः","iast":"kaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"what"},{"word":"मोहः","iast":"mohaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"delusion"},{"word":"कः","iast":"kaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"what"},{"word":"शोकः","iast":"śokaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"grief"},{"word":"एकत्वम्","iast":"ekatvam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"oneness"},{"word":"अनुपश्यतः","iast":"anupaśyataḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"of one who sees"}]},{"id":"isha-8","ref":"Īśā Upaniṣad 8","shortRef":"8","chapter":"1","sectionTitle":"Īśā Upaniṣad · 8","devanagari":"स पर्यगाच्छुक्रमकायमव्रणमस्नाविरं शुद्धमपापविद्धम्।\nकविर्मनीषी परिभूः स्वयम्भूर्याथातथ्यतोऽर्थान्व्यदधाच्छाश्वतीभ्यः समाभ्यः॥","iast":"sa paryagācchukramakāyamavraṇamasnāviraṃ śuddhamapāpaviddham|\nkavirmanīṣī paribhūḥ svayambhūryāthātathyato'rthānvyadadhācchāśvatībhyaḥ samābhyaḥ||","padaccheda":"सः । पर्यगात् । शुक्रम् । अकायम् । अव्रणम् । अस्नाविरम् । शुद्धम् । अपापविद्धम् । कविः । मनीषी । परिभूः । स्वयम्भूः । याथातथ्यतः । अर्थान् । व्यदधात् । शाश्वतीभ्यः । समाभ्यः ॥","anvaya":"सः शुक्रम् अकायम् अव्रणम् अस्नाविरं शुद्धम् अपापविद्धं पर्यगात्। कविः मनीषी परिभूः स्वयम्भूः (सः) शाश्वतीभ्यः समाभ्यः याथातथ्यतः अर्थान् व्यदधात्॥","anvayartha":"He has gone everywhere — radiant, bodiless, scarless, sinewless, pure, untouched by evil. Seer, thinker, all-encompassing, self-born, he has ordered all things rightly for eternal years.","translation":"It is everywhere: shining, without body or wound or sinew, clean, unpierced by wrong. The poet-seer who thinks the world, who is around all and born of itself, has set each thing in its true place for all time.","philologicalNote":"Mantras 1–8 close the first section, the teaching of knowledge. The Lord of mantra 1 is revealed as the bodiless, pure Self (8), whom the liberated person knows as their own being (6–7). Mantras 9–14 now address those not yet ready.","commentaries":{"shankara":"Śaṅkara: 'saḥ' — the Self described earlier; bodiless (no subtle body), without wound and sinews (no gross body), pure (no causal body). As the omniscient Lord he allotted duties to the eternal Prajāpatis.","ramanuja":"The Lord is free of karma-made bodies and of evil, yet has auspicious qualities: omniscient (kavi), all-controlling. He ordains the duties of all beings eternally, in keeping with their deeds.","madhva":"Viṣṇu is pure, free of the material body, wholly blissful. He alone ordains the purposes of beings eternally; the souls are eternally distinct.","advaitaDeep":"A summary portrait of the Self, in two halves. The first half is the Self as pure consciousness: bright, without a causal body (akāyam), without the gross body (avraṇam, asnāviram), and pure, untouched by merit or sin. The second half is the same reality seen as Īśvara, the Lord who is the all-knowing seer (kavi), the inner ruler (manīṣī), above all (paribhūḥ), self-existent, and who assigns each thing its proper function for all time. Advaita holds the two together: the same Brahman is attributeless in itself and appears as Lord in relation to the world.","advaitaThread":"Mantras 1–8 close the first section, the teaching of knowledge. The Lord of mantra 1 is revealed as the bodiless, pure Self (8), whom the liberated person knows as their own being (6–7). Mantras 9–14 now address those not yet ready."},"wheels":[{"kriya":"पर्यगात्","kartr":"सः","karma":"(सर्वम्)","karana":"","sampradana":"","apadana":"","adhikarana":""},{"kriya":"व्यदधात्","kartr":"कविः मनीषी परिभूः स्वयम्भूः","karma":"अर्थान्","karana":"याथातथ्यतः","sampradana":"शाश्वतीभ्यः समाभ्यः","apadana":"","adhikarana":""}],"words":[{"word":"सः","iast":"saḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"He"},{"word":"पर्यगात्","iast":"paryagāt","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"has pervaded"},{"word":"शुक्रम्","iast":"śukram","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"bright"},{"word":"अकायम्","iast":"akāyam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"bodiless"},{"word":"अव्रणम्","iast":"avraṇam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"scarless"},{"word":"अस्नाविरम्","iast":"asnāviram","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"without sinews"},{"word":"शुद्धम्","iast":"śuddham","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"pure"},{"word":"अपापविद्धम्","iast":"apāpaviddham","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"unpierced by evil"},{"word":"कविः","iast":"kaviḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"seer"},{"word":"मनीषी","iast":"manīṣī","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"thinker"},{"word":"परिभूः","iast":"paribhūḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"encompassing"},{"word":"स्वयम्भूः","iast":"svayambhūḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"self-existent"},{"word":"याथातथ्यतः","iast":"yāthātathyataḥ","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"rightly"},{"word":"अर्थान्","iast":"arthān","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"things"},{"word":"व्यदधात्","iast":"vyadadhāt","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"ordered"},{"word":"शाश्वतीभ्यः","iast":"śāśvatībhyaḥ","rootOrStem":"Padapāṭha","grammarTag":"Sampradāna (Dative / Recipient)","meaning":"for eternal"},{"word":"समाभ्यः","iast":"samābhyaḥ","rootOrStem":"Padapāṭha","grammarTag":"Sampradāna (Dative / Recipient)","meaning":"years"}]},{"id":"isha-9","ref":"Īśā Upaniṣad 9","shortRef":"9","chapter":"1","sectionTitle":"Īśā Upaniṣad · 9","devanagari":"अन्धं तमः प्रविशन्ति येऽविद्यामुपासते।\nततो भूय इव ते तमो य उ विद्यायां रताः॥","iast":"andhaṃ tamaḥ praviśanti ye'vidyāmupāsate|\ntato bhūya iva te tamo ya u vidyāyāṃ ratāḥ||","padaccheda":"अन्धम् । तमः । प्रविशन्ति । ये । अविद्याम् । उपासते । ततः । भूयः । इव । ते । तमः । ये । उ । विद्यायाम् । रताः ॥","anvaya":"ये अविद्याम् उपासते (ते) अन्धं तमः प्रविशन्ति। ये उ विद्यायां रताः ते ततः भूयः इव तमः (प्रविशन्ति)॥","anvayartha":"Into blind darkness enter those who worship ignorance; into greater darkness, as it were, those who delight in knowledge alone.","translation":"Those who serve only the outer works go into blind dark; those who revel only in the knowledge of gods go into a deeper dark still.","philologicalNote":"Mantras 1–8 were the path of knowledge. From 9 on, the Upaniṣad addresses seekers who aren't ready for it. It first warns against following ritual alone or meditation alone.","commentaries":{"shankara":"Śaṅkara: avidyā here is ritual action; vidyā is meditation on deities. Each pursued exclusively leads to darkness; the mantra introduces their combination (samuccaya) for the seeker not yet ready for pure knowledge.","ramanuja":"Vidyā is knowledge (devotional meditation, upāsanā); avidyā is enjoined works. Following either alone, works without knowledge or knowledge without works, leads to darkness.","madhva":"Madhva doesn't read vidyā as meditation on lesser gods. He reads avidyā as false knowledge, and vidyā as knowledge practised wrongly or for lesser ends. Both kinds of seeker fall into darkness, the second more deeply.","advaitaDeep":"Here begins the section for seekers who aren't renunciants. Śaṅkara takes 'avidyā' here as karma (ritual action) and 'vidyā' as upāsanā, meditation on deities, not Self-knowledge, which could never lead to darkness. Doing only rituals binds; doing only meditation, while neglecting duty, is 'darker still' in a sense. The mantra criticises each one followed alone, to prepare for their combination (samuccaya) in mantra 11.","advaitaThread":"Mantras 1–8 were the path of knowledge. From 9 on, the Upaniṣad addresses seekers who aren't ready for it. It first warns against following ritual alone or meditation alone."},"wheels":[{"kriya":"प्रविशन्ति","kartr":"ये अविद्याम् उपासते","karma":"अन्धं तमः","karana":"","sampradana":"","apadana":"","adhikarana":""}],"words":[{"word":"अन्धम्","iast":"andham","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"blinding"},{"word":"तमः","iast":"tamaḥ","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"darkness"},{"word":"प्रविशन्ति","iast":"praviśanti","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"enter"},{"word":"ये","iast":"ye","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"who"},{"word":"अविद्याम्","iast":"avidyām","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"ignorance (ritual works)"},{"word":"उपासते","iast":"upāsate","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"worship"},{"word":"ततः","iast":"tataḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"than that"},{"word":"भूयः","iast":"bhūyaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"greater"},{"word":"इव","iast":"iva","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"as it were"},{"word":"ते","iast":"te","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"they"},{"word":"तमः","iast":"tamaḥ","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"darkness"},{"word":"ये","iast":"ye","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"who"},{"word":"उ","iast":"u","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"but"},{"word":"विद्यायाम्","iast":"vidyāyām","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"in knowledge (of deities)"},{"word":"रताः","iast":"ratāḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"delight"}]},{"id":"isha-10","ref":"Īśā Upaniṣad 10","shortRef":"10","chapter":"1","sectionTitle":"Īśā Upaniṣad · 10","devanagari":"अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया।\nइति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे॥","iast":"anyadevāhurvidyayā'nyadāhuravidyayā|\niti śuśruma dhīrāṇāṃ ye nastadvicacakṣire||","padaccheda":"अन्यत् । एव । आहुः । विद्यया । अन्यत् । आहुः । अविद्यया । इति । शुश्रुम । धीराणाम् । ये । नः । तत् । विचचक्षिरे ॥","anvaya":"विद्यया अन्यत् एव (फलम्) आहुः, अविद्यया अन्यत् आहुः — इति धीराणां शुश्रुम, ये नः तत् विचचक्षिरे॥","anvayartha":"One result, they say, comes from knowledge; another, they say, from ignorance — so we have heard from the wise who explained it to us.","translation":"Knowledge gives one fruit, works another: so the steady sages told us.","philologicalNote":"Mantras 9–10: ritual alone and meditation alone each fall short. Each has its own limited result, as the tradition teaches.","commentaries":{"shankara":"Śaṅkara: by vidyā (meditation) the world of gods is gained; by avidyā (rites) the world of the fathers. 'We heard' shows the tradition of teachers.","ramanuja":"Different results come from each, as the teachers have handed down.","madhva":"Different results come from right and wrong knowledge, as the wise teach.","advaitaDeep":"The wise teachers (dhīrāḥ) say ritual and meditation each give a different result. Meditation leads to the world of the gods (devaloka); ritual leads to the world of the ancestors (pitṛloka). The words 'we have heard' highlight the unbroken teacher-student lineage (sampradāya), which in Advaita is the guarantee of correct meaning.","advaitaThread":"Mantras 9–10: ritual alone and meditation alone each fall short. Each has its own limited result, as the tradition teaches."},"wheels":[{"kriya":"शुश्रुम","kartr":"(वयम्)","karma":"इति","karana":"","sampradana":"","apadana":"धीराणाम्","adhikarana":""}],"words":[{"word":"अन्यत्","iast":"anyat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"different"},{"word":"एव","iast":"eva","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"indeed"},{"word":"आहुः","iast":"āhuḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"they say"},{"word":"विद्यया","iast":"vidyayā","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"by knowledge"},{"word":"अन्यत्","iast":"anyat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"different"},{"word":"आहुः","iast":"āhuḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"they say"},{"word":"अविद्यया","iast":"avidyayā","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"by ignorance"},{"word":"इति","iast":"iti","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"thus"},{"word":"शुश्रुम","iast":"śuśruma","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"we have heard"},{"word":"धीराणाम्","iast":"dhīrāṇām","rootOrStem":"Padapāṭha","grammarTag":"Apādāna (Ablative / Source)","meaning":"of the wise"},{"word":"ये","iast":"ye","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"who"},{"word":"नः","iast":"naḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"to us"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"that"},{"word":"विचचक्षिरे","iast":"vicacakṣire","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"explained"}]},{"id":"isha-11","ref":"Īśā Upaniṣad 11","shortRef":"11","chapter":"1","sectionTitle":"Īśā Upaniṣad · 11","devanagari":"विद्यां चाविद्यां च यस्तद्वेदोभयं सह।\nअविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते॥","iast":"vidyāṃ cāvidyāṃ ca yastadvedobhayaṃ saha|\navidyayā mṛtyuṃ tīrtvā vidyayā'mṛtamaśnute||","padaccheda":"विद्याम् । च । अविद्याम् । च । यः । तत् । वेद । उभयम् । सह । अविद्यया । मृत्युम् । तीर्त्वा । विद्यया । अमृतम् । अश्नुते ॥","anvaya":"यः विद्यां च अविद्यां च तत् उभयं सह वेद, (सः) अविद्यया मृत्युं तीर्त्वा विद्यया अमृतम् अश्नुते॥","anvayartha":"One who knows both knowledge and ignorance together crosses death by ignorance and attains immortality by knowledge.","translation":"Hold both together. Through works you cross over death; through knowing you taste the deathless.","philologicalNote":"Mantras 9–11 complete the first pair. Ritual and meditation are combined for relative immortality, a lower stage than the liberation described in mantras 6–7.","commentaries":{"shankara":"Śaṅkara: by rites (avidyā) one crosses 'death' — natural action and knowledge; by meditation on deities one attains 'immortality' — identity with the deity (relative immortality).","ramanuja":"By works (avidyā) one destroys the karmic obstacles to knowledge ('crosses death'), and by meditative knowledge one attains the Lord ('immortality'). This is the classic Viśiṣṭādvaita combination of knowledge and works.","madhva":"Knowing both, meaning knowing ignorance to reject it and true knowledge to accept it, one crosses death and attains liberation by the Lord's grace.","advaitaDeep":"This is the combination. One who practises both crosses 'death' through avidyā (ritual): death here means natural, unrefined action and knowledge. Through vidyā (meditation on the deity) they attain 'amṛta', immortality in the relative sense of becoming one with the deity. Advaita insists this isn't final liberation (mokṣa). Liberation comes only from the knowledge of mantras 6–7. This is a staged path, the 'gradual liberation' (krama-mukti) approach.","advaitaThread":"Mantras 9–11 complete the first pair. Ritual and meditation are combined for relative immortality, a lower stage than the liberation described in mantras 6–7."},"wheels":[{"kriya":"अश्नुते","kartr":"यः (वेद)","karma":"अमृतम्","karana":"विद्यया","sampradana":"","apadana":"","adhikarana":""},{"kriya":"तीर्त्वा","kartr":"(सः)","karma":"मृत्युम्","karana":"अविद्यया","sampradana":"","apadana":"","adhikarana":""}],"words":[{"word":"विद्याम्","iast":"vidyām","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"knowledge"},{"word":"च","iast":"ca","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"and"},{"word":"अविद्याम्","iast":"avidyām","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"ignorance"},{"word":"च","iast":"ca","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"and"},{"word":"यः","iast":"yaḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"who"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"that"},{"word":"वेद","iast":"veda","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"knows"},{"word":"उभयम्","iast":"ubhayam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"both"},{"word":"सह","iast":"saha","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"together"},{"word":"अविद्यया","iast":"avidyayā","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"by ignorance"},{"word":"मृत्युम्","iast":"mṛtyum","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"death"},{"word":"तीर्त्वा","iast":"tīrtvā","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"crossing"},{"word":"विद्यया","iast":"vidyayā","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"by knowledge"},{"word":"अमृतम्","iast":"amṛtam","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"immortality"},{"word":"अश्नुते","iast":"aśnute","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"attains"}]},{"id":"isha-12","ref":"Īśā Upaniṣad 12","shortRef":"12","chapter":"1","sectionTitle":"Īśā Upaniṣad · 12","devanagari":"अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते।\nततो भूय इव ते तमो य उ सम्भूत्यां रताः॥","iast":"andhaṃ tamaḥ praviśanti ye'sambhūtimupāsate|\ntato bhūya iva te tamo ya u sambhūtyāṃ ratāḥ||","padaccheda":"अन्धम् । तमः । प्रविशन्ति । ये । असम्भूतिम् । उपासते । ततः । भूयः । इव । ते । तमः । ये । उ । सम्भूत्याम् । रताः ॥","anvaya":"ये असम्भूतिम् उपासते (ते) अन्धं तमः प्रविशन्ति। ये उ सम्भूत्यां रताः ते ततः भूयः इव तमः॥","anvayartha":"Into blind darkness enter those who worship the unmanifest; into greater darkness those who delight in the manifest.","translation":"Worship only the unborn source and you go into darkness; revel only in what is born and the dark is deeper.","philologicalNote":"Mantras 9–11 dealt with ritual and meditation. Mantras 12–14 deal in the same way with the unmanifest and manifest objects of worship.","commentaries":{"shankara":"Śaṅkara: asambhūti is prakṛti, the unmanifest cause; sambhūti is Hiraṇyagarbha, the manifest effect. Their separate worship is censured to commend combined meditation.","ramanuja":"Sambhūti and asambhūti are read as the Lord, who brings about the world, and its dissolution. Some in this tradition take them as worship of the Lord and of prakṛti. Exclusive worship of a part is censured.","madhva":"Asambhūti is read as denying that the Lord creates; sambhūti as wrongly worshipping created beings as supreme. Both lead to darkness.","advaitaDeep":"The same pattern repeats, applied to the objects of worship. Asambhūti is prakṛti, the unmanifest cause of the world. Sambhūti is Hiraṇyagarbha, the manifest cosmic mind. Worshipping only the unmanifest leads to a dark absorption into it; worshipping only the manifest leads to attachment to powers. Both are criticised when practised alone.","advaitaThread":"Mantras 9–11 dealt with ritual and meditation. Mantras 12–14 deal in the same way with the unmanifest and manifest objects of worship."},"wheels":[{"kriya":"प्रविशन्ति","kartr":"ये असम्भूतिम् उपासते","karma":"अन्धं तमः","karana":"","sampradana":"","apadana":"","adhikarana":""}],"words":[{"word":"अन्धम्","iast":"andham","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"blinding"},{"word":"तमः","iast":"tamaḥ","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"darkness"},{"word":"प्रविशन्ति","iast":"praviśanti","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"enter"},{"word":"ये","iast":"ye","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"who"},{"word":"असम्भूतिम्","iast":"asambhūtim","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"the unmanifest"},{"word":"उपासते","iast":"upāsate","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"worship"},{"word":"ततः","iast":"tataḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"than that"},{"word":"भूयः","iast":"bhūyaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"greater"},{"word":"इव","iast":"iva","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"as it were"},{"word":"ते","iast":"te","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"they"},{"word":"तमः","iast":"tamaḥ","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"darkness"},{"word":"ये","iast":"ye","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"who"},{"word":"उ","iast":"u","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"but"},{"word":"सम्भूत्याम्","iast":"sambhūtyām","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"in the manifest"},{"word":"रताः","iast":"ratāḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"delight"}]},{"id":"isha-13","ref":"Īśā Upaniṣad 13","shortRef":"13","chapter":"1","sectionTitle":"Īśā Upaniṣad · 13","devanagari":"अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात्।\nइति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे॥","iast":"anyadevāhuḥ sambhavādanyadāhurasambhavāt|\niti śuśruma dhīrāṇāṃ ye nastadvicacakṣire||","padaccheda":"अन्यत् । एव । आहुः । सम्भवात् । अन्यत् । आहुः । असम्भवात् । इति । शुश्रुम । धीराणाम् । ये । नः । तत् । विचचक्षिरे ॥","anvaya":"सम्भवात् अन्यत् एव आहुः, असम्भवात् अन्यत् आहुः — इति धीराणां शुश्रुम, ये नः तत् विचचक्षिरे॥","anvayartha":"One result comes from the manifest, another from the unmanifest — so we heard from the wise.","translation":"The born gives one fruit, the unborn another: so the sages said.","philologicalNote":"Mantras 12–13: the unmanifest and manifest, worshipped separately, each give a partial, temporary result.","commentaries":{"shankara":"Śaṅkara: from worship of Hiraṇyagarbha come powers like aṇimā; from worship of the unmanifest, absorption into prakṛti.","ramanuja":"Different results, as handed down.","madhva":"Different results, as taught.","advaitaDeep":"As in mantra 10, the tradition assigns each practice its result. Worship of Hiraṇyagarbha gives yogic powers such as aṇimā (becoming minute). Worship of the unmanifest leads to merging in prakṛti (prakṛti-laya), a long but temporary absorption.","advaitaThread":"Mantras 12–13: the unmanifest and manifest, worshipped separately, each give a partial, temporary result."},"wheels":[{"kriya":"शुश्रुम","kartr":"(वयम्)","karma":"इति","karana":"","sampradana":"","apadana":"धीराणाम्","adhikarana":""}],"words":[{"word":"अन्यत्","iast":"anyat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"different"},{"word":"एव","iast":"eva","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"indeed"},{"word":"आहुः","iast":"āhuḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"they say"},{"word":"सम्भवात्","iast":"sambhavāt","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"from the manifest"},{"word":"अन्यत्","iast":"anyat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"different"},{"word":"आहुः","iast":"āhuḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"they say"},{"word":"असम्भवात्","iast":"asambhavāt","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"from the unmanifest"},{"word":"इति","iast":"iti","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"thus"},{"word":"शुश्रुम","iast":"śuśruma","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"we heard"},{"word":"धीराणाम्","iast":"dhīrāṇām","rootOrStem":"Padapāṭha","grammarTag":"Apādāna (Ablative / Source)","meaning":"of the wise"},{"word":"ये","iast":"ye","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"who"},{"word":"नः","iast":"naḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"to us"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"that"},{"word":"विचचक्षिरे","iast":"vicacakṣire","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"explained"}]},{"id":"isha-14","ref":"Īśā Upaniṣad 14","shortRef":"14","chapter":"1","sectionTitle":"Īśā Upaniṣad · 14","devanagari":"सम्भूतिं च विनाशं च यस्तद्वेदोभयं सह।\nविनाशेन मृत्युं तीर्त्वा सम्भूत्याऽमृतमश्नुते॥","iast":"sambhūtiṃ ca vināśaṃ ca yastadvedobhayaṃ saha|\nvināśena mṛtyuṃ tīrtvā sambhūtyā'mṛtamaśnute||","padaccheda":"सम्भूतिम् । च । विनाशम् । च । यः । तत् । वेद । उभयम् । सह । विनाशेन । मृत्युम् । तीर्त्वा । सम्भूत्या । अमृतम् । अश्नुते ॥","anvaya":"यः सम्भूतिं च विनाशं च तत् उभयं सह वेद, (सः) विनाशेन मृत्युं तीर्त्वा सम्भूत्या अमृतम् अश्नुते॥","anvayartha":"One who knows both becoming and dissolution together crosses death by dissolution and attains immortality by becoming.","translation":"Know birth and dissolution as one movement: through the passing you cross death, through the coming-to-be you reach the deathless.","philologicalNote":"Mantras 9–14: two parallel triads (ritual/meditation; unmanifest/manifest) offer a combined, gradual path for those not yet ready for pure knowledge. What remains is the prayer at the end of life.","commentaries":{"shankara":"Śaṅkara reads 'sambhūtim' as 'asambhūtim' (the a- elided). By worship of Hiraṇyagarbha (vināśa, the perishable) one crosses death; by worship of the unmanifest, absorption into prakṛti.","ramanuja":"Knowing both together, creation and dissolution, both under the Lord's control, one crosses death and gains immortality, meaning eternal service in the Lord's presence.","madhva":"Knowing the Lord as both creator (sambhūti) and destroyer (vināśa), one crosses death and attains mokṣa.","advaitaDeep":"Śaṅkara reads 'sambhūti' here as 'asambhūti', taking the 'a-' as elided, so that this mantra matches mantra 12. Through vināśa, Hiraṇyagarbha, the perishable, one crosses death: freedom from unrighteousness and from craving for powers. Through worship of the unmanifest one attains relative immortality, merging into prakṛti. Like mantra 11, this is a step on the way, not the final goal.","advaitaThread":"Mantras 9–14: two parallel triads (ritual/meditation; unmanifest/manifest) offer a combined, gradual path for those not yet ready for pure knowledge. What remains is the prayer at the end of life."},"wheels":[{"kriya":"अश्नुते","kartr":"यः","karma":"अमृतम्","karana":"सम्भूत्या","sampradana":"","apadana":"","adhikarana":""}],"words":[{"word":"सम्भूतिम्","iast":"sambhūtim","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"the unmanifest cause"},{"word":"च","iast":"ca","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"and"},{"word":"विनाशम्","iast":"vināśam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"the perishable"},{"word":"च","iast":"ca","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"and"},{"word":"यः","iast":"yaḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"who"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"that"},{"word":"वेद","iast":"veda","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"knows"},{"word":"उभयम्","iast":"ubhayam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"both"},{"word":"सह","iast":"saha","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"together"},{"word":"विनाशेन","iast":"vināśena","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"by the perishable"},{"word":"मृत्युम्","iast":"mṛtyum","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"death"},{"word":"तीर्त्वा","iast":"tīrtvā","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"crossing"},{"word":"सम्भूत्या","iast":"sambhūtyā","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"by the cause"},{"word":"अमृतम्","iast":"amṛtam","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"immortality"},{"word":"अश्नुते","iast":"aśnute","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"attains"}]},{"id":"isha-15","ref":"Īśā Upaniṣad 15","shortRef":"15","chapter":"1","sectionTitle":"Īśā Upaniṣad · 15","devanagari":"हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम्।\nतत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये॥","iast":"hiraṇmayena pātreṇa satyasyāpihitaṃ mukham|\ntattvaṃ pūṣannapāvṛṇu satyadharmāya dṛṣṭaye||","padaccheda":"हिरण्मयेन । पात्रेण । सत्यस्य । अपिहितम् । मुखम् । तत् । त्वम् । पूषन् । अपावृणु । सत्यधर्माय । दृष्टये ॥","anvaya":"सत्यस्य मुखं हिरण्मयेन पात्रेण अपिहितम्। पूषन्, त्वं सत्यधर्माय दृष्टये तत् अपावृणु॥","anvayartha":"The face of Truth is covered by a golden lid. O Pūṣan, remove it, so that I who keep the law of Truth may see.","translation":"A golden disc hides the face of the Real. Sun who feeds the world, draw it aside, so that I, who live by truth, may see.","philologicalNote":"Mantras 1–14 laid out the two paths. Mantras 15–18 are the closing prayers of the meditator at death. The first asks the Sun to remove the golden lid that hides Truth.","commentaries":{"shankara":"Śaṅkara: the dying devotee who has combined knowledge and works prays for the path. The 'golden vessel' is the luminous orb of the sun, hiding the Brahman within it.","ramanuja":"The devotee prays to the Lord, who dwells in the sun, to remove the golden covering, meaning the dazzling outer glory, so as to see His true form.","madhva":"The golden vessel stands for the Lord's glorious power. The devotee prays to Viṣṇu as the Person in the sun to reveal His own form.","advaitaDeep":"This is the prayer of the dying upāsaka, someone who followed the combined path and now asks for the path of light. The 'golden lid' is the dazzling orb of the sun, behind which the Brahman meditated on as the Person in the sun is hidden. In a broader reading, the golden lid is the attraction of pleasure, power and even subtle experience, which hides the face of Truth. 'Satya-dharma' is one whose law is Truth. The seeker asks for grace to see.","advaitaThread":"Mantras 1–14 laid out the two paths. Mantras 15–18 are the closing prayers of the meditator at death. The first asks the Sun to remove the golden lid that hides Truth."},"wheels":[{"kriya":"अपावृणु","kartr":"त्वम् (पूषन्)","karma":"तत् (पात्रम्)","karana":"","sampradana":"सत्यधर्माय दृष्टये","apadana":"","adhikarana":""},{"kriya":"अपिहितम्","kartr":"","karma":"मुखम् सत्यस्य","karana":"हिरण्मयेन पात्रेण","sampradana":"","apadana":"","adhikarana":""}],"words":[{"word":"हिरण्मयेन","iast":"hiraṇmayena","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"golden"},{"word":"पात्रेण","iast":"pātreṇa","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"by the lid"},{"word":"सत्यस्य","iast":"satyasya","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"of the Truth"},{"word":"अपिहितम्","iast":"apihitam","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"covered"},{"word":"मुखम्","iast":"mukham","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"face"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"that"},{"word":"त्वम्","iast":"tvam","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"you"},{"word":"पूषन्","iast":"pūṣan","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"O Nourisher"},{"word":"अपावृणु","iast":"apāvṛṇu","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"uncover"},{"word":"सत्यधर्माय","iast":"satyadharmāya","rootOrStem":"Padapāṭha","grammarTag":"Sampradāna (Dative / Recipient)","meaning":"for me whose law is Truth"},{"word":"दृष्टये","iast":"dṛṣṭaye","rootOrStem":"Padapāṭha","grammarTag":"Sampradāna (Dative / Recipient)","meaning":"for seeing"}]},{"id":"isha-16","ref":"Īśā Upaniṣad 16","shortRef":"16","chapter":"1","sectionTitle":"Īśā Upaniṣad · 16","devanagari":"पूषन्नेकर्षे यम सूर्य प्राजापत्य व्यूह रश्मीन् समूह तेजः।\nयत्ते रूपं कल्याणतमं तत्ते पश्यामि योऽसावसौ पुरुषः सोऽहमस्मि॥","iast":"pūṣannekarṣe yama sūrya prājāpatya vyūha raśmīn samūha tejaḥ|\nyatte rūpaṃ kalyāṇatamaṃ tatte paśyāmi yo'sāvasau puruṣaḥ so'hamasmi||","padaccheda":"पूषन् । एकर्षे । यम । सूर्य । प्राजापत्य । व्यूह । रश्मीन् । समूह । तेजः । यत् । ते । रूपम् । कल्याणतमम् । तत् । ते । पश्यामि । यः । असौ । असौ । पुरुषः । सः । अहम् । अस्मि ॥","anvaya":"(हे) पूषन् एकर्षे यम सूर्य प्राजापत्य, रश्मीन् व्यूह, तेजः समूह। यत् ते कल्याणतमं रूपम्, तत् ते पश्यामि। यः असौ असौ पुरुषः, सः अहम् अस्मि॥","anvayartha":"O Pūṣan, sole seer, controller, Sun, child of Prajāpati — spread out your rays, gather your light. I see your most blessed form. The Person there, yonder — that am I.","translation":"Sun, lone seer, governor of all: part your rays, draw in your blaze, so I can see your loveliest form. The Person in you — I am He.","philologicalNote":"Mantras 15–16: from asking for the lid to be removed to recognising 'I am He'. The upāsaka's journey ends by echoing the oneness taught in mantras 6–7.","commentaries":{"shankara":"Śaṅkara: the worshipper asks the sun to withdraw its dazzling light so the most auspicious form may be seen by grace; 'I am He' — not like a servant, but in identity.","ramanuja":"'I am He' is read as the soul's inseparable relationship to the Lord: the same Lord who is the soul of the Person in the sun is my inner Self. It isn't a claim of absolute identity.","madhva":"'Yo'sāvasau puruṣaḥ so'ham asmi' is read so that it doesn't mean identity. Madhva takes 'aham' as a name of the Lord: 'aheya', He who is never to be abandoned. The line then means 'the one who is in the sun is the one called Aham', or, on another reading, 'I am His'.","advaitaDeep":"The seeker asks the Sun to draw back its rays and gather its blaze, so that its most auspicious form becomes visible. Then comes the key line: 'That Person yonder, I am He.' For Advaita, this is where meditation (upāsanā) turns into identity. The seeker isn't standing before the Lord as a servant before a master. They see their identity with the Person in the sun. Within the gradual path it's still a meditation, but it points straight at the 'I am That' of mantra 7.","advaitaThread":"Mantras 15–16: from asking for the lid to be removed to recognising 'I am He'. The upāsaka's journey ends by echoing the oneness taught in mantras 6–7."},"wheels":[{"kriya":"पश्यामि","kartr":"(अहम्)","karma":"तत् रूपम्","karana":"","sampradana":"ते","apadana":"","adhikarana":""},{"kriya":"अस्मि","kartr":"सः पुरुषः · अहम्","karma":"","karana":"","sampradana":"","apadana":"","adhikarana":""}],"words":[{"word":"पूषन्","iast":"pūṣan","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"O Nourisher"},{"word":"एकर्षे","iast":"ekarṣe","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"O sole Seer"},{"word":"यम","iast":"yama","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"O Controller"},{"word":"सूर्य","iast":"sūrya","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"O Sun"},{"word":"प्राजापत्य","iast":"prājāpatya","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"O son of Prajāpati"},{"word":"व्यूह","iast":"vyūha","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"spread apart"},{"word":"रश्मीन्","iast":"raśmīn","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"rays"},{"word":"समूह","iast":"samūha","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"gather"},{"word":"तेजः","iast":"tejaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"light"},{"word":"यत्","iast":"yat","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"which"},{"word":"ते","iast":"te","rootOrStem":"Padapāṭha","grammarTag":"Sampradāna (Dative / Recipient)","meaning":"your"},{"word":"रूपम्","iast":"rūpam","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"form"},{"word":"कल्याणतमम्","iast":"kalyāṇatamam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"most auspicious"},{"word":"तत्","iast":"tat","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"that"},{"word":"ते","iast":"te","rootOrStem":"Padapāṭha","grammarTag":"Sampradāna (Dative / Recipient)","meaning":"your"},{"word":"पश्यामि","iast":"paśyāmi","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"I see"},{"word":"यः","iast":"yaḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"who"},{"word":"असौ","iast":"asau","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"yonder"},{"word":"असौ","iast":"asau","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"that"},{"word":"पुरुषः","iast":"puruṣaḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"Person"},{"word":"सः","iast":"saḥ","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"he"},{"word":"अहम्","iast":"aham","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"I"},{"word":"अस्मि","iast":"asmi","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"am"}]},{"id":"isha-17","ref":"Īśā Upaniṣad 17","shortRef":"17","chapter":"1","sectionTitle":"Īśā Upaniṣad · 17","devanagari":"वायुरनिलममृतमथेदं भस्मान्तं शरीरम्।\nॐ क्रतो स्मर कृतं स्मर क्रतो स्मर कृतं स्मर॥","iast":"vāyuranilamamṛtamathedaṃ bhasmāntaṃ śarīram|\noṃ krato smara kṛtaṃ smara krato smara kṛtaṃ smara||","padaccheda":"वायुः । अनिलम् । अमृतम् । अथ । इदम् । भस्मान्तम् । शरीरम् । ॐ । क्रतो । स्मर । कृतम् । स्मर ॥","anvaya":"वायुः अमृतम् अनिलम् (प्रतिपद्यताम्)। अथ इदं शरीरं भस्मान्तम्। ॐ। क्रतो स्मर, कृतं स्मर॥","anvayartha":"Let my breath go to the immortal air; this body ends in ashes. Om! O will, remember; remember what was done.","translation":"Breath returns to the deathless wind; the body finishes as ash. Om. Mind, remember. Remember what you have done.","philologicalNote":"Mantras 15–17: prayer to the Sun, recognition of identity, and now the surrender of body and breath at death, with Om and the mind's remembrance.","commentaries":{"shankara":"Śaṅkara: the dying person prays that the vital air rejoin the cosmic air; 'kratu' is resolve (saṅkalpa) addressed as the mind, or as Agni — remember my deeds.","ramanuja":"At death the devotee asks the mind (or Lord as kratu, the object of sacrifice) to remember their devotion.","madhva":"The dying devotee asks Vāyu, the chief of souls, to merge the life-breath in its source. The mind, presided over by its deity, is asked to remember the Lord.","advaitaDeep":"At death the seeker lets the life-breath merge into the cosmic air, and the body end in ashes. 'Om, O mind, remember; remember what was done' addresses kratu, the mind or resolve, or Agni. They ask it to recall the meditations and deeds of a lifetime so they can carry the seeker to the right destination. In Advaita reading, this teaches how decisive the last thought is (compare Gītā 8.6). It also shows that the body was never the Self: it is handed back to the elements.","advaitaThread":"Mantras 15–17: prayer to the Sun, recognition of identity, and now the surrender of body and breath at death, with Om and the mind's remembrance."},"wheels":[{"kriya":"स्मर","kartr":"(त्वम्) क्रतो","karma":"कृतम्","karana":"","sampradana":"","apadana":"","adhikarana":""}],"words":[{"word":"वायुः","iast":"vāyuḥ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"breath"},{"word":"अनिलम्","iast":"anilam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"to the cosmic air"},{"word":"अमृतम्","iast":"amṛtam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"immortal"},{"word":"अथ","iast":"atha","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"then"},{"word":"इदम्","iast":"idam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"this"},{"word":"भस्मान्तम्","iast":"bhasmāntam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"ending in ashes"},{"word":"शरीरम्","iast":"śarīram","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"body"},{"word":"ॐ","iast":"oṃ","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"Om"},{"word":"क्रतो","iast":"krato","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"O mind/will"},{"word":"स्मर","iast":"smara","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"remember"},{"word":"कृतम्","iast":"kṛtam","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"what was done"},{"word":"स्मर","iast":"smara","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"remember"}]},{"id":"isha-18","ref":"Īśā Upaniṣad 18","shortRef":"18","chapter":"1","sectionTitle":"Īśā Upaniṣad · 18","devanagari":"अग्ने नय सुपथा राये अस्मान् विश्वानि देव वयुनानि विद्वान्।\nयुयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नम उक्तिं विधेम॥","iast":"agne naya supathā rāye asmān viśvāni deva vayunāni vidvān|\nyuyodhyasmajjuhurāṇameno bhūyiṣṭhāṃ te nama uktiṃ vidhema||","padaccheda":"अग्ने । नय । सुपथा । राये । अस्मान् । विश्वानि । देव । वयुनानि । विद्वान् । युयोधि । अस्मत् । जुहुराणम् । एनः । भूयिष्ठाम् । ते । नमउक्तिम् । विधेम ॥","anvaya":"अग्ने देव विश्वानि वयुनानि विद्वान्, अस्मान् राये सुपथा नय। अस्मत् जुहुराणम् एनः युयोधि। ते भूयिष्ठां नमउक्तिं विधेम॥","anvayartha":"O Agni, god who knows all ways, lead us by the good path to felicity. Remove from us the crooked sin. We offer you our fullest words of homage.","translation":"Fire, you who know every road, lead us by the straight way to the true wealth. Burn away the crookedness in us. To you we bow again and again.","philologicalNote":"Mantras 1–18, the whole arc: (1) the Lord covers all, so renounce and enjoy; (2) otherwise act selflessly; (3) ignorance is darkness; (4–8) the nature of the Self and the knower's freedom; (9–14) the combined path for others; (15–18) the meditator's dying prayers for light. Knowledge is the goal throughout, and everything else leads toward it.","commentaries":{"shankara":"Śaṅkara: the devotee prays for the northern path (devayāna) to the fruit of karma; unable now to serve by deeds, he offers only salutation.","ramanuja":"Agni is understood as the Lord, the inner Self of Agni, who leads the soul by the path of light (arcirādi-mārga) to Vaikuṇṭha. The final salutation (namas) is the essence of prapatti, surrender.","madhva":"Agni (as Viṣṇu, the inner Self of Agni) is asked to lead the devotee by the good path to liberation. The final salutation is pure devotion (bhakti).","advaitaDeep":"The final prayer is to Agni, who knows all paths. The seeker asks to be led by the 'good path' (devayāna, the northern path of light) to the 'wealth' that is the result of their practice. They ask Agni to burn away the crooked sins that would turn them aside. Unable to serve with deeds any longer, they offer only repeated salutation. The Upaniṣad ends as it began, with surrender to the Lord. In mantra 1 that surrender was seen as knowledge; here it is lived out as devotion.","advaitaThread":"Mantras 1–18, the whole arc: (1) the Lord covers all, so renounce and enjoy; (2) otherwise act selflessly; (3) ignorance is darkness; (4–8) the nature of the Self and the knower's freedom; (9–14) the combined path for others; (15–18) the meditator's dying prayers for light. Knowledge is the goal throughout, and everything else leads toward it."},"wheels":[{"kriya":"नय","kartr":"(त्वम्) अग्ने","karma":"अस्मान्","karana":"सुपथा","sampradana":"","apadana":"","adhikarana":"राये"},{"kriya":"युयोधि","kartr":"(त्वम्)","karma":"एनः","karana":"","sampradana":"","apadana":"अस्मत्","adhikarana":""},{"kriya":"विधेम","kartr":"(वयम्)","karma":"नमउक्तिम्","karana":"","sampradana":"ते","apadana":"","adhikarana":""}],"words":[{"word":"अग्ने","iast":"agne","rootOrStem":"Padapāṭha","grammarTag":"Kartṛ (Subject / Agent)","meaning":"O Fire"},{"word":"नय","iast":"naya","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"lead"},{"word":"सुपथा","iast":"supathā","rootOrStem":"Padapāṭha","grammarTag":"Karaṇa (Instrument)","meaning":"by the good path"},{"word":"राये","iast":"rāye","rootOrStem":"Padapāṭha","grammarTag":"Adhikaraṇa (Locative)","meaning":"to felicity"},{"word":"अस्मान्","iast":"asmān","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"us"},{"word":"विश्वानि","iast":"viśvāni","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"all"},{"word":"देव","iast":"deva","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"O god"},{"word":"वयुनानि","iast":"vayunāni","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"ways/deeds"},{"word":"विद्वान्","iast":"vidvān","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"knowing"},{"word":"युयोधि","iast":"yuyodhi","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"remove"},{"word":"अस्मत्","iast":"asmat","rootOrStem":"Padapāṭha","grammarTag":"Apādāna (Ablative / Source)","meaning":"from us"},{"word":"जुहुराणम्","iast":"juhurāṇam","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"crooked"},{"word":"एनः","iast":"enaḥ","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"sin"},{"word":"भूयिष्ठाम्","iast":"bhūyiṣṭhām","rootOrStem":"Padapāṭha","grammarTag":"Padapāṭha word","meaning":"abundant"},{"word":"ते","iast":"te","rootOrStem":"Padapāṭha","grammarTag":"Sampradāna (Dative / Recipient)","meaning":"to you"},{"word":"नमउक्तिम्","iast":"namauktim","rootOrStem":"Padapāṭha","grammarTag":"Karma (Direct Object)","meaning":"word of salutation"},{"word":"विधेम","iast":"vidhema","rootOrStem":"Padapāṭha","grammarTag":"Kriyā (Verb / Predicate)","meaning":"let us offer"}]}]}
+{
+  "id": "isha",
+  "title": "Īśā Upaniṣad",
+  "sanskritTitle": "ईशावास्योपनिषत्",
+  "category": "Upaniṣad",
+  "vedaTradition": "Śukla Yajurveda",
+  "subTitle": "18 mantras",
+  "description": "Īśā Upaniṣad (Śukla Yajurveda) — 18 mantras with Padapāṭha, Anvaya, Kāraka syntax, and traditional commentaries.",
+  "hasVedicAccents": true,
+  "shanti": "ॐ पूर्ण॒मदः॒ पूर्ण॒मिदं॒ पूर्णा॒त्पूर्ण॒मुद॒च्यते ।\nपूर्ण॒स्य पूर्ण॒मादा॒य पूर्ण॒मेवावशि॒ष्यते ॥\nॐ शा॒न्तिः शा॒न्तिः शा॒न्तिः ॥",
+  "verseCount": 18,
+  "chapters": [
+    "1"
+  ],
+  "verses": [
+    {
+      "id": "isha-1",
+      "ref": "Īśā Upaniṣad 1",
+      "shortRef": "1",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 1",
+      "devanagari": "ई॒शा वा॒स्य॑मि॒दग्ं सर्वं॒ यत्किं च॒ जग॑त्यां॒ जग॑त् ।\n\nतेन॑ त्य॒क्तेन॑ भुञ्जीथा॒ मा गृ॑ध॒ः कस्य॑ स्वि॒द्धनम्᳚ ॥ १ ॥",
+      "iast": "īśā vāsyamidaṃ sarvaṃ yatkiñca jagatyāṃ jagat|\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam||",
+      "padaccheda": "ईशा । वास्यम् । इदम् । सर्वम् । यत् । किञ्च । जगत्याम् । जगत् । तेन । त्यक्तेन । भुञ्जीथाः । मा । गृधः । कस्यस्वित् । धनम् ॥",
+      "anvaya": "इदं सर्वं यत्किञ्च जगत्यां जगत् (तत्) ईशा वास्यम्। तेन त्यक्तेन भुञ्जीथाः। कस्यस्वित् धनं मा गृधः॥",
+      "anvayartha": "All this, whatever moves in this moving world, is to be enveloped by the Lord. Enjoy through renunciation; do not covet anyone's wealth.",
+      "translation": "All that moves here, and all that seems still, is to be seen as dwelt in and clothed by the One Lord. Let go, and you will truly enjoy. Grasp at nothing — whose is wealth, after all?",
+      "philologicalNote": "Mantra 1 sets out the highest path, jñāna-niṣṭhā: see all as the Lord, renounce, and covet nothing. It's meant for the qualified renunciant (saṃnyāsin).",
+      "commentaries": {
+        "shankara": "Śaṅkara: the mantras are not subordinate to ritual action; they reveal the Self. 'Vāsyam' means to be covered — the world of names and forms is covered over by seeing it as the Self, the inner ruler. The renunciant of three desires (son, wealth, worlds) protects the Self by this renunciation; 'do not covet' — for wealth belongs to no one.",
+        "ramanuja": "Rāmānuja's school (Viśiṣṭādvaita, via Vedānta Deśika): the whole universe of conscious and non-conscious beings is the body (śarīra) of the Lord, Nārāyaṇa. 'Vāsyam' means it is pervaded and controlled by Him, as a body is by its soul. Enjoy what He gives, recognising His ownership, and covet nothing.",
+        "madhva": "Madhva (Dvaita) wrote the Īśāvāsya Bhāṣya and holds the Lord, Viṣṇu (here as Hari, the Lord of Lakṣmī), to be wholly independent (svatantra), while everything else is dependent. All this is to be inhabited and ruled by Him. Enjoy what He apportions, and don't covet: even Lakṣmī and Brahmā depend on Him.",
+        "advaitaDeep": "The opening states the whole teaching. 'Īśā vāsyam' means covering the world with the Lord. The seeker doesn't change the world; they change how they see it. The names and forms we take as solid and separate are 'covered over' by seeing them as Brahman, the one Self. Seen that way, the sense of being a separate doer and owner falls away, and renunciation (tyāga) follows naturally. 'Enjoy through renunciation' means the Self, which is already whole (pūrṇa), protects and fulfils itself; it needs nothing. 'Whose is wealth?' shows the mistake behind greed: if everything is the Self, nothing is someone else's to grab, and nothing is missing.",
+        "advaitaThread": "Mantra 1 sets out the highest path, jñāna-niṣṭhā: see all as the Lord, renounce, and covet nothing. It's meant for the qualified renunciant (saṃnyāsin)."
+      },
+      "wheels": [
+        {
+          "kriya": "भुञ्जीथाः",
+          "kartr": "त्वम् (implied)",
+          "karma": "",
+          "karana": "तेन त्यक्तेन",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        },
+        {
+          "kriya": "वास्यम् (अस्ति)",
+          "kartr": "इदं सर्वम्",
+          "karma": "",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "जगत्याम्"
+        }
+      ],
+      "words": [
+        {
+          "word": "ईशा",
+          "iast": "īśā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "by the Lord"
+        },
+        {
+          "word": "वास्यम्",
+          "iast": "vāsyam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "to be clothed/inhabited"
+        },
+        {
+          "word": "इदम्",
+          "iast": "idam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "this"
+        },
+        {
+          "word": "सर्वम्",
+          "iast": "sarvam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "all"
+        },
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "whatever"
+        },
+        {
+          "word": "किञ्च",
+          "iast": "kiñca",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "anything"
+        },
+        {
+          "word": "जगत्याम्",
+          "iast": "jagatyām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "in the moving world"
+        },
+        {
+          "word": "जगत्",
+          "iast": "jagat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "moving thing"
+        },
+        {
+          "word": "तेन",
+          "iast": "tena",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "by that"
+        },
+        {
+          "word": "त्यक्तेन",
+          "iast": "tyaktena",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "renounced"
+        },
+        {
+          "word": "भुञ्जीथाः",
+          "iast": "bhuñjīthāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "you should enjoy"
+        },
+        {
+          "word": "मा",
+          "iast": "mā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "do not"
+        },
+        {
+          "word": "गृधः",
+          "iast": "gṛdhaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "covet"
+        },
+        {
+          "word": "कस्यस्वित्",
+          "iast": "kasyasvit",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "of anyone"
+        },
+        {
+          "word": "धनम्",
+          "iast": "dhanam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "wealth"
+        }
+      ]
+    },
+    {
+      "id": "isha-2",
+      "ref": "Īśā Upaniṣad 2",
+      "shortRef": "2",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 2",
+      "devanagari": "कु॒र्वन्ने॒वेह कर्मा᳚णि जिजीवि॒षेच्छ॒तग्ं समा᳚ः ।\n\nए॒वं त्वयि॒ नान्यथे॒तो᳚ऽस्ति न कर्म॑ लिप्यते॒ नरे᳚ ॥ २ ॥",
+      "iast": "kurvanneveha karmāṇi jijīviṣecchataṃ samāḥ|\nevaṃ tvayi nānyatheto'sti na karma lipyate nare||",
+      "padaccheda": "कुर्वन् । एव । इह । कर्माणि । जिजीविषेत् । शतम् । समाः । एवम् । त्वयि । न । अन्यथा । इतः । अस्ति । न । कर्म । लिप्यते । नरे ॥",
+      "anvaya": "इह कर्माणि कुर्वन् एव शतं समाः जिजीविषेत्। एवं त्वयि नरे कर्म न लिप्यते; इतः अन्यथा न अस्ति॥",
+      "anvayartha": "Doing works here, one should wish to live a hundred years. Thus — and not otherwise — action does not cling to you, a human being.",
+      "translation": "If you would live long, live working. In this way only does action leave no stain on one who is truly human.",
+      "philologicalNote": "Mantras 1–2: two paths are now on the table. Knowledge and renunciation are for the ready; lifelong selfless action is for those still bound to the sense of doership, as preparation.",
+      "commentaries": {
+        "shankara": "Śaṅkara: for one unable to take up the path of knowledge of mantra 1, this mantra prescribes performance of enjoined rites (agnihotra etc.) throughout life; thus evil karma does not adhere. Knowledge and ritual are distinct paths, for two kinds of seekers.",
+        "ramanuja": "Action isn't opposed to knowledge. Lifelong action done as worship of the Lord, without attachment to its results, is an aid to devotional meditation (upāsanā), so it doesn't bind. Knowledge and works are combined, not ranked as rival paths.",
+        "madhva": "Act throughout life, offering everything to Viṣṇu. Action done as His worship, with the understanding that He alone is the independent doer, doesn't bind the soul (jīva).",
+        "advaitaDeep": "Śaṅkara reads this as a second path, offered by concession. Not everyone can stay in the vision of mantra 1, since the identification with body and mind is strong. For such a person the Upaniṣad says: live your full span doing your enjoined duties. Action done this way purifies the mind (citta-śuddhi) and 'does not cling'. It doesn't add new bondage and it prepares the ground for knowledge. Advaita doesn't treat knowledge and ritual as equal partners. They suit different seekers, and karma is a stepping-stone.",
+        "advaitaThread": "Mantras 1–2: two paths are now on the table. Knowledge and renunciation are for the ready; lifelong selfless action is for those still bound to the sense of doership, as preparation."
+      },
+      "wheels": [
+        {
+          "kriya": "जिजीविषेत्",
+          "kartr": "(सः)",
+          "karma": "कर्माणि कुर्वन्",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "इह"
+        },
+        {
+          "kriya": "लिप्यते",
+          "kartr": "कर्म",
+          "karma": "",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "त्वयि नरे"
+        }
+      ],
+      "words": [
+        {
+          "word": "कुर्वन्",
+          "iast": "kurvan",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "doing"
+        },
+        {
+          "word": "एव",
+          "iast": "eva",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "indeed"
+        },
+        {
+          "word": "इह",
+          "iast": "iha",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "here"
+        },
+        {
+          "word": "कर्माणि",
+          "iast": "karmāṇi",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "works"
+        },
+        {
+          "word": "जिजीविषेत्",
+          "iast": "jijīviṣet",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "one should wish to live"
+        },
+        {
+          "word": "शतम्",
+          "iast": "śatam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "a hundred"
+        },
+        {
+          "word": "समाः",
+          "iast": "samāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "years"
+        },
+        {
+          "word": "एवम्",
+          "iast": "evam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "thus"
+        },
+        {
+          "word": "त्वयि",
+          "iast": "tvayi",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "in you"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "not"
+        },
+        {
+          "word": "अन्यथा",
+          "iast": "anyathā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "otherwise"
+        },
+        {
+          "word": "इतः",
+          "iast": "itaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "than this"
+        },
+        {
+          "word": "अस्ति",
+          "iast": "asti",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "is"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "not"
+        },
+        {
+          "word": "कर्म",
+          "iast": "karma",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "action"
+        },
+        {
+          "word": "लिप्यते",
+          "iast": "lipyate",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "clings"
+        },
+        {
+          "word": "नरे",
+          "iast": "nare",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "to the man"
+        }
+      ]
+    },
+    {
+      "id": "isha-3",
+      "ref": "Īśā Upaniṣad 3",
+      "shortRef": "3",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 3",
+      "devanagari": "अ॒सु॒र्या॒ नाम॒ ते लो॒का अ॒न्धेन॒ तम॒सावृ॑ताः ।\n\nताग्ंस्ते प्रेत्या॒भिग॑च्छन्ति॒ ये के चा᳚त्म॒हनो॒ जना᳚ः ॥ ३ ॥",
+      "iast": "asuryā nāma te lokā andhena tamasāvṛtāḥ|\ntāṃste pretyābhigacchanti ye ke cātmahano janāḥ||",
+      "padaccheda": "असुर्याः । नाम । ते । लोकाः । अन्धेन । तमसा । आवृताः । तान् । ते । प्रेत्य । अभिगच्छन्ति । ये । के । च । आत्महनः । जनाः ॥",
+      "anvaya": "ते लोकाः असुर्याः नाम अन्धेन तमसा आवृताः। ये के च आत्महनः जनाः, ते प्रेत्य तान् अभिगच्छन्ति॥",
+      "anvayartha": "Sunless are those worlds, covered in blind darkness; to them go after death all who slay the Self.",
+      "translation": "There are worlds without light, wrapped in a blind dark. Those who deny their own Self walk into them when they leave the body.",
+      "philologicalNote": "Mantras 1–3: the ideal (see all as the Lord), the preparatory path (selfless works), and now the cost of ignoring both: endless wandering in darkness. That sets up the question of what this Self actually is.",
+      "commentaries": {
+        "shankara": "Śaṅkara: 'ātmahanaḥ' are the ignorant who, through not knowing the Self, as it were kill it — they obscure its immortal nature. 'Asuryāḥ' — even the gods are asuras compared to the non-dual Self.",
+        "ramanuja": "'Ātmahanaḥ' are those who 'kill' the soul by not knowing it as dependent on the Lord, ignoring its real nature as the Lord's servant (śeṣa). They go to joyless births.",
+        "madhva": "Madhva gives 'asuryāḥ' a strong reading: the demonic worlds of blind darkness (andhatamas, eternal hell) are reached by those who deny the Lord or misread the Self. For Madhva this includes equating the soul with God.",
+        "advaitaDeep": "Now the warning. 'Slayers of the Self' doesn't mean people who commit suicide. It means everyone who lives in ignorance of the Self, because ignorance hides the Self's immortal nature as if it had been killed. Those 'sunless worlds' are every state of birth and experience lived without Self-knowledge, even heavenly ones. This mantra makes clear why the Upaniṣad matters: only knowledge ends saṃsāra.",
+        "advaitaThread": "Mantras 1–3: the ideal (see all as the Lord), the preparatory path (selfless works), and now the cost of ignoring both: endless wandering in darkness. That sets up the question of what this Self actually is."
+      },
+      "wheels": [
+        {
+          "kriya": "अभिगच्छन्ति",
+          "kartr": "ते आत्महनः जनाः",
+          "karma": "",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "तान् लोकान् (प्रेत्य)"
+        }
+      ],
+      "words": [
+        {
+          "word": "असुर्याः",
+          "iast": "asuryāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "sunless/demonic"
+        },
+        {
+          "word": "नाम",
+          "iast": "nāma",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "indeed"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "those"
+        },
+        {
+          "word": "लोकाः",
+          "iast": "lokāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "worlds"
+        },
+        {
+          "word": "अन्धेन",
+          "iast": "andhena",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "blind"
+        },
+        {
+          "word": "तमसा",
+          "iast": "tamasā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "by darkness"
+        },
+        {
+          "word": "आवृताः",
+          "iast": "āvṛtāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "covered"
+        },
+        {
+          "word": "तान्",
+          "iast": "tān",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "to them"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "they"
+        },
+        {
+          "word": "प्रेत्य",
+          "iast": "pretya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "having departed"
+        },
+        {
+          "word": "अभिगच्छन्ति",
+          "iast": "abhigacchanti",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "go"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "who"
+        },
+        {
+          "word": "के",
+          "iast": "ke",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "whoever"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "and"
+        },
+        {
+          "word": "आत्महनः",
+          "iast": "ātmahanaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "slayers of the Self"
+        },
+        {
+          "word": "जनाः",
+          "iast": "janāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "people"
+        }
+      ]
+    },
+    {
+      "id": "isha-4",
+      "ref": "Īśā Upaniṣad 4",
+      "shortRef": "4",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 4",
+      "devanagari": "अने᳚ज॒देकं॒ मन॑सो॒ जवी᳚यो॒ नैन॑द्दे॒वा आ᳚प्नुव॒न्पूर्व॒मर्ष॑त् ।\n\nतद्धाव॑तो॒ऽन्यानत्ये᳚ति॒ तिष्ठ॒त्तस्मिन्᳚नपो मा᳚त॒रिश्वा᳚ दधाति ॥ ४ ॥",
+      "iast": "anejadekaṃ manaso javīyo nainaddevā āpnuvanpūrvamarṣat|\ntaddhāvato'nyānatyeti tiṣṭhattasminnapo mātariśvā dadhāti||",
+      "padaccheda": "अनेजत् । एकम् । मनसः । जवीयः । न । एनत् । देवाः । आप्नुवन् । पूर्वम् । अर्षत् । तत् । धावतः । अन्यान् । अत्येति । तिष्ठत् । तस्मिन् । अपः । मातरिश्वा । दधाति ॥",
+      "anvaya": "तत् एकम् अनेजत् मनसः जवीयः। देवाः पूर्वम् अर्षत् एनत् न आप्नुवन्। तत् तिष्ठत् धावतः अन्यान् अत्येति। तस्मिन् मातरिश्वा अपः दधाति॥",
+      "anvayartha": "The One, unmoving, is swifter than mind; the senses never reached it, for it ran ahead. Standing, it outstrips all runners. In it the life-breath sets the waters (of action).",
+      "translation": "It does not move, yet the mind cannot catch it. The powers of sense chase and never arrive — it is already there. Within it, the cosmic breath arranges every activity.",
+      "philologicalNote": "Mantras 1–4: having stated the vision, its alternative and its stakes, the Upaniṣad now turns to the nature of the Self it has been pointing at. It is the still awareness behind all movement.",
+      "commentaries": {
+        "shankara": "Śaṅkara: the Self is motionless, yet by its upādhis appears to move; the mind reaching anywhere finds the Self already present. Mātariśvā is the cosmic vital force (sūtrātmā) sustaining all activities.",
+        "ramanuja": "The Supreme Brahman, Nārāyaṇa, is unmoving in essence yet faster than mind because of His infinite power. Mātariśvā (Vāyu) carries out his functions under His command.",
+        "madhva": "Viṣṇu is unmoving yet swifter than mind, outrunning all the deities (devāḥ). Vāyu, the chief of the souls (jīvottama), carries out actions on His command.",
+        "advaitaDeep": "The description of the Self begins, through paradox. It is 'unmoving' because it is all-pervading and has nowhere to go. It is 'swifter than mind' because wherever the mind arrives, the Self is already there as the light of awareness that lets the mind go anywhere. The senses (devāḥ) can't reach it, because they are its objects-in-reverse: awareness can't be an object of what depends on it. Mātariśvā, the cosmic life-force, organises all activity only because it rests in the Self. Movement belongs to the upādhis (limiting adjuncts); stillness belongs to the Self.",
+        "advaitaThread": "Mantras 1–4: having stated the vision, its alternative and its stakes, the Upaniṣad now turns to the nature of the Self it has been pointing at. It is the still awareness behind all movement."
+      },
+      "wheels": [
+        {
+          "kriya": "अत्येति",
+          "kartr": "तत् (तिष्ठत्)",
+          "karma": "धावतः अन्यान्",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        },
+        {
+          "kriya": "दधाति",
+          "kartr": "मातरिश्वा",
+          "karma": "अपः",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "तस्मिन्"
+        }
+      ],
+      "words": [
+        {
+          "word": "अनेजत्",
+          "iast": "anejat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "unmoving"
+        },
+        {
+          "word": "एकम्",
+          "iast": "ekam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "one"
+        },
+        {
+          "word": "मनसः",
+          "iast": "manasaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "than mind"
+        },
+        {
+          "word": "जवीयः",
+          "iast": "javīyaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "swifter"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "not"
+        },
+        {
+          "word": "एनत्",
+          "iast": "enat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "this"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "the senses/gods"
+        },
+        {
+          "word": "आप्नुवन्",
+          "iast": "āpnuvan",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "reached"
+        },
+        {
+          "word": "पूर्वम्",
+          "iast": "pūrvam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "ahead"
+        },
+        {
+          "word": "अर्षत्",
+          "iast": "arṣat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "going"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "that"
+        },
+        {
+          "word": "धावतः",
+          "iast": "dhāvataḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "running"
+        },
+        {
+          "word": "अन्यान्",
+          "iast": "anyān",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "others"
+        },
+        {
+          "word": "अत्येति",
+          "iast": "atyeti",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "outstrips"
+        },
+        {
+          "word": "तिष्ठत्",
+          "iast": "tiṣṭhat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "standing"
+        },
+        {
+          "word": "तस्मिन्",
+          "iast": "tasmin",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "in it"
+        },
+        {
+          "word": "अपः",
+          "iast": "apaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "works/waters"
+        },
+        {
+          "word": "मातरिश्वा",
+          "iast": "mātariśvā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "the life-breath"
+        },
+        {
+          "word": "दधाति",
+          "iast": "dadhāti",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "places"
+        }
+      ]
+    },
+    {
+      "id": "isha-5",
+      "ref": "Īśā Upaniṣad 5",
+      "shortRef": "5",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 5",
+      "devanagari": "तदे᳚जति॒ तन्नैज॑ति॒ तद्दू॒रे तद्वन्᳚ति॒के ।\n\nतद॒न्तर॑स्य॒ सर्व॑स्य॒ तदु॒ सर्व॑स्यास्य बाह्य॒तः ॥ ५ ॥",
+      "iast": "tadejati tannaijati taddūre tadvantike|\ntadantarasya sarvasya tadu sarvasyāsya bāhyataḥ||",
+      "padaccheda": "तत् । एजति । तत् । न । एजति । तत् । दूरे । तत् । उ । अन्तिके । तत् । अन्तः । अस्य । सर्वस्य । तत् । उ । सर्वस्य । अस्य । बाह्यतः ॥",
+      "anvaya": "तत् एजति, तत् न एजति। तत् दूरे, तत् उ अन्तिके। तत् अस्य सर्वस्य अन्तः, तत् उ अस्य सर्वस्य बाह्यतः॥",
+      "anvayartha": "That moves, and That moves not; That is far, and That is near; That is within all this, and That is outside all this.",
+      "translation": "It moves and it is still. It is far off and very close. It is inside everything, and it surrounds everything.",
+      "philologicalNote": "Mantras 4–5 together describe the Self by paradox: still yet swift, far yet near, inside yet outside. The mind has to let go of every image of it.",
+      "commentaries": {
+        "shankara": "Śaṅkara: the mantra repeats in another way what was said before. Far to the ignorant, even across hundreds of millions of ages; near to the wise, being their very Self.",
+        "ramanuja": "He is far from those who turn away and near to devotees. He is inside all things as their inner controller (antaryāmin) and outside as pervader, while staying distinct from them.",
+        "madhva": "Far for the godless, near to the devotee. He is inside and outside all things, yet always distinct from them (bheda).",
+        "advaitaDeep": "This mantra goes deeper into the paradox. 'Moves and moves not' means it seems to move with the body and mind, yet in truth it doesn't. 'Far and near' means it's far for the ignorant, who look for it outside across ages of seeking, and nearest of all for the knower, being their own Self. 'Within and without' means it's like space: inside the pot and outside the pot at once, with no real division. The contradictions are deliberate. They break any attempt to picture the Self as an object.",
+        "advaitaThread": "Mantras 4–5 together describe the Self by paradox: still yet swift, far yet near, inside yet outside. The mind has to let go of every image of it."
+      },
+      "wheels": [
+        {
+          "kriya": "एजति / न एजति",
+          "kartr": "तत्",
+          "karma": "",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "दूरे · अन्तिके"
+        }
+      ],
+      "words": [
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "that"
+        },
+        {
+          "word": "एजति",
+          "iast": "ejati",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "moves"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "that"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "not"
+        },
+        {
+          "word": "एजति",
+          "iast": "ejati",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "moves"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "that"
+        },
+        {
+          "word": "दूरे",
+          "iast": "dūre",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "far"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "that"
+        },
+        {
+          "word": "उ",
+          "iast": "u",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "and"
+        },
+        {
+          "word": "अन्तिके",
+          "iast": "antike",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "near"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "that"
+        },
+        {
+          "word": "अन्तः",
+          "iast": "antaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "within"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "of this"
+        },
+        {
+          "word": "सर्वस्य",
+          "iast": "sarvasya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "of all"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "that"
+        },
+        {
+          "word": "उ",
+          "iast": "u",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "and"
+        },
+        {
+          "word": "सर्वस्य",
+          "iast": "sarvasya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "of all"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "this"
+        },
+        {
+          "word": "बाह्यतः",
+          "iast": "bāhyataḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "outside"
+        }
+      ]
+    },
+    {
+      "id": "isha-6",
+      "ref": "Īśā Upaniṣad 6",
+      "shortRef": "6",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 6",
+      "devanagari": "यस्तु सर्वा᳚णि भू॒तान्या॒त्मन्ये॒वानु॒पश्य॑ति ।\n\nस॒र्व॒भू॒तेषु॑ चा॒त्मानं॒ ततो॒ न वि जु॑गुप्सते ॥ ६ ॥",
+      "iast": "yastu sarvāṇi bhūtānyātmanyevānupaśyati|\nsarvabhūteṣu cātmānaṃ tato na vijugupsate||",
+      "padaccheda": "यः । तु । सर्वाणि । भूतानि । आत्मनि । एव । अनुपश्यति । सर्वभूतेषु । च । आत्मानम् । ततः । न । विजुगुप्सते ॥",
+      "anvaya": "यः तु सर्वाणि भूतानि आत्मनि एव अनुपश्यति, सर्वभूतेषु च आत्मानम्, ततः (सः) न विजुगुप्सते॥",
+      "anvayartha": "One who sees all beings in the Self, and the Self in all beings, shrinks from nothing thereafter.",
+      "translation": "See every creature within your own Self and your Self in every creature — and there is nothing left to recoil from.",
+      "philologicalNote": "Mantras 1–6: we've gone from the vision (1), to the nature of the Self (4–5), to the knower's transformed relationship with all beings (6). Seeing all in the Self ends hatred.",
+      "commentaries": {
+        "shankara": "Śaṅkara: the seeker of liberation sees all beings from the unmanifest to the immovable as not different from the Self; one who so sees feels no aversion, for aversion arises only on seeing something other.",
+        "ramanuja": "One who sees all beings as the body of the Lord, abiding in Him, and the Lord as the inner Self of all, hates no one. Everything is the Lord's body, so it deserves reverence.",
+        "madhva": "One who sees all beings as resting in the Lord, the Supreme Self, and the Lord within all beings, doesn't despise anyone. This is seeing the Lord's presence, not identity.",
+        "advaitaDeep": "Now the result of seeing that Self. The knower sees every being, from Hiraṇyagarbha (the cosmic mind) down to a blade of grass, as resting in their own Self. They also see their Self as the Self of every being. 'Ataḥ na vijugupsate': such a person recoils from nothing and hates nothing. Aversion needs a 'second' that is other and threatening. When there is no second, aversion has nowhere to stand. This isn't a moral rule. It's what non-duality looks like in someone's life.",
+        "advaitaThread": "Mantras 1–6: we've gone from the vision (1), to the nature of the Self (4–5), to the knower's transformed relationship with all beings (6). Seeing all in the Self ends hatred."
+      },
+      "wheels": [
+        {
+          "kriya": "अनुपश्यति",
+          "kartr": "यः",
+          "karma": "सर्वाणि भूतानि · आत्मानम्",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "आत्मनि · सर्वभूतेषु"
+        },
+        {
+          "kriya": "विजुगुप्सते (न)",
+          "kartr": "(सः)",
+          "karma": "",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "ततः",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "who"
+        },
+        {
+          "word": "तु",
+          "iast": "tu",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "but"
+        },
+        {
+          "word": "सर्वाणि",
+          "iast": "sarvāṇi",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "all"
+        },
+        {
+          "word": "भूतानि",
+          "iast": "bhūtāni",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "beings"
+        },
+        {
+          "word": "आत्मनि",
+          "iast": "ātmani",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "in the Self"
+        },
+        {
+          "word": "एव",
+          "iast": "eva",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "alone"
+        },
+        {
+          "word": "अनुपश्यति",
+          "iast": "anupaśyati",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "sees"
+        },
+        {
+          "word": "सर्वभूतेषु",
+          "iast": "sarvabhūteṣu",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "in all beings"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "and"
+        },
+        {
+          "word": "आत्मानम्",
+          "iast": "ātmānam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "the Self"
+        },
+        {
+          "word": "ततः",
+          "iast": "tataḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Apādāna (Ablative / Source)",
+          "meaning": "therefore"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "not"
+        },
+        {
+          "word": "विजुगुप्सते",
+          "iast": "vijugupsate",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "shrinks/hates"
+        }
+      ]
+    },
+    {
+      "id": "isha-7",
+      "ref": "Īśā Upaniṣad 7",
+      "shortRef": "7",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 7",
+      "devanagari": "यस्मि॒न्सर्वा᳚णि भू॒तान्या॒त्मैवाभू᳚द्विजान॒तः ।\n\nतत्र॒ को मोह॒ः कः शोक॑ एक॒त्वम॑नु॒पश्य॑तः ॥ ७ ॥",
+      "iast": "yasminsarvāṇi bhūtānyātmaivābhūdvijānataḥ|\ntatra ko mohaḥ kaḥ śoka ekatvamanupaśyataḥ||",
+      "padaccheda": "यस्मिन् । सर्वाणि । भूतानि । आत्मा । एव । अभूत् । विजानतः । तत्र । कः । मोहः । कः । शोकः । एकत्वम् । अनुपश्यतः ॥",
+      "anvaya": "यस्मिन् विजानतः सर्वाणि भूतानि आत्मा एव अभूत्, तत्र एकत्वम् अनुपश्यतः कः मोहः कः शोकः॥",
+      "anvayartha": "When, for the knower, all beings have become the Self alone — what delusion, what grief, for one who sees oneness?",
+      "translation": "When everything has become your own Self, where can confusion or sorrow come from, for one who sees only the One?",
+      "philologicalNote": "Mantras 6–7: from 'seeing all in the Self' to 'all has become the Self'. The progression ends in freedom from grief and delusion, the fruit of the path of mantra 1.",
+      "commentaries": {
+        "shankara": "Śaṅkara: grief and delusion arise from ignorance of the seed of desire and action; for one who sees the oneness of the Self, pure as the sky, how can they remain? — ignorance with its effects is uprooted.",
+        "ramanuja": "'Have become the Self' means all beings are seen as having the Lord as their Self (ātmaka), the same in essential nature as pure knowers. Oneness means a sameness of kind and an inseparability, not absolute identity. With this understanding, sorrow ends.",
+        "madhva": "'Ātmaiva abhūt' is read as 'all beings have the Lord as their support'. For the one who sees the Lord's unity, His singularity and supremacy, there is no delusion or sorrow. There is no merging of the soul into God.",
+        "advaitaDeep": "This goes a step further than mantra 6. There, all beings were seen in the Self; here, they have become the Self (ātmaivābhūt). Even the subtle seeing of 'beings in me' is gone, and only oneness (ekatvam) remains. Śaṅkara points out that sorrow and delusion are the effects of ignorance together with desire and action. When their root is cut, they can't survive. This is jīvanmukti, liberation while living: the questions 'what delusion, what grief?' answer themselves.",
+        "advaitaThread": "Mantras 6–7: from 'seeing all in the Self' to 'all has become the Self'. The progression ends in freedom from grief and delusion, the fruit of the path of mantra 1."
+      },
+      "wheels": [
+        {
+          "kriya": "अभूत्",
+          "kartr": "सर्वाणि भूतानि",
+          "karma": "आत्मा (एव)",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "यस्मिन् (विजानतः)"
+        }
+      ],
+      "words": [
+        {
+          "word": "यस्मिन्",
+          "iast": "yasmin",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "when/in whom"
+        },
+        {
+          "word": "सर्वाणि",
+          "iast": "sarvāṇi",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "all"
+        },
+        {
+          "word": "भूतानि",
+          "iast": "bhūtāni",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "beings"
+        },
+        {
+          "word": "आत्मा",
+          "iast": "ātmā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "the Self"
+        },
+        {
+          "word": "एव",
+          "iast": "eva",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "alone"
+        },
+        {
+          "word": "अभूत्",
+          "iast": "abhūt",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "have become"
+        },
+        {
+          "word": "विजानतः",
+          "iast": "vijānataḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "of the knower"
+        },
+        {
+          "word": "तत्र",
+          "iast": "tatra",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "there"
+        },
+        {
+          "word": "कः",
+          "iast": "kaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "what"
+        },
+        {
+          "word": "मोहः",
+          "iast": "mohaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "delusion"
+        },
+        {
+          "word": "कः",
+          "iast": "kaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "what"
+        },
+        {
+          "word": "शोकः",
+          "iast": "śokaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "grief"
+        },
+        {
+          "word": "एकत्वम्",
+          "iast": "ekatvam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "oneness"
+        },
+        {
+          "word": "अनुपश्यतः",
+          "iast": "anupaśyataḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "of one who sees"
+        }
+      ]
+    },
+    {
+      "id": "isha-8",
+      "ref": "Īśā Upaniṣad 8",
+      "shortRef": "8",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 8",
+      "devanagari": "स पर्य॑गाच्छु॒क्रम॑का॒यमव्᳚र॒णम॑स्नावि॒रग्ं शु॒द्धमपा᳚पविद्धम् ।\n\nक॒विर्म॑नी॒षी प॑रि॒भूः स्व॑यं॒भूर्या᳚थातथ्य॒तोऽर्था॒न् व्य॑दधाच्छाश्व॒तीभ्य॒ः समा᳚भ्यः ॥ ८ ॥",
+      "iast": "sa paryagācchukramakāyamavraṇamasnāviraṃ śuddhamapāpaviddham|\nkavirmanīṣī paribhūḥ svayambhūryāthātathyato'rthānvyadadhācchāśvatībhyaḥ samābhyaḥ||",
+      "padaccheda": "सः । पर्यगात् । शुक्रम् । अकायम् । अव्रणम् । अस्नाविरम् । शुद्धम् । अपापविद्धम् । कविः । मनीषी । परिभूः । स्वयम्भूः । याथातथ्यतः । अर्थान् । व्यदधात् । शाश्वतीभ्यः । समाभ्यः ॥",
+      "anvaya": "सः शुक्रम् अकायम् अव्रणम् अस्नाविरं शुद्धम् अपापविद्धं पर्यगात्। कविः मनीषी परिभूः स्वयम्भूः (सः) शाश्वतीभ्यः समाभ्यः याथातथ्यतः अर्थान् व्यदधात्॥",
+      "anvayartha": "He has gone everywhere — radiant, bodiless, scarless, sinewless, pure, untouched by evil. Seer, thinker, all-encompassing, self-born, he has ordered all things rightly for eternal years.",
+      "translation": "It is everywhere: shining, without body or wound or sinew, clean, unpierced by wrong. The poet-seer who thinks the world, who is around all and born of itself, has set each thing in its true place for all time.",
+      "philologicalNote": "Mantras 1–8 close the first section, the teaching of knowledge. The Lord of mantra 1 is revealed as the bodiless, pure Self (8), whom the liberated person knows as their own being (6–7). Mantras 9–14 now address those not yet ready.",
+      "commentaries": {
+        "shankara": "Śaṅkara: 'saḥ' — the Self described earlier; bodiless (no subtle body), without wound and sinews (no gross body), pure (no causal body). As the omniscient Lord he allotted duties to the eternal Prajāpatis.",
+        "ramanuja": "The Lord is free of karma-made bodies and of evil, yet has auspicious qualities: omniscient (kavi), all-controlling. He ordains the duties of all beings eternally, in keeping with their deeds.",
+        "madhva": "Viṣṇu is pure, free of the material body, wholly blissful. He alone ordains the purposes of beings eternally; the souls are eternally distinct.",
+        "advaitaDeep": "A summary portrait of the Self, in two halves. The first half is the Self as pure consciousness: bright, without a causal body (akāyam), without the gross body (avraṇam, asnāviram), and pure, untouched by merit or sin. The second half is the same reality seen as Īśvara, the Lord who is the all-knowing seer (kavi), the inner ruler (manīṣī), above all (paribhūḥ), self-existent, and who assigns each thing its proper function for all time. Advaita holds the two together: the same Brahman is attributeless in itself and appears as Lord in relation to the world.",
+        "advaitaThread": "Mantras 1–8 close the first section, the teaching of knowledge. The Lord of mantra 1 is revealed as the bodiless, pure Self (8), whom the liberated person knows as their own being (6–7). Mantras 9–14 now address those not yet ready."
+      },
+      "wheels": [
+        {
+          "kriya": "पर्यगात्",
+          "kartr": "सः",
+          "karma": "(सर्वम्)",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        },
+        {
+          "kriya": "व्यदधात्",
+          "kartr": "कविः मनीषी परिभूः स्वयम्भूः",
+          "karma": "अर्थान्",
+          "karana": "याथातथ्यतः",
+          "sampradana": "शाश्वतीभ्यः समाभ्यः",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "सः",
+          "iast": "saḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "He"
+        },
+        {
+          "word": "पर्यगात्",
+          "iast": "paryagāt",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "has pervaded"
+        },
+        {
+          "word": "शुक्रम्",
+          "iast": "śukram",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "bright"
+        },
+        {
+          "word": "अकायम्",
+          "iast": "akāyam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "bodiless"
+        },
+        {
+          "word": "अव्रणम्",
+          "iast": "avraṇam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "scarless"
+        },
+        {
+          "word": "अस्नाविरम्",
+          "iast": "asnāviram",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "without sinews"
+        },
+        {
+          "word": "शुद्धम्",
+          "iast": "śuddham",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "pure"
+        },
+        {
+          "word": "अपापविद्धम्",
+          "iast": "apāpaviddham",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "unpierced by evil"
+        },
+        {
+          "word": "कविः",
+          "iast": "kaviḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "seer"
+        },
+        {
+          "word": "मनीषी",
+          "iast": "manīṣī",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "thinker"
+        },
+        {
+          "word": "परिभूः",
+          "iast": "paribhūḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "encompassing"
+        },
+        {
+          "word": "स्वयम्भूः",
+          "iast": "svayambhūḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "self-existent"
+        },
+        {
+          "word": "याथातथ्यतः",
+          "iast": "yāthātathyataḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "rightly"
+        },
+        {
+          "word": "अर्थान्",
+          "iast": "arthān",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "things"
+        },
+        {
+          "word": "व्यदधात्",
+          "iast": "vyadadhāt",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "ordered"
+        },
+        {
+          "word": "शाश्वतीभ्यः",
+          "iast": "śāśvatībhyaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Sampradāna (Dative / Recipient)",
+          "meaning": "for eternal"
+        },
+        {
+          "word": "समाभ्यः",
+          "iast": "samābhyaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Sampradāna (Dative / Recipient)",
+          "meaning": "years"
+        }
+      ]
+    },
+    {
+      "id": "isha-9",
+      "ref": "Īśā Upaniṣad 9",
+      "shortRef": "9",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 9",
+      "devanagari": "अ॒न्धं तम॒ः प्र वि॑शन्ति॒ येऽवि॑द्यामु॒पास॑ते ।\n\nततो॒ भूय॑ इव॒ ते तमो॒ य उ॑ वि॒द्याया᳚ग्ं र॒ताः ॥ ९ ॥",
+      "iast": "andhaṃ tamaḥ praviśanti ye'vidyāmupāsate|\ntato bhūya iva te tamo ya u vidyāyāṃ ratāḥ||",
+      "padaccheda": "अन्धम् । तमः । प्रविशन्ति । ये । अविद्याम् । उपासते । ततः । भूयः । इव । ते । तमः । ये । उ । विद्यायाम् । रताः ॥",
+      "anvaya": "ये अविद्याम् उपासते (ते) अन्धं तमः प्रविशन्ति। ये उ विद्यायां रताः ते ततः भूयः इव तमः (प्रविशन्ति)॥",
+      "anvayartha": "Into blind darkness enter those who worship ignorance; into greater darkness, as it were, those who delight in knowledge alone.",
+      "translation": "Those who serve only the outer works go into blind dark; those who revel only in the knowledge of gods go into a deeper dark still.",
+      "philologicalNote": "Mantras 1–8 were the path of knowledge. From 9 on, the Upaniṣad addresses seekers who aren't ready for it. It first warns against following ritual alone or meditation alone.",
+      "commentaries": {
+        "shankara": "Śaṅkara: avidyā here is ritual action; vidyā is meditation on deities. Each pursued exclusively leads to darkness; the mantra introduces their combination (samuccaya) for the seeker not yet ready for pure knowledge.",
+        "ramanuja": "Vidyā is knowledge (devotional meditation, upāsanā); avidyā is enjoined works. Following either alone, works without knowledge or knowledge without works, leads to darkness.",
+        "madhva": "Madhva doesn't read vidyā as meditation on lesser gods. He reads avidyā as false knowledge, and vidyā as knowledge practised wrongly or for lesser ends. Both kinds of seeker fall into darkness, the second more deeply.",
+        "advaitaDeep": "Here begins the section for seekers who aren't renunciants. Śaṅkara takes 'avidyā' here as karma (ritual action) and 'vidyā' as upāsanā, meditation on deities, not Self-knowledge, which could never lead to darkness. Doing only rituals binds; doing only meditation, while neglecting duty, is 'darker still' in a sense. The mantra criticises each one followed alone, to prepare for their combination (samuccaya) in mantra 11.",
+        "advaitaThread": "Mantras 1–8 were the path of knowledge. From 9 on, the Upaniṣad addresses seekers who aren't ready for it. It first warns against following ritual alone or meditation alone."
+      },
+      "wheels": [
+        {
+          "kriya": "प्रविशन्ति",
+          "kartr": "ये अविद्याम् उपासते",
+          "karma": "अन्धं तमः",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "अन्धम्",
+          "iast": "andham",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "blinding"
+        },
+        {
+          "word": "तमः",
+          "iast": "tamaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "darkness"
+        },
+        {
+          "word": "प्रविशन्ति",
+          "iast": "praviśanti",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "enter"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "who"
+        },
+        {
+          "word": "अविद्याम्",
+          "iast": "avidyām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "ignorance (ritual works)"
+        },
+        {
+          "word": "उपासते",
+          "iast": "upāsate",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "worship"
+        },
+        {
+          "word": "ततः",
+          "iast": "tataḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "than that"
+        },
+        {
+          "word": "भूयः",
+          "iast": "bhūyaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "greater"
+        },
+        {
+          "word": "इव",
+          "iast": "iva",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "as it were"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "they"
+        },
+        {
+          "word": "तमः",
+          "iast": "tamaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "darkness"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "who"
+        },
+        {
+          "word": "उ",
+          "iast": "u",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "but"
+        },
+        {
+          "word": "विद्यायाम्",
+          "iast": "vidyāyām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "in knowledge (of deities)"
+        },
+        {
+          "word": "रताः",
+          "iast": "ratāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "delight"
+        }
+      ]
+    },
+    {
+      "id": "isha-10",
+      "ref": "Īśā Upaniṣad 10",
+      "shortRef": "10",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 10",
+      "devanagari": "अ॒न्यदे॒वाहुर्वि॒द्यया॒न्यदा᳚हु॒रवि॑द्यया ।\n\nइति॑ शुश्रुम॒ धीरा᳚णां॒ ये न॒स्तद्वि॑चचक्षि॒रे ॥ १० ॥",
+      "iast": "anyadevāhurvidyayā'nyadāhuravidyayā|\niti śuśruma dhīrāṇāṃ ye nastadvicacakṣire||",
+      "padaccheda": "अन्यत् । एव । आहुः । विद्यया । अन्यत् । आहुः । अविद्यया । इति । शुश्रुम । धीराणाम् । ये । नः । तत् । विचचक्षिरे ॥",
+      "anvaya": "विद्यया अन्यत् एव (फलम्) आहुः, अविद्यया अन्यत् आहुः — इति धीराणां शुश्रुम, ये नः तत् विचचक्षिरे॥",
+      "anvayartha": "One result, they say, comes from knowledge; another, they say, from ignorance — so we have heard from the wise who explained it to us.",
+      "translation": "Knowledge gives one fruit, works another: so the steady sages told us.",
+      "philologicalNote": "Mantras 9–10: ritual alone and meditation alone each fall short. Each has its own limited result, as the tradition teaches.",
+      "commentaries": {
+        "shankara": "Śaṅkara: by vidyā (meditation) the world of gods is gained; by avidyā (rites) the world of the fathers. 'We heard' shows the tradition of teachers.",
+        "ramanuja": "Different results come from each, as the teachers have handed down.",
+        "madhva": "Different results come from right and wrong knowledge, as the wise teach.",
+        "advaitaDeep": "The wise teachers (dhīrāḥ) say ritual and meditation each give a different result. Meditation leads to the world of the gods (devaloka); ritual leads to the world of the ancestors (pitṛloka). The words 'we have heard' highlight the unbroken teacher-student lineage (sampradāya), which in Advaita is the guarantee of correct meaning.",
+        "advaitaThread": "Mantras 9–10: ritual alone and meditation alone each fall short. Each has its own limited result, as the tradition teaches."
+      },
+      "wheels": [
+        {
+          "kriya": "शुश्रुम",
+          "kartr": "(वयम्)",
+          "karma": "इति",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "धीराणाम्",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "अन्यत्",
+          "iast": "anyat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "different"
+        },
+        {
+          "word": "एव",
+          "iast": "eva",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "indeed"
+        },
+        {
+          "word": "आहुः",
+          "iast": "āhuḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "they say"
+        },
+        {
+          "word": "विद्यया",
+          "iast": "vidyayā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "by knowledge"
+        },
+        {
+          "word": "अन्यत्",
+          "iast": "anyat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "different"
+        },
+        {
+          "word": "आहुः",
+          "iast": "āhuḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "they say"
+        },
+        {
+          "word": "अविद्यया",
+          "iast": "avidyayā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "by ignorance"
+        },
+        {
+          "word": "इति",
+          "iast": "iti",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "thus"
+        },
+        {
+          "word": "शुश्रुम",
+          "iast": "śuśruma",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "we have heard"
+        },
+        {
+          "word": "धीराणाम्",
+          "iast": "dhīrāṇām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Apādāna (Ablative / Source)",
+          "meaning": "of the wise"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "who"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "to us"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "that"
+        },
+        {
+          "word": "विचचक्षिरे",
+          "iast": "vicacakṣire",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "explained"
+        }
+      ]
+    },
+    {
+      "id": "isha-11",
+      "ref": "Īśā Upaniṣad 11",
+      "shortRef": "11",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 11",
+      "devanagari": "वि॒द्यां चावि॑द्यां च॒ यस्तद्वेदो॒भय॑ग्ं स॒ह ।\n\nअवि॑द्यया मृ॒त्युं ती॒र्त्वा वि॒द्यया॒ऽमृत॑मश्नुते ॥ ११ ॥",
+      "iast": "vidyāṃ cāvidyāṃ ca yastadvedobhayaṃ saha|\navidyayā mṛtyuṃ tīrtvā vidyayā'mṛtamaśnute||",
+      "padaccheda": "विद्याम् । च । अविद्याम् । च । यः । तत् । वेद । उभयम् । सह । अविद्यया । मृत्युम् । तीर्त्वा । विद्यया । अमृतम् । अश्नुते ॥",
+      "anvaya": "यः विद्यां च अविद्यां च तत् उभयं सह वेद, (सः) अविद्यया मृत्युं तीर्त्वा विद्यया अमृतम् अश्नुते॥",
+      "anvayartha": "One who knows both knowledge and ignorance together crosses death by ignorance and attains immortality by knowledge.",
+      "translation": "Hold both together. Through works you cross over death; through knowing you taste the deathless.",
+      "philologicalNote": "Mantras 9–11 complete the first pair. Ritual and meditation are combined for relative immortality, a lower stage than the liberation described in mantras 6–7.",
+      "commentaries": {
+        "shankara": "Śaṅkara: by rites (avidyā) one crosses 'death' — natural action and knowledge; by meditation on deities one attains 'immortality' — identity with the deity (relative immortality).",
+        "ramanuja": "By works (avidyā) one destroys the karmic obstacles to knowledge ('crosses death'), and by meditative knowledge one attains the Lord ('immortality'). This is the classic Viśiṣṭādvaita combination of knowledge and works.",
+        "madhva": "Knowing both, meaning knowing ignorance to reject it and true knowledge to accept it, one crosses death and attains liberation by the Lord's grace.",
+        "advaitaDeep": "This is the combination. One who practises both crosses 'death' through avidyā (ritual): death here means natural, unrefined action and knowledge. Through vidyā (meditation on the deity) they attain 'amṛta', immortality in the relative sense of becoming one with the deity. Advaita insists this isn't final liberation (mokṣa). Liberation comes only from the knowledge of mantras 6–7. This is a staged path, the 'gradual liberation' (krama-mukti) approach.",
+        "advaitaThread": "Mantras 9–11 complete the first pair. Ritual and meditation are combined for relative immortality, a lower stage than the liberation described in mantras 6–7."
+      },
+      "wheels": [
+        {
+          "kriya": "अश्नुते",
+          "kartr": "यः (वेद)",
+          "karma": "अमृतम्",
+          "karana": "विद्यया",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        },
+        {
+          "kriya": "तीर्त्वा",
+          "kartr": "(सः)",
+          "karma": "मृत्युम्",
+          "karana": "अविद्यया",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "विद्याम्",
+          "iast": "vidyām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "knowledge"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "and"
+        },
+        {
+          "word": "अविद्याम्",
+          "iast": "avidyām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "ignorance"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "and"
+        },
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "who"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "that"
+        },
+        {
+          "word": "वेद",
+          "iast": "veda",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "knows"
+        },
+        {
+          "word": "उभयम्",
+          "iast": "ubhayam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "both"
+        },
+        {
+          "word": "सह",
+          "iast": "saha",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "together"
+        },
+        {
+          "word": "अविद्यया",
+          "iast": "avidyayā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "by ignorance"
+        },
+        {
+          "word": "मृत्युम्",
+          "iast": "mṛtyum",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "death"
+        },
+        {
+          "word": "तीर्त्वा",
+          "iast": "tīrtvā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "crossing"
+        },
+        {
+          "word": "विद्यया",
+          "iast": "vidyayā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "by knowledge"
+        },
+        {
+          "word": "अमृतम्",
+          "iast": "amṛtam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "immortality"
+        },
+        {
+          "word": "अश्नुते",
+          "iast": "aśnute",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "attains"
+        }
+      ]
+    },
+    {
+      "id": "isha-12",
+      "ref": "Īśā Upaniṣad 12",
+      "shortRef": "12",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 12",
+      "devanagari": "अ॒न्धं तम॒ः प्रवि॑शन्ति॒ येऽसं᳚भूतिमु॒पास॑ते ।\n\nततो॒ भूय॑ इव॒ ते तमो॒ य उ॒ संभू᳚त्याग्ं र॒ताः ॥ १२ ॥",
+      "iast": "andhaṃ tamaḥ praviśanti ye'sambhūtimupāsate|\ntato bhūya iva te tamo ya u sambhūtyāṃ ratāḥ||",
+      "padaccheda": "अन्धम् । तमः । प्रविशन्ति । ये । असम्भूतिम् । उपासते । ततः । भूयः । इव । ते । तमः । ये । उ । सम्भूत्याम् । रताः ॥",
+      "anvaya": "ये असम्भूतिम् उपासते (ते) अन्धं तमः प्रविशन्ति। ये उ सम्भूत्यां रताः ते ततः भूयः इव तमः॥",
+      "anvayartha": "Into blind darkness enter those who worship the unmanifest; into greater darkness those who delight in the manifest.",
+      "translation": "Worship only the unborn source and you go into darkness; revel only in what is born and the dark is deeper.",
+      "philologicalNote": "Mantras 9–11 dealt with ritual and meditation. Mantras 12–14 deal in the same way with the unmanifest and manifest objects of worship.",
+      "commentaries": {
+        "shankara": "Śaṅkara: asambhūti is prakṛti, the unmanifest cause; sambhūti is Hiraṇyagarbha, the manifest effect. Their separate worship is censured to commend combined meditation.",
+        "ramanuja": "Sambhūti and asambhūti are read as the Lord, who brings about the world, and its dissolution. Some in this tradition take them as worship of the Lord and of prakṛti. Exclusive worship of a part is censured.",
+        "madhva": "Asambhūti is read as denying that the Lord creates; sambhūti as wrongly worshipping created beings as supreme. Both lead to darkness.",
+        "advaitaDeep": "The same pattern repeats, applied to the objects of worship. Asambhūti is prakṛti, the unmanifest cause of the world. Sambhūti is Hiraṇyagarbha, the manifest cosmic mind. Worshipping only the unmanifest leads to a dark absorption into it; worshipping only the manifest leads to attachment to powers. Both are criticised when practised alone.",
+        "advaitaThread": "Mantras 9–11 dealt with ritual and meditation. Mantras 12–14 deal in the same way with the unmanifest and manifest objects of worship."
+      },
+      "wheels": [
+        {
+          "kriya": "प्रविशन्ति",
+          "kartr": "ये असम्भूतिम् उपासते",
+          "karma": "अन्धं तमः",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "अन्धम्",
+          "iast": "andham",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "blinding"
+        },
+        {
+          "word": "तमः",
+          "iast": "tamaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "darkness"
+        },
+        {
+          "word": "प्रविशन्ति",
+          "iast": "praviśanti",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "enter"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "who"
+        },
+        {
+          "word": "असम्भूतिम्",
+          "iast": "asambhūtim",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "the unmanifest"
+        },
+        {
+          "word": "उपासते",
+          "iast": "upāsate",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "worship"
+        },
+        {
+          "word": "ततः",
+          "iast": "tataḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "than that"
+        },
+        {
+          "word": "भूयः",
+          "iast": "bhūyaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "greater"
+        },
+        {
+          "word": "इव",
+          "iast": "iva",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "as it were"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "they"
+        },
+        {
+          "word": "तमः",
+          "iast": "tamaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "darkness"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "who"
+        },
+        {
+          "word": "उ",
+          "iast": "u",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "but"
+        },
+        {
+          "word": "सम्भूत्याम्",
+          "iast": "sambhūtyām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "in the manifest"
+        },
+        {
+          "word": "रताः",
+          "iast": "ratāḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "delight"
+        }
+      ]
+    },
+    {
+      "id": "isha-13",
+      "ref": "Īśā Upaniṣad 13",
+      "shortRef": "13",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 13",
+      "devanagari": "अ॒न्यदे॒वाहुः सं᳚भ॒वाद॒न्यदा᳚हु॒रसं᳚भवात् ।\n\nइति॑ शुश्रुम॒ धीरा᳚णां॒ ये न॒स्तद्वि॑चचक्षि॒रे ॥ १३ ॥",
+      "iast": "anyadevāhuḥ sambhavādanyadāhurasambhavāt|\niti śuśruma dhīrāṇāṃ ye nastadvicacakṣire||",
+      "padaccheda": "अन्यत् । एव । आहुः । सम्भवात् । अन्यत् । आहुः । असम्भवात् । इति । शुश्रुम । धीराणाम् । ये । नः । तत् । विचचक्षिरे ॥",
+      "anvaya": "सम्भवात् अन्यत् एव आहुः, असम्भवात् अन्यत् आहुः — इति धीराणां शुश्रुम, ये नः तत् विचचक्षिरे॥",
+      "anvayartha": "One result comes from the manifest, another from the unmanifest — so we heard from the wise.",
+      "translation": "The born gives one fruit, the unborn another: so the sages said.",
+      "philologicalNote": "Mantras 12–13: the unmanifest and manifest, worshipped separately, each give a partial, temporary result.",
+      "commentaries": {
+        "shankara": "Śaṅkara: from worship of Hiraṇyagarbha come powers like aṇimā; from worship of the unmanifest, absorption into prakṛti.",
+        "ramanuja": "Different results, as handed down.",
+        "madhva": "Different results, as taught.",
+        "advaitaDeep": "As in mantra 10, the tradition assigns each practice its result. Worship of Hiraṇyagarbha gives yogic powers such as aṇimā (becoming minute). Worship of the unmanifest leads to merging in prakṛti (prakṛti-laya), a long but temporary absorption.",
+        "advaitaThread": "Mantras 12–13: the unmanifest and manifest, worshipped separately, each give a partial, temporary result."
+      },
+      "wheels": [
+        {
+          "kriya": "शुश्रुम",
+          "kartr": "(वयम्)",
+          "karma": "इति",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "धीराणाम्",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "अन्यत्",
+          "iast": "anyat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "different"
+        },
+        {
+          "word": "एव",
+          "iast": "eva",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "indeed"
+        },
+        {
+          "word": "आहुः",
+          "iast": "āhuḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "they say"
+        },
+        {
+          "word": "सम्भवात्",
+          "iast": "sambhavāt",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "from the manifest"
+        },
+        {
+          "word": "अन्यत्",
+          "iast": "anyat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "different"
+        },
+        {
+          "word": "आहुः",
+          "iast": "āhuḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "they say"
+        },
+        {
+          "word": "असम्भवात्",
+          "iast": "asambhavāt",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "from the unmanifest"
+        },
+        {
+          "word": "इति",
+          "iast": "iti",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "thus"
+        },
+        {
+          "word": "शुश्रुम",
+          "iast": "śuśruma",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "we heard"
+        },
+        {
+          "word": "धीराणाम्",
+          "iast": "dhīrāṇām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Apādāna (Ablative / Source)",
+          "meaning": "of the wise"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "who"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "to us"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "that"
+        },
+        {
+          "word": "विचचक्षिरे",
+          "iast": "vicacakṣire",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "explained"
+        }
+      ]
+    },
+    {
+      "id": "isha-14",
+      "ref": "Īśā Upaniṣad 14",
+      "shortRef": "14",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 14",
+      "devanagari": "संभू᳚तिं च विना॒शं च॒ यस्तद्वेदो॒भय॑ग्ं स॒ह ।\n\nवि॒ना॒शेन॑ मृ॒त्युं ती॒र्त्वा संभू᳚त्या॒ऽमृत॑मश्नुते ॥ १४ ॥",
+      "iast": "sambhūtiṃ ca vināśaṃ ca yastadvedobhayaṃ saha|\nvināśena mṛtyuṃ tīrtvā sambhūtyā'mṛtamaśnute||",
+      "padaccheda": "सम्भूतिम् । च । विनाशम् । च । यः । तत् । वेद । उभयम् । सह । विनाशेन । मृत्युम् । तीर्त्वा । सम्भूत्या । अमृतम् । अश्नुते ॥",
+      "anvaya": "यः सम्भूतिं च विनाशं च तत् उभयं सह वेद, (सः) विनाशेन मृत्युं तीर्त्वा सम्भूत्या अमृतम् अश्नुते॥",
+      "anvayartha": "One who knows both becoming and dissolution together crosses death by dissolution and attains immortality by becoming.",
+      "translation": "Know birth and dissolution as one movement: through the passing you cross death, through the coming-to-be you reach the deathless.",
+      "philologicalNote": "Mantras 9–14: two parallel triads (ritual/meditation; unmanifest/manifest) offer a combined, gradual path for those not yet ready for pure knowledge. What remains is the prayer at the end of life.",
+      "commentaries": {
+        "shankara": "Śaṅkara reads 'sambhūtim' as 'asambhūtim' (the a- elided). By worship of Hiraṇyagarbha (vināśa, the perishable) one crosses death; by worship of the unmanifest, absorption into prakṛti.",
+        "ramanuja": "Knowing both together, creation and dissolution, both under the Lord's control, one crosses death and gains immortality, meaning eternal service in the Lord's presence.",
+        "madhva": "Knowing the Lord as both creator (sambhūti) and destroyer (vināśa), one crosses death and attains mokṣa.",
+        "advaitaDeep": "Śaṅkara reads 'sambhūti' here as 'asambhūti', taking the 'a-' as elided, so that this mantra matches mantra 12. Through vināśa, Hiraṇyagarbha, the perishable, one crosses death: freedom from unrighteousness and from craving for powers. Through worship of the unmanifest one attains relative immortality, merging into prakṛti. Like mantra 11, this is a step on the way, not the final goal.",
+        "advaitaThread": "Mantras 9–14: two parallel triads (ritual/meditation; unmanifest/manifest) offer a combined, gradual path for those not yet ready for pure knowledge. What remains is the prayer at the end of life."
+      },
+      "wheels": [
+        {
+          "kriya": "अश्नुते",
+          "kartr": "यः",
+          "karma": "अमृतम्",
+          "karana": "सम्भूत्या",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "सम्भूतिम्",
+          "iast": "sambhūtim",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "the unmanifest cause"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "and"
+        },
+        {
+          "word": "विनाशम्",
+          "iast": "vināśam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "the perishable"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "and"
+        },
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "who"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "that"
+        },
+        {
+          "word": "वेद",
+          "iast": "veda",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "knows"
+        },
+        {
+          "word": "उभयम्",
+          "iast": "ubhayam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "both"
+        },
+        {
+          "word": "सह",
+          "iast": "saha",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "together"
+        },
+        {
+          "word": "विनाशेन",
+          "iast": "vināśena",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "by the perishable"
+        },
+        {
+          "word": "मृत्युम्",
+          "iast": "mṛtyum",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "death"
+        },
+        {
+          "word": "तीर्त्वा",
+          "iast": "tīrtvā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "crossing"
+        },
+        {
+          "word": "सम्भूत्या",
+          "iast": "sambhūtyā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "by the cause"
+        },
+        {
+          "word": "अमृतम्",
+          "iast": "amṛtam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "immortality"
+        },
+        {
+          "word": "अश्नुते",
+          "iast": "aśnute",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "attains"
+        }
+      ]
+    },
+    {
+      "id": "isha-15",
+      "ref": "Īśā Upaniṣad 15",
+      "shortRef": "15",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 15",
+      "devanagari": "हि॒र॒ण्मये᳚न॒ पात्रे᳚ण स॒त्यस्यापि॑हितं॒ मुखम्᳚ ।\n\nतत्त्वं पू᳚ष॒न्नपावृ॑णु स॒त्यधर्मा᳚य दृ॒ष्टये᳚ ॥ १५ ॥",
+      "iast": "hiraṇmayena pātreṇa satyasyāpihitaṃ mukham|\ntattvaṃ pūṣannapāvṛṇu satyadharmāya dṛṣṭaye||",
+      "padaccheda": "हिरण्मयेन । पात्रेण । सत्यस्य । अपिहितम् । मुखम् । तत् । त्वम् । पूषन् । अपावृणु । सत्यधर्माय । दृष्टये ॥",
+      "anvaya": "सत्यस्य मुखं हिरण्मयेन पात्रेण अपिहितम्। पूषन्, त्वं सत्यधर्माय दृष्टये तत् अपावृणु॥",
+      "anvayartha": "The face of Truth is covered by a golden lid. O Pūṣan, remove it, so that I who keep the law of Truth may see.",
+      "translation": "A golden disc hides the face of the Real. Sun who feeds the world, draw it aside, so that I, who live by truth, may see.",
+      "philologicalNote": "Mantras 1–14 laid out the two paths. Mantras 15–18 are the closing prayers of the meditator at death. The first asks the Sun to remove the golden lid that hides Truth.",
+      "commentaries": {
+        "shankara": "Śaṅkara: the dying devotee who has combined knowledge and works prays for the path. The 'golden vessel' is the luminous orb of the sun, hiding the Brahman within it.",
+        "ramanuja": "The devotee prays to the Lord, who dwells in the sun, to remove the golden covering, meaning the dazzling outer glory, so as to see His true form.",
+        "madhva": "The golden vessel stands for the Lord's glorious power. The devotee prays to Viṣṇu as the Person in the sun to reveal His own form.",
+        "advaitaDeep": "This is the prayer of the dying upāsaka, someone who followed the combined path and now asks for the path of light. The 'golden lid' is the dazzling orb of the sun, behind which the Brahman meditated on as the Person in the sun is hidden. In a broader reading, the golden lid is the attraction of pleasure, power and even subtle experience, which hides the face of Truth. 'Satya-dharma' is one whose law is Truth. The seeker asks for grace to see.",
+        "advaitaThread": "Mantras 1–14 laid out the two paths. Mantras 15–18 are the closing prayers of the meditator at death. The first asks the Sun to remove the golden lid that hides Truth."
+      },
+      "wheels": [
+        {
+          "kriya": "अपावृणु",
+          "kartr": "त्वम् (पूषन्)",
+          "karma": "तत् (पात्रम्)",
+          "karana": "",
+          "sampradana": "सत्यधर्माय दृष्टये",
+          "apadana": "",
+          "adhikarana": ""
+        },
+        {
+          "kriya": "अपिहितम्",
+          "kartr": "",
+          "karma": "मुखम् सत्यस्य",
+          "karana": "हिरण्मयेन पात्रेण",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "हिरण्मयेन",
+          "iast": "hiraṇmayena",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "golden"
+        },
+        {
+          "word": "पात्रेण",
+          "iast": "pātreṇa",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "by the lid"
+        },
+        {
+          "word": "सत्यस्य",
+          "iast": "satyasya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "of the Truth"
+        },
+        {
+          "word": "अपिहितम्",
+          "iast": "apihitam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "covered"
+        },
+        {
+          "word": "मुखम्",
+          "iast": "mukham",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "face"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "that"
+        },
+        {
+          "word": "त्वम्",
+          "iast": "tvam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "you"
+        },
+        {
+          "word": "पूषन्",
+          "iast": "pūṣan",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "O Nourisher"
+        },
+        {
+          "word": "अपावृणु",
+          "iast": "apāvṛṇu",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "uncover"
+        },
+        {
+          "word": "सत्यधर्माय",
+          "iast": "satyadharmāya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Sampradāna (Dative / Recipient)",
+          "meaning": "for me whose law is Truth"
+        },
+        {
+          "word": "दृष्टये",
+          "iast": "dṛṣṭaye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Sampradāna (Dative / Recipient)",
+          "meaning": "for seeing"
+        }
+      ]
+    },
+    {
+      "id": "isha-16",
+      "ref": "Īśā Upaniṣad 16",
+      "shortRef": "16",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 16",
+      "devanagari": "पूषन्᳚नेक ऋषे यम सूर्य॒ प्राजा᳚पत्य॒ व्यू᳚ह र॒श्मीन्त्समू᳚ह॒ तेजो॒ यत्ते᳚ रू॒पं कल्या᳚णतमं॒ तत्ते᳚ पश्यामि । यो॒ऽसाव॒सौ पु॑रुष॒ः सो॒ऽहम॑स्मि ॥ १६ ॥",
+      "iast": "pūṣannekarṣe yama sūrya prājāpatya vyūha raśmīn samūha tejaḥ|\nyatte rūpaṃ kalyāṇatamaṃ tatte paśyāmi yo'sāvasau puruṣaḥ so'hamasmi||",
+      "padaccheda": "पूषन् । एकर्षे । यम । सूर्य । प्राजापत्य । व्यूह । रश्मीन् । समूह । तेजः । यत् । ते । रूपम् । कल्याणतमम् । तत् । ते । पश्यामि । यः । असौ । असौ । पुरुषः । सः । अहम् । अस्मि ॥",
+      "anvaya": "(हे) पूषन् एकर्षे यम सूर्य प्राजापत्य, रश्मीन् व्यूह, तेजः समूह। यत् ते कल्याणतमं रूपम्, तत् ते पश्यामि। यः असौ असौ पुरुषः, सः अहम् अस्मि॥",
+      "anvayartha": "O Pūṣan, sole seer, controller, Sun, child of Prajāpati — spread out your rays, gather your light. I see your most blessed form. The Person there, yonder — that am I.",
+      "translation": "Sun, lone seer, governor of all: part your rays, draw in your blaze, so I can see your loveliest form. The Person in you — I am He.",
+      "philologicalNote": "Mantras 15–16: from asking for the lid to be removed to recognising 'I am He'. The upāsaka's journey ends by echoing the oneness taught in mantras 6–7.",
+      "commentaries": {
+        "shankara": "Śaṅkara: the worshipper asks the sun to withdraw its dazzling light so the most auspicious form may be seen by grace; 'I am He' — not like a servant, but in identity.",
+        "ramanuja": "'I am He' is read as the soul's inseparable relationship to the Lord: the same Lord who is the soul of the Person in the sun is my inner Self. It isn't a claim of absolute identity.",
+        "madhva": "'Yo'sāvasau puruṣaḥ so'ham asmi' is read so that it doesn't mean identity. Madhva takes 'aham' as a name of the Lord: 'aheya', He who is never to be abandoned. The line then means 'the one who is in the sun is the one called Aham', or, on another reading, 'I am His'.",
+        "advaitaDeep": "The seeker asks the Sun to draw back its rays and gather its blaze, so that its most auspicious form becomes visible. Then comes the key line: 'That Person yonder, I am He.' For Advaita, this is where meditation (upāsanā) turns into identity. The seeker isn't standing before the Lord as a servant before a master. They see their identity with the Person in the sun. Within the gradual path it's still a meditation, but it points straight at the 'I am That' of mantra 7.",
+        "advaitaThread": "Mantras 15–16: from asking for the lid to be removed to recognising 'I am He'. The upāsaka's journey ends by echoing the oneness taught in mantras 6–7."
+      },
+      "wheels": [
+        {
+          "kriya": "पश्यामि",
+          "kartr": "(अहम्)",
+          "karma": "तत् रूपम्",
+          "karana": "",
+          "sampradana": "ते",
+          "apadana": "",
+          "adhikarana": ""
+        },
+        {
+          "kriya": "अस्मि",
+          "kartr": "सः पुरुषः · अहम्",
+          "karma": "",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "पूषन्",
+          "iast": "pūṣan",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "O Nourisher"
+        },
+        {
+          "word": "एकर्षे",
+          "iast": "ekarṣe",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "O sole Seer"
+        },
+        {
+          "word": "यम",
+          "iast": "yama",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "O Controller"
+        },
+        {
+          "word": "सूर्य",
+          "iast": "sūrya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "O Sun"
+        },
+        {
+          "word": "प्राजापत्य",
+          "iast": "prājāpatya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "O son of Prajāpati"
+        },
+        {
+          "word": "व्यूह",
+          "iast": "vyūha",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "spread apart"
+        },
+        {
+          "word": "रश्मीन्",
+          "iast": "raśmīn",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "rays"
+        },
+        {
+          "word": "समूह",
+          "iast": "samūha",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "gather"
+        },
+        {
+          "word": "तेजः",
+          "iast": "tejaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "light"
+        },
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "which"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Sampradāna (Dative / Recipient)",
+          "meaning": "your"
+        },
+        {
+          "word": "रूपम्",
+          "iast": "rūpam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "form"
+        },
+        {
+          "word": "कल्याणतमम्",
+          "iast": "kalyāṇatamam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "most auspicious"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "that"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Sampradāna (Dative / Recipient)",
+          "meaning": "your"
+        },
+        {
+          "word": "पश्यामि",
+          "iast": "paśyāmi",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "I see"
+        },
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "who"
+        },
+        {
+          "word": "असौ",
+          "iast": "asau",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "yonder"
+        },
+        {
+          "word": "असौ",
+          "iast": "asau",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "that"
+        },
+        {
+          "word": "पुरुषः",
+          "iast": "puruṣaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "Person"
+        },
+        {
+          "word": "सः",
+          "iast": "saḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "he"
+        },
+        {
+          "word": "अहम्",
+          "iast": "aham",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "I"
+        },
+        {
+          "word": "अस्मि",
+          "iast": "asmi",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "am"
+        }
+      ]
+    },
+    {
+      "id": "isha-17",
+      "ref": "Īśā Upaniṣad 17",
+      "shortRef": "17",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 17",
+      "devanagari": "वा॒युरनि॑लम॒मृत॒मथे॒दं भस्मा᳚न्त॒ग्ं॒ शरी᳚रम् ।\n\nॐ ३ क्रतो॒ स्मर॑ कृ॒तग्ं स्म॑र॒ क्रतो॒ स्मर॑ कृ॒तग्ं स्म॑र ॥ १७ ॥",
+      "iast": "vāyuranilamamṛtamathedaṃ bhasmāntaṃ śarīram|\noṃ krato smara kṛtaṃ smara krato smara kṛtaṃ smara||",
+      "padaccheda": "वायुः । अनिलम् । अमृतम् । अथ । इदम् । भस्मान्तम् । शरीरम् । ॐ । क्रतो । स्मर । कृतम् । स्मर ॥",
+      "anvaya": "वायुः अमृतम् अनिलम् (प्रतिपद्यताम्)। अथ इदं शरीरं भस्मान्तम्। ॐ। क्रतो स्मर, कृतं स्मर॥",
+      "anvayartha": "Let my breath go to the immortal air; this body ends in ashes. Om! O will, remember; remember what was done.",
+      "translation": "Breath returns to the deathless wind; the body finishes as ash. Om. Mind, remember. Remember what you have done.",
+      "philologicalNote": "Mantras 15–17: prayer to the Sun, recognition of identity, and now the surrender of body and breath at death, with Om and the mind's remembrance.",
+      "commentaries": {
+        "shankara": "Śaṅkara: the dying person prays that the vital air rejoin the cosmic air; 'kratu' is resolve (saṅkalpa) addressed as the mind, or as Agni — remember my deeds.",
+        "ramanuja": "At death the devotee asks the mind (or Lord as kratu, the object of sacrifice) to remember their devotion.",
+        "madhva": "The dying devotee asks Vāyu, the chief of souls, to merge the life-breath in its source. The mind, presided over by its deity, is asked to remember the Lord.",
+        "advaitaDeep": "At death the seeker lets the life-breath merge into the cosmic air, and the body end in ashes. 'Om, O mind, remember; remember what was done' addresses kratu, the mind or resolve, or Agni. They ask it to recall the meditations and deeds of a lifetime so they can carry the seeker to the right destination. In Advaita reading, this teaches how decisive the last thought is (compare Gītā 8.6). It also shows that the body was never the Self: it is handed back to the elements.",
+        "advaitaThread": "Mantras 15–17: prayer to the Sun, recognition of identity, and now the surrender of body and breath at death, with Om and the mind's remembrance."
+      },
+      "wheels": [
+        {
+          "kriya": "स्मर",
+          "kartr": "(त्वम्) क्रतो",
+          "karma": "कृतम्",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "वायुः",
+          "iast": "vāyuḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "breath"
+        },
+        {
+          "word": "अनिलम्",
+          "iast": "anilam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "to the cosmic air"
+        },
+        {
+          "word": "अमृतम्",
+          "iast": "amṛtam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "immortal"
+        },
+        {
+          "word": "अथ",
+          "iast": "atha",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "then"
+        },
+        {
+          "word": "इदम्",
+          "iast": "idam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "this"
+        },
+        {
+          "word": "भस्मान्तम्",
+          "iast": "bhasmāntam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "ending in ashes"
+        },
+        {
+          "word": "शरीरम्",
+          "iast": "śarīram",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "body"
+        },
+        {
+          "word": "ॐ",
+          "iast": "oṃ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "Om"
+        },
+        {
+          "word": "क्रतो",
+          "iast": "krato",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "O mind/will"
+        },
+        {
+          "word": "स्मर",
+          "iast": "smara",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "remember"
+        },
+        {
+          "word": "कृतम्",
+          "iast": "kṛtam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "what was done"
+        },
+        {
+          "word": "स्मर",
+          "iast": "smara",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "remember"
+        }
+      ]
+    },
+    {
+      "id": "isha-18",
+      "ref": "Īśā Upaniṣad 18",
+      "shortRef": "18",
+      "chapter": "1",
+      "sectionTitle": "Īśā Upaniṣad · 18",
+      "devanagari": "अग्ने॒ नय॑ सु॒पथा᳚ रा॒ये अ॒स्मान्विश्वा᳚नि देव व॒युना᳚नि वि॒द्वान् ।\n\nयु॒यो॒ध्य॒स्मज्जु॑हुरा॒णमेनो॒ भूयि॑ष्ठां ते॒ नम॑ उक्तिं विधेम ॥ १८ ॥",
+      "iast": "agne naya supathā rāye asmān viśvāni deva vayunāni vidvān|\nyuyodhyasmajjuhurāṇameno bhūyiṣṭhāṃ te nama uktiṃ vidhema||",
+      "padaccheda": "अग्ने । नय । सुपथा । राये । अस्मान् । विश्वानि । देव । वयुनानि । विद्वान् । युयोधि । अस्मत् । जुहुराणम् । एनः । भूयिष्ठाम् । ते । नमउक्तिम् । विधेम ॥",
+      "anvaya": "अग्ने देव विश्वानि वयुनानि विद्वान्, अस्मान् राये सुपथा नय। अस्मत् जुहुराणम् एनः युयोधि। ते भूयिष्ठां नमउक्तिं विधेम॥",
+      "anvayartha": "O Agni, god who knows all ways, lead us by the good path to felicity. Remove from us the crooked sin. We offer you our fullest words of homage.",
+      "translation": "Fire, you who know every road, lead us by the straight way to the true wealth. Burn away the crookedness in us. To you we bow again and again.",
+      "philologicalNote": "Mantras 1–18, the whole arc: (1) the Lord covers all, so renounce and enjoy; (2) otherwise act selflessly; (3) ignorance is darkness; (4–8) the nature of the Self and the knower's freedom; (9–14) the combined path for others; (15–18) the meditator's dying prayers for light. Knowledge is the goal throughout, and everything else leads toward it.",
+      "commentaries": {
+        "shankara": "Śaṅkara: the devotee prays for the northern path (devayāna) to the fruit of karma; unable now to serve by deeds, he offers only salutation.",
+        "ramanuja": "Agni is understood as the Lord, the inner Self of Agni, who leads the soul by the path of light (arcirādi-mārga) to Vaikuṇṭha. The final salutation (namas) is the essence of prapatti, surrender.",
+        "madhva": "Agni (as Viṣṇu, the inner Self of Agni) is asked to lead the devotee by the good path to liberation. The final salutation is pure devotion (bhakti).",
+        "advaitaDeep": "The final prayer is to Agni, who knows all paths. The seeker asks to be led by the 'good path' (devayāna, the northern path of light) to the 'wealth' that is the result of their practice. They ask Agni to burn away the crooked sins that would turn them aside. Unable to serve with deeds any longer, they offer only repeated salutation. The Upaniṣad ends as it began, with surrender to the Lord. In mantra 1 that surrender was seen as knowledge; here it is lived out as devotion.",
+        "advaitaThread": "Mantras 1–18, the whole arc: (1) the Lord covers all, so renounce and enjoy; (2) otherwise act selflessly; (3) ignorance is darkness; (4–8) the nature of the Self and the knower's freedom; (9–14) the combined path for others; (15–18) the meditator's dying prayers for light. Knowledge is the goal throughout, and everything else leads toward it."
+      },
+      "wheels": [
+        {
+          "kriya": "नय",
+          "kartr": "(त्वम्) अग्ने",
+          "karma": "अस्मान्",
+          "karana": "सुपथा",
+          "sampradana": "",
+          "apadana": "",
+          "adhikarana": "राये"
+        },
+        {
+          "kriya": "युयोधि",
+          "kartr": "(त्वम्)",
+          "karma": "एनः",
+          "karana": "",
+          "sampradana": "",
+          "apadana": "अस्मत्",
+          "adhikarana": ""
+        },
+        {
+          "kriya": "विधेम",
+          "kartr": "(वयम्)",
+          "karma": "नमउक्तिम्",
+          "karana": "",
+          "sampradana": "ते",
+          "apadana": "",
+          "adhikarana": ""
+        }
+      ],
+      "words": [
+        {
+          "word": "अग्ने",
+          "iast": "agne",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kartṛ (Subject / Agent)",
+          "meaning": "O Fire"
+        },
+        {
+          "word": "नय",
+          "iast": "naya",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "lead"
+        },
+        {
+          "word": "सुपथा",
+          "iast": "supathā",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karaṇa (Instrument)",
+          "meaning": "by the good path"
+        },
+        {
+          "word": "राये",
+          "iast": "rāye",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Adhikaraṇa (Locative)",
+          "meaning": "to felicity"
+        },
+        {
+          "word": "अस्मान्",
+          "iast": "asmān",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "us"
+        },
+        {
+          "word": "विश्वानि",
+          "iast": "viśvāni",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "all"
+        },
+        {
+          "word": "देव",
+          "iast": "deva",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "O god"
+        },
+        {
+          "word": "वयुनानि",
+          "iast": "vayunāni",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "ways/deeds"
+        },
+        {
+          "word": "विद्वान्",
+          "iast": "vidvān",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "knowing"
+        },
+        {
+          "word": "युयोधि",
+          "iast": "yuyodhi",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "remove"
+        },
+        {
+          "word": "अस्मत्",
+          "iast": "asmat",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Apādāna (Ablative / Source)",
+          "meaning": "from us"
+        },
+        {
+          "word": "जुहुराणम्",
+          "iast": "juhurāṇam",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "crooked"
+        },
+        {
+          "word": "एनः",
+          "iast": "enaḥ",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "sin"
+        },
+        {
+          "word": "भूयिष्ठाम्",
+          "iast": "bhūyiṣṭhām",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Padapāṭha word",
+          "meaning": "abundant"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Sampradāna (Dative / Recipient)",
+          "meaning": "to you"
+        },
+        {
+          "word": "नमउक्तिम्",
+          "iast": "namauktim",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Karma (Direct Object)",
+          "meaning": "word of salutation"
+        },
+        {
+          "word": "विधेम",
+          "iast": "vidhema",
+          "rootOrStem": "Padapāṭha",
+          "grammarTag": "Kriyā (Verb / Predicate)",
+          "meaning": "let us offer"
+        }
+      ]
+    }
+  ]
+}
