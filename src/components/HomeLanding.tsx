@@ -33,7 +33,7 @@ export default function HomeLanding({
             Prajñā <span className="font-devanagari text-2xl sm:text-4xl font-normal text-[#57534E] dark:text-[#A4A097]">(प्रज्ञा)</span>
           </h1>
           <p className="text-sm sm:text-base text-[#57534E] dark:text-[#A4A097] leading-relaxed">
-            Immerse yourself in authentic Sanskrit literature—from foundational Upaniṣads and Bhagavad Gītā to Pañcatantra fables and classical poetry. Master Sanskrit grammar, spoken correspondence, and unassisted reading with precise word-by-word morphological parsing.
+            Immerse yourself in authentic Sanskrit literature—starting with engaging Pañcatantra fables and day-to-day conversation for beginners, progressing through Bhagavad Gītā, to advanced Upaniṣads and classical poetry. Master Sanskrit grammar, spoken correspondence, and unassisted reading with precise word-by-word morphological parsing.
           </p>
           <div className="pt-2 flex flex-wrap items-center gap-3">
             <button

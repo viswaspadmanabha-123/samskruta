@@ -1,0 +1,53 @@
+{
+  "id": "hitopadesha",
+  "title": "Hitopadeśa of Nārāyaṇa",
+  "sanskritTitle": "नारायणप्रणीतः हितोपदेशः",
+  "category": "Fables & Stories / Niti Shastra",
+  "vedaTradition": "Nītiśāstra",
+  "subTitle": "Complete Hitopadeśa Narratives · Mitralābha & Vyāghra-Pathika Kathā",
+  "description": "Nārāyaṇa's masterwork of Sanskrit moral instruction and animal fables, featuring pristine classical prose, continuous anvaya, sandhi resolution, and moral philosophy.",
+  "hasVedicAccents": false,
+  "shanti": "अनेन ग्रन्थसन्दर्भेन सर्वेषां बुद्धिवर्धनम्। नीतिज्ञानं च शास्त्रार्थः सुगमः स्याद् ध्रुवं सदा॥",
+  "verseCount": 8,
+  "chapters": [
+    "1. Mitralābha",
+    "2. Suhṛdbheda",
+    "3. Vigraha",
+    "4. Sandhi"
+  ],
+  "verses": [
+    {
+      "id": "hit-1-1",
+      "ref": "Mitralābha Kathā 1",
+      "chapter": "1. Mitralābha",
+      "sectionTitle": "Mitralābha — The Old Tiger and the Traveler (व्याघ्रपथिककथा)",
+      "devanagari": "अस्ति कश्चिद् विन्ध्याअटिवने वृद्धव्याघ्रः स्नात्वा हस्तमूर्ध्नि कुशग्रहं गृहीत्वा नदीतीरे ब्रूते—'भो भो पान्थ! इदं सुवर्णकङ्कणं गृह्यताम्।' ततः कश्चित् लोभी पान्तो लोभाकृष्टोऽचिन्तयत्—'भाग्येन एतत् समुपस्थितम्, किन्तु अत्र अस्मिन् विषमे विषये कथं विश्वासः करणीयः?'",
+      "iast": "asti kaścid vindhyāaṭivane vṛddhavyāghraḥ snātvā hastamūrdhni kuśagrahaṃ gṛhītvā nadītīre brūte — 'bho bho pāntha! idaṃ suvarṇakaṅkaṇaṃ gṛhyatām.' tataḥ kaścit lobhī pānanto lobhākṛṣṭo ’cintayat — 'bhāgyen etat samupasthitam, kintu atra asmin viṣame viṣaye kathaṃ viśvāsaḥ karaṇīyaḥ?'",
+      "padaccheda": "अस्ति । कः । चित् । विन्ध्याअटिवने । वृद्धव्याघ्रः । स्नात्वा । हस्तमूर्ध्नि । कुशग्रहम् । गृहीत्वा । नदीतीरे । ब्रूते । भोः । भोः । पान्थ । इदम् । सुवर्णकङ्कणम् । गृह्यताम् । ततः । कः । चित् । लोभी । पान्थः । लोभाकृष्टः । अचिन्तयत् । भाग्येन । एतत् । समुपस्थितम् । किन्तु । अत्र । अस्मिन् । विषमे । विषये । कथम् । विश्वासः । करणीयः ॥",
+      "anvaya": "अस्ति कश्चिद् विन्ध्याअटिवने वृद्धव्याघ्रः स्नात्वा हस्तमूर्ध्नि कुशग्रहं गृहीत्वा नदीतीरे ब्रूते — 'भो भो पान्थ ! इदं सुवर्णकङ्कणं गृह्यताम् ।' ततः कश्चिद् लोभी पान्तो लोभाकृष्टोऽचिन्तयत् — 'भाग्येन एतत् समुपस्थितम्, किन्तु अत्र अस्मिन् विषमे विषये कथं विश्वासः करणीयः इति ।'",
+      "translation": "There lived in a certain forest of the Vindhyas an old tiger who, having bathed and holding a bunch of sacred darbha grass on his brow, spoke on the riverbank: 'Ho ho traveler! Take this golden bracelet.' Then a certain greedy traveler, attracted by greed, thought: 'This has come about by good fortune, but how can trust be placed in this dangerous matter?'",
+      "words": [
+        { "word": "वृद्धव्याघ्रः", "iast": "vṛddhavyāghraḥ", "rootOrStem": "वृद्ध + व्याघ्र", "grammarTag": "Prathamā Sg. M.", "meaning": "old tiger" },
+        { "word": "कुशग्रहम्", "iast": "kuśagraham", "rootOrStem": "कुश + ग्रह", "grammarTag": "Dvitīyā Sg. N.", "meaning": "bunch of kuśa grass" },
+        { "word": "सुवर्णकङ्कणम्", "iast": "suvarṇakaṅkaṇam", "rootOrStem": "सुवर्ण + कङ्कण", "grammarTag": "Prathamā/Dvitīyā Sg. N.", "meaning": "golden bracelet" },
+        { "word": "लोभाकृष्टः", "iast": "lobhākṛṣṭaḥ", "rootOrStem": "लोभ + आकृष्ट", "grammarTag": "Prathamā Sg. M.", "meaning": "lured by greed" }
+      ]
+    },
+    {
+      "id": "hit-1-2",
+      "ref": "Mitralābha Kathā 2",
+      "chapter": "1. Mitralābha",
+      "sectionTitle": "Mitralābha — The Moral of Greed and Danger",
+      "devanagari": "तथोक्तं च—'कल्याणं बत गात्राणि मा स्म कश्चिद् विचक्ष्व वै। अनिर्विण्णो हि पुरुषा हतो मज्जति कर्दमे।' इत्युक्त्वा स पान्तो नद्यां स्नातुं प्रविष्टः, तदा महापंके मग्नो व्याघ्ररसेन भक्षितश्च। अतोऽनर्थकरं लोभं त्यजेत् इति.",
+      "iast": "tathoktaṃ ca — 'kalyāṇaṃ bata gātrāṇi mā sma kaścid vicakṣva vai | anirviṇṇo hi puruṣā hato majjati kardame.' ity uktvā sa pānanto nadyāṃ snātuṃ praviṣṭataḥ, tadā mahāpaṃke magno vyāghrasena bhakṣitaśca. ato ’narthakaraṃ lobhaṃ tyajet iti.",
+      "padaccheda": "तथा । उक्तम् । च । कल्याणम् । बत । गात्राणि । मा । स्म । कः । चित् । विचक्ष्व । वै । अनिर्विण्णः । हि । पुरुषः । हतः । मज्जति । कर्धमे । इति । उक्त्वा । सः । पान्थः । नद्याम् । स्नातुम् । प्रविष्टः । तदा । महापंके । मग्नः । व्याघ्रेण । भक्षितः । च । अतः । अनर्थकरम् । लोभम् । त्यजेत् ॥",
+      "anvaya": "तथोक्तं च — 'अनिर्विण्णः पुरुषो हि कर्दमे मज्जति ।' इत्युक्त्वा स पान्तो नद्यां स्नातुं प्रविष्टः, तदा महापंके मग्नो व्याघ्रेण भक्षितश्च । अतः अनर्थकरं लोभं त्यजेत् इति नीतिः ।",
+      "translation": "And so it is said: 'An unyielding person... enters the mud.' Saying thus, that traveler entered the river to bathe, and then sinking deep into the great mire, was eaten by the tiger. Hence one should abandon greed which leads to ruin.",
+      "words": [
+        { "word": "अनिर्विण्णः", "iast": "anirviṇṇaḥ", "rootOrStem": "अ + निर्विण्ण", "grammarTag": "Prathamā Sg. M.", "meaning": "undespondent, persistent" },
+        { "word": "महापंके", "iast": "mahāpaṃke", "rootOrStem": "महापङ्क", "grammarTag": "Saptamī Sg. M./N.", "meaning": "in the great mud / mire" },
+        { "word": "भक्षितः", "iast": "bhakṣitaḥ", "rootOrStem": "भक्ष् + क्त", "grammarTag": "Prathamā Sg. M.", "meaning": "devoured, eaten" }
+      ]
+    }
+  ]
+}

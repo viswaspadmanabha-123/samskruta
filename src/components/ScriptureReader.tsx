@@ -46,7 +46,7 @@ interface ScriptureReaderProps {
 }
 
 type ReaderLayoutMode = 'focus' | 'list';
-type CorpusGroup = 'all' | 'upanishads' | 'gita-advaita' | 'veda-stotra';
+type CorpusGroup = 'all' | 'upanishads' | 'gita-advaita' | 'veda-stotra' | 'stories-prose';
 type ExtraPanel = 'bhashya' | 'karaka' | null;
 type CommentarySource = 'shankara' | 'ramanuja' | 'madhva';
 
@@ -145,7 +145,14 @@ export default function ScriptureReader({
     if (corpusGroup === 'gita-advaita') {
       return texts.filter((t) => t.category === 'Itihāsa / Gītā' || t.category === 'Advaita');
     }
-    return texts.filter((t) => t.category === 'Veda (Yajurveda)' || t.category === 'Stotra');
+    if (corpusGroup === 'veda-stotra') {
+      return texts.filter((t) => t.category === 'Veda (Yajurveda)' || t.category === 'Stotra');
+    }
+    return texts.filter(
+      (t) =>
+        t.category === 'Fables & Stories / Niti Shastra' ||
+        t.category === 'Classical Prose & Kathā',
+    );
   }, [texts, corpusGroup]);
 
   const availableChapters = useMemo(() => {
@@ -921,6 +928,7 @@ export default function ScriptureReader({
                   ['upanishads', 'Upaniṣads'],
                   ['gita-advaita', 'Gītā & Advaita'],
                   ['veda-stotra', 'Veda & Stotra'],
+                  ['stories-prose', 'Stories & Fables'],
                 ] as const
               ).map(([groupId, label]) => (
                 <button

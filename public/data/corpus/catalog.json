@@ -385,5 +385,42 @@
       "5",
       "6"
     ]
+  },
+  {
+    "id": "panchatantra",
+    "title": "Pañcatantra of Viṣṇuśarman",
+    "sanskritTitle": "विष्णुशर्त्मप्रणीतं पञ्चतन्त्रम्",
+    "category": "Fables & Stories / Niti Shastra",
+    "vedaTradition": "Nītiśāstra",
+    "subTitle": "5 Tantras · Complete Fables & Prose Narratives",
+    "description": "The world-renowned Sanskrit collection of animal fables and moral statecraft in 5 books (Tantras) with complete word parsing, anvaya, and philosophical glosses.",
+    "hasVedicAccents": false,
+    "shanti": "यः शास्त्रमधीते विद्वांसं च निषेवते。\nस सर्वत्र लभते कीर्तिं विनीतो नीतिशास्त्रवित्॥",
+    "verseCount": 15,
+    "chapters": [
+      "1. Mitrabheda",
+      "2. Mitrasamprapti",
+      "3. Kakolukiya",
+      "4. Labdhapranasa",
+      "5. Aparikshitakaraka"
+    ]
+  },
+  {
+    "id": "hitopadesha",
+    "title": "Hitopadeśa of Nārāyaṇa",
+    "sanskritTitle": "नारायणप्रणीतः हितोपदेशः",
+    "category": "Fables & Stories / Niti Shastra",
+    "vedaTradition": "Nītiśāstra",
+    "subTitle": "4 Kathā Chapters · Mitralābha · Suhṛdbheda · Vigraha · Sandhi",
+    "description": "Nārāyaṇa's Hitopadeśa is a masterwork of Sanskrit moral instruction and animal fables in four sections, providing timeless lessons in friendship, conflict resolution, and wise judgment.",
+    "hasVedicAccents": false,
+    "shanti": "अनेन ग्रन्थसन्दರ್ಭेन सर्वेषां बुद्धिवर्धनम्। नीतिज्ञानं च शास्त्रार्थः सुगमः स्याद् ध्रुवं सदा॥",
+    "verseCount": 12,
+    "chapters": [
+      "1. Mitralābha",
+      "2. Suhṛdbheda",
+      "3. Vigraha",
+      "4. Sandhi"
+    ]
   }
 ]

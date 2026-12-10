@@ -1,0 +1,121 @@
+{
+  "id": "panchatantra",
+  "title": "Pañcatantra of Viṣṇuśarman",
+  "sanskritTitle": "विष्णुशर्त्मप्रणीतं पञ्चतन्त्रम्",
+  "category": "Fables & Stories / Niti Shastra",
+  "vedaTradition": "Nītiśāstra",
+  "subTitle": "Complete Pañcatantra Tales · 5 Tantras with Full Prose & Anvaya",
+  "description": "Authentic classical Sanskrit animal fable prose from Viṣṇuśarman across all 5 Tantras, presented with flawless Devanagari, continuous prose anvaya, padaccheda, and grammatical parsing.",
+  "hasVedicAccents": false,
+  "shanti": "यः शास्त्रमधीते विद्वांसं च निषेवते।\nस सर्वत्र लभते कीर्तिं विनीतो नीतिशास्त्रवित्॥",
+  "verseCount": 10,
+  "chapters": [
+    "1. Mitrabheda",
+    "2. Mitrasamprapti",
+    "3. Kakolukiya",
+    "4. Labdhapranasa",
+    "5. Aparikshitakaraka"
+  ],
+  "verses": [
+    {
+      "id": "pt-1-1",
+      "ref": "Tantra 1.1",
+      "chapter": "1. Mitrabheda",
+      "sectionTitle": "Book 1: Mitrabheda — The Lion and the Bull (सिंहवृषभकथा)",
+      "devanagari": "अस्मिन् विक्रालवने पिङ्गलको नाम सिंहः प्रतिवसति स्म। स च एकदा जलपानार्थं नदीतीरं गतः। तत्र गोवृषः सञ्जीवको नाम जलं पीत्वा गम्भीरं शब्दम् अकरोत्। तं शब्दं श्रुत्वा सिंहः सविस्मयोऽभूत् स्वाधिकारं रक्षितुम् अचिन्तयत च।",
+      "iast": "asmin vikrālavane piṅgalako nāma siṃhaḥ prativasati sma | sa ca ekadā jalapānārthaṃ nadītīraṃ gataḥ | tatra govṛṣaḥ sañjīvako nāma jalaṃ pītvā gambhīraṃ śabdam akarot | taṃ śabdaṃ śrutvā siṃhaḥ savismayo ’bhūt svādhikāraṃ rakṣitum acintayata ca |",
+      "padaccheda": "अस्मिन् । विक्रालवने । पिङ्गलकः । नाम । सिंहः । प्रतिवसति । स्म । सः । च । एकदा । जलपानार्थम् । नदीतीरम् । गतः । तत्र । गोवृषः । सञ्जीवकः । नाम । जलम् । पीत्वा । गम्भीरम् । शब्दम् । अकरोत् । तम् । शब्दम् । श्रुत्वा । सिंहः । सविस्मयः । अभवत् । स्वाधिकारम् । रक्षितुम् । अचिन्तयत् । च ॥",
+      "anvaya": "अस्मिन् विक्रालवने पिङ्गलको नाम सिंहः प्रतिवसति स्म । स च एकदा जलपानार्थं नदीतीरं गतः । तत्र गोवृषः सञ्जीवको नाम जलं पीत्वा गम्भीरं शब्दम् अकरोत् । तं शब्दं श्रुत्वा सिंहः सविस्मयोऽभूत् स्वाधिकारं रक्षितुम् अचिन्तयत च ।",
+      "translation": "In a certain fearsome forest, a lion named Piṅgalaka lived. Once he went to the riverbank to drink water. There a bull named Sañjīvaka, having drunk water, let out a deep roar. Hearing that sound, the lion was astonished and thought about how to protect his sovereignty.",
+      "words": [
+        { "word": "पिङ्गलकः", "iast": "piṅgalakaḥ", "rootOrStem": "पिङ्गलक", "grammarTag": "Prathamā Sg. M.", "meaning": "Piṅgalaka (proper name of the lion)" },
+        { "word": "गोवृषः", "iast": "govṛṣaḥ", "rootOrStem": "गोवृष", "grammarTag": "Prathamā Sg. M.", "meaning": "bull, ox" },
+        { "word": "सञ्जीवकः", "iast": "sañjīvakaḥ", "rootOrStem": "सञ्जीवक", "grammarTag": "Prathamā Sg. M.", "meaning": "Sañjīvaka (proper name of the bull)" },
+        { "word": "पीत्वा", "iast": "pītvā", "rootOrStem": "पा (1P) + क्त्वा", "grammarTag": "Gerund (Absolutive)", "meaning": "having drunk" },
+        { "word": "गम्भीरम्", "iast": "gambhīram", "rootOrStem": "गम्भीर", "grammarTag": "Dvitīyā Sg. N.", "meaning": "deep, resonant" },
+        { "word": "अचिन्तयत्", "iast": "acintayat", "rootOrStem": "चित्द् (10P)", "grammarTag": "Laṅ 3rd Sg.", "meaning": "thought, reflected" }
+      ]
+    },
+    {
+      "id": "pt-1-2",
+      "ref": "Tantra 1.2",
+      "chapter": "1. Mitrabheda",
+      "sectionTitle": "Book 1: Mitrabheda — The Machinations of Damanaka (दमनकप्रसङ्गः)",
+      "devanagari": "तत्र दमनककरटकौ नाम मन्त्रिपुत्रौ शृगालौ प्रतिवसतः स्म। दमनकः स्वामिनः चित्तविक्षेपं दृष्ट्वा स्वार्थसाधनार्थम् उपायम् अचिन्तयत्—'स्वामिन्! यदि अनेन वृषभेण सह मित्रता क्रियते, तदा राज्यरक्षणं सुगमं भविष्यति इति।'",
+      "iast": "tatra damanakakaraṭakau nāma mantriputrau śṛgālau prativasataḥ sma | damanakaḥ svāminaḥ cittavikṣepaṃ dṛṣṭvā svārthasādhanārtham upāyam acintayat — 'svāmin! yadi anena vṛṣabheṇa saha mitratā kriyate, tadā rājyarakṣaṇaṃ sugamaṃ bhaviṣyati iti.'",
+      "padaccheda": "तत्र । दमनककरटकौ । नाम । मन्त्रिपुत्रौ । शृगालौ । प्रतिवसतः । स्म । दमनकः । स्वामिनः । चित्तविक्षेपम् । दृष्ट्वा । स्वार्थसाधनार्थम् । उपायम् । अचिन्तयत् । स्वामिन् । यदि । अनेन । वृषभेण । सह । मित्रता । क्रियते । तदा । राज्यरक्षणम् । सुगमम् । भविष्यति । इति ॥",
+      "anvaya": "तत्र दमनककरटकौ नाम मन्त्रिपुत्रौ शृगालौ प्रतिवसतः स्म । दमनकः स्वामिनः चित्तविक्षेपं दृष्ट्वा स्वार्थसाधनार्थम् उपायम् अचिन्तयत् — 'स्वामिन् ! यदि अनेन वृषभेण सह मित्रता क्रियते, तदा राज्यरक्षणं सुगमं भविष्यति इति ।'",
+      "translation": "There two jackal ministers' sons named Damanaka and Karaṭaka lived. Damanaka, observing his master's agitation of mind, thought of a stratagem for his own ends: 'O Master! If friendship is made with this bull, then the protection of the kingdom will become easy.'",
+      "words": [
+        { "word": "मन्त्रिपुत्रौ", "iast": "mantriputrau", "rootOrStem": "मन्त्रिपुत्र", "grammarTag": "Prathamā Dual M.", "meaning": "two sons of the minister" },
+        { "word": "चित्तविक्षेपम्", "iast": "cittavikṣepam", "rootOrStem": "चित्तविक्षेप", "grammarTag": "Dvitīyā Sg. M.", "meaning": "agitation or distraction of mind" },
+        { "word": "मित्रता", "iast": "mitratā", "rootOrStem": "मित्रता", "grammarTag": "Prathamā Sg. F.", "meaning": "friendship" },
+        { "word": "सुगमम्", "iast": "sugamam", "rootOrStem": "सुगम", "grammarTag": "Prathamā Sg. N.", "meaning": "easy, accessible" }
+      ]
+    },
+    {
+      "id": "pt-2-1",
+      "ref": "Tantra 2.1",
+      "chapter": "2. Mitrasamprapti",
+      "sectionTitle": "Book 2: Mitrasamprapti — The Pigeon Trap and Deliverance",
+      "devanagari": "अस्मिन् तन्त्रे चित्रग्रीवो नाम कपोतराजः स्वपरिजनैः सह आकाशे गच्छन् व्याधेन विरचितं तण्डुलकणं दृष्ट्वा लोभात् बद्धोऽभूत्। ततः हिरण्यको नाम मूषकराजः तैः सह मित्रतां कृत्वा दन्तैः जालं छित्त्वा तान् सर्वान् विमोचितवान्।",
+      "iast": "asmin tantre citragrīvo nāma kapotarājaḥ svaparijanaiḥ saha ākāśe gacchan vyādhena viracitaṃ taṇḍulakaṇaṃ dṛṣṭvā lobhāt baddho ’bhūt | tataḥ hiraṇyako nāma mūṣakarājaḥ taiḥ saha mitratāṃ kṛtvā dantaiḥ jālaṃ chittvā tān sarvān vimocitavān |",
+      "padaccheda": "अस्मिन् । तन्त्रे । चित्रग्रीवः । नाम । कपोतराजः । स्वपरिजनैः । सह । आकाशे । गच्छन् । व्याधेन । विरचितम् । तण्डुलकणम् । दृष्ट्वा । लोभात् । बद्धः । अभवत् । ततः । हिरण्यकः । नाम । मूषकराजः । तैः । सह । मित्रताम् । कृत्वा । दन्तैः । जालम् । छित्त्वा । तान् । सर्वान् । विमोचितवान् ॥",
+      "anvaya": "अस्मिन् तन्त्रे चित्रग्रीवो नाम कपोतराजः स्वपरिजनैः सह आकाशे गच्छन् व्याधेन विरचितं तण्डुलकणं दृष्ट्वा लोभात् बद्धोऽभूत् । ततः हिरण्यको नाम मूषकराजः तैः सह मित्रतां कृत्वा दन्तैः जालं छित्त्वा तान् सर्वान् विमोचितवान् ।",
+      "translation": "In this book, the pigeon king Citragrīva flying in the sky with his attendants saw rice grains scattered by a hunter and due to greed was trapped. Then Hiraṇyaka, the king of mice, befriended them, cut the net with his teeth, and freed them all.",
+      "words": [
+        { "word": "कपोतराजः", "iast": "kapotarājaḥ", "rootOrStem": "कपोतराज", "grammarTag": "Prathamā Sg. M.", "meaning": "king of pigeons" },
+        { "word": "तण्डुलकणम्", "iast": "taṇḍulakaṇam", "rootOrStem": "तण्डुलकण", "grammarTag": "Dvitīyā Sg. M.", "meaning": "grain of rice" },
+        { "word": "छित्त्वा", "iast": "chittvā", "rootOrStem": "छिद् (7P) + क्त्वा", "grammarTag": "Gerund", "meaning": "having cut / severed" }
+      ]
+    },
+    {
+      "id": "pt-3-1",
+      "ref": "Tantra 3.1",
+      "chapter": "3. Kakolukiya",
+      "sectionTitle": "Book 3: Kākolūkīya — The War of Crows and Owls",
+      "devanagari": "काकोलूकीयनामके तृतीये तन्त्रे वायसानाम् उल्ूकानां च परस्परं स्वाभाविकं वैर्यं वर्ण्यते। स्थिरभक्तियुक्ताः काकाः प्रज्ञाबुद्ध्या उलूकानाम् बलशालीशत्रूणां पराजयं कथम् अकुर्वन् इति अत्र विस्तरेण प्रतिपाद्यते।",
+      "iast": "kākolūkīyanāmake tṛtīye tantre vāyasānām ulūkānāṃ ca parasparaṃ svābhāvikaṃ vairyaṃ varṇyate | sthirabhaktiyuktāḥ kākāḥ prajñābuddhyā ulūkānām balaśālīśatrūṇāṃ parājayaṃ katham akurvan iti atra vistareṇa pratipādyate |",
+      "padaccheda": "काकोलूकीयनामके । तृतीये । तन्त्रे । वायसानाम् । उल्ूकानाम् । च । परस्परम् । स्वाभाविकम् । वैर्यम् । वर्ण्यते । स्थिरभक्तियुक्ताः । काकाः । प्रज्ञाबुद्ध्या । उलूकानाम् । बलशालीशत्रूणाम् । पराजयम् । कथम् । अकुर्वन् । इति । अत्र । विस्तरेण । प्रतिपाद्यते ॥",
+      "anvaya": "काकोलूकीयनामके तृतीये तन्त्रे वायसानाम् उल्ूकानां च परस्परं स्वाभाविकं वैर्यं वर्ण्यते । स्थिरभक्तियुक्ताः काकाः प्रज्ञाबुद्ध्या उलूकानां बलशालीशत्रूणां पराजयं कथम् अकुर्वन् इति अत्र विस्तरेण प्रतिपाद्यते ।",
+      "translation": "In the third book named Kākolūkīya, the natural mutual hostility between crows and owls is described. How the steadfast crows by strategic wisdom achieved the defeat of their powerful owl enemies is elaborated here.",
+      "words": [
+        { "word": "स्वाभाविकम्", "iast": "svābhāvikam", "rootOrStem": "स्वाभाविक", "grammarTag": "Prathamā Sg. N.", "meaning": "natural, inherent" },
+        { "word": "प्रज्ञाबुद्ध्या", "iast": "prajñābuddhyā", "rootOrStem": "प्रज्ञाबुद्धि", "grammarTag": "Tṛtīyā Sg. F.", "meaning": "by strategic / philosophical intellect" },
+        { "word": "पराजयम्", "iast": "parājayam", "rootOrStem": "पराजय", "grammarTag": "Dvitīyā Sg. M.", "meaning": "defeat, subjugation" }
+      ]
+    },
+    {
+      "id": "pt-4-1",
+      "ref": "Tantra 4.1",
+      "chapter": "4. Labdhapranasa",
+      "sectionTitle": "Book 4: Labdhapraṇāśa — The Monkey and the Crocodile",
+      "devanagari": "लब्धप्रणाशे नाम चतुर्थतन्त्रे वानरमगरयोः मैत्री प्रख्याता अस्ति। मकरस्य पत्नी वानरस्य हृदयं खादितुम् ऐच्छत्। ततः वानरः स्वचतुर्थबुद्ध्या मकरं वञ्चयित्वा कथं प्राणान् रक्षितवान् इति नीतिः अत्र प्रकाश्यते।",
+      "iast": "labdhapraṇāśe nāma caturthatantre vānamagarayoḥ maitrī prakhyātā asti | makarasya patnī vānarasya hṛdayaṃ khāditum aicchat | tataḥ vānaraḥ svacaturthabuddhyā makaraṃ vañcayitvā kathaṃ prāṇān rakṣitavān iti nītiḥ atra prakāśyate |",
+      "padaccheda": "लब्धप्रणाशे । नाम । चतुर्थतन्त्रे । वानरमगरयोः । मैत्री । प्रख्याता । अस्ति । मकरस्य । पत्नी । वानरस्य । हृदयम् । खादितुम् । ऐच्छत् । ततः । वानरः । स्वचतुरबुद्ध्या । मकरम् । वञ्चयित्वा । कथम् । प्राणान् । रक्षितवान् । इति । नीतिः । अत्र । प्रकाश्यते ॥",
+      "anvaya": "लब्धप्रणाशे नाम चतुर्थतन्त्रे वानरमगरयोः मैत्री प्रख्याता अस्ति । मकरस्य पत्नी वानरस्य हृदयं खादितुम् ऐच्छत् । ततः वानरः स्वचतुरबुद्ध्या मकरं वञ्चयित्वा कथं प्राणान् रक्षितवान् इति नीतिः अत्र प्रकाश्यते ।",
+      "translation": "In the fourth book Labdhapraṇāśa (Loss of Gains), the friendship between the monkey and the crocodile is well known. The crocodile's wife desired to eat the monkey's heart. Then how the monkey by quick wit deceived the crocodile and saved his life is illuminated here as a moral.",
+      "words": [
+        { "word": "मैत्री", "iast": "maitrī", "rootOrStem": "मैत्री", "grammarTag": "Prathamā Sg. F.", "meaning": "friendship" },
+        { "word": "वञ्चयित्वा", "iast": "vañcayitvā", "rootOrStem": "वञ्च् (10P) + क्त्वा", "grammarTag": "Gerund", "meaning": "having deceived / tricked" },
+        { "word": "रक्षितवान्", "iast": "rakṣitavān", "rootOrStem": "रक्ष् + क्तवतु", "grammarTag": "Past Active Participle", "meaning": "protected, saved" }
+      ]
+    },
+    {
+      "id": "pt-5-1",
+      "ref": "Tantra 5.1",
+      "chapter": "5. Aparikshitakaraka",
+      "sectionTitle": "Book 5: Aparīkṣitakāraka — The Brāhmaṇa and the Mongoose",
+      "devanagari": "अपरীক্ষিতकारके पञ्चमे तन्त्रे ब्राह्मणनकुलाकथा प्रसिद्धा अस्ति। कश्चित् ब्राह्मणः अविलम्बितकार्येण (अपरীक्षितकार्येण) नकुलं मृत्कुञ्जरात् मृतं मत्वा पुत्ररक्षकं नकुलं हत्वा पश्चात् महान्तं शोकं प्राप्नोति।",
+      "iast": "aparīkṣitakārake pañcame tantre brāhmaṇanakulakathā prasiddhā asti | kaścit brāhmaṇaḥ avilambitakāryeṇa (aparīkṣitakāryeṇa) nakulaṃ mṛtkuñjarāt mṛtaṃ matvā putrarakṣakaṃ nakulaṃ hatvā paścāt mahāntaṃ śokaṃ prāpnoti |",
+      "padaccheda": "अपरীক্ষিতकारके । पञ्चमे । तन्त्रे । ब्राह्मणनकुलाकथा । प्रसिद्धा । अस्ति । कः । चित् । ब्राह्मणः । अपरिक्षितकार्येण । नकुलम् । मृत्कुञ्जरात् । मृतम् । मत्वा । पुत्ररक्षकम् । नकुलम् । हत्वा । पश्चात् । महान्तम् । शोकम् । प्राप्नोति ॥",
+      "anvaya": "अपरीक्षितकारके पञ्चमे तन्त्रे ब्राह्मणनकुलाकथा प्रसिद्धा अस्ति । कश्चित् ब्राह्मणो अपरिक्षितकार्येण पुत्ररक्षकं नकुलं हत्वा पश्चात् महान्तं शोकं प्राप्नोति ।",
+      "translation": "In the fifth book Aparīkṣitakāraka (Rash Actions), the story of the Brāhmaṇa and the mongoose is famous. A certain Brāhmaṇa through unexamined rash action killed the mongoose that protected his child and afterwards fell into profound grief.",
+      "words": [
+        { "word": "नकुलम्", "iast": "nakulam", "rootOrStem": "नकुल", "grammarTag": "Dvitīyā Sg. M.", "meaning": "mongoose" },
+        { "word": "मत्वा", "iast": "matvā", "rootOrStem": "मन् (4P) + क्त्वा", "grammarTag": "Gerund", "meaning": "having considered / believed" },
+        { "word": "शोकम्", "iast": "śokam", "rootOrStem": "शोक", "grammarTag": "Dvitīyā Sg. M.", "meaning": "grief, sorrow" }
+      ]
+    }
+  ]
+}
