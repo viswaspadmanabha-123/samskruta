@@ -1,6 +1,6 @@
 {
   "title": "Spoken Sanskrit & Correspondence — संभाषणं पत्रव्यवहारश्च",
-  "subtitle": "Practical everyday conversations, phone calls, messages, invitations, and letters across Beginner, Intermediate, and Advanced stages.",
+  "subtitle": "Practical everyday conversations, phone calls, travel inquiries, health visits, library exchanges, invitations, and professional letters across all stages.",
   "dialogues": [
     {
       "id": "conv-intro",
@@ -355,6 +355,198 @@
       ]
     },
     {
+      "id": "conv-railway",
+      "levelNum": 7,
+      "levelLabel": "Level 07 · Intermediate",
+      "title": "At the Railway Station / Travel Inquiry",
+      "sanskritTitle": "रेलवेस्थानके प्रवासपृच्छा",
+      "setting": "Inquiring about train timings, platform numbers, and booking tickets",
+      "lines": [
+        {
+          "speakerSa": "प्रवासी",
+          "speakerEn": "Passenger",
+          "sa": "क्षम्यताम् महोदय, काशिकायै ट्रेनयानं कदा गच्छति?",
+          "iast": "kṣamyatām mahodaya, kāśikāyai trenayānaṃ kadā gacchati?",
+          "en": "Excuse me sir, when does the train leave for Kashi?",
+          "grammarNote": "काशिकायै uses Caturthī ('for Kashi / toward Kashi')."
+        },
+        {
+          "speakerSa": "आरक्षकः",
+          "speakerEn": "Station Clerk",
+          "sa": "काशी-एक्सप्रेस-यानं रात्रौ नववादने तृतीयतल्पतः (Platform 3) प्रस्थानं करोति।",
+          "iast": "kāśī-ekspresa-yānaṃ rātrau navavādane tṛtīyatalpataḥ (Platform 3) prasthānaṃ karoti.",
+          "en": "The Kashi Express departs at nine o'clock at night from Platform 3.",
+          "grammarNote": "रात्रौ = 'at night' (Saptamī); प्रस्थानं करोति = 'makes departure'."
+        },
+        {
+          "speakerSa": "प्रवासी",
+          "speakerEn": "Passenger",
+          "sa": "किम् इदानीम् आरक्षितं पत्रिकम् (Reservation Ticket) लभ्यते?",
+          "iast": "kim idānīm ārakṣitaṃ patrikam (Reservation Ticket) labhyate?",
+          "en": "Is a reserved ticket available right now?",
+          "grammarNote": "लभ्यते is the passive present form ('is obtained / available')."
+        },
+        {
+          "speakerSa": "आरक्षकः",
+          "speakerEn": "Station Clerk",
+          "sa": "शताब्दी-टिकट-गृहे गच्छतु। तत्र पञ्चमखिडکی (Window 5) उद्घाटिता अस्ति।",
+          "iast": "śatābdī-ṭikaṭ-gṛhe gacchati. tatra pañcamakhidkī (Window 5) udghāṭitā asti.",
+          "en": "Go to the reservation counter. There Window 5 is open.",
+          "grammarNote": "उद्घाटिता अस्ति = 'is open' (past passive participle + auxiliary)."
+        },
+        {
+          "speakerSa": "प्रवासी",
+          "speakerEn": "Passenger",
+          "sa": "धन्यवादः महोदय। यात्रा सुभगा भवतु इति शुभोदर्कः।",
+          "iast": "dhanyavādaḥ mahodaya. yātrā subhagā bhavatu iti śubhodarkaḥ.",
+          "en": "Thank you sir. May the journey be auspicious.",
+          "grammarNote": "भवतु is Loṭ imperative ('let it be')."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "कदा गच्छति?",
+          "iast": "kadā gacchati?",
+          "en": "When does it leave?",
+          "usage": "Inquiring about transport schedules"
+        },
+        {
+          "sa": "तृतीयतल्पतः / तल्पे",
+          "iast": "tṛtīyatalpataḥ / talpe",
+          "en": "From / on Platform 3",
+          "usage": "Platform navigation"
+        }
+      ]
+    },
+    {
+      "id": "conv-clinic",
+      "levelNum": 7,
+      "levelLabel": "Level 07 · Intermediate",
+      "title": "At the Doctor's Clinic / Health Visit",
+      "sanskritTitle": "चिकित्सालये स्वास्थ्यचर्चा",
+      "setting": "Describing symptoms to a physician and receiving advice",
+      "lines": [
+        {
+          "speakerSa": "वैद्यः",
+          "speakerEn": "Physician",
+          "sa": "आगच्छतु भवान्। कः त्रासः? किम् अनुभवति?",
+          "iast": "āgacchatu bhavān. kaḥ trāsaḥ? kim anubhavati?",
+          "en": "Come in sir. What is the trouble? What are you experiencing?",
+          "grammarNote": "त्र त्रासः = 'trouble / affliction'; अनुभवति = 'experiences'."
+        },
+        {
+          "speakerSa": "रोगी",
+          "speakerEn": "Patient",
+          "sa": "वैद्यमहोदय, ह्यः आरभ्य मम शिरोवेदना ज्वरश्च अस्ति। शरीरम् अपि क्लान्तं वर्तते।",
+          "iast": "vaidyamahodaya, hyaḥ ārabhya mama śirovedanā jvaraśca asti. śarīram api klāntaṃ vartate.",
+          "en": "Doctor, since yesterday I have had a headache and fever. My body also feels fatigued.",
+          "grammarNote": "शिरोवेदना = 'headache'; ज्वरः = 'fever'; क्लान्तम् = 'fatigued'."
+        },
+        {
+          "speakerSa": "वैद्यः",
+          "speakerEn": "Physician",
+          "sa": "चिन्तां मा करोतु। नाडीं पश्यामि। उष्णता (Temperature) किञ्चित् अधिका अस्ति।",
+          "iast": "cintāṃ mā karotu. nāḍīṃ paśyāmi. uṣṇatā (Temperature) kiñcit adhikā asti.",
+          "en": "Do not worry. Let me check your pulse. The temperature is a little high.",
+          "grammarNote": "मा करोतु = prohibitive command ('do not do')."
+        },
+        {
+          "speakerSa": "वैद्यः",
+          "speakerEn": "Physician",
+          "sa": "एतत् औषधं दिने त्रिः उष्णजलेन पिबतु। विश्रामं च करोतु।",
+          "iast": "etat auṣadhaṃ dine triḥ uṣṇajalena pibatu. viśrāmaṃ ca karotu.",
+          "en": "Take this medicine three times a day with warm water. And take rest.",
+          "grammarNote": "दिने त्रिः = 'three times a day'; उष्णजलेन = 'with warm water' (Tṛtīyā)."
+        },
+        {
+          "speakerSa": "रोगी",
+          "speakerEn": "Patient",
+          "sa": "धन्यवादः वैद्यवर्य। कति दिनानि पथ्यपालनम् आवश्यकम्?",
+          "iast": "dhanyavādaḥ vaidyavarya. kati dināni pathyapālanam āvaśyakam?",
+          "en": "Thank you esteemed doctor. For how many days is dietary restriction necessary?",
+          "grammarNote": "पथ्यपालनम् = 'following dietary rules'."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "शिरोवेदना ज्वरश्च अस्ति",
+          "iast": "śirovedanā jvaraśca asti",
+          "en": "There is headache and fever",
+          "usage": "Describing illness symptoms"
+        },
+        {
+          "sa": "चिन्तां मा करोतु",
+          "iast": "cintāṃ mā karotu",
+          "en": "Do not worry",
+          "usage": "Reassuring a patient"
+        }
+      ]
+    },
+    {
+      "id": "conv-library",
+      "levelNum": 8,
+      "levelLabel": "Level 08 · Advanced",
+      "title": "At the Library: Borrowing Rare Manuscripts",
+      "sanskritTitle": "पुस्तकालये ग्रन्थस्वीकारः",
+      "setting": "Requesting reference books and manuscripts at a classical library",
+      "lines": [
+        {
+          "speakerSa": "छात्रः",
+          "speakerEn": "Student",
+          "sa": "आचार्य, उपनिषद्भाष्यस्य प्राचीनतमी प्रतिलिपिः अत्र उपलभ्यते किम्?",
+          "iast": "ācārya, upaniṣadbhāṣyasya prācīnatamī pratilipiḥ atra upalabhyate kim?",
+          "en": "Respected librarian, is the oldest manuscript copy of the Upaniṣad Bhāṣya available here?",
+          "grammarNote": "प्राचीनतमी = superlative ('oldest'); उपलभ्यते = 'is obtainable'."
+        },
+        {
+          "speakerSa": "ग्रन्थाध्यक्षः",
+          "speakerEn": "Librarian",
+          "sa": "आमस्ति। किन्तु एतत् तालपत्रम् (Palm-leaf manuscript) अस्ति, अतः सावधानतया पठतु।",
+          "iast": "ām asti. kintu etat tālatram (Palm-leaf manuscript) asti, ataḥ sāvadhānatayā paṭhatu.",
+          "en": "Yes it is. But this is a palm-leaf manuscript, so read it with great care.",
+          "grammarNote": "सावधानतया uses Tṛtīyā adverbial suffix (-तया) for 'carefully'."
+        },
+        {
+          "speakerSa": "छात्रः",
+          "speakerEn": "Student",
+          "sa": "किं गृहं नेतुम् अनुमतिः अस्ति, उत अत्रैव पठनीयम्?",
+          "iast": "kiṃ gṛhaṃ netum anumatiḥ asti, uta atraiva paṭhanīyam?",
+          "en": "Is there permission to take it home, or must it be read right here?",
+          "grammarNote": "नेतुम् = infinitive of नी ('to take'); paṭhanīyam = gerundive ('ought to be read')."
+        },
+        {
+          "speakerSa": "ग्रन्थाध्यक्षः",
+          "speakerEn": "Librarian",
+          "sa": "दुर्लभत्वाद् गृहानुमेशो नास्ति। अस्मिन्नेव वाचनालये अध्ययनं करोतु।",
+          "iast": "durlabhatvād gṛhānumeso nāsti. asminneva vācanālaye adhyayanaṃ karotu.",
+          "en": "Because it is rare, there is no permission for home. Study right in this reading room.",
+          "grammarNote": "दुर्लभत्वात् = Pañcamī noun form expressing cause ('due to rarity')."
+        },
+        {
+          "speakerSa": "छात्रः",
+          "speakerEn": "Student",
+          "sa": "सम्यक्। तर्हि एकं लेखनपत्रं ददातु यतोऽहं टिप्पणीं लिखामि।",
+          "iast": "samyak. tarhi ekaṃ lekhana-patraṃ dadātu yato'haṃ tippaṇīṃ likhāmi.",
+          "en": "Very well. Then please give me a writing sheet so that I may take notes.",
+          "grammarNote": "यतः = conjunction 'so that / because'."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "गृहं नेतुम् अनुमतिः अस्ति वा?",
+          "iast": "gṛhaṃ netum anumatiḥ asti vā?",
+          "en": "Is there permission to take it home?",
+          "usage": "Borrowing library items"
+        },
+        {
+          "sa": "सावधानतया पठतु",
+          "iast": "sāvadhānatayā paṭhatu",
+          "en": "Read carefully",
+          "usage": "Handling delicate materials"
+        }
+      ]
+    },
+    {
       "id": "conv-study",
       "levelNum": 10,
       "levelLabel": "Level 10 · Advanced",
@@ -613,6 +805,120 @@
           "iast": "bhavatām upasthitiḥ asmākam ānandaṃ vardhayiṣyati.",
           "en": "Your presence will increase our joy.",
           "usage": "Gracious invitation line"
+        }
+      ]
+    },
+    {
+      "id": "letter-office",
+      "levelNum": 8,
+      "register": "Professional Formal Letter · Advanced (Level 08+)",
+      "title": "Workplace Leave Request / Formal Application",
+      "sanskritTool": "कार्यालये अवकाशार्थं पत्रम्",
+      "sanskritTitle": "कार्यालये अवकाशार्थं पत्रम्",
+      "context": "Writing a formal leave application to a department head or manager in Sanskrit workplace prose.",
+      "sections": [
+        {
+          "role": "header",
+          "roleLabel": "Recipient Header",
+          "sa": "मान्यवर प्रबन्धकमहोदय, कार्यालय-संस्कृत-विभागः।",
+          "iast": "mānyavara prabandakamahodaya, kāryālaya-saṃskṛta-vibhāgaḥ.",
+          "en": "Respected Manager Sir, Sanskrit Department Office.",
+          "grammarNote": "प्रबन्धकमहोदय is the vocative address for a manager."
+        },
+        {
+          "role": "salutation",
+          "roleLabel": "Subject & Salutation",
+          "sa": "विषयः — द्विदिवसीय-अवकाशार्थं आवेदनम्। सविनयं निवेद्यते।",
+          "iast": "viṣayaḥ — dvidivasīya-avakāśārthaṃ āvedanam. savinayaṃ nivedyate.",
+          "en": "Subject — Application for two days' leave. Humbly submitted.",
+          "grammarNote": "द्विदिवसीय = 'two-day compound'."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Reason & Request",
+          "sa": "गृहे पारिवारिकं कार्यम् अस्ति, अतः श्वः परश्वः च अहं कार्यालयाय उपस्थो भवितुं न शक्नोमि।",
+          "iast": "gṛhe pārivārikaṃ kāryam asti, ataḥ śvaḥ paraśvaḥ ca ahaṃ kāryālayāya upastho bhavituṃ na śaknomi.",
+          "en": "There is family business at home, therefore tomorrow and the day after I will not be able to attend the office.",
+          "grammarNote": "श्वः = tomorrow; परश्वः = day after tomorrow."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Assurance",
+          "sa": "मम कार्यभारः सहकर्मिणे दत्तात्रेयाय प्रदत्तस्तिष्ठति। कृपया मम द्विदिवसीयम् अवकाशं स्वीकृत्य अनुगृह्णन्तु।",
+          "iast": "mama kāryabhāraḥ sahakarmiṇe dattātreyāya pradattastiṣṭhati. kṛpayā mama dvidivasīyam avakāśaṃ svīkṛtya anugṛhṇantu.",
+          "en": "My workload has been handed over to colleague Dattātreya. Kindly approve my two days' leave and oblige.",
+          "grammarNote": "सहकर्मिणे uses Caturthī ('to the co-worker')."
+        },
+        {
+          "role": "signature",
+          "roleLabel": "Sign-off",
+          "sa": "भवदीयः आज्ञापालकः कर्मचारी, माधवः।",
+          "iast": "bhavadīyaḥ ājñāpālakaḥ karmacārī, mādhavaḥ.",
+          "en": "Yours obedient employee, Mādhava."
+        }
+      ],
+      "reusableFrames": [
+        {
+          "sa": "कृपया मम अवकाशं स्वीकृत्य अनुगृह्णन्तु।",
+          "iast": "kṛpayā mama avakāśaṃ svīkṛtya anugṛhṇantu.",
+          "en": "Kindly approve my leave and oblige.",
+          "usage": "Formal official request"
+        }
+      ]
+    },
+    {
+      "id": "letter-thanks",
+      "levelNum": 10,
+      "register": "Gratitude Note · Advanced (Level 09–10)",
+      "title": "Letter of Deep Gratitude to a Mentor",
+      "sanskritTitle": "गुरुभ्यः कृतज्ञतापत्रम्",
+      "context": "Expressing heartfelt gratitude to a teacher upon finishing a course of textual study.",
+      "sections": [
+        {
+          "role": "header",
+          "roleLabel": "Place & Date",
+          "sa": "प्रयागराजतः · विजयादशमी-पर्व",
+          "iast": "prayāgrājataḥ · vijayādaśamī-parva",
+          "en": "From Prayāgrāja · Vijayādaśamī Festival"
+        },
+        {
+          "role": "salutation",
+          "roleLabel": "Salutation",
+          "sa": "परमपूज्य गुरुवर्य, साष्टाङ्गं प्रणामाः।",
+          "iast": "paramapūjya guruvarya, sāṣṭāṅgaṃ praṇāmāḥ.",
+          "en": "Most revered noble teacher, prostrate salutations.",
+          "grammarNote": "साष्टाङ्गम् = 'with eight limbs touching the ground (full prostration)'."
+        },
+        {
+          "role": "body",
+          "roleLabel": "Appreciation",
+          "sa": "भवतः कारुण्येनेव मया कठिनशास्त्राणि अपि सरलया रीत्या अधिगतानि। भवत्संस्पर्शेन मम जीवनस्य दिशा एव परिवर्तिता।",
+          "iast": "bhavataḥ kāruṇyeneva mayā kaṭhinaśāstrāṇi api saralayā rītyā adhigatāni. bhavatsaṃsparśena mama jīvanasya diśā eva parivartitā.",
+          "en": "Only through your grace have difficult śāstras been mastered by me in a simple way. By contact with you the very direction of my life has been transformed.",
+          "grammarNote": "कारुण्येन एव = 'by compassion alone'."
+        },
+        {
+          "role": "closing",
+          "roleLabel": "Dedication",
+          "sa": "यत्किञ्चित् ज्ञानं मया अर्चितं तद्गुरुचरणयोः समर्पितम् भवतु।",
+          "iast": "yatkiñcit jñānaṃ mayā arcitaṃ tadgurucaraṇayoḥ samarpitam bhavatu.",
+          "en": "Whatever little knowledge has been gathered by me, may it be dedicated to the teacher's feet.",
+          "grammarNote": "चरणयोः is dual Saptamī ('at the feet of the teacher')."
+        },
+        {
+          "role": "signature",
+          "roleLabel": "Sign-off",
+          "sa": "कृतज्ञहृदयः शिष्यः, सुदर्शनः।",
+          "iast": "kṛtajñahṛdayaḥ śiṣyaḥ, sudarśanaḥ.",
+          "en": "Grateful-hearted student, Sudarśana."
+        }
+      ],
+      "reusableFrames": [
+        {
+          "sa": "भवतः कारुण्येनेव मया... अधिगतानि।",
+          "iast": "bhavataḥ kāruṇyeneva mayā... adhigatāni.",
+          "en": "Only through your grace have I mastered...",
+          "usage": "Expressing deep gratitude"
         }
       ]
     },
