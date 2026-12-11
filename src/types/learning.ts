@@ -126,16 +126,38 @@ export interface VerbParadigm {
   lakara: string;
   forms: string[][];
   forms_by_lakara?: Record<string, string[][]>;
+  formation_notes?: Record<string, string>;
 }
 
 export interface GrammarReferenceDoc {
   title: string;
   intro: string;
-  word_types: Array<{term: string; sa: string; role: string; example: string}>;
-  noun_detection?: Array<{clue: string; meaning: string; caution: string}>;
-  genders?: Array<{label: string; note: string; examples: string[]}>;
-  vibhaktis: Array<{case: string; role: string; question: string; example: string}>;
-  sentence_frames?: Array<{pattern: string; example: string; meaning: string}>;
+  word_types: Array<{
+    name: string;
+    what: string;
+    test: string;
+    examples: Array<[string, string, string]>;
+  }>;
+  noun_detection?: {
+    steps: string[];
+    example?: {
+      sentence: string;
+      iast: string;
+      translation: string;
+      analysis: Array<[string, string]>;
+    };
+  };
+  genders?: Array<{
+    name: string;
+    clue: string;
+    examples: Array<[string, string, string]>;
+  }>;
+  vibhaktis: Array<[string, string, string, string, string]>;
+  sentence_frames?: Array<{
+    meaning: string;
+    forms: Array<[string, string, string]>;
+    note?: string;
+  }>;
   study_cautions?: string[];
 }
 

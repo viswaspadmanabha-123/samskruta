@@ -17,7 +17,6 @@ interface GrammarExercisesProps {
 }
 
 type GrammarMode = 'drills' | 'tables';
-type DrillBank = 'all' | 'course' | 'scripture';
 
 interface UnifiedDrillItem {
   id: string;
@@ -43,8 +42,6 @@ export default function GrammarExercises({
   initialFilter,
 }: GrammarExercisesProps) {
   const [grammarMode, setGrammarMode] = useState<GrammarMode>('drills');
-  const [drillBank, setDrillBank] = useState<DrillBank>('all');
-  const [courseLevelFilter, setCourseLevelFilter] = useState<number | 'all'>('all');
 
   const [topicFilter, setTopicFilter] = useState<'All' | ExerciseTopic>(
     initialFilter?.topic ?? 'All',
@@ -102,7 +99,6 @@ export default function GrammarExercises({
   useEffect(() => {
     if (initialFilter) {
       setGrammarMode('drills');
-      setDrillBank('scripture');
       setTopicFilter(initialFilter.topic);
       setLevelFilter(initialFilter.level);
       setCurrentIdx(0);
@@ -142,23 +138,19 @@ export default function GrammarExercises({
     return [...scriptureItems, ...courseItems];
   }, [questions, courseExercises]);
 
+  const matchesTopic = (q: UnifiedDrillItem, topic: 'All' | ExerciseTopic) => {
+    if (topic === 'All') return true;
+    if (q.sourceKind === 'scripture') return q.topicLabel === topic;
+    return q.topicLabel.toLowerCase().includes(topic.toLowerCase().slice(0, 4));
+  };
+
   const filteredQuestions = useMemo(() => {
     return unifiedDrills.filter((q) => {
-      if (drillBank === 'scripture' && q.sourceKind !== 'scripture') return false;
-      if (drillBank === 'course' && q.sourceKind !== 'course') return false;
-      if (drillBank === 'course' && courseLevelFilter !== 'all' && q.levelNum !== courseLevelFilter) {
-        return false;
-      }
       if (levelFilter !== 'All' && q.level !== levelFilter) return false;
-      if (topicFilter !== 'All') {
-        if (q.sourceKind === 'scripture' && q.topicLabel !== topicFilter) return false;
-        if (q.sourceKind === 'course' && !q.topicLabel.toLowerCase().includes(topicFilter.toLowerCase().slice(0, 4))) {
-          return false;
-        }
-      }
+      if (!matchesTopic(q, topicFilter)) return false;
       return true;
     });
-  }, [unifiedDrills, drillBank, courseLevelFilter, levelFilter, topicFilter]);
+  }, [unifiedDrills, levelFilter, topicFilter]);
 
   const safeIndex = filteredQuestions.length > 0 ? currentIdx % filteredQuestions.length : 0;
   const currentQuestion = filteredQuestions[safeIndex] ?? null;
@@ -227,7 +219,7 @@ export default function GrammarExercises({
           level: genDifficulty,
         }));
         onAddGeneratedQuestions(tagged);
-        setDrillBank('scripture');
+        setTopicFilter('All');
         setLevelFilter(genDifficulty);
         setCurrentIdx(0);
         setSelectedOption(null);
@@ -289,112 +281,62 @@ export default function GrammarExercises({
           </div>
         </div>
 
-        {/* Drill Filter Controls */}
+        {/* Simplified Single-Row Drill Filter Bar */}
         {grammarMode === 'drills' && (
-          <div className="space-y-3 pt-4 border-t border-[#E6E1D6] dark:border-white/[0.08]">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              {/* Bank Segmented Switch */}
-              <div className="flex flex-wrap items-center gap-1 p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl max-w-full">
-                {(
-                  [
-                    ['all', 'All Banks'],
-                    ['course', `10-Level Course (${courseExercises.length})`],
-                    ['scripture', `Scripture Corpus (${questions.length})`],
-                  ] as const
-                ).map(([bank, label]) => (
-                  <button
-                    key={bank}
-                    type="button"
-                    onClick={() => {
-                      setDrillBank(bank);
-                      setCurrentIdx(0);
-                      setSelectedOption(null);
-                    }}
-                    className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
-                      drillBank === bank
-                        ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
-                        : 'text-[#57534E] dark:text-[#A4A097]'
-                    }`}
-                  >
-                    {label}
-                  </button>
-                ))}
-              </div>
-
-              {/* Level Segmented Tabs */}
-              <div className="flex flex-wrap items-center p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl max-w-full">
-                {(
-                  [
-                    ['All', 'All Levels'],
-                    ['beginner', 'Beginner'],
-                    ['intermediate', 'Intermediate'],
-                    ['advanced', 'Advanced'],
-                  ] as const
-                ).map(([lvl, label]) => (
-                  <button
-                    key={lvl}
-                    type="button"
-                    onClick={() => {
-                      setLevelFilter(lvl);
-                      setCurrentIdx(0);
-                      setSelectedOption(null);
-                    }}
-                    className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
-                      levelFilter === lvl
-                        ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
-                        : 'text-[#57534E] dark:text-[#A4A097]'
-                    }`}
-                  >
-                    {label}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              {/* Topic Filter Bar */}
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs text-[#78716C] dark:text-[#A4A097] mr-1">Topic:</span>
-                {(['All', 'Sandhi', 'Vibhakti', 'Lakāra', 'Samāsa'] as const).map((topic) => (
-                  <button
-                    key={topic}
-                    type="button"
-                    onClick={() => {
-                      setTopicFilter(topic);
-                      setCurrentIdx(0);
-                      setSelectedOption(null);
-                    }}
-                    className={`px-3 py-1.5 text-xs font-medium rounded-xl border transition-colors whitespace-nowrap shrink-0 ${
-                      topicFilter === topic
-                        ? 'border-[#1E3A8A] dark:border-[#6B96FF] bg-[#EEF2FA] dark:bg-[#1A243B] text-[#1E3A8A] dark:text-[#93B4FF]'
-                        : 'border-[#E6E1D6] dark:border-white/12 text-[#57534E] dark:text-[#A4A097] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026]'
-                    }`}
-                  >
-                    {topic}
-                  </button>
-                ))}
-              </div>
-
-              {drillBank === 'course' && (
-                <HighlightedSelect
-                  ariaLabel="Filter by course level"
-                  value={courseLevelFilter}
-                  onChange={(val) => {
-                    setCourseLevelFilter(val === 'all' ? 'all' : Number(val));
+          <div className="pt-4 border-t border-[#E6E1D6] dark:border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            {/* Topic Segmented Control */}
+            <div className="flex flex-wrap items-center gap-1 p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl max-w-full">
+              {(['All', 'Sandhi', 'Vibhakti', 'Lakāra', 'Samāsa'] as const).map((topic) => (
+                <button
+                  key={topic}
+                  type="button"
+                  onClick={() => {
+                    setTopicFilter(topic);
+                    if (
+                      levelFilter !== 'All' &&
+                      !unifiedDrills.some((q) => q.level === levelFilter && matchesTopic(q, topic))
+                    ) {
+                      setLevelFilter('All');
+                    }
                     setCurrentIdx(0);
                     setSelectedOption(null);
                   }}
-                  selectClassName="py-1.5 text-xs"
+                  className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
+                    topicFilter === topic
+                      ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
+                      : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
+                  }`}
                 >
-                  <option value="all">All 10 Levels</option>
-                  {Array.from({length: 10}, (_, i) => i + 1).map((n) => (
-                    <option key={n} value={n}>
-                      Level {String(n).padStart(2, '0')}
-                    </option>
-                  ))}
-                </HighlightedSelect>
-              )}
+                  {topic === 'All' ? `All Topics (${unifiedDrills.length})` : topic}
+                </button>
+              ))}
             </div>
+
+            {/* Single Level Select */}
+            <HighlightedSelect
+              id="grammar-level-filter"
+              ariaLabel="Filter drills by difficulty level"
+              value={levelFilter}
+              onChange={(val) => {
+                const nextLevel = val as 'All' | DifficultyLevel;
+                setLevelFilter(nextLevel);
+                if (
+                  nextLevel !== 'All' &&
+                  !unifiedDrills.some((q) => q.level === nextLevel && matchesTopic(q, topicFilter))
+                ) {
+                  setTopicFilter('All');
+                }
+                setCurrentIdx(0);
+                setSelectedOption(null);
+              }}
+              className="w-full sm:w-44 shrink-0"
+              selectClassName="py-1.5 text-xs"
+            >
+              <option value="All">All Levels</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </HighlightedSelect>
           </div>
         )}
       </section>
@@ -512,10 +454,8 @@ export default function GrammarExercises({
                 <button
                   type="button"
                   onClick={() => {
-                    setDrillBank('all');
                     setTopicFilter('All');
                     setLevelFilter('All');
-                    setCourseLevelFilter('all');
                   }}
                   className="text-xs font-medium text-[#1E3A8A] dark:text-[#7BA4FF] hover:underline"
                 >
@@ -685,7 +625,9 @@ export default function GrammarExercises({
                       onClick={() => {
                         setSelectedVerbId(verb.id);
                         const keys = Object.keys(verb.forms_by_lakara ?? {});
-                        setSelectedLakara(keys[0] ?? verb.lakara);
+                        setSelectedLakara(
+                          keys.includes(selectedLakara) ? selectedLakara : (keys[0] ?? verb.lakara),
+                        );
                       }}
                       className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-colors ${
                         activeVerb?.id === verb.id
@@ -762,13 +704,18 @@ export default function GrammarExercises({
                       </tbody>
                     </table>
                   </div>
+                  {activeVerb.formation_notes?.[selectedLakara] && (
+                    <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA] leading-relaxed">
+                      {activeVerb.formation_notes[selectedLakara]}
+                    </p>
+                  )}
                 </>
               )}
             </section>
           </div>
 
-          {/* Quick Case Reference */}
-          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
+          {/* Sanskrit Grammar Reference · व्याकरणसहायिका */}
+          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-6">
             <div>
               <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
                 {grammarBundle.reference.title}
@@ -777,24 +724,115 @@ export default function GrammarExercises({
                 {grammarBundle.reference.intro}
               </p>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-              {grammarBundle.reference.vibhaktis.map((v, idx) => (
-                <div
-                  key={idx}
-                  className="p-3.5 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1"
-                >
-                  <p className="font-devanagari text-sm font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
-                    {v.case}
-                  </p>
-                  <p className="text-xs font-medium text-[#1C1917] dark:text-[#F2EFE9]">
-                    {v.role} · <span className="italic text-[#78716C] dark:text-[#A4A097]">{v.question}</span>
-                  </p>
-                  <p className="font-devanagari text-xs text-[#44403C] dark:text-[#D5D1C8]">
-                    {v.example}
-                  </p>
-                </div>
-              ))}
+
+            {/* Eight Vibhaktis */}
+            <div className="space-y-2.5">
+              <h3 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">
+                The Eight Cases (अष्टौ विभक्तयः)
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                {grammarBundle.reference.vibhaktis.map(
+                  ([caseName, engName, role, exampleSa, exampleEn], idx) => (
+                    <div
+                      key={idx}
+                      className="p-3.5 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5"
+                    >
+                      <p className="text-sm font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
+                        <span className="font-devanagari mr-1.5">{caseName}</span>
+                        <span className="text-xs font-medium text-[#78716C] dark:text-[#A4A097]">
+                          · {engName}
+                        </span>
+                      </p>
+                      <p className="text-xs text-[#44403C] dark:text-[#D5D1C8] leading-snug">
+                        {role}
+                      </p>
+                      <div className="pt-1 border-t border-[#E6E1D6]/60 dark:border-white/[0.06] space-y-0.5">
+                        <p className="font-devanagari text-sm text-[#1C1917] dark:text-[#F2EFE9]">
+                          {exampleSa}
+                        </p>
+                        <p className="text-[11px] italic text-[#78716C] dark:text-[#A4A097]">
+                          {exampleEn}
+                        </p>
+                      </div>
+                    </div>
+                  ),
+                )}
+              </div>
             </div>
+
+            {/* Word Classes (Subanta / Tiṅanta / Avyaya) */}
+            {grammarBundle.reference.word_types && grammarBundle.reference.word_types.length > 0 && (
+              <div className="space-y-2.5 pt-2 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
+                <h3 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">
+                  Three Word Classes (सुबन्त · तिङन्त · अव्यय)
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                  {grammarBundle.reference.word_types.map((wt, idx) => (
+                    <div
+                      key={idx}
+                      className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-2"
+                    >
+                      <p className="font-devanagari text-sm font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
+                        {wt.name}
+                      </p>
+                      <p className="font-reading text-xs text-[#44403C] dark:text-[#D5D1C8] leading-relaxed">
+                        {wt.what}
+                      </p>
+                      <p className="text-[11px] text-[#78716C] dark:text-[#A4A097] leading-relaxed">
+                        {wt.test}
+                      </p>
+                      <div className="pt-1.5 border-t border-[#E6E1D6]/60 dark:border-white/[0.06] space-y-1">
+                        {wt.examples.slice(0, 3).map(([dev, iast, note], eIdx) => (
+                          <p key={eIdx} className="text-xs text-[#1C1917] dark:text-[#F2EFE9]">
+                            <span className="font-devanagari font-medium mr-1">{dev}</span>
+                            <span className="italic text-[#78716C] dark:text-[#A4A097]">
+                              ({iast})
+                            </span>{' '}
+                            <span className="text-[11px] text-[#57534E] dark:text-[#B8B3AA]">
+                              — {note}
+                            </span>
+                          </p>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Genders */}
+            {grammarBundle.reference.genders && grammarBundle.reference.genders.length > 0 && (
+              <div className="space-y-2.5 pt-2 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
+                <h3 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">
+                  Grammatical Genders (लिङ्गत्रयम्)
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                  {grammarBundle.reference.genders.map((g, idx) => (
+                    <div
+                      key={idx}
+                      className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-2"
+                    >
+                      <p className="font-devanagari text-sm font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                        {g.name}
+                      </p>
+                      <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA] leading-relaxed">
+                        {g.clue}
+                      </p>
+                      <div className="flex flex-wrap gap-x-3 gap-y-1 pt-1 text-xs">
+                        {g.examples.map(([dev, iast, eng], eIdx) => (
+                          <span key={eIdx} className="text-[#1C1917] dark:text-[#F2EFE9]">
+                            <span className="font-devanagari font-medium">{dev}</span>{' '}
+                            <span className="text-[11px] text-[#78716C] dark:text-[#A4A097]">
+                              ({iast} · {eng})
+                            </span>
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
           </section>
         </div>
       )}

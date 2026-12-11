@@ -10,8 +10,6 @@ import {
   EyeOff,
   Layers,
   Loader2,
-  Mail,
-  MessageSquare,
   Plus,
   Sparkles,
   Volume2,
@@ -146,6 +144,7 @@ export default function LearningPath({
   const [levelData, setLevelData] = useState<LearningLevelData | null>(null);
   const [loadingLevel, setLoadingLevel] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
+  const [levelReloadTick, setLevelReloadTick] = useState<number>(0);
   const [levelSubTab, setLevelSubTab] = useState<LevelSubTab>('lessons');
   const [selectedLessonId, setSelectedLessonId] = useState<string>('');
   const [showOutline, setShowOutline] = useState<boolean>(false);
@@ -219,6 +218,7 @@ export default function LearningPath({
     let cancelled = false;
     setLoadingLevel(true);
     setLoadError(null);
+    setLevelData(null);
     setShowOutline(false);
     fetchLearningLevel(selectedLevelNum)
       .then((data) => {
@@ -263,7 +263,7 @@ export default function LearningPath({
     return () => {
       cancelled = true;
     };
-  }, [selectedLevelNum]);
+  }, [selectedLevelNum, levelReloadTick]);
 
   const activeLevelSummary = useMemo(
     () => curriculumIndex?.levels.find((l) => l.level === selectedLevelNum) ?? null,
@@ -371,7 +371,7 @@ export default function LearningPath({
             {(
               [
                 ['course', '10-Level Course'],
-                ['communication', 'Dialogue & Letters'],
+                ['communication', 'Conversational Sanskrit'],
               ] as const
             ).map(([mode, label]) => (
               <button
@@ -581,7 +581,7 @@ export default function LearningPath({
                       }}
                       className="py-1 border-b-2 border-transparent text-[#1E3A8A] dark:text-[#7BA4FF] hover:underline whitespace-nowrap tabular-nums"
                     >
-                      Spoken &amp; Letters (
+                      Conversational Sanskrit (
                       {levelCommLinks.dialogues.length + levelCommLinks.letters.length}) →
                     </button>
                   )}
@@ -663,8 +663,15 @@ export default function LearningPath({
               <span>Loading Level {selectedLevelNum}…</span>
             </div>
           ) : loadError ? (
-            <div className="bg-white dark:bg-[#16181D] border border-red-200 dark:border-red-900/50 rounded-2xl p-8 text-center text-sm text-red-700 dark:text-red-300">
-              {loadError}
+            <div className="bg-white dark:bg-[#16181D] border border-red-200 dark:border-red-900/50 rounded-2xl p-8 text-center space-y-3">
+              <p className="text-sm text-red-700 dark:text-red-300">{loadError}</p>
+              <button
+                type="button"
+                onClick={() => setLevelReloadTick((t) => t + 1)}
+                className="px-4 py-2 text-xs font-medium rounded-xl bg-[#1E3A8A] hover:bg-[#172D6B] text-white transition-colors"
+              >
+                Retry Loading Level {selectedLevelNum}
+              </button>
             </div>
           ) : levelData ? (
             <>
@@ -1624,43 +1631,52 @@ export default function LearningPath({
         </div>
       )}
 
-      {/* MODE 5: DAY-TO-DAY SPOKEN DIALOGUES & CORRESPONDENCE (संभाषणम् & पत्रव्यवहारः) */}
+      {/* MODE 2: CONVERSATIONAL SANSKRIT (संभाषणं पत्रव्यवहारश्च) */}
       {workspaceMode === 'communication' && commPack && (
         <div className="space-y-5 min-w-0">
-          {/* Control Strip: Spoken Dialogues vs Letters & Messages + Highlighted Dropdown */}
-          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-4 sm:p-5 space-y-4 min-w-0">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <div className="inline-flex items-center p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl self-start">
-                <button
-                  type="button"
-                  onClick={() => setCommSubMode('dialogues')}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
-                    commSubMode === 'dialogues'
-                      ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
-                      : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
-                  }`}
-                >
-                  <MessageSquare className="w-3.5 h-3.5" />
-                  <span>Spoken Conversations ({commPack.dialogues.length})</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setCommSubMode('letters')}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
-                    commSubMode === 'letters'
-                      ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
-                      : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
-                  }`}
-                >
-                  <Mail className="w-3.5 h-3.5" />
-                  <span>Letters &amp; Messages ({commPack.letters.length})</span>
-                </button>
-              </div>
+          {/* Unified Dropdown combining Spoken Conversations & Letters/Messages */}
+          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-4 sm:p-5 min-w-0">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+              <HighlightedSelect
+                id="comm-unified-select"
+                label="Conversational Scenario or Letter"
+                countHint={`${commPack.dialogues.length + commPack.letters.length} topics`}
+                value={
+                  commSubMode === 'letters'
+                    ? `letter:${activeLetter?.id ?? ''}`
+                    : `dialogue:${activeDialogue?.id ?? ''}`
+                }
+                onChange={(val) => {
+                  if (val.startsWith('letter:')) {
+                    setCommSubMode('letters');
+                    setSelectedLetterId(val.slice('letter:'.length));
+                  } else if (val.startsWith('dialogue:')) {
+                    setCommSubMode('dialogues');
+                    setSelectedDialogueId(val.slice('dialogue:'.length));
+                  }
+                }}
+                className="flex-1"
+              >
+                <optgroup label={`Spoken Conversations (${commPack.dialogues.length})`}>
+                  {commPack.dialogues.map((d) => (
+                    <option key={d.id} value={`dialogue:${d.id}`}>
+                      Dialogue · {d.title} ({d.sanskritTitle})
+                    </option>
+                  ))}
+                </optgroup>
+                <optgroup label={`Letters & Messages (${commPack.letters.length})`}>
+                  {commPack.letters.map((l) => (
+                    <option key={l.id} value={`letter:${l.id}`}>
+                      Letter · {l.title} ({l.sanskritTitle})
+                    </option>
+                  ))}
+                </optgroup>
+              </HighlightedSelect>
 
               <button
                 type="button"
                 onClick={() => setHideCommEnglish((v) => !v)}
-                className={`inline-flex items-center gap-1.5 text-xs font-medium transition-colors self-start sm:self-auto ${
+                className={`inline-flex items-center gap-1.5 text-xs font-medium transition-colors shrink-0 pb-2.5 self-start sm:self-end ${
                   hideCommEnglish
                     ? 'text-[#1E3A8A] dark:text-[#7BA4FF]'
                     : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
@@ -1670,38 +1686,6 @@ export default function LearningPath({
                 <span>{hideCommEnglish ? 'English Hidden (Speaking Drill)' : 'Hide English'}</span>
               </button>
             </div>
-
-            {commSubMode === 'dialogues' && activeDialogue && (
-              <HighlightedSelect
-                id="comm-dialogue-select"
-                label="Everyday Scenario"
-                countHint={`${commPack.dialogues.length} conversations`}
-                value={activeDialogue.id}
-                onChange={setSelectedDialogueId}
-              >
-                {commPack.dialogues.map((d) => (
-                  <option key={d.id} value={d.id}>
-                    {d.levelLabel} · {d.title} ({d.sanskritTitle})
-                  </option>
-                ))}
-              </HighlightedSelect>
-            )}
-
-            {commSubMode === 'letters' && activeLetter && (
-              <HighlightedSelect
-                id="comm-letter-select"
-                label="Correspondence Format"
-                countHint={`${commPack.letters.length} templates`}
-                value={activeLetter.id}
-                onChange={setSelectedLetterId}
-              >
-                {commPack.letters.map((l) => (
-                  <option key={l.id} value={l.id}>
-                    {l.title} · {l.sanskritTitle}
-                  </option>
-                ))}
-              </HighlightedSelect>
-            )}
           </section>
 
           {/* Spoken Dialogue Stage */}

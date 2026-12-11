@@ -1,6 +1,6 @@
 {
-  "title": "Spoken Sanskrit & Correspondence — संभाषणं पत्रव्यवहारश्च",
-  "subtitle": "Practical everyday conversations, phone calls, travel inquiries, health visits, library exchanges, invitations, and professional letters across all stages.",
+  "title": "Conversational Sanskrit — संभाषणं पत्रव्यवहारश्च",
+  "subtitle": "Everyday spoken dialogues—shopping for groceries, fruits & vegetables, speaking with teachers, parents, siblings, relatives, travel, health—alongside practical letters and messages.",
   "dialogues": [
     {
       "id": "conv-intro",
@@ -607,6 +607,540 @@
           "iast": "mama mate / bhavataḥ dṛṣṭyā",
           "en": "In my opinion / in your view",
           "usage": "Framing analytical discussion"
+        }
+      ]
+    },
+    {
+      "id": "conv-shopkeeper",
+      "levelNum": 2,
+      "levelLabel": "Level 02 · Beginner",
+      "title": "At the General Store: Buying Groceries",
+      "sanskritTitle": "सामान्यापणे धान्य-क्रयणम्",
+      "setting": "Interacting politely with a shopkeeper to buy rice, lentils, oil, and household groceries",
+      "lines": [
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Customer",
+          "sa": "नमस्ते महोदय। किम् अद्य उत्तमः तण्डुलः लभ्यते?",
+          "iast": "namaste mahodaya. kim adya uttamaḥ taṇḍulaḥ labhyate?",
+          "en": "Hello sir. Is good-quality rice available today?",
+          "grammarNote": "तण्डुलः = rice; लभ्यते = 'is available'."
+        },
+        {
+          "speakerSa": "आपणिकः",
+          "speakerEn": "Shopkeeper",
+          "sa": "आम् आगच्छतु! नवीनः बासमती-तण्डुलः अस्ति। कति किलोग्राम् आवश्यकम्?",
+          "iast": "ām āgacchatu! navīnaḥ bāsamatī-taṇḍulaḥ asti. kati kilogrām āvaśyakam?",
+          "en": "Yes, please come in! There is fresh basmati rice. How many kilograms do you need?",
+          "grammarNote": "कति + आवश्यकम् = 'how much is needed?'"
+        },
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Customer",
+          "sa": "पञ्च-किलोग्राम् तण्डुलं ददातु। मुद्गदालं सर्षपतैलम् एकं फेनकं च ददातु।",
+          "iast": "pañca-kilogrām taṇḍulaṃ dadātu. mudgadālaṃ sarṣapatailam ekaṃ phenakaṃ ca dadātu.",
+          "en": "Please give five kilograms of rice. Also give green-gram lentils, mustard oil, and one bar of soap.",
+          "grammarNote": "तण्डुलम्, मुद्गदालम्, तैलम्, फेनकम् stand in Dvitīyā (direct objects of ददातु)."
+        },
+        {
+          "speakerSa": "आपणिकः",
+          "speakerEn": "Shopkeeper",
+          "sa": "अस्तु। सर्वं स्यूते स्थापयामि। किं लवणं शर्करा वा आवश्यकी?",
+          "iast": "astu. sarvaṃ syūte sthāpayāmi. kiṃ lavaṇaṃ śarkarā vā āvaśyakī?",
+          "en": "All right. I am placing everything in the bag. Do you need salt or sugar?",
+          "grammarNote": "स्यूते = 'in the bag' (Saptamī); लवणम् = salt, शर्करा = sugar."
+        },
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Customer",
+          "sa": "आम्, एक-किलोग्राम् शर्कराम् अपि ददातु। समग्रं देयकं कियत् जातम्?",
+          "iast": "ām, eka-kilogrām śarkarām api dadātu. samagraṃ deyakaṃ kiyat jātam?",
+          "en": "Yes, give one kilogram of sugar too. How much is the total bill?",
+          "grammarNote": "समग्रं देयकम् = 'the entire bill / total amount due'."
+        },
+        {
+          "speakerSa": "आपणिकः",
+          "speakerEn": "Shopkeeper",
+          "sa": "सर्वं मिलित्वा सप्तशतं पञ्चाशत् रूप्यकाणि। अत्रैव यू.पी.आइ.-द्वारा दातुं शक्यते।",
+          "iast": "sarvaṃ militvā saptaśataṃ pañcāśat rūpyakāṇi. atraiva yū.pī.āi.-dvārā dātuṃ śakyate.",
+          "en": "Altogether seven hundred fifty rupees. You can pay right here via UPI.",
+          "grammarNote": "सर्वं मिलित्वा = 'all combined / in total'."
+        },
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Customer",
+          "sa": "दत्तम् महोदय। कृपया देयकपत्रिकां स्यूतं च ददातु। धन्यवादः!",
+          "iast": "dattam mahodaya. kṛpayā deyakapatrikāṃ syūtaṃ ca dadātu. dhanyavādaḥ!",
+          "en": "Paid, sir. Please hand me the receipt and the bag. Thank you!",
+          "grammarNote": "देयकपत्रिका = receipt/bill slip."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "समग्रं देयकं कियत्?",
+          "iast": "samagraṃ deyakaṃ kiyat?",
+          "en": "How much is the total bill?",
+          "usage": "At any shop checkout"
+        },
+        {
+          "sa": "सर्वं मिलित्वा",
+          "iast": "sarvaṃ militvā",
+          "en": "Altogether / in total",
+          "usage": "Summing up prices"
+        },
+        {
+          "sa": "किम् ... लभ्यते?",
+          "iast": "kim ... labhyate?",
+          "en": "Is ... available?",
+          "usage": "Checking store stock"
+        }
+      ]
+    },
+    {
+      "id": "conv-fruits-veg",
+      "levelNum": 3,
+      "levelLabel": "Level 03 · Beginner",
+      "title": "Buying Fruits, Vegetables & Fresh Produce",
+      "sanskritTitle": "शाक-फल-क्रयणम्",
+      "setting": "Choosing fresh fruits and vegetables at a market stall by weight and price",
+      "lines": [
+        {
+          "speakerSa": "क्रेता",
+          "speakerEn": "Buyer",
+          "sa": "भ्रातः, एतानि शाकानि सद्यस्कानि सन्ति वा? आलुकस्य रक्ताङ्गस्य च मूल्यं किम्?",
+          "iast": "bhrātaḥ, etāni śākāni sadyaskāni santi vā? ālukasya raktāṅgasya ca mūlyaṃ kim?",
+          "en": "Brother, are these vegetables fresh? What is the price of potatoes and tomatoes?",
+          "grammarNote": "शाकानि (n. pl.) = vegetables; सद्यस्कानि = fresh."
+        },
+        {
+          "speakerSa": "विक्रेता",
+          "speakerEn": "Vendor",
+          "sa": "आम्, प्रातः एव क्षेत्रात् आनीतानि। आलुकं त्रिंशत् रूप्यकाणि किलो, रक्ताङ्गं चत्वारिंशत्।",
+          "iast": "ām, prātaḥ eva kṣetrāt ānītāni. ālukaṃ triṃśat rūpyakāṇi kilo, raktāṅgaṃ catvāriṃśat.",
+          "en": "Yes, brought from the farm this very morning. Potatoes are 30 rupees a kilo, tomatoes 40.",
+          "grammarNote": "क्षेत्रात् (Pañcamī) = 'from the farm/field'."
+        },
+        {
+          "speakerSa": "क्रेता",
+          "speakerEn": "Buyer",
+          "sa": "सम्यक्। द्विकिलो आलुकम्, एककिलो रक्ताङ्गम्, अर्धकिलो पलाण्डुं च तोलयतु। हरितशाकं किम् अस्ति?",
+          "iast": "samyak. dvikilo ālukam, ekakilo raktāṅgam, ardhakilo palāṇḍuṃ ca tolayatu. haritaśākaṃ kim asti?",
+          "en": "Good. Weigh two kilos of potatoes, one kilo of tomatoes, and half a kilo of onions. What leafy greens do you have?",
+          "grammarNote": "अर्धकिलो = half a kilo; तोलयतु = 'please weigh'."
+        },
+        {
+          "speakerSa": "विक्रेता",
+          "speakerEn": "Vendor",
+          "sa": "सुन्दरा पालक्या धान्याकं मेथिका च सन्ति। पञ्चदश-रूप्यकेषु एकं गुच्छं ददामि।",
+          "iast": "sundarā pālakyā dhānyākaṃ methikā ca santi. pañcadaśa-rūpyakeṣu ekaṃ gucchaṃ dadāmi.",
+          "en": "There is nice spinach, coriander, and fenugreek. I give one bunch for fifteen rupees.",
+          "grammarNote": "पालक्या = spinach, धान्याकम् = coriander, गुच्छम् = bunch."
+        },
+        {
+          "speakerSa": "क्रेता",
+          "speakerEn": "Buyer",
+          "sa": "एकं गुच्छं पालक्याः, किञ्चिद् आर्द्रकं चत्वारि निम्बूकानि च ददातु। इदानीं फलानि दर्शयतु।",
+          "iast": "ekaṃ gucchaṃ pālakyāḥ, kiñcid ārdrakaṃ catvāri nimbūkāni ca dadātu. idānīṃ phalāni darśayatu.",
+          "en": "Give one bunch of spinach, a little ginger, and four lemons. Now show me the fruits.",
+          "grammarNote": "आर्द्रकम् = ginger; निम्बूकम् = lemon; दर्शयतु = 'please show'."
+        },
+        {
+          "speakerSa": "विक्रेता",
+          "speakerEn": "Vendor",
+          "sa": "मधुरं कदलीफलं द्वादश, रक्तानि सेवफलानि, दाडिमानि, हरिता द्राक्षा च अत्र सन्ति।",
+          "iast": "madhuraṃ kadalīphalaṃ dvādaśa, raktāni sevaphalāni, dāḍimāni, haritā drākṣā ca atra santi.",
+          "en": "Sweet bananas (by the dozen), red apples, pomegranates, and green grapes are here.",
+          "grammarNote": "कदलीफलम् = banana, सेवफलम् = apple, दाडिमम् = pomegranate, द्राक्षा = grapes."
+        },
+        {
+          "speakerSa": "क्रेता",
+          "speakerEn": "Buyer",
+          "sa": "अर्धदर्जनं पक्वानि कदलीफलानि, एककिलो सेवफलानि, द्वे दाडिमे च स्यूते स्थापयतु।",
+          "iast": "ardhadarjanaṃ pakvāni kadalīphalāni, ekakilo sevaphalāni, dve dāḍime ca syūte sthāpayatu.",
+          "en": "Put half a dozen ripe bananas, one kilo of apples, and two pomegranates in the bag.",
+          "grammarNote": "द्वे दाडिमे shows neuter dual agreement ('two pomegranates')."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "सद्यस्कानि सन्ति वा?",
+          "iast": "sadyaskāni santi vā?",
+          "en": "Are they fresh?",
+          "usage": "Checking fruit & vegetable quality"
+        },
+        {
+          "sa": "अर्धकिलो तोलयतु",
+          "iast": "ardhakilo tolayatu",
+          "en": "Please weigh half a kilo",
+          "usage": "Asking for specific weight"
+        },
+        {
+          "sa": "किञ्चिद् आर्द्रकं निम्बूकं च",
+          "iast": "kiñcid ārdrakaṃ nimbūkaṃ ca",
+          "en": "A little ginger and lemon",
+          "usage": "Everyday kitchen shopping"
+        }
+      ]
+    },
+    {
+      "id": "conv-teacher",
+      "levelNum": 3,
+      "levelLabel": "Level 03 · Beginner",
+      "title": "Speaking with a Teacher / Ācārya",
+      "sanskritTitle": "आचार्येण सह कक्षासंवादः",
+      "setting": "Greeting a teacher respectfully, asking a grammar doubt, and requesting guidance",
+      "lines": [
+        {
+          "speakerSa": "छात्रा",
+          "speakerEn": "Student",
+          "sa": "प्रणामाः आचार्य! किम् अहम् अन्तः आगन्तुं शक्नोमि?",
+          "iast": "praṇāmāḥ ācārya! kim aham antaḥ āgantuṃ śaknomi?",
+          "en": "Salutations, Ācārya! May I come inside?",
+          "grammarNote": "अन्तः आगन्तुम् = 'to enter inside'; शक्नोमि = 'am I able / may I'."
+        },
+        {
+          "speakerSa": "आचार्यः",
+          "speakerEn": "Teacher",
+          "sa": "आगच्छतु सुधे, उपविशतु। किम् अद्य गृहकार्यं समाप्तम्?",
+          "iast": "āgacchatu sudhe, upaviśatu. kim adya gṛhakāryaṃ samāptam?",
+          "en": "Come in Sudhā, please sit down. Is today's homework finished?",
+          "grammarNote": "सुधे is feminine vocative of सुधा."
+        },
+        {
+          "speakerSa": "छात्रा",
+          "speakerEn": "Student",
+          "sa": "आम् गुरुवर्य, प्रायशः समाप्तम्। किन्तु चतुर्थे प्रश्ने एकः सन्देहः अस्ति।",
+          "iast": "ām guruvarya, prāyaśaḥ samāptam. kintu caturthe praśne ekaḥ sandehaḥ asti.",
+          "en": "Yes respected teacher, mostly finished. However, there is one doubt in the fourth question.",
+          "grammarNote": "सन्देहः = doubt; चतुर्थे प्रश्ने = 'in the 4th question' (Saptamī)."
+        },
+        {
+          "speakerSa": "आचार्यः",
+          "speakerEn": "Teacher",
+          "sa": "निःसंकोचं पृच्छतु। का समस्या?",
+          "iast": "niḥsaṃkocaṃ pṛcchatu. kā samasyā?",
+          "en": "Ask without hesitation. What is the difficulty?",
+          "grammarNote": "निःसंकोचम् = 'without hesitation' (adverbial)."
+        },
+        {
+          "speakerSa": "छात्रा",
+          "speakerEn": "Student",
+          "sa": "अत्र 'बालकः पठति' इति स्थाने बहुवचने किं रूपं भवति? कृपया शनैः बोधयतु।",
+          "iast": "atra 'bālakaḥ paṭhati' iti sthāne bahuvacane kiṃ rūpaṃ bhavati? kṛpayā śanaiḥ bodhayatu.",
+          "en": "Here in place of 'bālakaḥ paṭhati', what is the plural form? Please explain slowly.",
+          "grammarNote": "बहुवचने = 'in plural'; बोधयतु = causative imperative ('please explain')."
+        },
+        {
+          "speakerSa": "आचार्यः",
+          "speakerEn": "Teacher",
+          "sa": "उत्तमः प्रश्नः! बहुवचने कर्ता 'बालकाः' भवति, क्रिया च 'पठन्ति' इति। अधुना अवगतं वा?",
+          "iast": "uttamaḥ praśnaḥ! bahuvacane kartā 'bālakāḥ' bhavati, kriyā ca 'paṭhanti' iti. adhunā avagataṃ vā?",
+          "en": "Good question! In the plural the subject becomes 'bālakāḥ', and the verb 'paṭhanti'. Is it understood now?",
+          "grammarNote": "अवगतम् = 'understood' (past participle of अव + गम्)."
+        },
+        {
+          "speakerSa": "छात्रा",
+          "speakerEn": "Student",
+          "sa": "आम् आचार्य, सम्यक् अवगतम्। इयं मम अभ्यासपुस्तिका, कृपया पश्यतु। धन्यवादः!",
+          "iast": "ām ācārya, samyak avagatam. iyaṃ mama abhyāsapustikā, kṛpayā paśyatu. dhanyavādaḥ!",
+          "en": "Yes teacher, clearly understood. Here is my notebook, please check it. Thank you!",
+          "grammarNote": "अभ्यासपुस्तिका = practice notebook."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "एकः सन्देहः अस्ति",
+          "iast": "ekaḥ sandehaḥ asti",
+          "en": "I have a question / doubt",
+          "usage": "Asking a teacher for clarification"
+        },
+        {
+          "sa": "कृपया पुनः बोधयतु",
+          "iast": "kṛpayā punaḥ bodhayatu",
+          "en": "Please explain again",
+          "usage": "Classroom request"
+        },
+        {
+          "sa": "सम्यक् अवगतम्",
+          "iast": "samyak avagatam",
+          "en": "Understood clearly",
+          "usage": "Confirming comprehension"
+        }
+      ]
+    },
+    {
+      "id": "conv-parents",
+      "levelNum": 2,
+      "levelLabel": "Level 02 · Beginner",
+      "title": "Evening Talk with Parents at Home",
+      "sanskritTitle": "मातापितृभ्यां सह गृहवार्ता",
+      "setting": "Talking with mother and father after school or work, sharing dinner plans and asking permission",
+      "lines": [
+        {
+          "speakerSa": "पुत्रः",
+          "speakerEn": "Son",
+          "sa": "प्रणामः अम्ब, प्रणामः तात! अहम् इदानीमेव गृहात् प्रत्यागतः।",
+          "iast": "praṇāmaḥ amba, praṇāmaḥ tāta! aham idānīmeva gṛhāt pratyāgataḥ.",
+          "en": "Greetings Mother, greetings Father! I have just returned home.",
+          "grammarNote": "अम्ब (Mother) and तात (Father) are warm vocatives of address."
+        },
+        {
+          "speakerSa": "पिता",
+          "speakerEn": "Father",
+          "sa": "आयुष्मान् भव वत्स! अद्य विद्यालये / कार्यालये कथम् आसीत् दिनम्?",
+          "iast": "āyuṣmān bhava vatsa! adya vidyālaye / kāryālaye katham āsīt dinam?",
+          "en": "Be blessed with long life, dear! How was the day at school / the office today?",
+          "grammarNote": "वत्स = affectionate term for one's child."
+        },
+        {
+          "speakerSa": "पुत्रः",
+          "speakerEn": "Son",
+          "sa": "अतीव शोभनम् आसीत् तात। अद्य वयं नूतनं श्लोकं पठितवन्तः।",
+          "iast": "atīva śobhanam āsīt tāta. adya vayaṃ nūtanaṃ ślokaṃ paṭhitavantaḥ.",
+          "en": "It was wonderful, Father. Today we read a new verse.",
+          "grammarNote": "पठितवन्तः (Ktavatu pl.) expresses 'we read / studied'."
+        },
+        {
+          "speakerSa": "माता",
+          "speakerEn": "Mother",
+          "sa": "साधु! हस्तपादं प्रक्षाल्य आगच्छ, अहं चषकं दुग्धं रोटिकां च आनयामि।",
+          "iast": "sādhu! hastapādaṃ prakṣālya āgaccha, ahaṃ caṣakaṃ dugdhaṃ roṭikāṃ ca ānayāmi.",
+          "en": "Well done! Wash your hands and feet and come; I am bringing a cup of milk and flatbread.",
+          "grammarNote": "प्रक्षाल्य (Lyap gerund) = 'having washed'."
+        },
+        {
+          "speakerSa": "पुत्रः",
+          "speakerEn": "Son",
+          "sa": "अम्ब, किं सायं पञ्चवादने मित्रेण सह क्रीडितुं गन्तुम् अनुमतिः अस्ति?",
+          "iast": "amba, kiṃ sāyaṃ pañcavādane mitreṇa saha krīḍituṃ gantum anumatiḥ asti?",
+          "en": "Mother, may I go to play with my friend at five this evening?",
+          "grammarNote": "क्रीडितुम् ('to play') + गन्तुम् ('to go') show stacked Tumun infinitives."
+        },
+        {
+          "speakerSa": "पिता",
+          "speakerEn": "Father",
+          "sa": "आम् गच्छ, किन्तु सप्तवादनात् पूर्वं गृहं प्रत्यागच्छ। ततः मिलित्वा भोजनं कुर्मः।",
+          "iast": "ām gaccha, kintu saptavādanāt pūrvaṃ gṛhaṃ pratyāgaccha. tataḥ militvā bhojanaṃ kurmaḥ.",
+          "en": "Yes go, but come back home before seven o'clock. Then we will have dinner together.",
+          "grammarNote": "सप्तवादनात् पूर्वम् = 'before 7:00' (पूर्वम् governs Pañcamī)."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "प्रणामः अम्ब / तात",
+          "iast": "praṇāmaḥ amba / tāta",
+          "en": "Greetings Mother / Father",
+          "usage": "Respectful greeting at home"
+        },
+        {
+          "sa": "हस्तपादं प्रक्षाल्य आगच्छ",
+          "iast": "hastapādaṃ prakṣālya āgaccha",
+          "en": "Wash your hands and come",
+          "usage": "Everyday household instruction"
+        },
+        {
+          "sa": "सप्तवादनात् पूर्वम्",
+          "iast": "saptavādanāt pūrvam",
+          "en": "Before seven o'clock",
+          "usage": "Setting curfew / time limits"
+        }
+      ]
+    },
+    {
+      "id": "conv-siblings",
+      "levelNum": 2,
+      "levelLabel": "Level 02 · Beginner",
+      "title": "Chatting with Brother & Sister",
+      "sanskritTitle": "भ्रातृ-भगिनी-संवादः",
+      "setting": "Natural everyday conversation between an older sister and younger brother at home",
+      "lines": [
+        {
+          "speakerSa": "अनुजः (भ्राता)",
+          "speakerEn": "Younger Brother",
+          "sa": "भगिनि, मम लेखनी कुत्र अस्ति? त्वं दृष्टवती किम्?",
+          "iast": "bhagini, mama lekhanī kutra asti? tvaṃ dṛṣṭavatī kim?",
+          "en": "Sister, where is my pen? Have you seen it?",
+          "grammarNote": "भगिनि (vocative of भगिनी) = 'Sister!'; दृष्टवती = fem. past participle 'saw'."
+        },
+        {
+          "speakerSa": "अग्रजा (भगिनी)",
+          "speakerEn": "Older Sister",
+          "sa": "तव उत्पीठिकायाः उपरि पश्य, अनुज! तत्र स्यूतस्य पार्श्वे अस्ति।",
+          "iast": "tava utpīṭhikāyāḥ upari paśya, anuja! tatra syūtasya pārśve asti.",
+          "en": "Look on top of your desk, little brother! It is right there beside the bag.",
+          "grammarNote": "उत्पीठिकायाः उपरि = 'on the desk'; पार्श्वे = 'beside'."
+        },
+        {
+          "speakerSa": "अनुजः (भ्राता)",
+          "speakerEn": "Younger Brother",
+          "sa": "आम्, अत्रैव अस्ति! किं त्वं मम गणितप्रश्ने साहाय्यं करोषि?",
+          "iast": "ām, atraiva asti! kiṃ tvaṃ mama gaṇitapraśne sāhāyyaṃ karoṣi?",
+          "en": "Yes, here it is! Will you help me with my math problem?",
+          "grammarNote": "साहाय्यं करोषि = 'do you help?'"
+        },
+        {
+          "speakerSa": "अग्रजा (भगिनी)",
+          "speakerEn": "Older Sister",
+          "sa": "अवश्यम्! प्रथमं स्वपुस्तकानि यथास्थानं स्थापय, ततः आवां मिलित्वा पठावः।",
+          "iast": "avaśyam! prathamaṃ svapustakāni yathāsthānaṃ sthāpaya, tataḥ āvāṃ militvā paṭhāvaḥ.",
+          "en": "Of course! First put your books in their proper place, then the two of us will study together.",
+          "grammarNote": "यथास्थानम् = Avyayībhāva compound ('in the proper place')."
+        },
+        {
+          "speakerSa": "अनुजः (भ्राता)",
+          "speakerEn": "Younger Brother",
+          "sa": "धन्यवादः भगिनि! अनन्तरम् उद्याने कन्दुकेन क्रीडावः।",
+          "iast": "dhanyavādaḥ bhagini! anantaram udyāne kandukena krīḍāvaḥ.",
+          "en": "Thank you sister! Afterwards let us two play with the ball in the garden.",
+          "grammarNote": "क्रीडावः is 1st person dual ('we two play')."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "मम साहाय्यं करोषि किम्?",
+          "iast": "mama sāhāyyaṃ karoṣi kim?",
+          "en": "Will you help me?",
+          "usage": "Asking a sibling or friend for help"
+        },
+        {
+          "sa": "यथास्थानं स्थापय",
+          "iast": "yathāsthānaṃ sthāpaya",
+          "en": "Put it in its proper place",
+          "usage": "Tidying up at home"
+        }
+      ]
+    },
+    {
+      "id": "conv-relatives",
+      "levelNum": 4,
+      "levelLabel": "Level 04 · Intermediate",
+      "title": "Welcoming Visiting Relatives",
+      "sanskritTitle": "अतिथि-बन्धु-सत्कारः",
+      "setting": "Greeting visiting uncle, aunt, or grandparents at the door with traditional hospitality",
+      "lines": [
+        {
+          "speakerSa": "गृहपतिः",
+          "speakerEn": "Host",
+          "sa": "स्वागतम् मातुल! नमस्ते मातुलानि! अद्य अस्माकं गृहं पावनं जातम्।",
+          "iast": "svāgatam mātula! namaste mātulāni! adya asmākaṃ gṛhaṃ pāvanaṃ jātam.",
+          "en": "Welcome Uncle! Greetings Aunt! Today our home has been blessed by your visit.",
+          "grammarNote": "मातुलः = maternal uncle (पितृव्यः = paternal uncle); मातुलानी = aunt."
+        },
+        {
+          "speakerSa": "मातुलः",
+          "speakerEn": "Uncle",
+          "sa": "चिरं जीव! बहुभ्यः दिनेभ्यः मिलितुम् इच्छा आसीत्। सर्वे कुशलिनः खलु?",
+          "iast": "ciraṃ jīva! bahubhyaḥ dinebhyaḥ militum icchā āsīt. sarve kuśalinaḥ khalu?",
+          "en": "May you live long! For many days there was a wish to meet. Everyone is well, I trust?",
+          "grammarNote": "चिरं जीव = traditional elder's blessing ('live long')."
+        },
+        {
+          "speakerSa": "गृहपतिः",
+          "speakerEn": "Host",
+          "sa": "भवताम् आशीर्वादेन सर्वे कुशलिनः। कृपया आसन्दे उपविशन्तु। प्रथमं शीतलं जलं चायं वा आनयामि?",
+          "iast": "bhavatām āśīrvādena sarve kuśalinaḥ. kṛpayā āsande upaviśantu. prathamaṃ śītalaṃ jalaṃ cāyaṃ vā ānayāmi?",
+          "en": "By your blessings all are well. Please sit on the sofa. First shall I bring cool water or tea?",
+          "grammarNote": "आसन्दे = 'on the chair/sofa' (Saptamī)."
+        },
+        {
+          "speakerSa": "मातुलानी",
+          "speakerEn": "Aunt",
+          "sa": "प्रवासात् आगतौ स्वः, अतः प्रथमं जलम् एव पर्याप्तम्। पितामहः पितामही च कथं स्तः?",
+          "iast": "pravāsāt āgatau svaḥ, ataḥ prathamaṃ jalam eva paryāptam. pitāmahaḥ pitāmahī ca kathaṃ staḥ?",
+          "en": "We two have just arrived from the journey, so water alone is plenty first. How are Grandfather and Grandmother?",
+          "grammarNote": "आगतौ स्वः and स्तः show dual verb/participle agreement for two people."
+        },
+        {
+          "speakerSa": "गृहपतिः",
+          "speakerEn": "Host",
+          "sa": "तौ अपि स्वस्थ्यौ स्तः, अन्तःप्रकोष्ठे भवतः प्रतीक्षां कुरुतः। अद्य रात्रौ अत्रैव भोजनं कुर्वन्तु।",
+          "iast": "tau api svasthyau staḥ, antaḥprakoṣṭhe bhavataḥ pratīkṣāṃ kurutaḥ. adya rātrau atraiva bhojanaṃ kurvantu.",
+          "en": "They too are healthy and are waiting for you in the living room. Tonight please dine right here with us.",
+          "grammarNote": "प्रतीक्षां कुरुतः = 'both are waiting'."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "स्वागतम्! कृपया उपविशन्तु",
+          "iast": "svāgatam! kṛpayā upaviśantu",
+          "en": "Welcome! Please sit down",
+          "usage": "Welcoming guests & relatives"
+        },
+        {
+          "sa": "जलं चायं वा आनयामि?",
+          "iast": "jalaṃ cāyaṃ vā ānayāmi?",
+          "en": "Shall I bring water or tea?",
+          "usage": "Offering hospitality"
+        },
+        {
+          "sa": "अद्य अत्रैव भोजनं कुर्वन्तु",
+          "iast": "adya atraiva bhojanaṃ kurvantu",
+          "en": "Please have dinner here today",
+          "usage": "Warmly inviting relatives to stay"
+        }
+      ]
+    },
+    {
+      "id": "conv-restaurant",
+      "levelNum": 4,
+      "levelLabel": "Level 04 · Intermediate",
+      "title": "At a Vegetarian Eatery / Bhojanalaya",
+      "sanskritTitle": "भोजनालये संवादः",
+      "setting": "Asking what is freshly cooked, customizing spice level, and paying the bill",
+      "lines": [
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Diner",
+          "sa": "महोदय, अद्य मध्याह्नभोजने किं किं सज्जम् अस्ति?",
+          "iast": "mahodaya, adya madhyāhnabhojane kiṃ kiṃ sajjam asti?",
+          "en": "Sir, what dishes are ready for lunch today?",
+          "grammarNote": "सज्जम् अस्ति = 'is ready / prepared'; किं किम् asks for a list."
+        },
+        {
+          "speakerSa": "परिवेषकः",
+          "speakerEn": "Server",
+          "sa": "अद्य शाकाहारी थालिका सज्जा अस्ति — ओदनं, द्वे रोटिके, दालं, शाकं, दधि, मधुरं च।",
+          "iast": "adya śākāhārī thālikā sajjā asti — odanaṃ, dve roṭike, dālaṃ, śākaṃ, dadhi, madhuraṃ ca.",
+          "en": "Today the vegetarian thālī is ready — rice, two rotis, lentils, vegetable curry, yogurt, and a sweet.",
+          "grammarNote": "ओदनम् = cooked rice; दधि = yogurt/curd."
+        },
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Diner",
+          "sa": "उत्तमम्! एकां थालिकां ददातु, किन्तु मरीचिका न्यूना भवतु। उष्णं जलं च आनयतु।",
+          "iast": "uttamam! ekāṃ thālikāṃ dadātu, kintu marīcikā nyūnā bhavatu. uṣṇaṃ jalaṃ ca ānayatu.",
+          "en": "Great! Please bring one thālī, but let the chili/spice be mild. Also bring warm water.",
+          "grammarNote": "मरीचिका न्यूना = 'less chili/spice'."
+        },
+        {
+          "speakerSa": "परिवेषकः",
+          "speakerEn": "Server",
+          "sa": "अवश्यम् श्रीमन्! किं भोजनं रुचिकरम् आसीत्? अन्यत् किमपि आवश्यकं वा?",
+          "iast": "avaśyam śrīman! kiṃ bhojanaṃ rucikaram āsīt? anyat kimapi āvaśyakaṃ vā?",
+          "en": "Certainly sir! Was the meal tasty? Do you need anything else?",
+          "grammarNote": "रुचिकरम् = tasty / appetizing."
+        },
+        {
+          "speakerSa": "ग्राहकः",
+          "speakerEn": "Diner",
+          "sa": "अतीव स्वादिष्टम् आसीत्! अधुना कृपया देयकम् आनयतु।",
+          "iast": "atīva svādiṣṭam āsīt! adhunā kṛpayā deyakam ānayatu.",
+          "en": "It was very delicious! Now please bring the bill.",
+          "grammarNote": "स्वादिष्टम् = superlative 'very delicious'."
+        }
+      ],
+      "keyPhrases": [
+        {
+          "sa": "मरीचिका न्यूना भवतु",
+          "iast": "marīcikā nyūnā bhavatu",
+          "en": "Make it mild / less spicy",
+          "usage": "Customizing food orders"
+        },
+        {
+          "sa": "अतीव स्वादिष्टम् आसीत्",
+          "iast": "atīva svādiṣṭam āsīt",
+          "en": "It was very delicious",
+          "usage": "Complimenting a meal"
         }
       ]
     }
