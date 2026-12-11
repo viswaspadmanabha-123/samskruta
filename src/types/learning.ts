@@ -193,6 +193,30 @@ export interface ShikshaData {
   quiz: Array<{question: string; options: string[]; answer: number; explanation: string}>;
 }
 
+export interface Stage10Category {
+  id: string;
+  name: string;
+  suffix: string;
+  description: string;
+}
+
+export interface Stage10RootEntry {
+  id: string;
+  dhatu: string;
+  meaning: string;
+  class: string;
+  present: string;
+  forms: Record<
+    string,
+    {
+      form: string;
+      base: string;
+      gloss: string;
+      analysis: string;
+    }
+  >;
+}
+
 export interface GrammarReferenceBundle {
   paradigms: {
     nouns: NounParadigm[];
@@ -203,6 +227,13 @@ export interface GrammarReferenceBundle {
   sentenceLab: {
     title: string;
     examples: SentenceLabExample[];
+  };
+  stage10?: {
+    title: string;
+    title_sa: string;
+    note: string;
+    categories: Stage10Category[];
+    roots: Stage10RootEntry[];
   };
   sentenceConstruction: {
     title: string;

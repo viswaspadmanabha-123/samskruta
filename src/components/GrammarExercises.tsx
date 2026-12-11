@@ -834,6 +834,98 @@ export default function GrammarExercises({
               </div>
             )}
           </section>
+
+          {/* Verbal Roots & Derivatives (Dhātu & Kṛdanta) */}
+          {grammarBundle.stage10 && grammarBundle.stage10.roots.length > 0 && (
+            <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-5">
+              <div className="space-y-1.5">
+                <p className="text-xs font-medium text-[#78716C] dark:text-[#A4A097]">
+                  Dhātu &amp; Kṛdanta · {grammarBundle.stage10.title_sa}
+                </p>
+                <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                  Root Words &amp; Derivatives
+                </h2>
+                <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA] leading-relaxed">
+                  Identify a Sanskrit word&apos;s root by stripping any leading prefix (<span className="font-devanagari">उपसर्गः</span> like <span className="font-devanagari">प्र-, आ-, उप-, अनु-</span>) and trailing suffix (<span className="font-devanagari">प्रत्ययः</span> like <span className="font-devanagari">-तः, -त्वा, -तुम्, -अन्</span>) to recover the core <span className="font-devanagari">धातुः</span>. Full lessons on identifying roots and derivatives are covered in Learn → Level 04 and Level 05.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                {grammarBundle.stage10.categories.map((cat) => (
+                  <div
+                    key={cat.id}
+                    className="p-3.5 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1"
+                  >
+                    <p className="font-devanagari text-sm font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
+                      {cat.name}
+                    </p>
+                    <p className="text-xs text-[#57534E] dark:text-[#B8B3AA] leading-relaxed">
+                      {cat.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="overflow-x-auto rounded-xl border border-[#E6E1D6] dark:border-white/[0.08]">
+                <table className="w-full text-left text-xs sm:text-sm border-collapse">
+                  <thead>
+                    <tr className="bg-[#F6F4EF] dark:bg-[#111317] border-b border-[#E6E1D6] dark:border-white/[0.08]">
+                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                        धातुः (Root)
+                      </th>
+                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                        Present Stem
+                      </th>
+                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                        क्त (Past Part.)
+                      </th>
+                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                        क्त्वा (Having…)
+                      </th>
+                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                        तुमुन् (To…)
+                      </th>
+                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                        शतृ (Doing…)
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#E6E1D6]/70 dark:divide-white/[0.06]">
+                    {grammarBundle.stage10.roots.map((root) => (
+                      <tr key={root.id} className="hover:bg-[#FAF9F6] dark:hover:bg-[#1B1E24]">
+                        <td className="px-3 py-2.5 whitespace-nowrap">
+                          <span className="font-devanagari text-base font-medium text-[#1E3A8A] dark:text-[#93B4FF]">
+                            √{root.dhatu}
+                          </span>
+                          <span className="block text-[11px] text-[#78716C] dark:text-[#A4A097]">
+                            {root.meaning}
+                          </span>
+                        </td>
+                        <td className="px-3 py-2.5 font-devanagari text-sm text-[#57534E] dark:text-[#B8B3AA] whitespace-nowrap">
+                          {root.present}
+                        </td>
+                        {(['kta', 'ktva', 'tumun', 'satṛ'] as const).map((k) => {
+                          const entry = root.forms[k];
+                          return (
+                            <td key={k} className="px-3 py-2.5 whitespace-nowrap">
+                              <span className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9]">
+                                {entry?.form ?? '—'}
+                              </span>
+                              {entry?.gloss && (
+                                <span className="block text-[11px] text-[#78716C] dark:text-[#A4A097]">
+                                  {entry.gloss}
+                                </span>
+                              )}
+                            </td>
+                          );
+                        })}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          )}
         </div>
       )}
     </div>

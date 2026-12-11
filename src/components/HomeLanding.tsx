@@ -1,5 +1,6 @@
 import React, {useMemo} from 'react';
 import {BookOpen, GraduationCap, Layers, Sparkles, Trophy} from 'lucide-react';
+import {groupCorpusTexts} from '../data/corpusOrder';
 import type {ScriptureText} from '../types/sanskrit';
 
 interface HomeLandingProps {
@@ -10,66 +11,6 @@ interface HomeLandingProps {
   totalFlashcards: number;
 }
 
-interface CategoryGroupConfig {
-  category: string;
-  heading: string;
-  levelHint: string;
-  textOrder: string[];
-}
-
-const ORDERED_CATEGORY_GROUPS: CategoryGroupConfig[] = [
-  {
-    category: 'Fables & Stories / Niti Shastra',
-    heading: '01. Stories & Fables',
-    levelHint: 'Beginner-Friendly · Clear narrative prose & moral verses',
-    textOrder: ['hitopadesha', 'panchatantra'],
-  },
-  {
-    category: 'Itihāsa / Gītā',
-    heading: '02. Itihāsa & Bhagavad Gītā',
-    levelHint: 'Beginner–Intermediate · Accessible classical Anuṣṭubh verse',
-    textOrder: ['bhagavad_gita'],
-  },
-  {
-    category: 'Stotra',
-    heading: '03. Devotional Stotras',
-    levelHint: 'Intermediate · Compound-rich epithets & meters',
-    textOrder: ['vishnu_sahasranama'],
-  },
-  {
-    category: 'Advaita',
-    heading: '04. Advaita Philosophical Works',
-    levelHint: 'Intermediate–Advanced · Direct non-dual dialogue & kārikās',
-    textOrder: ['ashtavakra', 'mandukya_karika'],
-  },
-  {
-    category: 'Upaniṣad',
-    heading: '05. Principal Upaniṣads',
-    levelHint: 'Advanced · Ordered from concise mantras to full philosophical debates',
-    textOrder: [
-      'isha',
-      'kena',
-      'katha',
-      'mundaka',
-      'mandukya',
-      'prashna',
-      'taittiriya',
-      'aitareya',
-      'shvetashvatara',
-      'kaushitaki',
-      'maitrayani',
-      'chandogya',
-      'brihadaranyaka',
-    ],
-  },
-  {
-    category: 'Veda (Yajurveda)',
-    heading: '06. Vedic Mantras (Sasvara)',
-    levelHint: 'Advanced · Archaic Vedic Sanskrit with traditional Svara accents',
-    textOrder: ['rudram_namakam', 'rudram_chamakam'],
-  },
-];
-
 export default function HomeLanding({
   texts,
   onSelectView,
@@ -77,31 +18,7 @@ export default function HomeLanding({
   completedModuleCount,
   totalFlashcards,
 }: HomeLandingProps) {
-  const groupedSections = useMemo(() => {
-    const knownCategories = new Set(ORDERED_CATEGORY_GROUPS.map((g) => g.category));
-    const sections = ORDERED_CATEGORY_GROUPS.map((group) => {
-      const orderMap = new Map(group.textOrder.map((id, idx) => [id, idx]));
-      const items = texts
-        .filter((t) => t.category === group.category)
-        .sort((a, b) => (orderMap.get(a.id) ?? 999) - (orderMap.get(b.id) ?? 999));
-      return {
-        ...group,
-        items,
-      };
-    }).filter((g) => g.items.length > 0);
-
-    const otherItems = texts.filter((t) => !knownCategories.has(t.category));
-    if (otherItems.length > 0) {
-      sections.push({
-        category: 'Other',
-        heading: 'Additional Classical Works',
-        levelHint: 'Supplementary library texts',
-        textOrder: [],
-        items: otherItems,
-      });
-    }
-    return sections;
-  }, [texts]);
+  const groupedSections = useMemo(() => groupCorpusTexts(texts), [texts]);
 
   return (
     <div className="space-y-10 py-2">

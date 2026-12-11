@@ -16,6 +16,7 @@ import {
   X,
 } from 'lucide-react';
 import {stripVedicAccents} from '../data/corpus';
+import {sortCorpusTexts} from '../data/corpusOrder';
 import type {
   FlashcardItem,
   ScriptDisplayMode,
@@ -140,19 +141,21 @@ export default function ScriptureReader({
   }, [selectedTextId]);
 
   const filteredCatalogTexts = useMemo(() => {
-    if (corpusGroup === 'all') return texts;
-    if (corpusGroup === 'upanishads') return texts.filter((t) => t.category === 'Upaniṣad');
-    if (corpusGroup === 'gita-advaita') {
-      return texts.filter((t) => t.category === 'Itihāsa / Gītā' || t.category === 'Advaita');
-    }
-    if (corpusGroup === 'veda-stotra') {
-      return texts.filter((t) => t.category === 'Veda (Yajurveda)' || t.category === 'Stotra');
-    }
-    return texts.filter(
-      (t) =>
-        t.category === 'Fables & Stories / Niti Shastra' ||
-        t.category === 'Classical Prose & Kathā',
-    );
+    const subset =
+      corpusGroup === 'all'
+        ? texts
+        : corpusGroup === 'upanishads'
+          ? texts.filter((t) => t.category === 'Upaniṣad')
+          : corpusGroup === 'gita-advaita'
+            ? texts.filter((t) => t.category === 'Itihāsa / Gītā' || t.category === 'Advaita')
+            : corpusGroup === 'veda-stotra'
+              ? texts.filter((t) => t.category === 'Veda (Yajurveda)' || t.category === 'Stotra')
+              : texts.filter(
+                  (t) =>
+                    t.category === 'Fables & Stories / Niti Shastra' ||
+                    t.category === 'Classical Prose & Kathā',
+                );
+    return sortCorpusTexts(subset);
   }, [texts, corpusGroup]);
 
   const availableChapters = useMemo(() => {
@@ -928,10 +931,10 @@ export default function ScriptureReader({
               {(
                 [
                   ['all', `All (${texts.length})`],
-                  ['upanishads', 'Upaniṣads'],
+                  ['stories-prose', 'Stories & Fables'],
                   ['gita-advaita', 'Gītā & Advaita'],
                   ['veda-stotra', 'Veda & Stotra'],
-                  ['stories-prose', 'Stories & Fables'],
+                  ['upanishads', 'Upaniṣads'],
                 ] as const
               ).map(([groupId, label]) => (
                 <button
