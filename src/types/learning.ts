@@ -326,7 +326,7 @@ export interface WordBankPack {
   id: string;
   title: string;
   sanskritTitle: string;
-  group: 'everyday' | 'lessons';
+  group: 'everyday' | 'classical';
   description: string;
   words: WordBankEntry[];
 }

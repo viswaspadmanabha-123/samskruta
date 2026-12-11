@@ -14,7 +14,6 @@ import {
 import {fetchVocabularyBank} from '../data/learningLoader';
 import type {WordBankBundle, WordBankEntry, WordBankPack} from '../types/learning';
 import type {FlashcardItem} from '../types/sanskrit';
-import HighlightedSelect from './HighlightedSelect';
 
 interface WordBankProps {
   flashcards: FlashcardItem[];
@@ -23,7 +22,7 @@ interface WordBankProps {
   onOpenFlashcards: () => void;
 }
 
-type PackGroupFilter = 'all' | 'everyday' | 'lessons';
+type PackGroupFilter = 'all' | 'everyday' | 'classical';
 
 const WORDS_PER_PAGE = 24;
 
@@ -174,6 +173,9 @@ export default function WordBank({
     );
   }
 
+  const everydayCount = bundle.packs.filter((p) => p.group === 'everyday').length;
+  const classicalCount = bundle.packs.filter((p) => p.group === 'classical').length;
+
   return (
     <div className="space-y-6">
       {/* Header */}
@@ -181,7 +183,7 @@ export default function WordBank({
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="space-y-1">
             <p className="text-xs font-medium text-[#78716C] dark:text-[#A4A097] tabular-nums">
-              {bundle.packs.length} thematic &amp; lesson packs · {bundle.distinctWords} distinct words
+              {bundle.packs.length} themed packs · {bundle.distinctWords} distinct words
             </p>
             <h1 className="font-display text-2xl sm:text-3xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
               Word Bank{' '}
@@ -242,68 +244,44 @@ export default function WordBank({
           </div>
         )}
 
-        {/* Filter Bar: Group + Pack Picker + Search */}
+        {/* Group Filter + Search */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-3 border-t border-[#E6E1D6]/80 dark:border-white/[0.08]">
-          <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl">
-              {(
-                [
-                  ['all', 'All Packs'],
-                  ['everyday', 'Everyday Themes'],
-                  ['lessons', 'All Lesson Words'],
-                ] as const
-              ).map(([gId, label]) => (
-                <button
-                  key={gId}
-                  type="button"
-                  onClick={() => {
-                    setGroupFilter(gId);
-                    setPage(1);
-                    setPackAddedBanner(null);
-                    const first =
-                      gId === 'all'
-                        ? bundle.packs[0]
-                        : bundle.packs.find((p) => p.group === gId);
-                    if (first) {
-                      setSelectedPackId(first.id);
-                      if (first.words[0]) setSelectedWord(first.words[0]);
-                    }
-                  }}
-                  className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap ${
-                    groupFilter === gId
-                      ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
-                      : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
-                  }`}
-                >
-                  {label}
-                </button>
-              ))}
-            </div>
-
-            {!searchQuery.trim() && visiblePacks.length > 0 && (
-              <div className="w-full sm:w-72">
-                <HighlightedSelect
-                  value={activePack?.id ?? visiblePacks[0].id}
-                  onChange={(nextId) => {
-                    setSelectedPackId(nextId);
-                    setPage(1);
-                    setPackAddedBanner(null);
-                    const found = visiblePacks.find((p) => p.id === nextId);
-                    if (found?.words[0]) setSelectedWord(found.words[0]);
-                  }}
-                  ariaLabel="Select vocabulary pack"
-                >
-                  {visiblePacks.map((p) => (
-                    <option key={p.id} value={p.id}>
-                      {p.title} · {p.sanskritTitle} ({p.words.length})
-                    </option>
-                  ))}
-                </HighlightedSelect>
-              </div>
-            )}
+          <div className="inline-flex p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl self-start">
+            {(
+              [
+                ['all', `All Packs (${bundle.packs.length})`],
+                ['everyday', `Everyday Themes (${everydayCount})`],
+                ['classical', `Classical Texts (${classicalCount})`],
+              ] as const
+            ).map(([gId, label]) => (
+              <button
+                key={gId}
+                type="button"
+                onClick={() => {
+                  setGroupFilter(gId);
+                  setPage(1);
+                  setPackAddedBanner(null);
+                  const first =
+                    gId === 'all'
+                      ? bundle.packs[0]
+                      : bundle.packs.find((p) => p.group === gId);
+                  if (first) {
+                    setSelectedPackId(first.id);
+                    if (first.words[0]) setSelectedWord(first.words[0]);
+                  }
+                }}
+                className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap tabular-nums ${
+                  groupFilter === gId
+                    ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
+                    : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
           </div>
 
-          <div className="relative w-full md:w-72">
+          <div className="relative w-full md:w-80">
             <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-[#78716C] dark:text-[#8C877E]" />
             <input
               type="search"
@@ -318,6 +296,44 @@ export default function WordBank({
             />
           </div>
         </div>
+
+        {/* Visible Themed Pack Browser */}
+        {!searchQuery.trim() && visiblePacks.length > 0 && (
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 pt-1">
+            {visiblePacks.map((p) => {
+              const isSelected = activePack?.id === p.id;
+              return (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => {
+                    setSelectedPackId(p.id);
+                    setPage(1);
+                    setPackAddedBanner(null);
+                    if (p.words[0]) setSelectedWord(p.words[0]);
+                  }}
+                  className={`text-left px-3 py-2.5 rounded-xl border transition-colors ${
+                    isSelected
+                      ? 'bg-[#EEF2FA] dark:bg-[#1A243B] border-[#1E3A8A] dark:border-[#6B96FF]'
+                      : 'bg-[#FAF9F6] dark:bg-[#111317] border-[#E6E1D6] dark:border-white/[0.08] hover:border-[#1E3A8A]/50 dark:hover:border-[#6B96FF]/50'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-1.5">
+                    <span className="text-xs font-semibold text-[#1C1917] dark:text-[#F2EFE9] truncate">
+                      {p.title}
+                    </span>
+                    <span className="text-[11px] font-medium text-[#1E3A8A] dark:text-[#8FB0FF] tabular-nums shrink-0">
+                      {p.words.length}
+                    </span>
+                  </div>
+                  <p className="font-devanagari text-[11px] text-[#78716C] dark:text-[#A4A097] truncate mt-0.5">
+                    {p.sanskritTitle}
+                  </p>
+                </button>
+              );
+            })}
+          </div>
+        )}
       </section>
 
       {/* Main Content: Word Grid + Śabda-Vimarśa Word Explorer */}

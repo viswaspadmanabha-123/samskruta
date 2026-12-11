@@ -420,9 +420,9 @@ export default function App() {
               [
                 ['home', 'Home'],
                 ['learn', 'Learn'],
-                ['grammar', 'Grammar'],
                 ['reader', 'Read Texts'],
                 ['wordbank', 'Word Bank'],
+                ['grammar', 'Grammar'],
                 ['flashcards', 'Flashcards'],
               ] as const
             ).map(([view, label]) => {

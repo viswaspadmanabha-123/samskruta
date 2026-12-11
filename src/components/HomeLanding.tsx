@@ -91,21 +91,7 @@ export default function HomeLanding({
           </div>
           <h3 className="font-display font-semibold text-base text-[#1C1917] dark:text-[#F2EFE9]">Learn</h3>
           <p className="text-xs text-[#57534E] dark:text-[#A4A097] mt-1 leading-relaxed">
-            Step-by-step curriculum from alphabet to classical prose and conversational Sanskrit.
-          </p>
-        </button>
-
-        <button
-          type="button"
-          onClick={() => onSelectView('grammar')}
-          className="text-left bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/10 rounded-2xl p-5 hover:border-[#1E3A8A] dark:hover:border-[#4F7DF3] transition-all group"
-        >
-          <div className="w-10 h-10 rounded-xl bg-purple-500/10 dark:bg-purple-400/10 text-purple-600 dark:text-purple-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
-            <Trophy className="w-5 h-5" />
-          </div>
-          <h3 className="font-display font-semibold text-base text-[#1C1917] dark:text-[#F2EFE9]">Grammar</h3>
-          <p className="text-xs text-[#57534E] dark:text-[#A4A097] mt-1 leading-relaxed">
-            Drills for sandhi and samāsa, plus 10-lakāra verb tables, declensions, and kṛdantas.
+            Beginner start: step-by-step curriculum uniting grammar, vocabulary, and conversation.
           </p>
         </button>
 
@@ -119,7 +105,7 @@ export default function HomeLanding({
           </div>
           <h3 className="font-display font-semibold text-base text-[#1C1917] dark:text-[#F2EFE9]">Read Texts</h3>
           <p className="text-xs text-[#57534E] dark:text-[#A4A097] mt-1 leading-relaxed">
-            Read fables, Kāvya, Bhagavad Gītā, and Upaniṣads with word-by-word parsing.
+            Reader hub: fables, Kāvya, Bhagavad Gītā, and Upaniṣads with word-by-word parsing.
           </p>
         </button>
 
@@ -133,7 +119,21 @@ export default function HomeLanding({
           </div>
           <h3 className="font-display font-semibold text-base text-[#1C1917] dark:text-[#F2EFE9]">Word Bank</h3>
           <p className="text-xs text-[#57534E] dark:text-[#A4A097] mt-1 leading-relaxed">
-            Explore everyday themes and all lesson words with roots, stems, and 1-click deck packs.
+            Themed vocabulary packs spanning everyday Sanskrit and classical texts with roots and stems.
+          </p>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => onSelectView('grammar')}
+          className="text-left bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/10 rounded-2xl p-5 hover:border-[#1E3A8A] dark:hover:border-[#4F7DF3] transition-all group"
+        >
+          <div className="w-10 h-10 rounded-xl bg-purple-500/10 dark:bg-purple-400/10 text-purple-600 dark:text-purple-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <Trophy className="w-5 h-5" />
+          </div>
+          <h3 className="font-display font-semibold text-base text-[#1C1917] dark:text-[#F2EFE9]">Grammar</h3>
+          <p className="text-xs text-[#57534E] dark:text-[#A4A097] mt-1 leading-relaxed">
+            Companion drills for sandhi and samāsa, plus 10-lakāra verb tables and declensions.
           </p>
         </button>
 
