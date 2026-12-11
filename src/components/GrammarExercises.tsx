@@ -587,16 +587,16 @@ export default function GrammarExercises({
                       <tbody className="divide-y divide-[#E6E1D6]/70 dark:divide-white/[0.06]">
                         {activeNoun.forms.map(([vibh, sg, du, pl], idx) => (
                           <tr key={idx} className="hover:bg-[#FAF9F6] dark:hover:bg-[#1B1E24]">
-                            <td className="px-3 py-2 font-devanagari text-xs font-medium text-[#78716C] dark:text-[#A4A097] whitespace-nowrap">
+                            <td className="px-2.5 sm:px-3 py-2 font-devanagari text-xs font-medium text-[#78716C] dark:text-[#A4A097] align-top">
                               {vibh}
                             </td>
-                            <td className="px-3 py-2 font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap">
+                            <td className="px-2.5 sm:px-3 py-2 font-devanagari text-sm sm:text-base text-[#1C1917] dark:text-[#F2EFE9] break-words align-top">
                               {sg}
                             </td>
-                            <td className="px-3 py-2 font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap">
+                            <td className="px-2.5 sm:px-3 py-2 font-devanagari text-sm sm:text-base text-[#1C1917] dark:text-[#F2EFE9] break-words align-top">
                               {du}
                             </td>
-                            <td className="px-3 py-2 font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap">
+                            <td className="px-2.5 sm:px-3 py-2 font-devanagari text-sm sm:text-base text-[#1C1917] dark:text-[#F2EFE9] break-words align-top">
                               {pl}
                             </td>
                           </tr>
@@ -687,16 +687,16 @@ export default function GrammarExercises({
                       <tbody className="divide-y divide-[#E6E1D6]/70 dark:divide-white/[0.06]">
                         {activeVerbRows.map(([person, sg, du, pl], idx) => (
                           <tr key={idx} className="hover:bg-[#FAF9F6] dark:hover:bg-[#1B1E24]">
-                            <td className="px-3 py-2 font-devanagari text-xs font-medium text-[#78716C] dark:text-[#A4A097] whitespace-nowrap">
+                            <td className="px-2.5 sm:px-3 py-2 font-devanagari text-xs font-medium text-[#78716C] dark:text-[#A4A097] align-top">
                               {person}
                             </td>
-                            <td className="px-3 py-2 font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap">
+                            <td className="px-2.5 sm:px-3 py-2 font-devanagari text-sm sm:text-base text-[#1C1917] dark:text-[#F2EFE9] break-words align-top">
                               {sg}
                             </td>
-                            <td className="px-3 py-2 font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap">
+                            <td className="px-2.5 sm:px-3 py-2 font-devanagari text-sm sm:text-base text-[#1C1917] dark:text-[#F2EFE9] break-words align-top">
                               {du}
                             </td>
-                            <td className="px-3 py-2 font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap">
+                            <td className="px-2.5 sm:px-3 py-2 font-devanagari text-sm sm:text-base text-[#1C1917] dark:text-[#F2EFE9] break-words align-top">
                               {pl}
                             </td>
                           </tr>
@@ -867,52 +867,52 @@ export default function GrammarExercises({
               </div>
 
               <div className="overflow-x-auto rounded-xl border border-[#E6E1D6] dark:border-white/[0.08]">
-                <table className="w-full text-left text-xs sm:text-sm border-collapse">
+                <table className="w-full text-left text-xs sm:text-sm border-collapse table-auto">
                   <thead>
                     <tr className="bg-[#F6F4EF] dark:bg-[#111317] border-b border-[#E6E1D6] dark:border-white/[0.08]">
-                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      <th className="px-3 py-2.5 font-semibold text-[#1C1917] dark:text-[#F2EFE9] w-[13%]">
                         धातुः (Root)
                       </th>
-                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      <th className="px-3 py-2.5 font-semibold text-[#1C1917] dark:text-[#F2EFE9] w-[15%]">
                         Present Stem
                       </th>
-                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      <th className="px-3 py-2.5 font-semibold text-[#1C1917] dark:text-[#F2EFE9] w-[18%]">
                         क्त (Past Part.)
                       </th>
-                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      <th className="px-3 py-2.5 font-semibold text-[#1C1917] dark:text-[#F2EFE9] w-[18%]">
                         क्त्वा (Having…)
                       </th>
-                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      <th className="px-3 py-2.5 font-semibold text-[#1C1917] dark:text-[#F2EFE9] w-[18%]">
                         तुमुन् (To…)
                       </th>
-                      <th className="px-3 py-2 font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      <th className="px-3 py-2.5 font-semibold text-[#1C1917] dark:text-[#F2EFE9] w-[18%]">
                         शतृ (Doing…)
                       </th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#E6E1D6]/70 dark:divide-white/[0.06]">
                     {grammarBundle.stage10.roots.map((root) => (
-                      <tr key={root.id} className="hover:bg-[#FAF9F6] dark:hover:bg-[#1B1E24]">
-                        <td className="px-3 py-2.5 whitespace-nowrap">
-                          <span className="font-devanagari text-base font-medium text-[#1E3A8A] dark:text-[#93B4FF]">
+                      <tr key={root.id} className="hover:bg-[#FAF9F6] dark:hover:bg-[#1B1E24] align-top">
+                        <td className="px-3 py-2.5">
+                          <span className="font-devanagari text-base font-medium text-[#1E3A8A] dark:text-[#93B4FF] whitespace-nowrap">
                             √{root.dhatu}
                           </span>
-                          <span className="block text-[11px] text-[#78716C] dark:text-[#A4A097]">
+                          <span className="block text-[11px] leading-snug text-[#78716C] dark:text-[#A4A097]">
                             {root.meaning}
                           </span>
                         </td>
-                        <td className="px-3 py-2.5 font-devanagari text-sm text-[#57534E] dark:text-[#B8B3AA] whitespace-nowrap">
+                        <td className="px-3 py-2.5 font-devanagari text-sm text-[#57534E] dark:text-[#B8B3AA] leading-snug">
                           {root.present}
                         </td>
                         {(['kta', 'ktva', 'tumun', 'satṛ'] as const).map((k) => {
                           const entry = root.forms[k];
                           return (
-                            <td key={k} className="px-3 py-2.5 whitespace-nowrap">
-                              <span className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9]">
+                            <td key={k} className="px-3 py-2.5">
+                              <span className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] whitespace-nowrap">
                                 {entry?.form ?? '—'}
                               </span>
                               {entry?.gloss && (
-                                <span className="block text-[11px] text-[#78716C] dark:text-[#A4A097]">
+                                <span className="block text-[11px] leading-snug text-[#78716C] dark:text-[#A4A097] mt-0.5">
                                   {entry.gloss}
                                 </span>
                               )}

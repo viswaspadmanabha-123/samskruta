@@ -5,10 +5,11 @@ import GrammarExercises from './components/GrammarExercises';
 import HomeLanding from './components/HomeLanding';
 import LearningPath from './components/LearningPath';
 import ScriptureReader from './components/ScriptureReader';
+import WordBank from './components/WordBank';
 import {CORPUS_TEXTS} from './data/corpus';
 import {fetchCorpusCatalog, fetchScriptureText} from './data/corpusLoader';
 import {INITIAL_GRAMMAR_QUESTIONS, SEED_FLASHCARDS} from './data/exercises';
-import type {VocabWord} from './types/learning';
+import type {VocabWord, WordBankEntry} from './types/learning';
 import type {
   DifficultyLevel,
   ExerciseTopic,
@@ -20,7 +21,7 @@ import type {
   WordBreakdown,
 } from './types/sanskrit';
 
-type ActiveView = 'home' | 'reader' | 'learn' | 'flashcards' | 'grammar';
+type ActiveView = 'home' | 'learn' | 'grammar' | 'reader' | 'wordbank' | 'flashcards';
 
 const STORAGE_KEYS = {
   theme: 'vakya_theme_v1',
@@ -323,6 +324,49 @@ export default function App() {
     });
   };
 
+  const toFlashcardFromWordBank = (entry: WordBankEntry): FlashcardItem => ({
+    id: `fc-wb-${entry.id}-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`,
+    devanagari: entry.word,
+    iast: entry.iast,
+    rootOrStem: entry.rootOrStem,
+    grammarTag: entry.analysis || entry.genderOrClass,
+    meaning: entry.meaning,
+    sourceRef: entry.source,
+    exampleLine: entry.example?.sa,
+    intervalDays: 0,
+    easeFactor: 2.5,
+    repetitions: 0,
+    dueAt: Date.now(),
+  });
+
+  const handleAddWordBankCard = (entry: WordBankEntry) => {
+    setFlashcards((prev) => {
+      if (prev.some((fc) => fc.devanagari.trim() === entry.word.trim())) {
+        return prev;
+      }
+      return [toFlashcardFromWordBank(entry), ...prev];
+    });
+  };
+
+  const handleAddWordBankPack = (entries: WordBankEntry[]): number => {
+    const existing = new Set(flashcards.map((fc) => fc.devanagari.trim()));
+    const fresh: FlashcardItem[] = [];
+    for (const entry of entries) {
+      const key = entry.word.trim();
+      if (!key || existing.has(key)) continue;
+      existing.add(key);
+      fresh.push(toFlashcardFromWordBank(entry));
+    }
+    if (fresh.length > 0) {
+      setFlashcards((prev) => {
+        const current = new Set(prev.map((fc) => fc.devanagari.trim()));
+        const uniqueFresh = fresh.filter((c) => !current.has(c.devanagari.trim()));
+        return uniqueFresh.length > 0 ? [...uniqueFresh, ...prev] : prev;
+      });
+    }
+    return fresh.length;
+  };
+
   const handleAddCustomVerse = (textId: string, verse: VerseEntry) => {
     setCustomVersesByText((prev) => ({
       ...prev,
@@ -367,18 +411,19 @@ export default function App() {
             </span>
           </button>
 
-          {/* Zone 2: 5 concise single-line text links */}
+          {/* Zone 2: Primary workspace navigation */}
           <nav
             aria-label="Primary workspace navigation"
-            className="flex items-center gap-2 sm:gap-7"
+            className="flex items-center gap-3 sm:gap-6 overflow-x-auto no-scrollbar min-w-0"
           >
             {(
               [
                 ['home', 'Home'],
-                ['reader', 'Reader'],
                 ['learn', 'Learn'],
-                ['flashcards', 'Flashcards'],
                 ['grammar', 'Grammar'],
+                ['reader', 'Read Texts'],
+                ['wordbank', 'Word Bank'],
+                ['flashcards', 'Flashcards'],
               ] as const
             ).map(([view, label]) => {
               const isActive = activeView === view;
@@ -631,15 +676,6 @@ export default function App() {
           />
         )}
 
-        {activeView === 'flashcards' && (
-          <FlashcardsDeck
-            cards={flashcards}
-            onRateCard={handleRateCard}
-            onAddCustomCard={handleAddCustomCard}
-            onDeleteCard={handleDeleteCard}
-          />
-        )}
-
         {activeView === 'grammar' && (
           <GrammarExercises
             questions={allQuestions}
@@ -649,6 +685,27 @@ export default function App() {
             stats={grammarStats}
             onRecordAnswer={handleRecordAnswer}
             initialFilter={grammarFilterSeed}
+          />
+        )}
+
+        {activeView === 'wordbank' && (
+          <WordBank
+            flashcards={flashcards}
+            onAddWordBankCard={handleAddWordBankCard}
+            onAddWordBankPack={handleAddWordBankPack}
+            onOpenFlashcards={() => {
+              setActiveView('flashcards');
+              window.scrollTo({top: 0, behavior: 'smooth'});
+            }}
+          />
+        )}
+
+        {activeView === 'flashcards' && (
+          <FlashcardsDeck
+            cards={flashcards}
+            onRateCard={handleRateCard}
+            onAddCustomCard={handleAddCustomCard}
+            onDeleteCard={handleDeleteCard}
           />
         )}
       </main>

@@ -301,3 +301,43 @@ export interface CommunicationPack {
   letters: CorrespondenceTemplate[];
 }
 
+export interface WordBankExample {
+  sa: string;
+  iast: string;
+  en: string;
+}
+
+export interface WordBankEntry {
+  id: string;
+  word: string;
+  iast: string;
+  rootOrStem: string;
+  padavibhaga: string;
+  genderOrClass: string;
+  analysis: string;
+  meaning: string;
+  morphology?: string;
+  relatedForms?: string[];
+  example?: WordBankExample | null;
+  source: string;
+}
+
+export interface WordBankPack {
+  id: string;
+  title: string;
+  sanskritTitle: string;
+  group: 'everyday' | 'lessons';
+  description: string;
+  words: WordBankEntry[];
+}
+
+export interface WordBankBundle {
+  title: string;
+  sanskritTitle: string;
+  description: string;
+  totalEntries: number;
+  distinctWords: number;
+  packs: WordBankPack[];
+}
+
+

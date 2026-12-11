@@ -113,7 +113,7 @@ export default function FlashcardsDeck({
             Interactive Sanskrit Flashcards
           </h1>
           <p className="font-reading text-sm text-[#57534E] dark:text-[#B8B3AA]">
-            Spaced-repetition study deck synced with words saved from the Scripture Reader.
+            Spaced-repetition study deck synced with words saved from Read Texts and Word Bank.
           </p>
         </div>
 

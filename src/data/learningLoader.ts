@@ -4,6 +4,7 @@ import type {
   GrammarReferenceBundle,
   LearningExercise,
   LearningLevelData,
+  WordBankBundle,
 } from '../types/learning';
 
 let indexCache: CurriculumIndex | null = null;
@@ -11,6 +12,7 @@ const levelCache = new Map<number, LearningLevelData>();
 let grammarBundleCache: GrammarReferenceBundle | null = null;
 let allExercisesCache: LearningExercise[] | null = null;
 let commPackCache: CommunicationPack | null = null;
+let wordBankCache: WordBankBundle | null = null;
 
 function looksLikeHtml(body: string, contentType: string | null): boolean {
   if (contentType && contentType.toLowerCase().includes('text/html')) {
@@ -99,3 +101,14 @@ export async function fetchCommunicationPack(): Promise<CommunicationPack> {
   commPackCache = data;
   return data;
 }
+
+export async function fetchVocabularyBank(): Promise<WordBankBundle> {
+  if (wordBankCache) return wordBankCache;
+  const data = await fetchJsonSafe<WordBankBundle>(
+    '/data/learning/vocabulary-bank.json',
+    'Sanskrit word bank',
+  );
+  wordBankCache = data;
+  return data;
+}
+

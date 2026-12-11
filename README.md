@@ -9,14 +9,15 @@ This guide explains how every section of the app works, which files to edit, whi
 ```text
 public/data/
   corpus/
-    catalog.json                 # Master index of all texts (shown on Home & Reader)
+    catalog.json                 # Master index of all texts (shown on Home & Read Texts)
     <text_id>.json               # Individual text + verses (lazy-loaded on selection)
   learning/
     curriculum-index.json        # Level 01–10 metadata, lesson/exercise counts & reading recs
     levels/level-01.json..10.json# Lessons, exercises & starter vocabulary per level
     all-exercises.json           # Combined exercise bank used in Grammar Drills
-    grammar-bundle.json          # Noun/Verb tables, Vyākaraṇa reference, Dhātu & Kṛdanta table
+    grammar-bundle.json          # Noun/Verb tables (all 10 lakāras), Vyākaraṇa reference & Kṛdanta
     communication-pack.json      # Conversational Sanskrit dialogues & letters
+    vocabulary-bank.json         # Word Bank (शब्दकोशः): everyday themes + all distinct lesson words
 scripts/
   import_sanskrit_text.py        # Convert .txt -> corpus/<id>.json & update catalog.json
   translate_corpus_text.py       # Batch-translate verses (and Anvaya) via Gemini API
@@ -25,14 +26,15 @@ src/
   App.tsx                        # Top navigation shell, theme toggle, Display preferences
   index.css                      # Tailwind theme, colors, fonts & Devanāgarī typography
   types/sanskrit.ts              # ScriptureText, VerseEntry & category types
-  types/learning.ts              # Curriculum, grammar & dialogue types
-  data/corpusOrder.ts            # Home & Reader category ordering (simplest -> advanced)
+  types/learning.ts              # Curriculum, grammar, dialogue & Word Bank types
+  data/corpusOrder.ts            # Home & Read Texts category ordering (simplest -> advanced)
   data/exercises.ts              # Built-in scripture grammar drills & seed flashcards
   components/HomeLanding.tsx     # Home page layout & categorized directory
-  components/ScriptureReader.tsx # Reader UI, Word Inspector, Commentaries & Kāraka wheel
+  components/ScriptureReader.tsx # Read Texts UI, Word Inspector, Commentaries & Kāraka wheel
   components/GrammarExercises.tsx# Grammar Drills & Reference Tables UI
   components/LearningPath.tsx    # Learn levels, Conversational Sanskrit & lesson viewer
   components/LessonBlockRenderer.tsx # Renders structured lesson content blocks
+  components/WordBank.tsx        # Word Bank (शब्दकोशः), Word Explorer & Flashcards pack export
   components/FlashcardsDeck.tsx  # SM-2 spaced repetition flashcards UI
 ```
 
@@ -41,7 +43,7 @@ src/
 ## 1. Trigger a Translation for Select Texts
 
 ### Option A — Single-Verse Translation Inside the App
-1. Open **Reader** → click **`+ Custom / Analyze`** (or open Display menu → *Add Custom Verse*).
+1. Open **Read Texts** → click **`+ Custom / Analyze`** (or open Display menu → *Add Custom Verse*).
 2. Paste a Sanskrit verse and click Analyze. It calls `POST /api/analyze-verse` in `server.ts` (requires `GEMINI_API_KEY` set in Render / `.env`) to generate IAST, Padapāṭha, Anvaya, meter, English translation, and word-by-word meanings.
 
 ### Option B — Batch-Translate Select Corpus Texts (`scripts/translate_corpus_text.py`)
@@ -110,7 +112,7 @@ The **Grammar** tab has two modes (`GrammarExercises.tsx`): **Interactive Drills
 - **Add Noun Declensions (`Śabdarūpa`), Verb Conjugations (`Dhāturūpa`), or Root Derivatives (`धातुः कृदन्तं च`)**:
   - Edit **`public/data/learning/grammar-bundle.json`**:
     - `paradigms.nouns`: append a new noun object (`id`, `label`, `stem`, `gender`, `pattern`, `forms` as 8 rows of `[vibhakti, singular, dual, plural]`).
-    - `paradigms.verbs`: append a verb root (`id`, `label`, `dhatu`, `meaning`, `class`, `pada`, `lakara`, `forms`, `forms_by_lakara` for `लट्`, `लङ्`, `लोट्`, `लृट्`, `विधिलिङ्`, and optional `formation_notes`).
+    - `paradigms.verbs`: append a verb root (`id`, `label`, `dhatu`, `meaning`, `class`, `pada`, `lakara`, `forms`, `forms_by_lakara` for all 10 classical lakāras — `लट्`, `लिट्`, `लुट्`, `लृट्`, `लोट्`, `लङ्`, `विधिलिङ्`, `आशीर्लिङ्`, `लुङ्`, `लृङ्` — plus optional `formation_notes`).
     - `stage10.roots`: append new root-to-kṛdanta rows (`kta`, `ktva`, `tumun`, `satṛ`).
     - `reference`: edit `vibhaktis`, `word_types`, or `genders` to update **Sanskrit Grammar Reference · व्याकरणसहायिका**.
 - **Add Grammar Drills**:
@@ -143,14 +145,14 @@ The **Grammar** tab has two modes (`GrammarExercises.tsx`): **Interactive Drills
 
 ---
 
-## 5. Adding / Changing the Reader Section
+## 5. Adding / Changing the Read Texts Section
 
 - **Main Reader UI (`src/components/ScriptureReader.tsx`)**:
   - Library drawer tabs & empty states (`CorpusGroup`, `filteredCatalogTexts`, drawer grid).
   - Focus View vs. List View (`LIST_PAGE_SIZE = 15`), Chapter picker, and Verse search.
   - Verse Card sections: Devanāgarī / IAST, Padaccheda clickable tokens, Anvaya, English Translation, Traditional Commentaries (`shankara`, `ramanuja`, `madhva`), and Kāraka Syntax Wheel (`wheels`).
 - **Sorting & Category Groupings (`src/data/corpusOrder.ts`)**:
-  - Controls both Home section order and Reader library picker order.
+  - Controls both Home section order and Read Texts library picker order.
 - **Data Fetching & Caching (`src/data/corpusLoader.ts`)**:
   - Loads `/data/corpus/catalog.json` on startup and lazy-fetches `/data/corpus/<id>.json` when selected.
 - **Display Preferences & Bookmarks (`src/App.tsx`)**:
@@ -158,7 +160,78 @@ The **Grammar** tab has two modes (`GrammarExercises.tsx`): **Interactive Drills
 
 ---
 
-## 6. Changing the Look and Feel of the Whole Web Page
+## 6. Adding More Words & Packs to Word Bank (`शब्दकोशः`)
+
+The **Word Bank** tab (`src/components/WordBank.tsx`) reads directly from **`public/data/learning/vocabulary-bank.json`**. You do not need to edit any TypeScript or React code to add new words or new thematic packs.
+
+### Option A — Add Words to an Existing Pack
+Open `public/data/learning/vocabulary-bank.json`, locate the target pack under `"packs"` (for example `"id": "fruits"`, `"id": "vegetables"`, `"id": "household"`, `"id": "trees_plants"`, `"id": "animals_birds"`, `"id": "colors"`, or `"id": "family_daily"`), and append a new object to its `"words"` array:
+
+```json
+{
+  "id": "wb-fruits-13",
+  "word": "दाडिमम्",
+  "iast": "dāḍimam",
+  "rootOrStem": "दाडिम",
+  "padavibhaga": "सुबन्त (Nominal)",
+  "genderOrClass": "नपुंसकलिङ्गम्",
+  "analysis": "दाडिम + सु (नपुं. प्र.एक.)",
+  "meaning": "pomegranate",
+  "morphology": "दाडिम + सु (नपुं. प्र.एक.)",
+  "relatedForms": ["दाडिमस्य", "दाडिमानि"],
+  "example": {
+    "sa": "रक्तं दाडिमं स्वादकरम् अस्ति।",
+    "iast": "raktaṃ dāḍimaṃ svādakaram asti|",
+    "en": "The red pomegranate is delicious."
+  },
+  "source": "Everyday Sanskrit · Fruits"
+}
+```
+
+### Field Reference
+- **Required fields**: `id`, `word`, `iast`, `rootOrStem`, `padavibhaga`, `genderOrClass`, `analysis`, `meaning`, `source`.
+- **Optional fields** (shown in the **Word Explorer · शब्द-विमर्श** panel when clicked): `morphology`, `relatedForms` (array of related inflected forms), and `example` (`{ sa, iast, en }`).
+
+### Option B — Create a New Thematic Pack
+Append a new pack object inside `"packs"` in `public/data/learning/vocabulary-bank.json`:
+
+```json
+{
+  "id": "spices_herbs",
+  "title": "Spices & Kitchen Herbs",
+  "sanskritTitle": "मसालाः औषधयश्च",
+  "group": "everyday",
+  "description": "Common Indian kitchen spices, aromatics, and medicinal herbs.",
+  "words": [
+    {
+      "id": "wb-spices-1",
+      "word": "हरिद्रा",
+      "iast": "haridrā",
+      "rootOrStem": "हरिद्रा",
+      "padavibhaga": "सुबन्त (Nominal)",
+      "genderOrClass": "स्त्रीलिङ्गम्",
+      "analysis": "हरिद्रा + सु (स्त्री. प्र.एक.)",
+      "meaning": "turmeric",
+      "morphology": "हरिद्रा + सु",
+      "relatedForms": ["हरिद्राम्", "हरिद्रया"],
+      "example": {
+        "sa": "हरिद्रा आरोग्याय हिता भवति।",
+        "iast": "haridrā ārogyāya hitā bhavati|",
+        "en": "Turmeric is beneficial for health."
+      },
+      "source": "Everyday Sanskrit · Spices & Herbs"
+    }
+  ]
+}
+```
+
+- Set `"group": "everyday"` to appear under **Everyday Themes**, or `"group": "lessons"` to appear under **All Lesson Words**.
+- Optionally update `"totalEntries"` and `"distinctWords"` at the top of `vocabulary-bank.json` (the UI also computes live pack counts directly from `"words"`).
+- After editing `public/data/learning/vocabulary-bank.json`, commit and push to GitHub—the new words and `+ Add Pack to Flashcards` support will work automatically.
+
+---
+
+## 7. Changing the Look and Feel of the Whole Web Page
 
 - **Color Palette, Surfaces & Typography (`src/index.css` & `index.html`)**:
   - Edit `index.html` to swap Google Fonts (`Cormorant Garamond`, `Lora`, `Plus Jakarta Sans`, `Tiro Devanagari Sanskrit`, `Noto Serif Devanagari`) or page `<title>` / meta tags.
@@ -167,7 +240,7 @@ The **Grammar** tab has two modes (`GrammarExercises.tsx`): **Interactive Drills
 - **Top Header & Navigation Shell (`src/App.tsx`)**:
   - Edit tab names, top bar layout, Display menu options, and light/dark defaults (`DEFAULT_DISPLAY_PREFS`).
 - **Home Page Hero, Quick Stats & Cards (`src/components/HomeLanding.tsx`)**:
-  - Edit the hero gradient banner, copy, 4 summary stat tiles, 4 feature cards, and book card design.
+  - Edit the hero gradient banner, copy, summary stat tiles, feature cards, and book card design.
 
 ---
 
