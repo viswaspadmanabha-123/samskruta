@@ -389,20 +389,21 @@
   {
     "id": "panchatantra",
     "title": "Pañcatantra of Viṣṇuśarman",
-    "sanskritTitle": "विष्णुशर्त्मप्रणीतं पञ्चतन्त्रम्",
+    "sanskritTitle": "विष्णुशर्मप्रणीतं पञ्चतन्त्रम्",
     "category": "Fables & Stories / Niti Shastra",
     "vedaTradition": "Nītiśāstra",
-    "subTitle": "5 Tantras · Complete Fables & Prose Narratives",
-    "description": "The world-renowned Sanskrit collection of animal fables and moral statecraft in 5 books (Tantras) with complete word parsing, anvaya, and philosophical glosses.",
+    "subTitle": "Complete Text · Kathāmukham & 5 Tantras · 1,301 Passages",
+    "description": "Complete Sanskrit text of Viṣṇuśarman's Pañcatantra—Kathāmukham and all five Tantras (Mitrabheda, Mitrasamprāpti, Kākolūkīya, Labdhapraṇāśa, Aparīkṣitakāraka) across 65+ embedded stories—with IAST transliteration, Padapāṭha word breakdown, and narrative notes.",
     "hasVedicAccents": false,
-    "shanti": "यः शास्त्रमधीते विद्वांसं च निषेवते।\nस सर्वत्र लभते कीर्तिं विनीतो नीतिशास्त्रवित्॥",
-    "verseCount": 15,
+    "shanti": "मनवे वाचस्पतये शुक्राय पराशराय ससुताय ।\nचाणक्याय च विदुषे नमोऽस्तु नय-शास्त्र-कर्तृभ्यः ॥",
+    "verseCount": 1301,
     "chapters": [
+      "0. Kathāmukham",
       "1. Mitrabheda",
-      "2. Mitrasamprapti",
-      "3. Kakolukiya",
-      "4. Labdhapranasa",
-      "5. Aparikshitakaraka"
+      "2. Mitrasamprāpti",
+      "3. Kākolūkīya",
+      "4. Labdhapraṇāśa",
+      "5. Aparīkṣitakāraka"
     ]
   },
   {

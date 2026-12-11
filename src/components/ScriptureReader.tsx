@@ -183,7 +183,8 @@ export default function ScriptureReader({
         v.devanagari.toLowerCase().includes(q) ||
         v.iast.toLowerCase().includes(q) ||
         v.translation.toLowerCase().includes(q) ||
-        (v.anvayartha?.toLowerCase().includes(q) ?? false)
+        (v.anvayartha?.toLowerCase().includes(q) ?? false) ||
+        (v.philologicalNote?.toLowerCase().includes(q) ?? false)
       );
     });
   }, [activeText.verses, searchQuery, onlyBookmarked, bookmarks, selectedChapter]);
@@ -429,7 +430,7 @@ export default function ScriptureReader({
       const summaryText =
         verse.philologicalNote ||
         verse.anvayartha ||
-        `${verse.sectionTitle} — ${verse.translation}`;
+        (verse.translation ? `${verse.sectionTitle} — ${verse.translation}` : verse.sectionTitle);
 
       return {
         chapter: ch,
@@ -727,12 +728,14 @@ export default function ScriptureReader({
         )}
 
         {/* 5. Translation directly after Anvaya with explicit 'Translation' header */}
-        <div className="pt-3.5 border-t border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5 min-w-0">
-          <h2 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">Translation</h2>
-          <p className="font-reading text-[16px] sm:text-[18px] leading-[1.75] text-[#1C1917] dark:text-[#F2EFE9]">
-            {verse.translation}
-          </p>
-        </div>
+        {verse.translation.trim() && (
+          <div className="pt-3.5 border-t border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5 min-w-0">
+            <h2 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">Translation</h2>
+            <p className="font-reading text-[16px] sm:text-[18px] leading-[1.75] text-[#1C1917] dark:text-[#F2EFE9]">
+              {verse.translation}
+            </p>
+          </div>
+        )}
 
         {/* 6. Advaita Synthesis directly below Translation (optional via Display Settings) */}
         {showAdvaitaSynthesis && advaitaSynthesis && (

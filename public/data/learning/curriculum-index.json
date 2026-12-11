@@ -10,10 +10,10 @@
       "lessonCount": 4,
       "exerciseCount": 35,
       "recommendedTextIds": [
-        "taittiriya",
-        "isha"
+        "panchatantra",
+        "hitopadesha"
       ],
-      "recommendationReason": "Try two-word imperatives like सत्यं वद in Taittirīya 1.11.1 and short mantras in Īśāvāsya."
+      "recommendationReason": "Start with simple nouns, short narrative lines, and everyday fables in Pañcatantra and Hitopadeśa."
     },
     {
       "level": 2,
@@ -25,10 +25,10 @@
       "lessonCount": 14,
       "exerciseCount": 35,
       "recommendedTextIds": [
-        "ashtavakra",
-        "taittiriya"
+        "panchatantra",
+        "hitopadesha"
       ],
-      "recommendationReason": "Read short clear statements and direct questions in Aṣṭāvakra Gītā Ch. 1."
+      "recommendationReason": "Read clear subject-object-verb sentences and dialogue openings in Pañcatantra and Hitopadeśa."
     },
     {
       "level": 3,
@@ -40,10 +40,10 @@
       "lessonCount": 15,
       "exerciseCount": 45,
       "recommendedTextIds": [
-        "rudram_namakam",
-        "bhagavad_gita"
+        "panchatantra",
+        "hitopadesha"
       ],
-      "recommendationReason": "Notice Caturthī (नमः) in Śrī Rudram and nominative/accusative case endings in Bhagavad Gītā Ch. 2."
+      "recommendationReason": "Spot case endings (Vibhaktis) in accessible storytelling prose across Pañcatantra Tantra 1 and Hitopadeśa."
     },
     {
       "level": 4,
@@ -55,11 +55,10 @@
       "lessonCount": 16,
       "exerciseCount": 45,
       "recommendedTextIds": [
-        "kena",
-        "isha",
+        "panchatantra",
         "bhagavad_gita"
       ],
-      "recommendationReason": "Spot Vidhiliṅ (भुञ्जीथाः) in Īśā 1 and present/imperative forms in Kena Upaniṣad."
+      "recommendationReason": "Recognize present, past (Laṅ), imperative (Loṭ), and future verbs in Pañcatantra dialogues and Bhagavad Gītā Ch. 2."
     },
     {
       "level": 5,
@@ -71,10 +70,11 @@
       "lessonCount": 15,
       "exerciseCount": 45,
       "recommendedTextIds": [
+        "panchatantra",
         "vishnu_sahasranama",
-        "kena"
+        "bhagavad_gita"
       ],
-      "recommendationReason": "Unpack compounds in Viṣṇu Sahasranāma and vowel/visarga joins in Kena."
+      "recommendationReason": "Unpack Sandhi joins and Samāsa compounds in Pañcatantra ślokas, Viṣṇu Sahasranāma, and Bhagavad Gītā."
     },
     {
       "level": 6,
@@ -87,10 +87,9 @@
       "exerciseCount": 45,
       "recommendedTextIds": [
         "bhagavad_gita",
-        "katha",
-        "mundaka"
+        "panchatantra"
       ],
-      "recommendationReason": "Follow Anvaya prose order in Bhagavad Gītā and Kaṭha Upaniṣad."
+      "recommendationReason": "Follow Kāraka roles and prose Anvaya order in Bhagavad Gītā and Pañcatantra moral verses."
     },
     {
       "level": 7,
@@ -102,11 +101,10 @@
       "lessonCount": 16,
       "exerciseCount": 45,
       "recommendedTextIds": [
-        "chandogya",
-        "brihadaranyaka",
-        "prashna"
+        "panchatantra",
+        "hitopadesha"
       ],
-      "recommendationReason": "Experience philosophical dialogue and narrative prose in Chāndogya and Praśna Upaniṣad."
+      "recommendationReason": "Read connected multi-sentence narrative prose, participles, and absolutives (-त्वा/-य) in Pañcatantra and Hitopadeśa."
     },
     {
       "level": 8,
@@ -118,10 +116,11 @@
       "lessonCount": 20,
       "exerciseCount": 51,
       "recommendedTextIds": [
-        "vivekachudamani",
-        "mandukya_karika"
+        "bhagavad_gita",
+        "ashtavakra",
+        "isha"
       ],
-      "recommendationReason": "Compare classical kāvya meter with Gauḍapāda Kārikā and Viveka-cūḍāmaṇi."
+      "recommendationReason": "Transition from classical verse and Bhagavad Gītā into philosophical dialogue in Aṣṭāvakra Gītā and Īśā Upaniṣad."
     },
     {
       "level": 9,
@@ -133,11 +132,12 @@
       "lessonCount": 16,
       "exerciseCount": 45,
       "recommendedTextIds": [
-        "brahma_sutra",
-        "mandukya",
-        "shvetashvatara"
+        "katha",
+        "kena",
+        "mundaka",
+        "taittiriya"
       ],
-      "recommendationReason": "Study aphoristic Sūtra style in Brahma Sūtras and Māṇḍūkya with Bhāṣya synthesis."
+      "recommendationReason": "Study authentic Upaniṣadic texts directly—Kaṭha, Kena, Muṇḍaka, and Taittirīya—with Padapāṭha and traditional commentaries."
     },
     {
       "level": 10,
@@ -151,9 +151,10 @@
       "recommendedTextIds": [
         "brihadaranyaka",
         "chandogya",
+        "mandukya_karika",
         "rudram_chamakam"
       ],
-      "recommendationReason": "Explore sustained Upaniṣadic debates in Bṛhadāraṇyaka and sasvara Vedic chanting in Taittirīya & Chamakam."
+      "recommendationReason": "Explore sustained Upaniṣadic debates in Bṛhadāraṇyaka and Chāndogya, Gauḍapāda's Kārikā, and sasvara Vedic chanting in Chamakam."
     }
   ],
   "totalLessons": 156,

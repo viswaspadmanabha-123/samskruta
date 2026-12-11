@@ -42,14 +42,28 @@ import type {
 import HighlightedSelect from './HighlightedSelect';
 import LessonBlockRenderer from './LessonBlockRenderer';
 
-type LearnWorkspaceMode =
-  | 'course'
-  | 'communication'
+type LearnWorkspaceMode = 'course' | 'communication';
+type LevelSubTab =
+  | 'lessons'
+  | 'passages'
+  | 'quiz'
+  | 'vocabulary'
   | 'shiksha'
   | 'sentenceLab'
-  | 'scriptureBridge';
-type LevelSubTab = 'lessons' | 'passages' | 'quiz' | 'vocabulary';
+  | 'bridge';
 type CommSubMode = 'dialogues' | 'letters';
+
+const BRIDGE_LEVEL_MAP: Record<string, number> = {
+  'mod-1-imperatives': 2,
+  'mod-2-nominative-vs-accusative': 2,
+  'mod-3-dative-namah': 3,
+  'mod-6-moods-voices': 4,
+  'mod-4-sandhi-decoding': 5,
+  'mod-7-samasa-compounds': 5,
+  'mod-8-anvaya-ellipsis': 6,
+  'mod-5-gerunds-participles': 7,
+  'mod-9-vedic-svara': 10,
+};
 
 interface LearningPathProps {
   texts: ScriptureText[];
@@ -158,8 +172,7 @@ export default function LearningPath({
   const [shikshaQuizIdx, setShikshaQuizIdx] = useState(0);
   const [shikshaQuizPicked, setShikshaQuizPicked] = useState<number | null>(null);
 
-  // Scripture Bridge (existing 9 modules)
-  const [bridgeLevel, setBridgeLevel] = useState<DifficultyLevel>('beginner');
+  // Integrated Bridge module state (mapped to respective Course levels)
   const [bridgeModuleId, setBridgeModuleId] = useState<string>(CURRICULUM_MODULES[0].id);
   const [bridgePicked, setBridgePicked] = useState<number | null>(null);
   const [showBridgeSplit, setShowBridgeSplit] = useState(true);
@@ -219,8 +232,25 @@ export default function LearningPath({
           if (prev === 'passages' && (!data.passages || data.passages.length === 0)) {
             return 'lessons';
           }
+          if (prev === 'shiksha' && selectedLevelNum !== 1) return 'lessons';
+          if (prev === 'sentenceLab' && selectedLevelNum !== 2 && selectedLevelNum !== 3) {
+            return 'lessons';
+          }
+          if (
+            prev === 'bridge' &&
+            !CURRICULUM_MODULES.some((m) => BRIDGE_LEVEL_MAP[m.id] === selectedLevelNum)
+          ) {
+            return 'lessons';
+          }
           return prev;
         });
+        const firstBridge = CURRICULUM_MODULES.find(
+          (m) => BRIDGE_LEVEL_MAP[m.id] === selectedLevelNum,
+        );
+        if (firstBridge) {
+          setBridgeModuleId(firstBridge.id);
+          setBridgePicked(null);
+        }
       })
       .catch((err) => {
         if (!cancelled) {
@@ -273,22 +303,28 @@ export default function LearningPath({
   );
 
   const bridgeModules = useMemo(
-    () => CURRICULUM_MODULES.filter((m) => m.level === bridgeLevel),
-    [bridgeLevel],
+    () => CURRICULUM_MODULES.filter((m) => BRIDGE_LEVEL_MAP[m.id] === selectedLevelNum),
+    [selectedLevelNum],
   );
   const activeBridgeModule = useMemo(
-    () =>
-      bridgeModules.find((m) => m.id === bridgeModuleId) ??
-      bridgeModules[0] ??
-      CURRICULUM_MODULES[0],
+    () => bridgeModules.find((m) => m.id === bridgeModuleId) ?? bridgeModules[0] ?? null,
     [bridgeModules, bridgeModuleId],
   );
   const bridgeLinkedVerse = useMemo(() => {
+    if (!activeBridgeModule) return null;
     const text = texts.find((t) => t.id === activeBridgeModule.sourceTextId);
     return (
       text?.verses.find((v) => v.id === activeBridgeModule.sourceVerseId) ?? text?.verses[0] ?? null
     );
   }, [texts, activeBridgeModule]);
+
+  const levelCommLinks = useMemo(() => {
+    if (!commPack) return {dialogues: [], letters: []};
+    return {
+      dialogues: commPack.dialogues.filter((d) => d.levelNum === selectedLevelNum),
+      letters: commPack.letters.filter((l) => l.levelNum === selectedLevelNum),
+    };
+  }, [commPack, selectedLevelNum]);
 
   const activeSentenceExample = useMemo(() => {
     const list = grammarBundle?.sentenceLab.examples ?? [];
@@ -334,11 +370,8 @@ export default function LearningPath({
           >
             {(
               [
-                ['course', 'Course'],
+                ['course', '10-Level Course'],
                 ['communication', 'Dialogue & Letters'],
-                ['shiksha', 'Śikṣā'],
-                ['sentenceLab', 'Sentence Lab'],
-                ['scriptureBridge', 'Bridge'],
               ] as const
             ).map(([mode, label]) => (
               <button
@@ -491,6 +524,65 @@ export default function LearningPath({
                       }`}
                     >
                       Vocabulary ({levelData.vocabulary.length})
+                    </button>
+                  )}
+                  {selectedLevelNum === 1 && grammarBundle?.shiksha && (
+                    <button
+                      type="button"
+                      onClick={() => setLevelSubTab('shiksha')}
+                      className={`py-1 border-b-2 transition-colors whitespace-nowrap ${
+                        levelSubTab === 'shiksha'
+                          ? 'border-[#1E3A8A] dark:border-[#6B96FF] text-[#1C1917] dark:text-[#F2EFE9]'
+                          : 'border-transparent text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
+                      }`}
+                    >
+                      Śikṣā &amp; Sounds
+                    </button>
+                  )}
+                  {(selectedLevelNum === 2 || selectedLevelNum === 3) &&
+                    grammarBundle?.sentenceLab && (
+                      <button
+                        type="button"
+                        onClick={() => setLevelSubTab('sentenceLab')}
+                        className={`py-1 border-b-2 transition-colors whitespace-nowrap ${
+                          levelSubTab === 'sentenceLab'
+                            ? 'border-[#1E3A8A] dark:border-[#6B96FF] text-[#1C1917] dark:text-[#F2EFE9]'
+                            : 'border-transparent text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
+                        }`}
+                      >
+                        Sentence Lab
+                      </button>
+                    )}
+                  {bridgeModules.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => setLevelSubTab('bridge')}
+                      className={`py-1 border-b-2 transition-colors whitespace-nowrap tabular-nums ${
+                        levelSubTab === 'bridge'
+                          ? 'border-[#1E3A8A] dark:border-[#6B96FF] text-[#1C1917] dark:text-[#F2EFE9]'
+                          : 'border-transparent text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
+                      }`}
+                    >
+                      Text Bridge ({bridgeModules.length})
+                    </button>
+                  )}
+                  {levelCommLinks.dialogues.length + levelCommLinks.letters.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (levelCommLinks.dialogues[0]) {
+                          setCommSubMode('dialogues');
+                          setSelectedDialogueId(levelCommLinks.dialogues[0].id);
+                        } else if (levelCommLinks.letters[0]) {
+                          setCommSubMode('letters');
+                          setSelectedLetterId(levelCommLinks.letters[0].id);
+                        }
+                        setWorkspaceMode('communication');
+                      }}
+                      className="py-1 border-b-2 border-transparent text-[#1E3A8A] dark:text-[#7BA4FF] hover:underline whitespace-nowrap tabular-nums"
+                    >
+                      Spoken &amp; Letters (
+                      {levelCommLinks.dialogues.length + levelCommLinks.letters.length}) →
                     </button>
                   )}
                 </div>
@@ -962,390 +1054,398 @@ export default function LearningPath({
                   })}
                 </div>
               )}
-            </>
-          ) : null}
-        </div>
-      )}
 
-      {/* MODE 2: ŚIKṢĀ & PHONETICS */}
-      {workspaceMode === 'shiksha' && grammarBundle && (
-        <div className="space-y-6 min-w-0">
-          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
-            <div className="space-y-1">
-              <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-                {grammarBundle.shiksha.title}
-              </h2>
-              <p className="font-reading text-sm text-[#57534E] dark:text-[#B8B3AA]">
-                {grammarBundle.shiksha.description}
-              </p>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {grammarBundle.shiksha.principles.map((pr, idx) => (
-                <div
-                  key={idx}
-                  className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5"
-                >
-                  <h3 className="font-display text-base font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-                    {pr.title}
-                  </h3>
-                  <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA] leading-relaxed">
-                    {pr.body}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
-            <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-              Vowels (स्वराः) — Tap to Pronounce
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {grammarBundle.shiksha.vowels.map((group, gIdx) => (
-                <div
-                  key={gIdx}
-                  className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-3"
-                >
-                  <p className="text-xs font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
-                    {group.group}
-                  </p>
-                  <div className="space-y-2">
-                    {group.items.map(([glyph, iast, place, desc], iIdx) => (
-                      <button
-                        key={iIdx}
-                        type="button"
-                        onClick={() => speakSanskritText(glyph)}
-                        className="w-full text-left flex items-center justify-between gap-3 p-2.5 rounded-lg bg-white dark:bg-[#16181D] border border-[#E6E1D6]/80 dark:border-white/[0.07] hover:border-[#1E3A8A] dark:hover:border-[#6B96FF] transition-colors"
-                      >
-                        <div className="flex items-baseline gap-2.5 min-w-0">
-                          <span className="font-devanagari text-xl text-[#1C1917] dark:text-[#F2EFE9]">
-                            {glyph}
-                          </span>
-                          <span className="font-reading text-xs italic text-[#57534E] dark:text-[#A4A097]">
-                            {iast}
-                          </span>
-                        </div>
-                        <div className="text-right min-w-0">
-                          <p className="text-[11px] font-medium text-[#1C1917] dark:text-[#F2EFE9] truncate">
-                            {place}
-                          </p>
-                          <p className="text-[11px] text-[#78716C] dark:text-[#8C877E] truncate">
-                            {desc}
-                          </p>
-                        </div>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
-            <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-              Consonants by Articulation Place (स्थानम्)
-            </h2>
-            <div className="space-y-3">
-              {grammarBundle.shiksha.consonantRows.map((row, idx) => (
-                <div
-                  key={idx}
-                  className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3"
-                >
-                  <div className="space-y-0.5">
-                    <p className="text-xs font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
-                      {row.place}
-                    </p>
-                    <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
-                      {row.detail}
-                    </p>
-                  </div>
-                  <div className="flex flex-wrap items-center gap-2">
-                    {row.row.split(/\s+/).map((char, cIdx) => {
-                      const label = row.labels.split(/\s+/)[cIdx] ?? '';
-                      return (
-                        <button
-                          key={cIdx}
-                          type="button"
-                          onClick={() => speakSanskritText(char)}
-                          className="px-3 py-1.5 rounded-lg bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/12 hover:border-[#1E3A8A] dark:hover:border-[#6B96FF] text-center min-w-[52px] transition-colors"
-                        >
-                          <span className="block font-devanagari text-lg text-[#1C1917] dark:text-[#F2EFE9]">
-                            {char}
-                          </span>
-                          <span className="block text-[10px] text-[#78716C] dark:text-[#A4A097]">
-                            {label}
-                          </span>
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-3 pt-2">
-              {grammarBundle.shiksha.otherSounds.map((os, idx) => (
-                <div
-                  key={idx}
-                  className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5"
-                >
-                  <p className="text-xs font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-                    {os.category}
-                  </p>
-                  <p className="font-devanagari text-lg text-[#1E3A8A] dark:text-[#7BA4FF]">
-                    {os.forms}
-                  </p>
-                  <p className="text-xs italic text-[#78716C] dark:text-[#A4A097]">{os.iast}</p>
-                  <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
-                    {os.notes}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {grammarBundle.shiksha.quiz.length > 0 && (
-            <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
-              {(() => {
-                const q =
-                  grammarBundle.shiksha.quiz[shikshaQuizIdx % grammarBundle.shiksha.quiz.length];
-                return (
-                  <>
-                    <div className="flex items-center justify-between text-xs text-[#78716C] dark:text-[#A4A097] tabular-nums">
-                      <span>
-                        Śikṣā Quick Check {(shikshaQuizIdx % grammarBundle.shiksha.quiz.length) + 1}{' '}
-                        of {grammarBundle.shiksha.quiz.length}
-                      </span>
+              {/* SUB-TAB: ŚIKṢĀ & PHONETICS (Integrated into Level 1) */}
+              {levelSubTab === 'shiksha' && selectedLevelNum === 1 && grammarBundle && (
+                <div className="space-y-6 min-w-0">
+                  <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
+                    <div className="space-y-1">
+                      <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                        {grammarBundle.shiksha.title}
+                      </h2>
+                      <p className="font-reading text-sm text-[#57534E] dark:text-[#B8B3AA]">
+                        {grammarBundle.shiksha.description}
+                      </p>
                     </div>
-                    <p className="font-reading text-base font-medium text-[#1C1917] dark:text-[#F2EFE9]">
-                      {q.question}
-                    </p>
-                    <div className="space-y-2">
-                      {q.options.map((opt, idx) => {
-                        const answered = shikshaQuizPicked !== null;
-                        const correct = idx === q.answer;
-                        const picked = idx === shikshaQuizPicked;
-                        let cls =
-                          'border-[#E6E1D6] dark:border-white/12 hover:bg-[#F6F4EF] dark:hover:bg-[#1D2026] text-[#1C1917] dark:text-[#F2EFE9]';
-                        if (answered) {
-                          if (correct) {
-                            cls =
-                              'border-emerald-500 bg-emerald-50/70 dark:bg-emerald-950/35 text-emerald-900 dark:text-emerald-200';
-                          } else if (picked) {
-                            cls =
-                              'border-red-400 bg-red-50/70 dark:bg-red-950/35 text-red-900 dark:text-red-200';
-                          }
-                        }
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                      {grammarBundle.shiksha.principles.map((pr, idx) => (
+                        <div
+                          key={idx}
+                          className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5"
+                        >
+                          <h3 className="font-display text-base font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                            {pr.title}
+                          </h3>
+                          <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA] leading-relaxed">
+                            {pr.body}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </section>
+
+                  <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
+                    <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      Vowels (स्वराः) — Tap to Pronounce
+                    </h2>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                      {grammarBundle.shiksha.vowels.map((group, gIdx) => (
+                        <div
+                          key={gIdx}
+                          className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-3"
+                        >
+                          <p className="text-xs font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
+                            {group.group}
+                          </p>
+                          <div className="space-y-2">
+                            {group.items.map(([glyph, iast, place, desc], iIdx) => (
+                              <button
+                                key={iIdx}
+                                type="button"
+                                onClick={() => speakSanskritText(glyph)}
+                                className="w-full text-left flex items-center justify-between gap-3 p-2.5 rounded-lg bg-white dark:bg-[#16181D] border border-[#E6E1D6]/80 dark:border-white/[0.07] hover:border-[#1E3A8A] dark:hover:border-[#6B96FF] transition-colors"
+                              >
+                                <div className="flex items-baseline gap-2.5 min-w-0">
+                                  <span className="font-devanagari text-xl text-[#1C1917] dark:text-[#F2EFE9]">
+                                    {glyph}
+                                  </span>
+                                  <span className="font-reading text-xs italic text-[#57534E] dark:text-[#A4A097]">
+                                    {iast}
+                                  </span>
+                                </div>
+                                <div className="text-right min-w-0">
+                                  <p className="text-[11px] font-medium text-[#1C1917] dark:text-[#F2EFE9] truncate">
+                                    {place}
+                                  </p>
+                                  <p className="text-[11px] text-[#78716C] dark:text-[#8C877E] truncate">
+                                    {desc}
+                                  </p>
+                                </div>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </section>
+
+                  <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
+                    <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      Consonants by Articulation Place (स्थानम्)
+                    </h2>
+                    <div className="space-y-3">
+                      {grammarBundle.shiksha.consonantRows.map((row, idx) => (
+                        <div
+                          key={idx}
+                          className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                        >
+                          <div className="space-y-0.5">
+                            <p className="text-xs font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
+                              {row.place}
+                            </p>
+                            <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
+                              {row.detail}
+                            </p>
+                          </div>
+                          <div className="flex flex-wrap items-center gap-2">
+                            {row.row.split(/\s+/).map((char, cIdx) => {
+                              const label = row.labels.split(/\s+/)[cIdx] ?? '';
+                              return (
+                                <button
+                                  key={cIdx}
+                                  type="button"
+                                  onClick={() => speakSanskritText(char)}
+                                  className="px-3 py-1.5 rounded-lg bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/12 hover:border-[#1E3A8A] dark:hover:border-[#6B96FF] text-center min-w-[52px] transition-colors"
+                                >
+                                  <span className="block font-devanagari text-lg text-[#1C1917] dark:text-[#F2EFE9]">
+                                    {char}
+                                  </span>
+                                  <span className="block text-[10px] text-[#78716C] dark:text-[#A4A097]">
+                                    {label}
+                                  </span>
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-3 pt-2">
+                      {grammarBundle.shiksha.otherSounds.map((os, idx) => (
+                        <div
+                          key={idx}
+                          className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5"
+                        >
+                          <p className="text-xs font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                            {os.category}
+                          </p>
+                          <p className="font-devanagari text-lg text-[#1E3A8A] dark:text-[#7BA4FF]">
+                            {os.forms}
+                          </p>
+                          <p className="text-xs italic text-[#78716C] dark:text-[#A4A097]">
+                            {os.iast}
+                          </p>
+                          <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
+                            {os.notes}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </section>
+
+                  {grammarBundle.shiksha.quiz.length > 0 && (
+                    <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
+                      {(() => {
+                        const q =
+                          grammarBundle.shiksha.quiz[
+                            shikshaQuizIdx % grammarBundle.shiksha.quiz.length
+                          ];
                         return (
-                          <button
-                            key={idx}
-                            type="button"
-                            disabled={answered}
-                            onClick={() => setShikshaQuizPicked(idx)}
-                            className={`w-full text-left px-4 py-2.5 rounded-xl border text-sm transition-colors ${cls}`}
-                          >
-                            {opt}
-                          </button>
+                          <>
+                            <div className="flex items-center justify-between text-xs text-[#78716C] dark:text-[#A4A097] tabular-nums">
+                              <span>
+                                Śikṣā Quick Check{' '}
+                                {(shikshaQuizIdx % grammarBundle.shiksha.quiz.length) + 1} of{' '}
+                                {grammarBundle.shiksha.quiz.length}
+                              </span>
+                            </div>
+                            <p className="font-reading text-base font-medium text-[#1C1917] dark:text-[#F2EFE9]">
+                              {q.question}
+                            </p>
+                            <div className="space-y-2">
+                              {q.options.map((opt, idx) => {
+                                const answered = shikshaQuizPicked !== null;
+                                const correct = idx === q.answer;
+                                const picked = idx === shikshaQuizPicked;
+                                let cls =
+                                  'border-[#E6E1D6] dark:border-white/12 hover:bg-[#F6F4EF] dark:hover:bg-[#1D2026] text-[#1C1917] dark:text-[#F2EFE9]';
+                                if (answered) {
+                                  if (correct) {
+                                    cls =
+                                      'border-emerald-500 bg-emerald-50/70 dark:bg-emerald-950/35 text-emerald-900 dark:text-emerald-200';
+                                  } else if (picked) {
+                                    cls =
+                                      'border-red-400 bg-red-50/70 dark:bg-red-950/35 text-red-900 dark:text-red-200';
+                                  }
+                                }
+                                return (
+                                  <button
+                                    key={idx}
+                                    type="button"
+                                    disabled={answered}
+                                    onClick={() => setShikshaQuizPicked(idx)}
+                                    className={`w-full text-left px-4 py-2.5 rounded-xl border text-sm transition-colors ${cls}`}
+                                  >
+                                    {opt}
+                                  </button>
+                                );
+                              })}
+                            </div>
+                            {shikshaQuizPicked !== null && (
+                              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-[#E6E1D6] dark:border-white/[0.08]">
+                                <p className="text-xs text-[#44403C] dark:text-[#D5D1C8]">
+                                  {q.explanation}
+                                </p>
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    setShikshaQuizPicked(null);
+                                    setShikshaQuizIdx(
+                                      (i) => (i + 1) % grammarBundle.shiksha.quiz.length,
+                                    );
+                                  }}
+                                  className="px-3.5 py-1.5 text-xs font-medium rounded-lg bg-[#1E3A8A] text-white shrink-0 self-end sm:self-auto"
+                                >
+                                  Next
+                                </button>
+                              </div>
+                            )}
+                          </>
                         );
-                      })}
-                    </div>
-                    {shikshaQuizPicked !== null && (
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-[#E6E1D6] dark:border-white/[0.08]">
-                        <p className="text-xs text-[#44403C] dark:text-[#D5D1C8]">
-                          {q.explanation}
-                        </p>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setShikshaQuizPicked(null);
-                            setShikshaQuizIdx((i) => (i + 1) % grammarBundle.shiksha.quiz.length);
-                          }}
-                          className="px-3.5 py-1.5 text-xs font-medium rounded-lg bg-[#1E3A8A] text-white shrink-0 self-end sm:self-auto"
-                        >
-                          Next
-                        </button>
-                      </div>
-                    )}
-                  </>
-                );
-              })()}
-            </section>
-          )}
-        </div>
-      )}
-
-      {/* MODE 3: SENTENCE LAB & VĀKYARACANĀ */}
-      {workspaceMode === 'sentenceLab' && grammarBundle && (
-        <div className="space-y-6 min-w-0">
-          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-5">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-                  {grammarBundle.sentenceLab.title}
-                </h2>
-                <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
-                  Vibhakti endings preserve exact subject/object roles regardless of word order.
-                </p>
-              </div>
-              <HighlightedSelect
-                id="sentence-lab-select"
-                label="Pattern Example"
-                countHint={`${grammarBundle.sentenceLab.examples.length} patterns`}
-                value={activeSentenceExample?.id ?? ''}
-                onChange={setSelectedSentenceExampleId}
-                className="w-full sm:w-64"
-                selectClassName="py-1.5 text-xs"
-              >
-                {grammarBundle.sentenceLab.examples.map((ex) => (
-                  <option key={ex.id} value={ex.id}>
-                    {ex.label}
-                  </option>
-                ))}
-              </HighlightedSelect>
-            </div>
-
-            {activeSentenceExample && (
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-                <div className="lg:col-span-7 space-y-3">
-                  {activeSentenceExample.sentences.map((s, idx) => (
-                    <div
-                      key={idx}
-                      className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1"
-                    >
-                      <div className="flex items-start justify-between gap-2">
-                        <p className="font-devanagari text-lg text-[#1C1917] dark:text-[#F2EFE9]">
-                          {s.sa}
-                        </p>
-                        <button
-                          type="button"
-                          onClick={() => speakSanskritText(s.sa)}
-                          className="p-1.5 rounded-lg text-[#57534E] dark:text-[#A4A097] hover:bg-[#E6E1D6]/40"
-                        >
-                          <Volume2 className="w-4 h-4" />
-                        </button>
-                      </div>
-                      <p className="text-xs italic text-[#78716C] dark:text-[#A4A097]">{s.iast}</p>
-                      <p className="font-reading text-xs text-[#44403C] dark:text-[#D5D1C8]">
-                        {s.note}
-                      </p>
-                    </div>
-                  ))}
+                      })()}
+                    </section>
+                  )}
                 </div>
-                <div className="lg:col-span-5 p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-3">
-                  <p className="text-xs font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
-                    Word Roles — “{activeSentenceExample.meaning}”
-                  </p>
-                  <div className="space-y-2.5">
-                    {Object.entries(activeSentenceExample.words).map(([word, info]) => (
-                      <div
-                        key={word}
-                        className="pb-2 border-b border-[#E6E1D6]/70 dark:border-white/[0.06] last:border-0 last:pb-0"
+              )}
+
+              {/* SUB-TAB: SENTENCE LAB & VĀKYARACANĀ (Integrated into Levels 2–3) */}
+              {levelSubTab === 'sentenceLab' &&
+                (selectedLevelNum === 2 || selectedLevelNum === 3) &&
+                grammarBundle && (
+                  <div className="space-y-6 min-w-0">
+                    <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-5">
+                      <div className="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                          <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                            {grammarBundle.sentenceLab.title}
+                          </h2>
+                          <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
+                            Vibhakti endings preserve exact subject/object roles regardless of word
+                            order.
+                          </p>
+                        </div>
+                        <HighlightedSelect
+                          id="sentence-lab-select"
+                          label="Pattern Example"
+                          countHint={`${grammarBundle.sentenceLab.examples.length} patterns`}
+                          value={activeSentenceExample?.id ?? ''}
+                          onChange={setSelectedSentenceExampleId}
+                          className="w-full sm:w-64"
+                          selectClassName="py-1.5 text-xs"
+                        >
+                          {grammarBundle.sentenceLab.examples.map((ex) => (
+                            <option key={ex.id} value={ex.id}>
+                              {ex.label}
+                            </option>
+                          ))}
+                        </HighlightedSelect>
+                      </div>
+
+                      {activeSentenceExample && (
+                        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                          <div className="lg:col-span-7 space-y-3">
+                            {activeSentenceExample.sentences.map((s, idx) => (
+                              <div
+                                key={idx}
+                                className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-1"
+                              >
+                                <div className="flex items-start justify-between gap-2">
+                                  <p className="font-devanagari text-lg text-[#1C1917] dark:text-[#F2EFE9]">
+                                    {s.sa}
+                                  </p>
+                                  <button
+                                    type="button"
+                                    onClick={() => speakSanskritText(s.sa)}
+                                    className="p-1.5 rounded-lg text-[#57534E] dark:text-[#A4A097] hover:bg-[#E6E1D6]/40"
+                                  >
+                                    <Volume2 className="w-4 h-4" />
+                                  </button>
+                                </div>
+                                <p className="text-xs italic text-[#78716C] dark:text-[#A4A097]">
+                                  {s.iast}
+                                </p>
+                                <p className="font-reading text-xs text-[#44403C] dark:text-[#D5D1C8]">
+                                  {s.note}
+                                </p>
+                              </div>
+                            ))}
+                          </div>
+                          <div className="lg:col-span-5 p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-3">
+                            <p className="text-xs font-semibold text-[#1E3A8A] dark:text-[#7BA4FF]">
+                              Word Roles — “{activeSentenceExample.meaning}”
+                            </p>
+                            <div className="space-y-2.5">
+                              {Object.entries(activeSentenceExample.words).map(([word, info]) => (
+                                <div
+                                  key={word}
+                                  className="pb-2 border-b border-[#E6E1D6]/70 dark:border-white/[0.06] last:border-0 last:pb-0"
+                                >
+                                  <p className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9]">
+                                    {word}{' '}
+                                    <span className="font-sans text-xs italic text-[#78716C] dark:text-[#A4A097]">
+                                      ({info.iast} · {info.type})
+                                    </span>
+                                  </p>
+                                  <p className="text-xs text-[#44403C] dark:text-[#D5D1C8]">
+                                    {info.meaning} {info.grammar ? `— ${info.grammar}` : ''}
+                                  </p>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                    </section>
+
+                    <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
+                      <div className="space-y-1">
+                        <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                          {grammarBundle.sentenceConstruction.title}
+                        </h2>
+                        <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
+                          {grammarBundle.sentenceConstruction.description}
+                        </p>
+                      </div>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        {grammarBundle.sentenceConstruction.patterns.map((pat) => (
+                          <div
+                            key={pat.id}
+                            className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-2"
+                          >
+                            <div className="flex items-start justify-between gap-2">
+                              <div>
+                                <p className="text-sm font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                                  {pat.name}
+                                </p>
+                                <p className="font-devanagari text-xs text-[#1E3A8A] dark:text-[#7BA4FF]">
+                                  {pat.formula}
+                                </p>
+                              </div>
+                              <button
+                                type="button"
+                                onClick={() => speakSanskritText(pat.example)}
+                                className="p-1.5 rounded-lg text-[#57534E] dark:text-[#A4A097] hover:bg-[#E6E1D6]/40"
+                              >
+                                <Volume2 className="w-4 h-4" />
+                              </button>
+                            </div>
+                            <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
+                              {pat.explanation}
+                            </p>
+                            <div className="p-3 rounded-lg bg-white dark:bg-[#16181D] border border-[#E6E1D6]/80 dark:border-white/[0.06] space-y-0.5">
+                              <p className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9]">
+                                {pat.example}
+                              </p>
+                              <p className="text-xs italic text-[#78716C] dark:text-[#A4A097]">
+                                {pat.iast}
+                              </p>
+                              <p className="text-xs font-medium text-[#1C1917] dark:text-[#F2EFE9]">
+                                {pat.meaning}
+                              </p>
+                              <p className="text-[11px] text-[#57534E] dark:text-[#B8B3AA] pt-1">
+                                {pat.focus}
+                              </p>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </section>
+                  </div>
+                )}
+
+              {/* SUB-TAB: TEXT BRIDGE (Integrated into matching Levels) */}
+              {levelSubTab === 'bridge' && activeBridgeModule && (
+                <div className="space-y-5 min-w-0">
+                  {bridgeModules.length > 1 && (
+                    <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                      <HighlightedSelect
+                        id="bridge-module-select"
+                        label="Level Text Bridge Module"
+                        countHint={`${bridgeModules.length} modules`}
+                        value={activeBridgeModule.id}
+                        onChange={(val) => {
+                          setBridgeModuleId(val);
+                          setBridgePicked(null);
+                        }}
+                        className="flex-1"
                       >
-                        <p className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9]">
-                          {word}{' '}
-                          <span className="font-sans text-xs italic text-[#78716C] dark:text-[#A4A097]">
-                            ({info.iast} · {info.type})
-                          </span>
-                        </p>
-                        <p className="text-xs text-[#44403C] dark:text-[#D5D1C8]">
-                          {info.meaning} {info.grammar ? `— ${info.grammar}` : ''}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            )}
-          </section>
-
-          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 space-y-4">
-            <div className="space-y-1">
-              <h2 className="font-display text-xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-                {grammarBundle.sentenceConstruction.title}
-              </h2>
-              <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
-                {grammarBundle.sentenceConstruction.description}
-              </p>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {grammarBundle.sentenceConstruction.patterns.map((pat) => (
-                <div
-                  key={pat.id}
-                  className="p-4 rounded-xl bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] space-y-2"
-                >
-                  <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <p className="text-sm font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-                        {pat.name}
+                        {bridgeModules.map((mod) => (
+                          <option key={mod.id} value={mod.id}>
+                            {mod.title} · {mod.sourceRef}
+                          </option>
+                        ))}
+                      </HighlightedSelect>
+                      <p className="text-xs text-[#78716C] dark:text-[#A4A097] shrink-0 pb-2">
+                        <span className="font-devanagari text-sm text-[#1C1917] dark:text-[#F2EFE9] mr-1.5">
+                          {BRIDGE_TIER_META[activeBridgeModule.level].sanskrit}
+                        </span>
+                        {activeBridgeModule.sourceRef}
                       </p>
-                      <p className="font-devanagari text-xs text-[#1E3A8A] dark:text-[#7BA4FF]">
-                        {pat.formula}
-                      </p>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => speakSanskritText(pat.example)}
-                      className="p-1.5 rounded-lg text-[#57534E] dark:text-[#A4A097] hover:bg-[#E6E1D6]/40"
-                    >
-                      <Volume2 className="w-4 h-4" />
-                    </button>
-                  </div>
-                  <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
-                    {pat.explanation}
-                  </p>
-                  <div className="p-3 rounded-lg bg-white dark:bg-[#16181D] border border-[#E6E1D6]/80 dark:border-white/[0.06] space-y-0.5">
-                    <p className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9]">
-                      {pat.example}
-                    </p>
-                    <p className="text-xs italic text-[#78716C] dark:text-[#A4A097]">{pat.iast}</p>
-                    <p className="text-xs font-medium text-[#1C1917] dark:text-[#F2EFE9]">
-                      {pat.meaning}
-                    </p>
-                    <p className="text-[11px] text-[#57534E] dark:text-[#B8B3AA] pt-1">
-                      {pat.focus}
-                    </p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-        </div>
-      )}
+                    </section>
+                  )}
 
-      {/* MODE 4: SCRIPTURE BRIDGE (Existing 9 Upaniṣad/Gītā/Vedic Modules) */}
-      {workspaceMode === 'scriptureBridge' && (
-        <div className="space-y-5 min-w-0">
-          <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-            <HighlightedSelect
-              id="bridge-module-select"
-              label="Scripture Bridge Module"
-              countHint={`${CURRICULUM_MODULES.length} modules`}
-              value={activeBridgeModule.id}
-              onChange={(val) => {
-                const mod = CURRICULUM_MODULES.find((m) => m.id === val);
-                if (mod) {
-                  setBridgeLevel(mod.level);
-                  setBridgeModuleId(mod.id);
-                  setBridgePicked(null);
-                }
-              }}
-              className="flex-1"
-            >
-              {CURRICULUM_MODULES.map((mod) => (
-                <option key={mod.id} value={mod.id}>
-                  Module 0{mod.order} ({BRIDGE_TIER_META[mod.level].title}) · {mod.title}
-                </option>
-              ))}
-            </HighlightedSelect>
-            <p className="text-xs text-[#78716C] dark:text-[#A4A097] shrink-0 pb-2">
-              <span className="font-devanagari text-sm text-[#1C1917] dark:text-[#F2EFE9] mr-1.5">
-                {BRIDGE_TIER_META[bridgeLevel].sanskrit}
-              </span>
-              {activeBridgeModule.sourceRef}
-            </p>
-          </section>
-
-          <article className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-7 md:p-8 space-y-6 min-w-0">
+                  <article className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-7 md:p-8 space-y-6 min-w-0">
             <div className="flex flex-wrap items-start justify-between gap-4 pb-5 border-b border-[#E6E1D6] dark:border-white/[0.08]">
               <div className="space-y-1">
                 <p className="text-xs font-medium text-[#78716C] dark:text-[#A4A097] tabular-nums">
@@ -1516,7 +1616,11 @@ export default function LearningPath({
                 </span>
               </button>
             </div>
-          </article>
+                  </article>
+                </div>
+              )}
+            </>
+          ) : null}
         </div>
       )}
 
