@@ -153,7 +153,8 @@ export default function ScriptureReader({
               : texts.filter(
                   (t) =>
                     t.category === 'Fables & Stories / Niti Shastra' ||
-                    t.category === 'Classical Prose & Kathā',
+                    t.category === 'Classical Prose & Kathā' ||
+                    t.category === 'Kāvya & Drama',
                 );
     return sortCorpusTexts(subset);
   }, [texts, corpusGroup]);

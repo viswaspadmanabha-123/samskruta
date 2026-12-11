@@ -27,14 +27,20 @@ export const ORDERED_CATEGORY_GROUPS: CategoryGroupConfig[] = [
     textOrder: ['vishnu_sahasranama'],
   },
   {
+    category: 'Kāvya & Drama',
+    heading: '04. Classical Kāvya & Drama',
+    levelHint: 'Intermediate–Advanced · Ornate Mandākrāntā & lyrical poetry, nāṭakas',
+    textOrder: ['meghadutam', 'rtusamharam', 'hamsadutam'],
+  },
+  {
     category: 'Advaita',
-    heading: '04. Advaita Philosophical Works',
+    heading: '05. Advaita Philosophical Works',
     levelHint: 'Intermediate–Advanced · Direct non-dual dialogue & kārikās',
     textOrder: ['ashtavakra', 'mandukya_karika'],
   },
   {
     category: 'Upaniṣad',
-    heading: '05. Principal Upaniṣads',
+    heading: '06. Principal Upaniṣads',
     levelHint: 'Advanced · Ordered from concise mantras to full philosophical debates',
     textOrder: [
       'isha',
@@ -54,7 +60,7 @@ export const ORDERED_CATEGORY_GROUPS: CategoryGroupConfig[] = [
   },
   {
     category: 'Veda (Yajurveda)',
-    heading: '06. Vedic Mantras (Sasvara)',
+    heading: '07. Vedic Mantras (Sasvara)',
     levelHint: 'Advanced · Archaic Vedic Sanskrit with traditional Svara accents',
     textOrder: ['rudram_namakam', 'rudram_chamakam'],
   },

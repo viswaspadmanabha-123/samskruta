@@ -29,6 +29,7 @@ CATALOG_PATH = CORPUS_DIR / "catalog.json"
 ALLOWED_CATEGORIES = [
     "Fables & Stories / Niti Shastra",
     "Classical Prose & Kathā",
+    "Kāvya & Drama",
     "Itihāsa / Gītā",
     "Stotra",
     "Advaita",
@@ -114,7 +115,9 @@ def split_blocks(raw: str) -> list[str]:
     """Split on blank lines; if a block has multiple ॥ N ॥ verses, split those too."""
     chunks = [b.strip() for b in re.split(r"\n\s*\n", raw) if b.strip()]
     result: list[str] = []
-    verse_end_re = re.compile(r"(॥\s*[०-९0-9]+\s*॥)\s*\n+")
+    verse_end_re = re.compile(
+        r"((?:॥|\|\|)\s*[०-९0-9]+(?:[.\-][०-९0-9]+)?\s*(?:॥|\|\|))\s*\n+"
+    )
     for chunk in chunks:
         if chunk.startswith("## ") or chunk.startswith("@@SHANTI:") or "\n---\n" in chunk:
             result.append(chunk)

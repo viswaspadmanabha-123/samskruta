@@ -59,7 +59,8 @@ export interface ScriptureText {
     | 'Stotra'
     | 'Veda (Yajurveda)'
     | 'Fables & Stories / Niti Shastra'
-    | 'Classical Prose & Kathā';
+    | 'Classical Prose & Kathā'
+    | 'Kāvya & Drama';
   vedaTradition?: string;
   subTitle: string;
   description: string;
