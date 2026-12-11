@@ -424,5 +424,20 @@
       "3. Vigraha",
       "4. Sandhi"
     ]
+  },
+  {
+    "id": "meghadutam",
+    "title": "Meghadūtam",
+    "sanskritTitle": "मेघदूतम्",
+    "category": "Kāvya & Drama",
+    "vedaTradition": "Kālidāsa · Khaṇḍakāvya",
+    "subTitle": "Pūrvamegha & Uttaramegha",
+    "description": "Kālidāsa's lyrical dūtakāvya in Mandākrāntā meter, in which an exiled Yakṣa sends a monsoon cloud as a messenger to his beloved in Alakā.",
+    "hasVedicAccents": false,
+    "verseCount": 134,
+    "chapters": [
+      "1. Pūrvamegha",
+      "2. Uttaramegha"
+    ]
   }
 ]
