@@ -47,7 +47,13 @@ interface ScriptureReaderProps {
 }
 
 type ReaderLayoutMode = 'focus' | 'list';
-type CorpusGroup = 'all' | 'upanishads' | 'gita-advaita' | 'veda-stotra' | 'stories-prose';
+type CorpusGroup =
+  | 'all'
+  | 'stories-prose'
+  | 'gita-advaita'
+  | 'kavya-drama'
+  | 'veda-stotra'
+  | 'upanishads';
 type ExtraPanel = 'bhashya' | 'karaka' | null;
 type CommentarySource = 'shankara' | 'ramanuja' | 'madhva';
 
@@ -146,16 +152,17 @@ export default function ScriptureReader({
         ? texts
         : corpusGroup === 'upanishads'
           ? texts.filter((t) => t.category === 'Upaniṣad')
-          : corpusGroup === 'gita-advaita'
-            ? texts.filter((t) => t.category === 'Itihāsa / Gītā' || t.category === 'Advaita')
-            : corpusGroup === 'veda-stotra'
-              ? texts.filter((t) => t.category === 'Veda (Yajurveda)' || t.category === 'Stotra')
-              : texts.filter(
-                  (t) =>
-                    t.category === 'Fables & Stories / Niti Shastra' ||
-                    t.category === 'Classical Prose & Kathā' ||
-                    t.category === 'Kāvya & Drama',
-                );
+          : corpusGroup === 'kavya-drama'
+            ? texts.filter((t) => t.category === 'Kāvya & Drama')
+            : corpusGroup === 'gita-advaita'
+              ? texts.filter((t) => t.category === 'Itihāsa / Gītā' || t.category === 'Advaita')
+              : corpusGroup === 'veda-stotra'
+                ? texts.filter((t) => t.category === 'Veda (Yajurveda)' || t.category === 'Stotra')
+                : texts.filter(
+                    (t) =>
+                      t.category === 'Fables & Stories / Niti Shastra' ||
+                      t.category === 'Classical Prose & Kathā',
+                  );
     return sortCorpusTexts(subset);
   }, [texts, corpusGroup]);
 
@@ -934,6 +941,7 @@ export default function ScriptureReader({
                   ['all', `All (${texts.length})`],
                   ['stories-prose', 'Stories & Fables'],
                   ['gita-advaita', 'Gītā & Advaita'],
+                  ['kavya-drama', 'Kāvya & Drama'],
                   ['veda-stotra', 'Veda & Stotra'],
                   ['upanishads', 'Upaniṣads'],
                 ] as const
@@ -967,42 +975,48 @@ export default function ScriptureReader({
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-            {filteredCatalogTexts.map((text) => {
-              const isSelected = text.id === activeText.id;
-              const count = text.verseCount ?? text.verses.length;
-              return (
-                <button
-                  key={text.id}
-                  type="button"
-                  onClick={() => {
-                    onSelectText(text.id);
-                    setShowLibraryDrawer(false);
-                  }}
-                  className={`text-left p-3.5 rounded-xl border transition-colors min-w-0 ${
-                    isSelected
-                      ? 'border-[#1E3A8A] dark:border-[#6B96FF] bg-[#EEF2FA]/80 dark:bg-[#1A243B]'
-                      : 'border-[#E6E1D6] dark:border-white/[0.08] hover:bg-[#F6F4EF] dark:hover:bg-[#1D2026]'
-                  }`}
-                >
-                  <div className="flex items-baseline justify-between gap-2">
-                    <span className="font-display text-base font-semibold text-[#1C1917] dark:text-[#F2EFE9] truncate">
-                      {text.title}
-                    </span>
-                    <span className="text-xs text-[#78716C] dark:text-[#8C877E] tabular-nums shrink-0">
-                      {count}
-                    </span>
-                  </div>
-                  <p className="font-devanagari text-sm text-[#57534E] dark:text-[#B8B3AA] mt-0.5 truncate">
-                    {text.sanskritTitle}
-                  </p>
-                  <p className="text-[11px] text-[#78716C] dark:text-[#8C877E] mt-1 truncate">
-                    {text.vedaTradition || text.category}
-                  </p>
-                </button>
-              );
-            })}
-          </div>
+          {filteredCatalogTexts.length === 0 ? (
+            <p className="py-6 text-center text-xs text-[#78716C] dark:text-[#A4A097]">
+              No texts added to this category yet.
+            </p>
+          ) : (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+              {filteredCatalogTexts.map((text) => {
+                const isSelected = text.id === activeText.id;
+                const count = text.verseCount ?? text.verses.length;
+                return (
+                  <button
+                    key={text.id}
+                    type="button"
+                    onClick={() => {
+                      onSelectText(text.id);
+                      setShowLibraryDrawer(false);
+                    }}
+                    className={`text-left p-3.5 rounded-xl border transition-colors min-w-0 ${
+                      isSelected
+                        ? 'border-[#1E3A8A] dark:border-[#6B96FF] bg-[#EEF2FA]/80 dark:bg-[#1A243B]'
+                        : 'border-[#E6E1D6] dark:border-white/[0.08] hover:bg-[#F6F4EF] dark:hover:bg-[#1D2026]'
+                    }`}
+                  >
+                    <div className="flex items-baseline justify-between gap-2">
+                      <span className="font-display text-base font-semibold text-[#1C1917] dark:text-[#F2EFE9] truncate">
+                        {text.title}
+                      </span>
+                      <span className="text-xs text-[#78716C] dark:text-[#8C877E] tabular-nums shrink-0">
+                        {count}
+                      </span>
+                    </div>
+                    <p className="font-devanagari text-sm text-[#57534E] dark:text-[#B8B3AA] mt-0.5 truncate">
+                      {text.sanskritTitle}
+                    </p>
+                    <p className="text-[11px] text-[#78716C] dark:text-[#8C877E] mt-1 truncate">
+                      {text.vedaTradition || text.category}
+                    </p>
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </section>
       )}
 
