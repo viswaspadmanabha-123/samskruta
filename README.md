@@ -1,0 +1,197 @@
+# Prajñā (प्रज्ञा) — Maintenance, Content & Publishing Guide
+
+This guide explains how every section of the app works, which files to edit, which helper scripts to run, and how changes publish automatically via GitHub and Render.
+
+---
+
+## Project Architecture at a Glance
+
+```text
+public/data/
+  corpus/
+    catalog.json                 # Master index of all texts (shown on Home & Reader)
+    <text_id>.json               # Individual text + verses (lazy-loaded on selection)
+  learning/
+    curriculum-index.json        # Level 01–10 metadata, lesson/exercise counts & reading recs
+    levels/level-01.json..10.json# Lessons, exercises & starter vocabulary per level
+    all-exercises.json           # Combined exercise bank used in Grammar Drills
+    grammar-bundle.json          # Noun/Verb tables, Vyākaraṇa reference, Dhātu & Kṛdanta table
+    communication-pack.json      # Conversational Sanskrit dialogues & letters
+scripts/
+  import_sanskrit_text.py        # Convert .txt -> corpus/<id>.json & update catalog.json
+  translate_corpus_text.py       # Batch-translate verses (and Anvaya) via Gemini API
+  sync_curriculum_totals.py      # Sync all-exercises.json & curriculum-index.json counts
+src/
+  App.tsx                        # Top navigation shell, theme toggle, Display preferences
+  index.css                      # Tailwind theme, colors, fonts & Devanāgarī typography
+  types/sanskrit.ts              # ScriptureText, VerseEntry & category types
+  types/learning.ts              # Curriculum, grammar & dialogue types
+  data/corpusOrder.ts            # Home & Reader category ordering (simplest -> advanced)
+  data/exercises.ts              # Built-in scripture grammar drills & seed flashcards
+  components/HomeLanding.tsx     # Home page layout & categorized directory
+  components/ScriptureReader.tsx # Reader UI, Word Inspector, Commentaries & Kāraka wheel
+  components/GrammarExercises.tsx# Grammar Drills & Reference Tables UI
+  components/LearningPath.tsx    # Learn levels, Conversational Sanskrit & lesson viewer
+  components/LessonBlockRenderer.tsx # Renders structured lesson content blocks
+  components/FlashcardsDeck.tsx  # SM-2 spaced repetition flashcards UI
+```
+
+---
+
+## 1. Trigger a Translation for Select Texts
+
+### Option A — Single-Verse Translation Inside the App
+1. Open **Reader** → click **`+ Custom / Analyze`** (or open Display menu → *Add Custom Verse*).
+2. Paste a Sanskrit verse and click Analyze. It calls `POST /api/analyze-verse` in `server.ts` (requires `GEMINI_API_KEY` set in Render / `.env`) to generate IAST, Padapāṭha, Anvaya, meter, English translation, and word-by-word meanings.
+
+### Option B — Batch-Translate Select Corpus Texts (`scripts/translate_corpus_text.py`)
+Use this when an imported text (such as *Hitopadeśa*, *Pañcatantram*, or *Meghadūtam*) has blank `translation` or `anvaya` fields. Progress saves after every batch so large texts can be resumed safely.
+
+```bash
+export GEMINI_API_KEY="your-gemini-api-key"
+
+# Translate verses 1–25 of Meghadūtam (with Anvaya + word glosses)
+python3 scripts/translate_corpus_text.py \
+  --id meghadutam \
+  --start 1 \
+  --limit 25 \
+  --with-anvaya
+
+# Continue remaining untranslated verses in Hitopadeśa (skips already translated ones)
+python3 scripts/translate_corpus_text.py \
+  --id hitopadesha \
+  --batch-size 10
+```
+
+Then commit and push the updated `public/data/corpus/<id>.json` file to GitHub.
+
+---
+
+## 2. Adding More Texts (All Files Changed & How to Update Them)
+
+### Required Files (handled automatically by script)
+1. **`public/data/corpus/<text_id>.json`** — Full verse data for the text.
+2. **`public/data/corpus/catalog.json`** — Summary metadata entry (**required** for the text to appear on Home and in the Reader).
+
+Run **`scripts/import_sanskrit_text.py`** from the repo root:
+
+```bash
+python3 scripts/import_sanskrit_text.py path/to/text.txt \
+  --id rtusamharam \
+  --title "Ṛtusaṃhāram" \
+  --sanskrit-title "ऋतुसंहारम्" \
+  --category "Kāvya & Drama" \
+  --tradition "Kālidāsa · Khaṇḍakāvya" \
+  --subtitle "6 Cantos (Six Seasons)" \
+  --description "Lyrical Sanskrit poem depicting nature and human emotion across India's six seasons."
+```
+
+**Input `.txt` conventions:**
+- Separate passages with a blank line (or end verses with `॥ १ ॥` / `|| 1 ||`).
+- Optional chapter headers: `## 1. Grīṣmavarṇanam` on its own line.
+- Optional Śānti Pāṭha at the top: `@@SHANTI: ...`
+- Optional English translation below a verse: put a line with `---` between the Sanskrit and English text.
+
+### Optional Files (for ordering, new categories, or Learn recommendations)
+- **`src/data/corpusOrder.ts`**: Add `<text_id>` to `textOrder` inside its category group so it appears in a specific beginner-to-advanced spot instead of alphabetically at the end of that category.
+- **If creating a brand-new category** (beyond existing ones):
+  1. Add the category string to `ScriptureText['category']` in `src/types/sanskrit.ts`.
+  2. Add a group object in `ORDERED_CATEGORY_GROUPS` in `src/data/corpusOrder.ts` (for Home & Reader ordering).
+  3. Add its filter tab in `src/components/ScriptureReader.tsx` (`CorpusGroup`, `filteredCatalogTexts`, and the drawer button array).
+  4. Add the string to `ALLOWED_CATEGORIES` in `scripts/import_sanskrit_text.py`.
+- **`public/data/learning/curriculum-index.json`**: Optionally add `<text_id>` to `recommendedTextIds` for any level (`level-01` .. `level-10`).
+
+---
+
+## 3. Adding More to the Grammar Section
+
+The **Grammar** tab has two modes (`GrammarExercises.tsx`): **Interactive Drills** and **Reference Tables**.
+
+- **Add Noun Declensions (`Śabdarūpa`), Verb Conjugations (`Dhāturūpa`), or Root Derivatives (`धातुः कृदन्तं च`)**:
+  - Edit **`public/data/learning/grammar-bundle.json`**:
+    - `paradigms.nouns`: append a new noun object (`id`, `label`, `stem`, `gender`, `pattern`, `forms` as 8 rows of `[vibhakti, singular, dual, plural]`).
+    - `paradigms.verbs`: append a verb root (`id`, `label`, `dhatu`, `meaning`, `class`, `pada`, `lakara`, `forms`, `forms_by_lakara` for `लट्`, `लङ्`, `लोट्`, `लृट्`, `विधिलिङ्`, and optional `formation_notes`).
+    - `stage10.roots`: append new root-to-kṛdanta rows (`kta`, `ktva`, `tumun`, `satṛ`).
+    - `reference`: edit `vibhaktis`, `word_types`, or `genders` to update **Sanskrit Grammar Reference · व्याकरणसहायिका**.
+- **Add Grammar Drills**:
+  - **Level-aligned drills**: add questions to `exercises` in `public/data/learning/levels/level-01.json` .. `level-10.json`, then run:
+    ```bash
+    python3 scripts/sync_curriculum_totals.py
+    ```
+  - **Scripture-based drills**: add entries to `INITIAL_GRAMMAR_QUESTIONS` in `src/data/exercises.ts`.
+- **Change Grammar UI or Filter Logic**:
+  - Edit `src/components/GrammarExercises.tsx` and types in `src/types/learning.ts`.
+
+---
+
+## 4. Adding / Changing the Learn Section
+
+- **Edit or Add Lessons, Exercises, and Vocabulary in Levels 01–10**:
+  - Edit **`public/data/learning/levels/level-01.json`** through **`level-10.json`**.
+  - Supported `blocks` types (rendered by `src/components/LessonBlockRenderer.tsx`): `heading`, `paragraph`, `callout`, `example`, `formula`, `grid`, `compare`, `list`, `table`, `reveal`, `link`, `blockquote`.
+  - After editing any level's `lessons` or `exercises`, always run:
+    ```bash
+    python3 scripts/sync_curriculum_totals.py
+    ```
+    This updates `lessonCount`, `exerciseCount`, `totalLessons`, and `totalExercises` in `public/data/learning/curriculum-index.json` and rebuilds `public/data/learning/all-exercises.json`.
+- **Edit Level Titles, Descriptions & Reading Suggestions**:
+  - Edit **`public/data/learning/curriculum-index.json`**.
+- **Add / Edit Conversational Sanskrit (Dialogues & Letters)**:
+  - Edit **`public/data/learning/communication-pack.json`** (`dialogues` array and `letters` array).
+- **Change Learn UI Behavior**:
+  - Edit `src/components/LearningPath.tsx` and `src/components/LessonBlockRenderer.tsx`.
+
+---
+
+## 5. Adding / Changing the Reader Section
+
+- **Main Reader UI (`src/components/ScriptureReader.tsx`)**:
+  - Library drawer tabs & empty states (`CorpusGroup`, `filteredCatalogTexts`, drawer grid).
+  - Focus View vs. List View (`LIST_PAGE_SIZE = 15`), Chapter picker, and Verse search.
+  - Verse Card sections: Devanāgarī / IAST, Padaccheda clickable tokens, Anvaya, English Translation, Traditional Commentaries (`shankara`, `ramanuja`, `madhva`), and Kāraka Syntax Wheel (`wheels`).
+- **Sorting & Category Groupings (`src/data/corpusOrder.ts`)**:
+  - Controls both Home section order and Reader library picker order.
+- **Data Fetching & Caching (`src/data/corpusLoader.ts`)**:
+  - Loads `/data/corpus/catalog.json` on startup and lazy-fetches `/data/corpus/<id>.json` when selected.
+- **Display Preferences & Bookmarks (`src/App.tsx`)**:
+  - Controls font scale (`fontScaleRem`), script mode (`both | devanagari | iast`), Padaccheda/Anvaya/Bhāṣya/Vedic accent toggles, bookmarks, and custom verses stored in `localStorage`.
+
+---
+
+## 6. Changing the Look and Feel of the Whole Web Page
+
+- **Color Palette, Surfaces & Typography (`src/index.css` & `index.html`)**:
+  - Edit `index.html` to swap Google Fonts (`Cormorant Garamond`, `Lora`, `Plus Jakarta Sans`, `Tiro Devanagari Sanskrit`, `Noto Serif Devanagari`) or page `<title>` / meta tags.
+  - Edit `src/index.css` to update `@theme` font stacks, light-mode background (`#F6F4EF`), dark-mode background (`#0E0F12`), or Devanāgarī line/letter styling.
+  - Accent colors across components currently use `#1E3A8A` / `#6B96FF` (indigo) and warm stone borders (`#E6E1D6`); updating those hex classes across `src/App.tsx` and `src/components/*.tsx` updates the global accent theme.
+- **Top Header & Navigation Shell (`src/App.tsx`)**:
+  - Edit tab names, top bar layout, Display menu options, and light/dark defaults (`DEFAULT_DISPLAY_PREFS`).
+- **Home Page Hero, Quick Stats & Cards (`src/components/HomeLanding.tsx`)**:
+  - Edit the hero gradient banner, copy, 4 summary stat tiles, 4 feature cards, and book card design.
+
+---
+
+## Helper Scripts Summary
+
+| Script | When you need it |
+|---|---|
+| `scripts/import_sanskrit_text.py` | Converting any raw Sanskrit `.txt` file into `public/data/corpus/<id>.json` + registering in `catalog.json`. |
+| `scripts/translate_corpus_text.py` | Batch-translating blank verses (and optionally generating Anvaya + word glosses) via `GEMINI_API_KEY`. |
+| `scripts/sync_curriculum_totals.py` | Syncing `curriculum-index.json` counts and `all-exercises.json` after editing `levels/level-XX.json`. |
+
+---
+
+## Publishing Changes via GitHub
+
+1. Before committing, verify locally (if Node/npm is installed):
+   ```bash
+   npm run lint
+   npm run build
+   ```
+2. Commit and push modified files to GitHub:
+   ```bash
+   git add .
+   git commit -m "Update Sanskrit corpus / UI"
+   git push
+   ```
+3. `render.yaml` runs `npm install --include=dev && npm run build` and serves `dist/` via `npm start`, so every push to your connected branch rebuilds and publishes automatically.
