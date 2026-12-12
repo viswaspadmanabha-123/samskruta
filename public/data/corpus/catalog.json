@@ -581,6 +581,19 @@
     "chapters": ["8.81", "2.23", "10.112"]
   },
   {
+    "id": "ganapati-atharvashirsha",
+    "title": "Śrī Gaṇapati Atharvaśīrṣam",
+    "sanskritTitle": "श्रीगणपत्यथर्वशीर्षम्",
+    "category": "Veda (Yajurveda)",
+    "vedaTradition": "Atharvaveda (Gaṇapatyatharvaśīrṣopaniṣad · Sasvara)",
+    "subTitle": "15 sasvara units · Śānti Pāṭha, 10 Upaniṣad mantras, Dhyāna & Phalaśruti",
+    "description": "The Atharvavedic Gaṇapatyatharvaśīrṣopaniṣad honoring Gaṇapati as non-dual Brahman—complete with Bhadraṃ Karṇebhiḥ Śānti Pāṭha, the ten core mantras, Gaṇeśa Gāyatrī, Dhyāna, Phalaśruti, Svara accents, Padaccheda, and Anvaya.",
+    "hasVedicAccents": true,
+    "shanti": "ॐ भ॒द्रं कर्णे॑भिः श‍ृणु॒याम॑ देवाः । भ॒द्रं प॑श्येमा॒क्षभि॒र्यज॑त्राः ।\nस्थि॒रैरङ्गै᳚स्तुष्टु॒वाꣳस॑स्त॒नूभिः॑ । व्यशे॑म दे॒वहि॑तं॒ यदायुः॑ ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+    "verseCount": 15,
+    "chapters": ["1"]
+  },
+  {
     "id": "shanti-mantras",
     "title": "Śānti Mantrāḥ (Vedic Peace Invocations)",
     "sanskritTitle": "शान्तिमन्त्राः",

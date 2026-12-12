@@ -61,10 +61,10 @@
         {
           "speakerSa": "अरुणः",
           "speakerEn": "Aruṇa (Casual)",
-          "sa": "अरे मित्र, औपचारिकता मास्तु! अद्य सायं किञ्चित् कॉफ़ीं पिबावः वा?",
-          "iast": "are mitra, aupacārikatā māstu! adya sāyaṃ kiñcit kŏphīṃ pibāvaḥ vā?",
+          "sa": "सखे, औपचारिकता मास्तु! अद्य सायं किञ्चित् चायम् उष्णपेयं वा पिबावः किम्?",
+          "iast": "sakhe, aupacārikatā māstu! adya sāyaṃ kiñcit cāyam uṣṇapeyaṃ vā pibāvaḥ kim?",
           "en": "Hey friend, no need for formality! Shall we grab some coffee this evening?",
-          "grammarNote": "Informal/casual register: अरे मित्र ('hey friend') + मास्तु (मा + अस्तु, 'never mind / let there not be')."
+          "grammarNote": "Informal/casual register: सखे ('hey friend', voc. of सखि) + मास्तु (मा + अस्तु, 'let there not be')."
         },
         {
           "speakerSa": "मीरा",
@@ -155,10 +155,10 @@
         {
           "speakerSa": "माता",
           "speakerEn": "Mother (Casual)",
-          "sa": "अरे द्वारसमीपे एव तिष्ठति रे! पश्य, सावधानं गच्छ, सायं शीघ्रम् आगच्छ।",
-          "iast": "are dvārasamīpe eva tiṣṭhati re! paśya, sāvadhānaṃ gaccha, sāyaṃ śīghram āgaccha.",
+          "sa": "अये, द्वारसमीपे एव तिष्ठति खलु! पश्य, सावधानं गच्छ, सायं शीघ्रम् आगच्छ।",
+          "iast": "aye, dvārasamīpe eva tiṣṭhati khalu! paśya, sāvadhānaṃ gaccha, sāyaṃ śīghram āgaccha.",
           "en": "Hey, it's right there by the door! Look—go carefully and come home early tonight.",
-          "grammarNote": "Affectionate informal particle रे with family; पश्य / गच्छ (2nd sg. Loṭ)."
+          "grammarNote": "Warm conversational particle अये / खलु ('look, it's right there!'); पश्य / गच्छ (2nd sg. Loṭ)."
         }
       ],
       "keyPhrases": [
@@ -327,10 +327,10 @@
         {
           "speakerSa": "कार्तिकः",
           "speakerEn": "Kārtika (Casual)",
-          "sa": "नाहं सुप्तः रे! चायं पीत्वा सज्जो भवामि। दश निमेषेभ्यः अनन्तरं तिष्ठ।",
-          "iast": "nāhaṃ suptaḥ re! cāyaṃ pītvā sajjo bhavāmi. daśa nimeṣebhyaḥ anantaraṃ tiṣṭha.",
+          "sa": "नाहं सुप्तः वयस्य! चायं पीत्वा सज्जो भवामि। दश निमेषान् प्रतीक्षस्व।",
+          "iast": "nāhaṃ suptaḥ vayasya! cāyaṃ pītvā sajjo bhavāmi. daśa nimeṣān pratīkṣasva.",
           "en": "I wasn't asleep, man! Just drinking tea and getting ready. Hang on for ten minutes.",
-          "grammarNote": "तिष्ठ / प्रतीक्षस्व = casual 'hang on / wait up'."
+          "grammarNote": "वयस्य = friendly 'buddy/pal'; प्रतीक्षस्व = 'wait up / hang on'."
         }
       ],
       "keyPhrases": [
@@ -405,18 +405,18 @@
         {
           "speakerSa": "पथिकः",
           "speakerEn": "Traveler (Casual)",
-          "sa": "अरे मित्र, अत्र समीपे किमपि स्वच्छं चायगृहम् अस्ति वा? बहु पिपासा लगति।",
-          "iast": "are mitra, atra samīpe kimapi svacchaṃ cāyagṛham asti vā? bahu pipāsā lagati.",
+          "sa": "भोः मित्र, अत्र समीपे किमपि स्वच्छं चायगृहम् अस्ति वा? महती पिपासा बाधते।",
+          "iast": "bhoḥ mitra, atra samīpe kimapi svacchaṃ cāyagṛham asti vā? mahatī pipāsā bādhate.",
           "en": "Hey buddy, is there any clean tea shop nearby? I'm super thirsty.",
-          "grammarNote": "Casual colloquial expression: पिपासा लगति / वर्तते ('I feel thirsty')."
+          "grammarNote": "Idiomatic Sanskrit expression: महती पिपासा बाधते ('strong thirst troubles me / I am very thirsty')."
         },
         {
           "speakerSa": "नागरिकः",
           "speakerEn": "Local Resident (Casual)",
-          "sa": "आम् रे, अग्रे एव वामतः पश्य। तत्र उष्णं चायं समोसा च अद्भुतं मिलति!",
-          "iast": "ām re, agre eva vāmataḥ paśya. tatra uṣṇaṃ cāyaṃ samosā ca adbhutaṃ milati!",
+          "sa": "आम् बन्धो, अग्रे एव वामतः पश्य। तत्र उष्णं चायं मिष्टान्नं च उत्तमं लभ्यते!",
+          "iast": "ām bandho, agre eva vāmataḥ paśya. tatra uṣṇaṃ cāyaṃ miṣṭānnaṃ ca uttamaṃ labhyate!",
           "en": "Yeah, look just ahead on the left. Hot tea and samosas there are awesome!",
-          "grammarNote": "मिलति in colloquial spoken Sanskrit means 'is found / you get'."
+          "grammarNote": "लभ्यते (passive of लभ्) is the standard Sanskrit expression for 'is available / can be found'."
         }
       ],
       "keyPhrases": [
@@ -445,8 +445,8 @@
         {
           "speakerSa": "प्रवासी",
           "speakerEn": "Passenger",
-          "sa": "क्षम्यताम् महोदय, काशिकायै ट्रेनयानं कदा गच्छति?",
-          "iast": "kṣamyatām mahodaya, kāśikāyai trenayānaṃ kadā gacchati?",
+          "sa": "क्षम्यताम् महोदय, काशिकायै रेलयानं कदा गच्छति?",
+          "iast": "kṣamyatām mahodaya, kāśikāyai relayānaṃ kadā gacchati?",
           "en": "Excuse me sir, when does the train leave for Kashi?",
           "grammarNote": "काशिकायै uses Caturthī ('for Kashi / toward Kashi')."
         },
@@ -469,8 +469,8 @@
         {
           "speakerSa": "आरक्षकः",
           "speakerEn": "Station Clerk",
-          "sa": "शताब्दी-टिकट-गृहे गच्छतु। तत्र पञ्चमखिडکی (Window 5) उद्घाटिता अस्ति।",
-          "iast": "śatābdī-ṭikaṭ-gṛhe gacchati. tatra pañcamakhidkī (Window 5) udghāṭitā asti.",
+          "sa": "आरक्षण-कोष्ठं गच्छतु। तत्र पञ्चमः गवाक्षः (Window 5) उद्घाटितः अस्ति।",
+          "iast": "ārakṣaṇa-koṣṭhaṃ gacchatu. tatra pañcamaḥ gavākṣaḥ (Window 5) udghāṭitaḥ asti.",
           "en": "Go to the reservation counter. There Window 5 is open.",
           "grammarNote": "उद्घाटिता अस्ति = 'is open' (past passive participle + auxiliary)."
         },
@@ -485,8 +485,8 @@
         {
           "speakerSa": "प्रवासी",
           "speakerEn": "Passenger (Casual)",
-          "sa": "अरे भ्रातः, एषा गाडी समये एव चलति वा, उत विलम्बः अस्ति?",
-          "iast": "are bhrātaḥ, eṣā gāḍī samaye eva calati vā, uta vilambaḥ asti?",
+          "sa": "भोः भ्रातः, एतत् रेलयानं समये एव चलति वा, उत विलम्बः अस्ति?",
+          "iast": "bhoḥ bhrātaḥ, etat relayānaṃ samaye eva calati vā, uta vilambaḥ asti?",
           "en": "Hey brother, is this train leaving on time, or is it delayed?",
           "grammarNote": "Casual question to a fellow passenger: समये एव ('right on time')."
         },
@@ -528,7 +528,7 @@
           "sa": "आगच्छतु भवान्। कः त्रासः? किम् अनुभवति?",
           "iast": "āgacchatu bhavān. kaḥ trāsaḥ? kim anubhavati?",
           "en": "Come in sir. What is the trouble? What are you experiencing?",
-          "grammarNote": "त्र त्रासः = 'trouble / affliction'; अनुभवति = 'experiences'."
+          "grammarNote": "त्रासः = 'trouble / affliction'; अनुभवति = 'experiences'."
         },
         {
           "speakerSa": "रोगी",
@@ -565,18 +565,18 @@
         {
           "speakerSa": "रोगी",
           "speakerEn": "Patient (Casual)",
-          "sa": "वैद्यजी, किं चायं कॉफ़ीं वा पातुं शक्नोमि? केवलम् उष्णं जलं पीत्वा तु मनः खिद्यते!",
-          "iast": "vaidyajī, kiṃ cāyaṃ kŏphīṃ vā pātuṃ śaknomi? kevalam uṣṇaṃ jalaṃ pītvā tu manaḥ khidyate!",
+          "sa": "वैद्यवर्य, किं चायं पेयं वा पातुं शक्नोमि? केवलम् उष्णं जलं पीत्वा तु मनः खिद्यते!",
+          "iast": "vaidyavarya, kiṃ cāyaṃ peyaṃ vā pātuṃ śaknomi? kevalam uṣṇaṃ jalaṃ pītvā tu manaḥ khidyate!",
           "en": "Doc, can I at least drink tea or coffee? Drinking only plain warm water gets boring!",
           "grammarNote": "Lighthearted casual complaint: मनः खिद्यते ('the mind gets weary/bored')."
         },
         {
           "speakerSa": "वैद्यः",
           "speakerEn": "Physician (Casual)",
-          "sa": "हा हा! श्वः प्रातः एकं लघु चषकं पिव, अद्य तु विश्रामं कुरु।",
+          "sa": "हा हा! श्वः प्रातः एकं लघु चषकं पिब, अद्य तु विश्रामं कुरु।",
           "iast": "hā hā! śvaḥ prātaḥ ekaṃ laghu caṣakaṃ piba, adya tu viśrāmaṃ kuru.",
           "en": "Haha! Tomorrow morning have a small cup, but today just rest up.",
-          "grammarNote": "Warm informal switch by the doctor using friendly 2nd sg. पिव / कुरु."
+          "grammarNote": "Warm informal switch by the doctor using friendly 2nd sg. पिब / कुरु."
         }
       ],
       "keyPhrases": [
@@ -614,7 +614,7 @@
           "speakerSa": "ग्रन्थाध्यक्षः",
           "speakerEn": "Librarian",
           "sa": "आमस्ति। किन्तु एतत् तालपत्रम् (Palm-leaf manuscript) अस्ति, अतः सावधानतया पठतु।",
-          "iast": "ām asti. kintu etat tālatram (Palm-leaf manuscript) asti, ataḥ sāvadhānatayā paṭhatu.",
+          "iast": "ām asti. kintu etat tālapatram (Palm-leaf manuscript) asti, ataḥ sāvadhānatayā paṭhatu.",
           "en": "Yes it is. But this is a palm-leaf manuscript, so read it with great care.",
           "grammarNote": "सावधानतया uses Tṛtīyā adverbial suffix (-तया) for 'carefully'."
         },
@@ -629,8 +629,8 @@
         {
           "speakerSa": "ग्रन्थाध्यक्षः",
           "speakerEn": "Librarian",
-          "sa": "दुर्लभत्वाद् गृहानुमेशो नास्ति। अस्मिन्नेव वाचनालये अध्ययनं करोतु।",
-          "iast": "durlabhatvād gṛhānumeso nāsti. asminneva vācanālaye adhyayanaṃ karotu.",
+          "sa": "दुर्लभत्वाद् गृहानुमतिः नास्ति। अस्मिन्नेव वाचनालये अध्ययनं करोतु।",
+          "iast": "durlabhatvād gṛhānumatiḥ nāsti. asminneva vācanālaye adhyayanaṃ karotu.",
           "en": "Because it is rare, there is no permission for home. Study right in this reading room.",
           "grammarNote": "दुर्लभत्वात् = Pañcamī noun form expressing cause ('due to rarity')."
         },
@@ -725,8 +725,8 @@
         {
           "speakerSa": "द्वितीयः",
           "speakerEn": "Scholar 2 (Casual)",
-          "sa": "अरे सखे, एषः समासः तु अतीव जटिलः भाति! विरामं कृत्वा किञ्चिद् विश्रामावः किम्?",
-          "iast": "are sakhe, eṣaḥ samāsaḥ tu atīva jaṭilaḥ bhāti! virāmaṃ kṛtvā kiñcid viśrāmāvaḥ kim?",
+          "sa": "अहो सखे, एषः समासः तु अतीव जटिलः प्रतीयते! विरामं कृत्वा किञ्चिद् विश्रामावः किम्?",
+          "iast": "aho sakhe, eṣaḥ samāsaḥ tu atīva jaṭilaḥ pratīyate! virāmaṃ kṛtvā kiñcid viśrāmāvaḥ kim?",
           "en": "Hey buddy, this compound looks super tricky! Shall we take a break and rest a bit?",
           "grammarNote": "सखे is irregular vocative of सखि ('friend'); विरामं कृत्वा = 'taking a break'."
         },
@@ -781,10 +781,10 @@
         {
           "speakerSa": "ग्राहकः",
           "speakerEn": "Customer",
-          "sa": "पञ्च-किलोग्राम् तण्डुलं ददातु। मुद्गदालं सर्षपतैलम् एकं फेनकं च ददातु।",
-          "iast": "pañca-kilogrām taṇḍulaṃ dadātu. mudgadālaṃ sarṣapatailam ekaṃ phenakaṃ ca dadātu.",
+          "sa": "पञ्च-किलोग्राम् तण्डुलं ददातु। मुद्गद्विदलं सर्षपतैलम् एकं फेनकं च ददातु।",
+          "iast": "pañca-kilogrām taṇḍulaṃ dadātu. mudgadvidalaṃ sarṣapatailam ekaṃ phenakaṃ ca dadātu.",
           "en": "Please give five kilograms of rice. Also give green-gram lentils, mustard oil, and one bar of soap.",
-          "grammarNote": "तण्डुलम्, मुद्गदालम्, तैलम्, फेनकम् stand in Dvitīyā (direct objects of ददातु)."
+          "grammarNote": "तण्डुलम्, मुद्गद्विदलम्, तैलम्, फेनकम् stand in Dvitīyā (direct objects of ददातु)."
         },
         {
           "speakerSa": "आपणिकः",
@@ -915,16 +915,16 @@
         {
           "speakerSa": "क्रेता",
           "speakerEn": "Buyer",
-          "sa": "अर्धदर्जनं पक्वानि कदलीफलानि, एककिलो सेवफलानि, द्वे दाडिमे च स्यूते स्थापयतु।",
-          "iast": "ardhadarjanaṃ pakvāni kadalīphalāni, ekakilo sevaphalāni, dve dāḍime ca syūte sthāpayatu.",
+          "sa": "षट् पक्वानि कदलीफलानि, एककिलो सेवफलानि, द्वे दाडिमे च स्यूते स्थापयतु।",
+          "iast": "ṣaṭ pakvāni kadalīphalāni, ekakilo sevaphalāni, dve dāḍime ca syūte sthāpayatu.",
           "en": "Put half a dozen ripe bananas, one kilo of apples, and two pomegranates in the bag.",
           "grammarNote": "द्वे दाडिमे shows neuter dual agreement ('two pomegranates')."
         },
         {
           "speakerSa": "क्रेता",
           "speakerEn": "Buyer (Casual)",
-          "sa": "अरे बन्धो, लशुनम् हरितमरीचिका च किञ्चिद् उपरि निश्शुल्कं न ददासि किम्?",
-          "iast": "are bandho, laśunam haritamarīcikā ca kiñcid upari niśśulkaṃ na dadāsi kim?",
+          "sa": "भोः बन्धो, लशुनं हरितमरीचिकां च किञ्चिद् उपरि निःशुल्कं न ददासि किम्?",
+          "iast": "bhoḥ bandho, laśunaṃ haritamarīcikāṃ ca kiñcid upari niḥśulkaṃ na dadāsi kim?",
           "en": "Hey bro, won't you throw in a little curry leaf/chili on top for free?",
           "grammarNote": "Playful market bargaining in casual त्वम् register: निश्शुल्कम् = free of charge."
         },
@@ -1155,10 +1155,10 @@
         {
           "speakerSa": "पुत्रः",
           "speakerEn": "Son (Casual)",
-          "sa": "अम्ब, अद्य रात्रौ पिज्जा वा मम प्रियः पायसः वा भवतु किम्? बहु दिनं जातम्!",
-          "iast": "amba, adya rātrau pijjā vā mama priyaḥ pāyasaḥ vā bhavatu kim? bahu dinaṃ jātam!",
-          "en": "Mom, can we have pizza or my favorite pāyasam tonight? It's been ages!",
-          "grammarNote": "Casual family banter: बहु दिनं जातम् ('it's been a long time!')."
+          "sa": "अम्ब, अद्य रात्रौ मोदकाः वा मम प्रियः पायसः वा भवतु किम्? बहूनि दिनानि जातानि!",
+          "iast": "amba, adya rātrau modakāḥ vā mama priyaḥ pāyasaḥ vā bhavatu kim? bahūni dināni jātāni!",
+          "en": "Mom, can we have modakas or my favorite pāyasam tonight? It's been ages!",
+          "grammarNote": "Casual family banter: बहूनि दिनानि जातानि ('it's been many days!')."
         },
         {
           "speakerSa": "माता",
@@ -1241,18 +1241,18 @@
         {
           "speakerSa": "अनुजः (भ्राता)",
           "speakerEn": "Younger Brother (Casual)",
-          "sa": "अरे भगिनि, मम चषकस्य क्षीरं त्वं पीतवती वा? सत्यं वद!",
-          "iast": "are bhagini, mama caṣakasya kṣīraṃ tvaṃ pītavatī vā? satyaṃ vada!",
+          "sa": "अयि भगिनि, मम चषकस्य क्षीरं त्वं पीतवती वा? सत्यं वद!",
+          "iast": "ayi bhagini, mama caṣakasya kṣīraṃ tvaṃ pītavatī vā? satyaṃ vada!",
           "en": "Hey sis, did you drink the milk from my cup? Tell the truth!",
           "grammarNote": "Playful sibling banter: सत्यं वद! ('confess / tell the truth!')."
         },
         {
           "speakerSa": "अग्रजा (भगिनी)",
           "speakerEn": "Older Sister (Casual)",
-          "sa": "नाहं पीतवती रे! मार्जारः पीतवान् स्यात्! हसन्ती पलायते — स्वयम् अन्विष्य!",
-          "iast": "nāhaṃ pītavatī re! mārjāraḥ pītavān syāt! hasantī palāyate — svayam anviṣya!",
+          "sa": "नाहं पीतवती भोः! मार्जारः पीतवान् स्यात्! (हसन्ती पलायते) स्वयम् अन्वेषय!",
+          "iast": "nāhaṃ pītavatī bhoḥ! mārjāraḥ pītavān syāt! (hasantī palāyate) svayam anveṣaya!",
           "en": "Wasn't me, bro! Must have been the cat! (Laughing she runs off) Go look for it yourself!",
-          "grammarNote": "Casual joking: स्यात् ('might have been') + रे playful sibling particle."
+          "grammarNote": "Casual joking: स्यात् ('might have been') + भोः playful exclamation; अन्वेषय ('search for it!')."
         }
       ],
       "keyPhrases": [
@@ -1375,9 +1375,9 @@
         {
           "speakerSa": "परिवेषकः",
           "speakerEn": "Server",
-          "sa": "अद्य शाकाहारी थालिका सज्जा अस्ति — ओदनं, द्वे रोटिके, दालं, शाकं, दधि, मधुरं च।",
-          "iast": "adya śākāhārī thālikā sajjā asti — odanaṃ, dve roṭike, dālaṃ, śākaṃ, dadhi, madhuraṃ ca.",
-          "en": "Today the vegetarian thālī is ready — rice, two rotis, lentils, vegetable curry, yogurt, and a sweet.",
+          "sa": "अद्य शाकाहारिणी भोजनस्थालिका सज्जा अस्ति — ओदनं, द्वे रोटिके, सूपं, शाकं, दधि, मधुरं च।",
+          "iast": "adya śākāhāriṇī bhojanasthālikā sajjā asti — odanaṃ, dve roṭike, sūpaṃ, śākaṃ, dadhi, madhuraṃ ca.",
+          "en": "Today the vegetarian platter is ready — rice, two rotis, lentil soup, vegetable curry, yogurt, and a sweet.",
           "grammarNote": "ओदनम् = cooked rice; दधि = yogurt/curd."
         },
         {
@@ -1447,17 +1447,17 @@
         {
           "speakerSa": "पत्नी",
           "speakerEn": "Wife",
-          "sa": "सुप्रभातम् प्रिये! अद्य प्रातः एकं चषकं कॉफ़ीं पीत्वा दिनम् आरभावहे किम्?",
-          "iast": "suprabhātam priye! adya prātaḥ ekaṃ caṣakaṃ kŏphīṃ pītvā dinam ārabhāvahe kim?",
-          "en": "Good morning dear! Shall we start the day with a cup of coffee this morning?",
+          "sa": "सुप्रभातम् प्रिय! अद्य प्रातः एकं चषकं चायं पेयं वा पीत्वा दिनम् आरभावहे किम्?",
+          "iast": "suprabhātam priya! adya prātaḥ ekaṃ caṣakaṃ cāyaṃ peyaṃ vā pītvā dinam ārabhāvahe kim?",
+          "en": "Good morning dear! Shall we start the day with a cup of tea or morning brew?",
           "grammarNote": "आरभावहे is 1st person dual Ātmanepada ('shall the two of us begin')."
         },
         {
           "speakerSa": "पतिः",
           "speakerEn": "Husband",
-          "sa": "अवश्यम्! त्वम् उपविश, अद्य अहमेव कॉफ़ीं साधयामि। तव कार्यालयाय का समयसीमा अस्ति?",
-          "iast": "avaśyam! tvam upaviśa, adya ahameva kŏphīṃ sādhayāmi. tava kāryālayāya kā samayasīmā asti?",
-          "en": "Of course! Sit down—today I'll make the coffee myself. What's your schedule for work?",
+          "sa": "अवश्यम्! त्वम् उपविश, अद्य अहमेव उष्णं पेयं साधयामि। तव कार्यालयाय का समयसीमा अस्ति?",
+          "iast": "avaśyam! tvam upaviśa, adya ahameva uṣṇaṃ peyaṃ sādhayāmi. tava kāryālayāya kā samayasīmā asti?",
+          "en": "Of course! Sit down—today I'll make the warm drink myself. What's your schedule for work?",
           "grammarNote": "साधयामि = 'I prepare/make'; अहमेव = 'I myself'."
         },
         {
@@ -1533,8 +1533,8 @@
         {
           "speakerSa": "राकेशः",
           "speakerEn": "Rākeśa",
-          "sa": "आम् प्रिये, दशवादने अस्ति। मया प्रतिवेदनं (Report) सज्जीकृतम् — कृपया एकवारं पश्यति किम्?",
-          "iast": "ām priye, daśavādane asti. mayā prativedanaṃ (Report) sajjīkṛtam — kṛpayā ekavāraṃ paśyati kim?",
+          "sa": "आम् भगिनि, दशवादने अस्ति। मया प्रतिवेदनं (Report) सज्जीकृतम् — कृपया एकवारं पश्यति किम्?",
+          "iast": "ām bhagini, daśavādane asti. mayā prativedanaṃ (Report) sajjīkṛtam — kṛpayā ekavāraṃ paśyati kim?",
           "en": "Yes Priyā, it's at ten. I prepared the report — could you take a quick look at it?",
           "grammarNote": "प्रतिवेदनम् = report; सज्जीकृतम् = prepared / made ready."
         },
@@ -1603,25 +1603,25 @@
         {
           "speakerSa": "अमितः",
           "speakerEn": "Amita (Casual)",
-          "sa": "अरे रोहन! बहुदिनेभ्यः अनन्तरं दृष्टः! किं चलति अद्यत्वे?",
-          "iast": "are rohana! bahudinebhyaḥ anantaraṃ dṛṣṭaḥ! kiṃ calati adyatve?",
+          "sa": "भोः रोहन! बहुदिनेभ्यः अनन्तरं दृष्टः! कथं वर्तसे अद्यत्वे?",
+          "iast": "bhoḥ rohana! bahudinebhyaḥ anantaraṃ dṛṣṭaḥ! kathaṃ vartase adyatve?",
           "en": "Hey Rohana! Long time no see! What's going on these days?",
-          "grammarNote": "अरे + नाम is warm casual greeting; किं चलति अद्यत्वे = 'what's up nowadays?'"
+          "grammarNote": "भोः + नाम is a warm Sanskrit greeting; कथं वर्तसे = 'how are you doing?'"
         },
         {
           "speakerSa": "रोहनः",
           "speakerEn": "Rohana (Casual)",
-          "sa": "अरे मित्र, सर्वं मजेन चलति! ह्यः एव मम परीक्षा समाप्ता, इदानीं पूर्णः अवकाशः!",
-          "iast": "are mitra, sarvaṃ majena calati! hyaḥ eva mama parīkṣā samāptā, idānīṃ pūrṇaḥ avakāśaḥ!",
+          "sa": "अये मित्र, सर्वं सुखेन प्रचलति! ह्यः एव मम परीक्षा समाप्ता, इदानीं पूर्णः अवकाशः!",
+          "iast": "aye mitra, sarvaṃ sukhena pracalati! hyaḥ eva mama parīkṣā samāptā, idānīṃ pūrṇaḥ avakāśaḥ!",
           "en": "Hey buddy, everything's going great! My exams just finished yesterday—total freedom now!",
           "grammarNote": "अवकाशः = free time / vacation; ह्यः एव = just yesterday."
         },
         {
           "speakerSa": "अमितः",
           "speakerEn": "Amita (Casual)",
-          "sa": "अद्भुतम् रे! तर्हि आगामिनि शनिवासरे किं करोषि? वयं सर्वे गिरिभ्रमणाय गच्छामः।",
-          "iast": "adbhutam re! tarhi āgāmini śanivāsare kiṃ karoṣi? vayaṃ sarve giribhramaṇāya gacchāmaḥ.",
-          "en": "Awesome, man! So what are you doing this Saturday? All of us are going for a hike!",
+          "sa": "अहो अद्भुतम् मित्र! तर्हि आगामिनि शनिवासरे किं करोषि? वयं सर्वे गिरिभ्रमणाय गच्छामः।",
+          "iast": "aho adbhutam mitra! tarhi āgāmini śanivāsare kiṃ karoṣi? vayaṃ sarve giribhramaṇāya gacchāmaḥ.",
+          "en": "Awesome, friend! So what are you doing this Saturday? All of us are going for a hike!",
           "grammarNote": "गिरिभ्रमणम् = hill/mountain trek; तर्हि = 'so then'."
         },
         {
@@ -1643,16 +1643,16 @@
         {
           "speakerSa": "रोहनः",
           "speakerEn": "Rohana (Casual)",
-          "sa": "हसन् — अरे एकवारं मया विलम्बः कृतः, त्वं तु नित्यं स्मरसि! अस्तु, इदानीं समोसां खादितुं चलावः।",
-          "iast": "hasan — are ekavāraṃ mayā vilambaḥ kṛtaḥ, tvaṃ tu nityaṃ smarasi! astu, idānīṃ samosāṃ khādituṃ calāvaḥ.",
-          "en": "(Laughing) Hey I was late ONE time and you bring it up forever! Come on, let's go grab samosas right now.",
-          "grammarNote": "चलावः = casual 'let's head out'; खादितुम् = Tumun infinitive ('to eat')."
+          "sa": "हसन् — अहो, एकवारं मया विलम्बः कृतः, त्वं तु नित्यं स्मरसि! अस्तु, इदानीं लघुभक्ष्यं खादितुं गच्छावः।",
+          "iast": "hasan — aho, ekavāraṃ mayā vilambaḥ kṛtaḥ, tvaṃ tu nityaṃ smarasi! astu, idānīṃ laghubhakṣyaṃ khādituṃ gacchāvaḥ.",
+          "en": "(Laughing) Hey I was late ONE time and you bring it up forever! Come on, let's go grab snacks right now.",
+          "grammarNote": "गच्छावः = 'let us two go'; लघुभक्ष्यम् = 'light snack / refreshments'; खादितुम् = Tumun infinitive ('to eat')."
         }
       ],
       "keyPhrases": [
         {
-          "sa": "किं चलति अद्यत्वे?",
-          "iast": "kiṃ calati adyatve?",
+          "sa": "कथं वर्तसे अद्यत्वे?",
+          "iast": "kathaṃ vartase adyatve?",
           "en": "What's going on these days?",
           "usage": "Casual greeting with friends"
         },
@@ -1881,7 +1881,7 @@
           "role": "header",
           "roleLabel": "Recipient Header",
           "sa": "मान्यवर प्रबन्धकमहोदय, कार्यालय-संस्कृत-विभागः।",
-          "iast": "mānyavara prabandakamahodaya, kāryālaya-saṃskṛta-vibhāgaḥ.",
+          "iast": "mānyavara prabandhakamahodaya, kāryālaya-saṃskṛta-vibhāgaḥ.",
           "en": "Respected Manager Sir, Sanskrit Department Office.",
           "grammarNote": "प्रबन्धकमहोदय is the vocative address for a manager."
         },
@@ -1904,8 +1904,8 @@
         {
           "role": "body",
           "roleLabel": "Assurance",
-          "sa": "मम कार्यभारः सहकर्मिणे दत्तात्रेयाय प्रदत्तस्तिष्ठति। कृपया मम द्विदिवसीयम् अवकाशं स्वीकृत्य अनुगृह्णन्तु।",
-          "iast": "mama kāryabhāraḥ sahakarmiṇe dattātreyāya pradattastiṣṭhati. kṛpayā mama dvidivasīyam avakāśaṃ svīkṛtya anugṛhṇantu.",
+          "sa": "मम कार्यभारः सहकर्मिणे दत्तात्रेयाय प्रदत्तः अस्ति। कृपया मम द्विदिवसीयम् अवकाशं स्वीकृत्य अनुगृह्णन्तु।",
+          "iast": "mama kāryabhāraḥ sahakarmiṇe dattātreyāya pradattaḥ asti. kṛpayā mama dvidivasīyam avakāśaṃ svīkṛtya anugṛhṇantu.",
           "en": "My workload has been handed over to colleague Dattātreya. Kindly approve my two days' leave and oblige.",
           "grammarNote": "सहकर्मिणे uses Caturthī ('to the co-worker')."
         },
@@ -1960,8 +1960,8 @@
         {
           "role": "closing",
           "roleLabel": "Dedication",
-          "sa": "यत्किञ्चित् ज्ञानं मया अर्चितं तद्गुरुचरणयोः समर्पितम् भवतु।",
-          "iast": "yatkiñcit jñānaṃ mayā arcitaṃ tadgurucaraṇayoḥ samarpitam bhavatu.",
+          "sa": "यत्किञ्चित् ज्ञानं मया अर्जितं तद्गुरुचरणयोः समर्पितं भवतु।",
+          "iast": "yatkiñcit jñānaṃ mayā arjitam tadgurucaraṇayoḥ samarpitaṃ bhavatu.",
           "en": "Whatever little knowledge has been gathered by me, may it be dedicated to the teacher's feet.",
           "grammarNote": "चरणयोः is dual Saptamī ('at the feet of the teacher')."
         },

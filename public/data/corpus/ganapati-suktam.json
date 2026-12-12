@@ -86,7 +86,7 @@
       "anvaya": "हे इन्द्र, आ तु नः क्षुमन्तम् चित्रम् ग्राभम् दक्षिणेन महाहस्ती सम् गृभाय।",
       "anvayartha": "O Indra, mighty-handed, seize for us with your right hand the bright, abundant prize, rich in sustenance.",
       "translation": "O mighty-handed Indra, take up for us with your right hand a splendid and nourishing bounty.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The words kṣumantam and grābham have a compact Vedic sense; the translation retains the ideas of nourishment, wealth and a prize or gain without narrowing them to a single object.",
+      "philologicalNote": "Opening the Ṛgveda 8.81 section (sung in the Gāyatrī family of meters by ṛṣi Kusīdī Kāṇva), this mantra invokes Indra as Mahāhasti ('Mighty-handed') to gather up a bright, nourishing bounty (kṣumantaṃ citraṃ grābham) with his right hand. Kṣumat conveys both life-sustaining abundance and wealth, while saṃ gṛbhāya ('grasp firmly and gather for us') sets the tone of confident prayer for auspicious prosperity.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -96,7 +96,7 @@
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "hither; towards; a preverb whose force depends on the verb",
-          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "morphology": "Indeclinable; meaning shaped by verb and sentence context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -105,7 +105,7 @@
           "rootOrStem": "तु",
           "grammarTag": "निपात",
           "meaning": "indeed; now; an emphatic particle",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -123,7 +123,7 @@
           "rootOrStem": "इन्द्र",
           "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
           "meaning": "Indra",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -132,7 +132,7 @@
           "rootOrStem": "क्षुमत्",
           "grammarTag": "विशेषण · पुंलिङ्ग द्वितीया एकवचन",
           "meaning": "endowed with kṣum; a Vedic epithet whose precise sense is disputed",
-          "morphology": "मतुप्-प्रत्ययान्त विशेषण, द्वितीया एकवचन",
+          "morphology": "Possessive adjective (-mat), accusative singular",
           "analysisConfidence": "provisional"
         },
         {
@@ -141,7 +141,7 @@
           "rootOrStem": "चित्र",
           "grammarTag": "विशेषण · द्वितीया एकवचन",
           "meaning": "bright; wondrous; variegated",
-          "morphology": "नपुंसक/पुं द्वितीया एकवचन",
+          "morphology": "Neuter / masculine accusative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -150,7 +150,7 @@
           "rootOrStem": "ग्राभ",
           "grammarTag": "पुंलिङ्ग संज्ञा · द्वितीया एकवचन",
           "meaning": "the grasped object; possibly the thunderbolt (traditional interpretation)",
-          "morphology": "द्वितीया एकवचन; वैदिक शब्दार्थ परम्परा-सापेक्ष",
+          "morphology": "Accusative singular; Vedic sense interpreted with tradition",
           "analysisConfidence": "provisional"
         },
         {
@@ -159,7 +159,7 @@
           "rootOrStem": "सम्",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "together; completely; a verbal prefix",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -168,7 +168,7 @@
           "rootOrStem": "ग्रभ्/ग्रह्",
           "grammarTag": "क्रिया · लोट् वैदिक",
           "meaning": "grasp; take hold (imperative)",
-          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative active (parasmaipada), 2nd person singular",
           "analysisConfidence": "provisional"
         },
         {
@@ -177,7 +177,7 @@
           "rootOrStem": "महाहस्तिन्",
           "grammarTag": "पुंलिङ्ग विशेषण/संज्ञा · प्रथमा एकवचन",
           "meaning": "great-handed; mighty-handed (epithet of Indra)",
-          "morphology": "प्रथमा एकवचन पुंलिङ्ग",
+          "morphology": "Masculine nominative singular",
           "analysisConfidence": "provisional"
         },
         {
@@ -186,7 +186,7 @@
           "rootOrStem": "दक्षिण",
           "grammarTag": "विशेषण · तृतीया एकवचन",
           "meaning": "with the right hand; on the right side",
-          "morphology": "पुंलिङ्ग तृतीया एकवचन; सन्दर्भ में दाहिना हाथ",
+          "morphology": "Masculine instrumental singular; refers contextually to the right hand",
           "analysisConfidence": "reviewed"
         }
       ],
@@ -208,7 +208,7 @@
       "anvaya": "हि विद्म त्वा तुविकूर्मिम् तुविदेष्णम् तुवीमघम् तुविमात्रम् अवोभिः।",
       "anvayartha": "We indeed know you as mighty in action, mighty in giving, rich in gifts and abundant in protective aid.",
       "translation": "We know your power, Indra: you act mightily, give generously, possess great riches and offer help on a grand scale.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The repeated tuvi- compounds intensify greatness and abundance; their exact nuances overlap.",
+      "philologicalNote": "Having asked for Indra's gift, the seer grounds that prayer in direct praise of divine capacity through four intensified tuvi- ('mighty / abundant') compounds: tuvikūrmi ('mighty in action'), tuvideṣṇa ('abundant in giving'), tuvīmagha ('rich in treasure'), and tuvimātra ('boundless in measure'). Together with avobhiḥ ('through protective aids'), the verse affirms that divine grace is both powerful enough to act and generous enough to sustain its devotees.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -218,7 +218,7 @@
           "rootOrStem": "विद्",
           "grammarTag": "क्रिया · लट् वैदिक रूप",
           "meaning": "we know",
-          "morphology": "लट्, उत्तमपुरुष बहुवचन; वैदिक रूप",
+          "morphology": "Present indicative, 1st person plural; Vedic form",
           "analysisConfidence": "provisional"
         },
         {
@@ -227,7 +227,7 @@
           "rootOrStem": "हि",
           "grammarTag": "निपात",
           "meaning": "indeed; for; certainly",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -236,7 +236,7 @@
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
           "meaning": "you; thee",
-          "morphology": "सर्वनाम के विभक्तिरूप",
+          "morphology": "Pronominal inflected forms",
           "analysisConfidence": "reviewed"
         },
         {
@@ -245,7 +245,7 @@
           "rootOrStem": "समास: तुवि + कूर्मिम्",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "of mighty strength or powerful action; compound interpretation provisional",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -254,7 +254,7 @@
           "rootOrStem": "समास: तुवि + देष्णम्",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "abundantly generous; lavish in gifts (Vedic compound)",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -263,7 +263,7 @@
           "rootOrStem": "समास: तुवी + मघम्",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "greatly bountiful; very rich in gifts",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -272,7 +272,7 @@
           "rootOrStem": "समास: तुवि + मात्रम्",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "of immense measure or magnitude; interpretation provisional",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -281,7 +281,7 @@
           "rootOrStem": "अवस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा · तृतीया बहुवचन",
           "meaning": "with protections; with acts of help",
-          "morphology": "वैदिक तृतीया बहुवचन",
+          "morphology": "Vedic instrumental plural",
           "analysisConfidence": "provisional"
         }
       ],
@@ -303,7 +303,7 @@
       "anvaya": "हे शूर, त्वा दित्सन्तम् देवाः न, मर्तासः न, भीमम् गाम् इव वारयन्ते।",
       "anvayartha": "Hero, when you wish to give, neither the gods nor mortals restrain you, any more than they can hold back a formidable bull.",
       "translation": "No god or mortal, O hero, can prevent your generosity when you are ready to give; you are as irresistible as a fearsome bull.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। Ditsantam means “wishing or being ready to give”; the bull comparison conveys force that cannot be checked.",
+      "philologicalNote": "This mantra celebrates the irresistible freedom of divine generosity: once the Hero intends to bestow gifts (ditsantam, the desiderative participle 'wishing to give'), neither gods nor mortals can hold him back. The Vedic simile bhīmaṃ na gāṃ ('like a formidable bull'—where Vedic na carries the comparative sense of iva) vividly pictures a force of goodwill that sweeps past every obstacle.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -313,7 +313,7 @@
           "rootOrStem": "न",
           "grammarTag": "निषेध-अव्यय",
           "meaning": "not; no",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -322,7 +322,7 @@
           "rootOrStem": "हि",
           "grammarTag": "निपात",
           "meaning": "indeed; for; certainly",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -331,7 +331,7 @@
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
           "meaning": "you; thee",
-          "morphology": "सर्वनाम के विभक्तिरूप",
+          "morphology": "Pronominal inflected forms",
           "analysisConfidence": "reviewed"
         },
         {
@@ -340,7 +340,7 @@
           "rootOrStem": "शूर",
           "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
           "meaning": "O hero",
-          "morphology": "सम्बोधन एकवचन",
+          "morphology": "Vocative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -349,7 +349,7 @@
           "rootOrStem": "देव",
           "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
           "meaning": "the gods",
-          "morphology": "प्रथमा बहुवचन",
+          "morphology": "Nominative plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -358,7 +358,7 @@
           "rootOrStem": "न",
           "grammarTag": "निषेध-अव्यय",
           "meaning": "not; no",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -367,7 +367,7 @@
           "rootOrStem": "मर्त",
           "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
           "meaning": "mortal people; human beings",
-          "morphology": "वैदिक प्रथमा बहुवचन",
+          "morphology": "Vedic nominative plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -376,7 +376,7 @@
           "rootOrStem": "दा (दित्स्, desiderative)",
           "grammarTag": "शतृ कृदन्त · द्वितीया एकवचन",
           "meaning": "one who wishes to give; the would-be giver",
-          "morphology": "पुंलिङ्ग द्वितीया एकवचन, desiderative participle",
+          "morphology": "Masculine accusative singular; desiderative participle ('wishing to give')",
           "analysisConfidence": "reviewed"
         },
         {
@@ -385,7 +385,7 @@
           "rootOrStem": "भीम",
           "grammarTag": "विशेषण · पुंलिङ्ग द्वितीया एकवचन",
           "meaning": "terrible; formidable",
-          "morphology": "द्वितीया एकवचन; यहाँ इन्द्र का विशेषण/संज्ञा-सापेक्ष",
+          "morphology": "Accusative singular; epithet/modifier referring to Indra",
           "analysisConfidence": "reviewed"
         },
         {
@@ -394,7 +394,7 @@
           "rootOrStem": "न",
           "grammarTag": "निषेध-अव्यय",
           "meaning": "not; no",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -403,7 +403,7 @@
           "rootOrStem": "गो",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा · द्वितीया एकवचन",
           "meaning": "the cow",
-          "morphology": "द्वितीया एकवचन",
+          "morphology": "Accusative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -412,7 +412,7 @@
           "rootOrStem": "वृ (णिच्)",
           "grammarTag": "क्रिया · लट्",
           "meaning": "they restrain; they hold back",
-          "morphology": "लट्, आत्मनेपद, प्र.पु.बहुवचन",
+          "morphology": "Present middle (ātmanepada), 3rd person plural",
           "analysisConfidence": "provisional"
         }
       ],
@@ -434,7 +434,7 @@
       "anvaya": "एतः नु वयम् ईशानम् वस्वः स्वराजम् इन्द्रम् स्तवाम; राधसा नः न मर्धिषत्।",
       "anvayartha": "Come, let us now praise Indra, the lord of wealth and self-ruling king; may he not diminish or fail us in his bounty.",
       "translation": "Come, let us celebrate Indra, sovereign lord of riches. May his generosity never be withheld from us.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The final pāda is difficult; the translation follows the prayer that Indra should not injure or disappoint the worshippers through withholding bounty.",
+      "philologicalNote": "Turning from invocation to collective praise, the worshippers urge one another (eto nu ... stavāma, 'come, let us now praise') to extol Indra as Īśāna ('lord of wealth') and Svarāj ('self-ruling sovereign'). The closing prayer, na rādhasā mardhiṣan naḥ, asks that his liberating bounty never neglect, diminish, or pass us by.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -444,7 +444,7 @@
           "rootOrStem": "इदम्/एतद्",
           "grammarTag": "सर्वनाम",
           "meaning": "this; here (Vedic demonstrative form; context-dependent)",
-          "morphology": "सन्दर्भानुसार",
+          "morphology": "According to context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -453,7 +453,7 @@
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
           "meaning": "now; indeed; surely",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -462,7 +462,7 @@
           "rootOrStem": "इन्द्र",
           "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
           "meaning": "Indra",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -471,7 +471,7 @@
           "rootOrStem": "स्तु",
           "grammarTag": "क्रिया · वैदिक",
           "meaning": "let us praise; we praise",
-          "morphology": "विधिलिङ्/लट् वैदिक प्रयोग",
+          "morphology": "Optative / present indicative; Vedic usage",
           "analysisConfidence": "provisional"
         },
         {
@@ -480,7 +480,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "the lord; the ruler",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -489,7 +489,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "of wealth; of good things (genitive form)",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -498,7 +498,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "self-ruling; sovereign",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -507,7 +507,7 @@
           "rootOrStem": "न",
           "grammarTag": "निषेध-अव्यय",
           "meaning": "not; no",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -516,7 +516,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "with bounty; by generosity; through prosperity",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -525,7 +525,7 @@
           "rootOrStem": "धातु-रूप",
           "grammarTag": "क्रिया",
           "meaning": "may he harm or diminish (the exact Vedic form is uncertain)",
-          "morphology": "लोट्/लट्/लङ् रूपानुसार",
+          "morphology": "Imperative / present / imperfect according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -556,7 +556,7 @@
       "anvaya": "प्रस्तोता उप गासिषत्; गीयमानम् साम श्रवत्; [इन्द्रः] राधसा अभि जुगुरत्।",
       "anvayartha": "Let the prelude be sounded and the following chant be sung; may he hear the Sāman as it is being sung and respond with his bounty.",
       "translation": "Let the opening strains and the succeeding chant rise in song. May Indra hear the Sāman and answer us with abundant gifts.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The stanza refers to the musical and liturgical sequence of a Sāman chant; the precise verbal forms in the first pāda are compressed Vedic constructions.",
+      "philologicalNote": "This verse evokes the living liturgical setting of a Soma ritual, where Sāman melodies accompany the offering: the prastotṛ priest sounds the prelude (prastoṣat) and the chanters join in response (upa gāsiṣat). The prayer asks that the deity attentively hear the Sāman being sung (śravat sāma gīyamānam) and answer the sacred music with joyful abundance (abhi rādhasā jugurat).",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -566,7 +566,7 @@
           "rootOrStem": "प्र",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "forth; forward; as an intensifying prefix",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -584,7 +584,7 @@
           "rootOrStem": "उप",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "near; towards; as a verbal prefix",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -629,7 +629,7 @@
           "rootOrStem": "अभि",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "towards; facing; over",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -638,7 +638,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "with bounty; by generosity; through prosperity",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -670,7 +670,7 @@
       "anvaya": "हे इन्द्र, दक्षिणेन नः आ भर, सव्येन अभि प्र मृश; मा नः वसोः निर्भाक् [कृथाः]।",
       "anvayartha": "Bring wealth to us with your right hand; reach out to us with your left. Indra, do not cut us off from our share of riches.",
       "translation": "With your right hand bring us our reward, and with your left touch us with favour. Do not deprive us of our portion, O Indra.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The final compound is interpreted as a prayer not to be excluded from wealth or one’s rightful share.",
+      "philologicalNote": "With warm, human imagery of both hands at work, the worshipper asks the deity to bring treasure near with the right hand (dakṣiṇena ā bhara) while gently touching and favouring us with the left (savyena abhi pra mṛśa). The final plea, mā no vasor nirbhāk, asks never to be shut out or severed from our rightful share of well-being and good fortune.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -680,7 +680,7 @@
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "hither; towards; a preverb whose force depends on the verb",
-          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "morphology": "Indeclinable; meaning shaped by verb and sentence context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -698,7 +698,7 @@
           "rootOrStem": "भृ",
           "grammarTag": "क्रिया · लोट्",
           "meaning": "bring; carry; bestow (imperative)",
-          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative active (parasmaipada), 2nd person singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -707,7 +707,7 @@
           "rootOrStem": "दक्षिण",
           "grammarTag": "विशेषण · तृतीया एकवचन",
           "meaning": "with the right hand; on the right side",
-          "morphology": "पुंलिङ्ग तृतीया एकवचन; सन्दर्भ में दाहिना हाथ",
+          "morphology": "Masculine instrumental singular; refers contextually to the right hand",
           "analysisConfidence": "reviewed"
         },
         {
@@ -716,7 +716,7 @@
           "rootOrStem": "अभि",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "towards; facing; over",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -725,7 +725,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "with the left hand; on the left side",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -734,7 +734,7 @@
           "rootOrStem": "प्र",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "forth; forward; as an intensifying prefix",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -743,7 +743,7 @@
           "rootOrStem": "मृश्",
           "grammarTag": "क्रिया · लोट्",
           "meaning": "touch; attend to; regard (imperative)",
-          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative active (parasmaipada), 2nd person singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -752,7 +752,7 @@
           "rootOrStem": "इन्द्र",
           "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
           "meaning": "Indra",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -761,7 +761,7 @@
           "rootOrStem": "मा",
           "grammarTag": "निषेध-अव्यय",
           "meaning": "me; do not (according to construction)",
-          "morphology": "अविकारी; सन्दर्भानुसार भेद आवश्यक",
+          "morphology": "Indeclinable; sense varies with context",
           "analysisConfidence": "provisional"
         },
         {
@@ -788,7 +788,7 @@
           "rootOrStem": "समास: निर् + भाक्",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "share out; apportion; exact force of this compound is uncertain",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         }
       ],
@@ -810,7 +810,7 @@
       "anvaya": "हे धृष्णो, धृषता उप क्रमस्व; जनानाम् अदाशूः-तरस्य वेदः आ भर।",
       "anvayartha": "Approach and bring boldly, O bold one, the wealth of the person who gives least among the people.",
       "translation": "Come forward fearlessly, Indra, and bring us the riches of the most ungenerous among men.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। Adāśūṣṭara is a rare comparative expression for one who is especially unwilling to give; vedaḥ here is understood as property or wealth.",
+      "philologicalNote": "Here the seer calls upon the bold, fearless Lord (dhṛṣatā dhṛṣṇo) to step forward and redirect stagnant wealth: vedaḥ ('property or hoarded wealth') of the adāśūṣṭara ('the one most unwilling to give or offer'). In Vedic thought, wealth belongs in generous circulation for sacrifice, hospitality, and common flourishing rather than stingy hoarding.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -820,7 +820,7 @@
           "rootOrStem": "उप",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "near; towards; as a verbal prefix",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -829,7 +829,7 @@
           "rootOrStem": "क्रम्",
           "grammarTag": "क्रिया · लोट्",
           "meaning": "advance; step forward (middle imperative)",
-          "morphology": "लोट्, आत्मनेपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative middle (ātmanepada), 2nd person singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -838,7 +838,7 @@
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "hither; towards; a preverb whose force depends on the verb",
-          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "morphology": "Indeclinable; meaning shaped by verb and sentence context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -847,7 +847,7 @@
           "rootOrStem": "भृ",
           "grammarTag": "क्रिया · लोट्",
           "meaning": "bring; carry; bestow (imperative)",
-          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative active (parasmaipada), 2nd person singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -865,7 +865,7 @@
           "rootOrStem": "धृष्णु",
           "grammarTag": "विशेषण · सम्बोधन एकवचन",
           "meaning": "O bold one; O daring one",
-          "morphology": "सम्बोधन एकवचन",
+          "morphology": "Vocative singular",
           "analysisConfidence": "provisional"
         },
         {
@@ -883,7 +883,7 @@
           "rootOrStem": "समास: अ + दाशूः + तरस्य",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "of the more ungiving one; compound comparison is provisional",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -915,7 +915,7 @@
       "anvaya": "हे इन्द्र, यः ते विप्रेभिः सनित्वः वाजः अस्ति, तम् अस्माभिः सु सनुहि।",
       "anvayartha": "Indra, whatever prize or strength you have that is to be won with the inspired singers, win that for us as well.",
       "translation": "Indra, whatever victory or valuable gain is yours to bestow upon the inspired poets, secure it for us too.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। Vāja can denote strength, prize, wealth or the reward of a contest; sanitvaḥ conveys winning or acquisition.",
+      "philologicalNote": "This mantra links material and spiritual victory through the rich Vedic word vāja—meaning vital energy, triumph, and the prize won through inspired effort. Addressing the deity directly, the poet asks that whatever reward is naturally won in fellowship with wise, inspired seers (viprebhiḥ sanitvaḥ) may likewise be secured for the present congregation (asmābhiḥ su taṃ sanuhi).",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -925,7 +925,7 @@
           "rootOrStem": "इन्द्र",
           "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
           "meaning": "Indra",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -934,7 +934,7 @@
           "rootOrStem": "यद्",
           "grammarTag": "सर्वनाम/सम्बन्धबोधक",
           "meaning": "who; whichever",
-          "morphology": "सन्दर्भानुसार",
+          "morphology": "According to context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -943,7 +943,7 @@
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
           "meaning": "indeed; also; an emphatic particle",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -952,7 +952,7 @@
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
           "meaning": "now; indeed; surely",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -961,7 +961,7 @@
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
           "meaning": "your; to you; of you",
-          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "morphology": "Gender, number, and case according to context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -970,7 +970,7 @@
           "rootOrStem": "अस्/भू",
           "grammarTag": "क्रिया",
           "meaning": "is; exists",
-          "morphology": "लङ्/लट्",
+          "morphology": "Imperfect / present indicative",
           "analysisConfidence": "reviewed"
         },
         {
@@ -979,7 +979,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "strength; prize; reward; vital nourishment",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -988,7 +988,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "with inspired seers; with wise priests",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -997,7 +997,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "to be won; obtainable as a prize (Vedic form)",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1006,7 +1006,7 @@
           "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
           "grammarTag": "विभक्त्यन्त",
           "meaning": "by us; with us",
-          "morphology": "विभक्ति रूपानुसार",
+          "morphology": "Case according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1015,7 +1015,7 @@
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
           "meaning": "well; easily; favourably",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1024,7 +1024,7 @@
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
           "meaning": "him; that",
-          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "morphology": "Gender, number, and case according to context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1033,7 +1033,7 @@
           "rootOrStem": "सन्/सन् (√सन्)",
           "grammarTag": "क्रिया · लोट्",
           "meaning": "win; obtain; procure (imperative)",
-          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative active (parasmaipada), 2nd person singular",
           "analysisConfidence": "provisional"
         }
       ],
@@ -1055,7 +1055,7 @@
       "anvaya": "ते सद्योजुवः विश्वचन्द्राः वाजाः अस्मभ्यम्; वशैः च मक्षु जरन्ते।",
       "anvayartha": "Your prizes, swift to come, are for us and bring delight to all; they move quickly with your powers or teams.",
       "translation": "May your swiftly arriving gifts come to us, bringing joy to all and hastening to fulfil our hopes.",
-      "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The final words are lexically difficult; the translation preserves the sense of swift arrival and the joyful, desirable character of Indra’s gifts without forcing a precise reconstruction.",
+      "philologicalNote": "Concluding the nine-verse Ṛgveda 8.81 hymn, the prayer envisions divine blessings arriving swiftly (sadyojuvaḥ, 'speeding at once') and bringing joy to everyone (viśvaścandrāḥ, 'all-gladdening'). Even where archaic Vedic terms like vaśaiḥ and jarante carry nuanced ritual senses, the closing image is unmistakable: blessings hasten effortlessly toward those who invoke the Divine with sincerity.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -1065,7 +1065,7 @@
           "rootOrStem": "समास: सद्यः + जुवः",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "swift-running; moving at once",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -1074,7 +1074,7 @@
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
           "meaning": "your; to you; of you",
-          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "morphology": "Gender, number, and case according to context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1083,7 +1083,7 @@
           "rootOrStem": "वाज",
           "grammarTag": "पुंलिङ्ग · प्रथमा बहुवचन",
           "meaning": "prizes; rewards; strengths",
-          "morphology": "प्रथमा बहुवचन",
+          "morphology": "Nominative plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1101,7 +1101,7 @@
           "rootOrStem": "समास: विश्व + चन्द्राः",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "gladdening all; delightful to everyone (compound epithet)",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -1119,7 +1119,7 @@
           "rootOrStem": "च",
           "grammarTag": "समुच्चय-अव्यय",
           "meaning": "and",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1128,7 +1128,7 @@
           "rootOrStem": "मक्षु",
           "grammarTag": "अव्यय",
           "meaning": "quickly; swiftly",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1137,7 +1137,7 @@
           "rootOrStem": "जृ/गॄ",
           "grammarTag": "क्रिया · वैदिक",
           "meaning": "they rejoice; they sing praise (Vedic sense is debated)",
-          "morphology": "लट् आत्मनेपद प्र.पु.बहुवचन",
+          "morphology": "Present middle (ātmanepada), 3rd person plural",
           "analysisConfidence": "needs_review"
         }
       ],
@@ -1160,7 +1160,7 @@
       "anvaya": "हे ब्रह्मणस्पते, गणानाम् त्वा गणपतिम्, कविम् कवीनाम् उपमश्रवस्तमम्, ज्येष्ठराजम् ब्रह्मणाम् हवामहे; नः शृण्वन् ऊतिभिः सादनम् आ सीद।",
       "anvayartha": "We invoke you, the leader of the hosts, the seer among seers, the most renowned; the foremost king of sacred utterances, O Brahmaṇaspati. Hear us, come with your protections and take your seat.",
       "translation": "O Brahmaṇaspati, lord and leader of the hosts, wisest among the wise and famed above all, supreme ruler of sacred prayer: hear our call, come with your aid and be seated here.",
-      "philologicalNote": "ऋषिः: गृत्समदः शौनकः। देवता: ब्रह्मणस्पतिः। छन्दः: जगती। The epithet gaṇapati here belongs to Brahmaṇaspati in the Vedic hymn. It should not be silently treated as proof that this mantra was originally addressed to the later Purāṇic form of Gaṇeśa.",
+      "philologicalNote": "Famous across Hindu liturgy as the opening Gaṇapati invocation, this Jagatī mantra from Ṛgveda 2.23 (revealed to ṛṣi Gṛtsamada) originally addresses Brahmaṇaspati, Lord of sacred speech and mantric power. He is hailed as Gaṇapati ('leader of the sacred hosts'), Kavi kavīnām ('seer among seers'), and Jyeṣṭharāja ('supreme sovereign of prayers'), invited to hear our call and take his seat with protective grace—a role living tradition seamlessly honours in Śrī Gaṇeśa.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -1170,7 +1170,7 @@
           "rootOrStem": "गणपति",
           "grammarTag": "पुंलिङ्ग संज्ञा",
           "meaning": "of the groups; of the hosts",
-          "morphology": "षष्ठी बहुवचन/द्वितीया एकवचन/सम्बोधन/सप्तमी बहुवचन",
+          "morphology": "Genitive plural / accusative sg. / vocative / locative pl.",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1179,7 +1179,7 @@
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
           "meaning": "you; thee",
-          "morphology": "सर्वनाम के विभक्तिरूप",
+          "morphology": "Pronominal inflected forms",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1188,7 +1188,7 @@
           "rootOrStem": "गणपति",
           "grammarTag": "पुंलिङ्ग संज्ञा",
           "meaning": "the lord of the groups; leader of the hosts",
-          "morphology": "षष्ठी बहुवचन/द्वितीया एकवचन/सम्बोधन/सप्तमी बहुवचन",
+          "morphology": "Genitive plural / accusative sg. / vocative / locative pl.",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1197,7 +1197,7 @@
           "rootOrStem": "हू",
           "grammarTag": "क्रिया · लट्",
           "meaning": "we invoke; we call upon",
-          "morphology": "लट्, आत्मनेपद, उत्तमपुरुष बहुवचन",
+          "morphology": "Present middle (ātmanepada), 1st person plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1206,7 +1206,7 @@
           "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
           "grammarTag": "विशेषण/संज्ञा",
           "meaning": "the seer; the inspired sage",
-          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "morphology": "Accusative singular and genitive plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1215,7 +1215,7 @@
           "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
           "grammarTag": "विशेषण/संज्ञा",
           "meaning": "of the seers; of the inspired sages",
-          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "morphology": "Accusative singular and genitive plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1224,7 +1224,7 @@
           "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
           "grammarTag": "विशेषण/संज्ञा",
           "meaning": "the most renowned; of unsurpassed fame",
-          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "morphology": "Accusative singular and genitive plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1233,7 +1233,7 @@
           "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
           "grammarTag": "विशेषण/संज्ञा",
           "meaning": "the supreme king; the eldest and foremost ruler",
-          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "morphology": "Accusative singular and genitive plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1242,7 +1242,7 @@
           "rootOrStem": "ब्रह्मन्/ब्रह्मणस्पति",
           "grammarTag": "पुं/नपुंसक संज्ञा",
           "meaning": "of prayers; of sacred utterances",
-          "morphology": "सम्बोधन/षष्ठी/द्वितीया आदि",
+          "morphology": "Vocative / genitive / accusative according to context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1251,7 +1251,7 @@
           "rootOrStem": "ब्रह्मन्",
           "grammarTag": "नपुंसक/पुंलिङ्ग · षष्ठी एकवचन",
           "meaning": "of sacred utterance; of prayer",
-          "morphology": "षष्ठी एकवचन",
+          "morphology": "Genitive singular",
           "analysisConfidence": "provisional"
         },
         {
@@ -1260,7 +1260,7 @@
           "rootOrStem": "पति",
           "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
           "meaning": "O lord; O master",
-          "morphology": "सम्बोधन एकवचन",
+          "morphology": "Vocative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1269,7 +1269,7 @@
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "hither; towards; a preverb whose force depends on the verb",
-          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "morphology": "Indeclinable; meaning shaped by verb and sentence context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1287,7 +1287,7 @@
           "rootOrStem": "श्रु",
           "grammarTag": "शतृ कृदन्त",
           "meaning": "hearing; listening",
-          "morphology": "प्रथमा एकवचन पुंलिङ्ग",
+          "morphology": "Masculine nominative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1305,7 +1305,7 @@
           "rootOrStem": "हू/श्रु/सद्/आह्/कृ/ऋच्",
           "grammarTag": "क्रिया/कृदन्त/संज्ञा",
           "meaning": "sit; take your seat",
-          "morphology": "लट् आत्मनेपद उ.पु.बहु.; शतृ; लोट्; लट् कर्मवाच्य; लोट्",
+          "morphology": "Present middle 1st pl. / participle / imperative / passive according to verb",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1314,7 +1314,7 @@
           "rootOrStem": "हू/श्रु/सद्/आह्/कृ/ऋच्",
           "grammarTag": "क्रिया/कृदन्त/संज्ञा",
           "meaning": "seat; dwelling place; ritual seat",
-          "morphology": "लट् आत्मनेपद उ.पु.बहु.; शतृ; लोट्; लट् कर्मवाच्य; लोट्",
+          "morphology": "Present middle 1st pl. / participle / imperative / passive according to verb",
           "analysisConfidence": "reviewed"
         }
       ],
@@ -1336,7 +1336,7 @@
       "anvaya": "हे गणपते, गणेषु सु नि सीद; कवीनाम् त्वाम् विप्रतमम् आहुः; त्वत् ऋते आरे किम् चन न क्रियते; हे मघवन्, महाम् चित्रम् अर्कम् अर्च।",
       "anvayartha": "Sit down among the hosts, O lord of the hosts; they call you the most inspired among the seers. Nothing whatever is accomplished apart from you; O Maghavan, celebrate the great and wondrous hymn.",
       "translation": "Take your seat among the companies, O leader of the hosts. You are acclaimed as the foremost of inspired poets; nothing is achieved without you. O generous Indra, honour the great and marvellous song.",
-      "philologicalNote": "ऋषिः: नभः प्रभेदनो वैरूपः। देवता: इन्द्रः। छन्दः: निचृत् त्रिष्टुप्। Although gaṇapati is used as an address or epithet, the verse belongs to RV 10.112, a hymn to Indra. The source itself identifies Indra as the deity; this context is retained.",
+      "philologicalNote": "Composed in Triṣṭubh meter by ṛṣi Nabhaḥprabhedana Vairūpa, this mantra calls directly upon the Lord as Gaṇapate ('O Leader of the hosts') to sit steadfastly among the gathered companies (ni ṣu sīda gaṇeṣu). Acclaiming him as vipratamaṃ kavīnām ('wisest of inspired poets'), it declares the central spiritual truth of auspicious beginnings: na ṛte tvat kriyate kiṃ canāre—nothing worthy is ever accomplished without divine grace.",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -1346,7 +1346,7 @@
           "rootOrStem": "नि",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "down; firmly; as a verbal prefix",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1355,7 +1355,7 @@
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
           "meaning": "well; easily; favourably",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1364,7 +1364,7 @@
           "rootOrStem": "हू/श्रु/सद्/आह्/कृ/ऋच्",
           "grammarTag": "क्रिया/कृदन्त/संज्ञा",
           "meaning": "sit; take your seat",
-          "morphology": "लट् आत्मनेपद उ.पु.बहु.; शतृ; लोट्; लट् कर्मवाच्य; लोट्",
+          "morphology": "Present middle 1st pl. / participle / imperative / passive according to verb",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1373,7 +1373,7 @@
           "rootOrStem": "समास: गण + पते",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "O lord of the groups; O Gaṇapati",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -1382,7 +1382,7 @@
           "rootOrStem": "गण",
           "grammarTag": "पुंलिङ्ग · सप्तमी बहुवचन",
           "meaning": "among the groups; among the hosts",
-          "morphology": "सप्तमी बहुवचन",
+          "morphology": "Locative plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1391,7 +1391,7 @@
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
           "meaning": "you; thee",
-          "morphology": "सर्वनाम के विभक्तिरूप",
+          "morphology": "Pronominal inflected forms",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1400,7 +1400,7 @@
           "rootOrStem": "धातु-रूप",
           "grammarTag": "क्रिया",
           "meaning": "they call; they declare",
-          "morphology": "लोट्/लट्/लङ् रूपानुसार",
+          "morphology": "Imperative / present / imperfect according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1409,7 +1409,7 @@
           "rootOrStem": "समास: विप्र + तमम्",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "the most inspired; the foremost among sages",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -1418,7 +1418,7 @@
           "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
           "grammarTag": "विशेषण/संज्ञा",
           "meaning": "of the seers; of the inspired sages",
-          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "morphology": "Accusative singular and genitive plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1427,7 +1427,7 @@
           "rootOrStem": "न",
           "grammarTag": "निषेध-अव्यय",
           "meaning": "not; no",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1436,7 +1436,7 @@
           "rootOrStem": "ऋते",
           "grammarTag": "अव्यय/योगरूढ़",
           "meaning": "without; apart from",
-          "morphology": "पञ्चमी के साथ प्रयुक्त अव्यय",
+          "morphology": "Indeclinable governing the ablative case",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1445,7 +1445,7 @@
           "rootOrStem": "त्वद्",
           "grammarTag": "सर्वनाम · पञ्चमी एकवचन",
           "meaning": "from you; without you",
-          "morphology": "पञ्चमी एकवचन",
+          "morphology": "Ablative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1454,7 +1454,7 @@
           "rootOrStem": "हू/श्रु/सद्/आह्/कृ/ऋच्",
           "grammarTag": "क्रिया/कृदन्त/संज्ञा",
           "meaning": "is done; is performed",
-          "morphology": "लट् आत्मनेपद उ.पु.बहु.; शतृ; लोट्; लट् कर्मवाच्य; लोट्",
+          "morphology": "Present middle 1st pl. / participle / imperative / passive according to verb",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1463,7 +1463,7 @@
           "rootOrStem": "किम्",
           "grammarTag": "प्रश्नवाचक सर्वनाम",
           "meaning": "what?; which?",
-          "morphology": "नपुंसक प्रथमा/द्वितीया एकवचन",
+          "morphology": "Neuter nominative / accusative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1472,7 +1472,7 @@
           "rootOrStem": "चन",
           "grammarTag": "निपात",
           "meaning": "even; at all; any",
-          "morphology": "अव्यय",
+          "morphology": "Indeclinable particle",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1481,7 +1481,7 @@
           "rootOrStem": "आरे",
           "grammarTag": "अव्यय",
           "meaning": "far away; at a distance",
-          "morphology": "अव्यय",
+          "morphology": "Indeclinable particle",
           "analysisConfidence": "provisional"
         },
         {
@@ -1490,7 +1490,7 @@
           "rootOrStem": "महत्",
           "grammarTag": "विशेषण · द्वितीया एकवचन",
           "meaning": "great; mighty",
-          "morphology": "पुंलिङ्ग द्वितीया एकवचन वैदिक रूप",
+          "morphology": "Masculine accusative singular; Vedic form",
           "analysisConfidence": "provisional"
         },
         {
@@ -1499,7 +1499,7 @@
           "rootOrStem": "अर्क",
           "grammarTag": "पुंलिङ्ग · द्वितीया एकवचन",
           "meaning": "hymn; praise; song of invocation",
-          "morphology": "द्वितीया एकवचन",
+          "morphology": "Accusative singular",
           "analysisConfidence": "provisional"
         },
         {
@@ -1508,7 +1508,7 @@
           "rootOrStem": "मघवन्",
           "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
           "meaning": "O generous one; O bountiful Indra",
-          "morphology": "सम्बोधन एकवचन",
+          "morphology": "Vocative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1517,7 +1517,7 @@
           "rootOrStem": "चित्र",
           "grammarTag": "विशेषण · द्वितीया एकवचन",
           "meaning": "bright; wondrous; variegated",
-          "morphology": "नपुंसक/पुं द्वितीया एकवचन",
+          "morphology": "Neuter / masculine accusative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1526,7 +1526,7 @@
           "rootOrStem": "ऋच्/अर्च्",
           "grammarTag": "क्रिया · लोट्",
           "meaning": "praise; celebrate; worship",
-          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative active (parasmaipada), 2nd person singular",
           "analysisConfidence": "reviewed"
         }
       ],
@@ -1548,7 +1548,7 @@
       "anvaya": "हे मघवन् वसुपते सखे, नाधमानान् सखीनाम् अभिख्या [कुरु], नः बोधि; रणकृत् सत्यशुष्म, रणम् कृधि; अभक्ते चित् राये अस्मान् आ भज।",
       "anvayartha": "Look favourably upon us who are in need, O Maghavan; be mindful of us, friend of your friends, lord of wealth. Make the battle, O maker of battle, strong in true might; even among those who do not share, allot us wealth.",
       "translation": "Give us your attention, generous Indra. Be our friend and guardian, lord of treasures. Enter the struggle as the true and powerful warrior, and grant us our share of riches even where they are withheld from others.",
-      "philologicalNote": "ऋषिः: नभः प्रभेदनो वैरूपः। देवता: इन्द्रः। छन्दः: निचृत् त्रिष्टुप्। The verse continues the Indra hymn; “share” and “riches” render the prayer for a portion of prosperity.",
+      "philologicalNote": "Closing the Gaṇapati Sūkta, the devotee seeks the deity's personal friendship and watchful protection: abhikhyā naḥ ('look graciously upon us'), sakhe bodhi ('be mindful as our friend'), and vasupate ('lord of treasures'). Hailing the Lord as raṇakṛt satyaśuṣma ('champion of true strength'), the final prayer asks that even where wealth seems withheld (abhakte cit), divine providence may grant us our righteous share for thriving (rāye).",
       "commentaries": {},
       "wheels": [],
       "words": [
@@ -1558,7 +1558,7 @@
           "rootOrStem": "समास: अभि + ख्या",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "look towards; behold; make known (compound/verb division retained)",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -1576,7 +1576,7 @@
           "rootOrStem": "मघवन्",
           "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
           "meaning": "O generous one; O bountiful Indra",
-          "morphology": "सम्बोधन एकवचन",
+          "morphology": "Vocative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1585,7 +1585,7 @@
           "rootOrStem": "नाथ्",
           "grammarTag": "शानच् कृदन्त · द्वितीया बहुवचन",
           "meaning": "those who seek help; those who implore",
-          "morphology": "आत्मनेपदी वर्तमान कृदन्त, पुं. द्वितीया बहु.",
+          "morphology": "Middle present participle (śānac), masculine accusative plural",
           "analysisConfidence": "provisional"
         },
         {
@@ -1594,7 +1594,7 @@
           "rootOrStem": "सखि",
           "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
           "meaning": "O friend",
-          "morphology": "सम्बोधन एकवचन",
+          "morphology": "Vocative singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1603,7 +1603,7 @@
           "rootOrStem": "बुध्",
           "grammarTag": "क्रिया · लोट् वैदिक",
           "meaning": "be aware; take notice; awaken",
-          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative active (parasmaipada), 2nd person singular",
           "analysisConfidence": "provisional"
         },
         {
@@ -1612,7 +1612,7 @@
           "rootOrStem": "समास: वसु + पते",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "O lord of wealth; O master of good things",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -1621,7 +1621,7 @@
           "rootOrStem": "सखि",
           "grammarTag": "पुंलिङ्ग · षष्ठी बहुवचन",
           "meaning": "of friends; of companions",
-          "morphology": "षष्ठी बहुवचन",
+          "morphology": "Genitive plural",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1630,7 +1630,7 @@
           "rootOrStem": "इन्द्र-सम्बन्धी",
           "grammarTag": "पुंलिङ्ग सम्बोधन/विभक्त्यन्त",
           "meaning": "battle; conflict; contest",
-          "morphology": "रूपानुसार",
+          "morphology": "According to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1639,7 +1639,7 @@
           "rootOrStem": "कृ",
           "grammarTag": "क्रिया · लोट् वैदिक",
           "meaning": "make; perform; bring about",
-          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "morphology": "Imperative active (parasmaipada), 2nd person singular",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1648,7 +1648,7 @@
           "rootOrStem": "समास: रण + कृत्",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "battle-maker; one who brings about victory in conflict",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -1657,7 +1657,7 @@
           "rootOrStem": "समास: सत्य + शुष्म",
           "grammarTag": "समस्तपदम् · समास",
           "meaning": "whose might is true; possessing genuine strength",
-          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "morphology": "Pedagogical compound split for study; distinct from traditional Padapāṭha",
           "analysisConfidence": "provisional"
         },
         {
@@ -1675,7 +1675,7 @@
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
           "meaning": "even; indeed; an emphatic particle",
-          "morphology": "अविकारी",
+          "morphology": "Indeclinable",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1684,7 +1684,7 @@
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
           "meaning": "hither; towards; a preverb whose force depends on the verb",
-          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "morphology": "Indeclinable; meaning shaped by verb and sentence context",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1693,7 +1693,7 @@
           "rootOrStem": "धातु-रूप",
           "grammarTag": "क्रिया",
           "meaning": "share; grant; bestow; favour",
-          "morphology": "लोट्/लट्/लङ् रूपानुसार",
+          "morphology": "Imperative / present / imperfect according to form",
           "analysisConfidence": "reviewed"
         },
         {
@@ -1702,7 +1702,7 @@
           "rootOrStem": "रायि",
           "grammarTag": "पुंलिङ्ग · चतुर्थी/सप्तमी एकवचन",
           "meaning": "for wealth; for prosperity",
-          "morphology": "चतुर्थी वैदिक रूप",
+          "morphology": "Dative singular; Vedic form",
           "analysisConfidence": "provisional"
         },
         {
@@ -1711,7 +1711,7 @@
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · द्वितीया बहुवचन",
           "meaning": "us",
-          "morphology": "द्वितीया बहुवचन",
+          "morphology": "Accusative plural",
           "analysisConfidence": "reviewed"
         }
       ],

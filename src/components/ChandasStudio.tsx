@@ -316,7 +316,7 @@ export default function ChandasStudio() {
             Essential Classical &amp; Vedic Meters
           </h3>
           <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
-            Recognizing these seven meters unlocks the rhythm and word boundaries of the Bhagavad Gītā, Upaniṣads, Kāvya drama, and Vedic Sūktas.
+            Recognizing these Vedic and classical meters unlocks the rhythm and word boundaries of the Vedas, Bhagavad Gītā, Upaniṣads, and Kāvya drama.
           </p>
         </div>
 

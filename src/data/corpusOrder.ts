@@ -76,6 +76,7 @@ export const ORDERED_CATEGORY_GROUPS: CategoryGroupConfig[] = [
       'sri-suktam',
       'saraswati-suktam',
       'ganapati-suktam',
+      'ganapati-atharvashirsha',
       'shanti-mantras',
       'mantrapushpam',
       'shodashopachara-mantras',

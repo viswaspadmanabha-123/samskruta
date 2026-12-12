@@ -1,0 +1,628 @@
+{
+  "id": "ganapati-atharvashirsha",
+  "title": "Śrī Gaṇapati Atharvaśīrṣam",
+  "sanskritTitle": "श्रीगणपत्यथर्वशीर्षम्",
+  "category": "Veda (Yajurveda)",
+  "vedaTradition": "Atharvaveda (Gaṇapatyatharvaśīrṣopaniṣad · Sasvara)",
+  "subTitle": "15 sasvara units · Śānti Pāṭha, 10 Upaniṣad mantras, Dhyāna & Phalaśruti",
+  "description": "The sacred Atharvavedic hymn and Upaniṣad honoring Śrī Gaṇapati as non-dual Brahman—opening with Bhadraṃ Karṇebhiḥ and Svasti Na Indro, followed by the ten principal mantras (Tvameva Pratyakṣaṃ Tattvamasi, the Bīja Vidyā, Gaṇeśa Gāyatrī, Dhyāna, and Namaskāra) and traditional Phalaśruti with Unicode Vedic Svara accents, Padaccheda, Anvaya, and word-by-word notes.",
+  "hasVedicAccents": true,
+  "shanti": "ॐ भ॒द्रं कर्णे॑भिः श‍ृणु॒याम॑ देवाः । भ॒द्रं प॑श्येमा॒क्षभि॒र्यज॑त्राः ।\nस्थि॒रैरङ्गै᳚स्तुष्टु॒वाꣳस॑स्त॒नूभिः॑ । व्यशे॑म दे॒वहि॑तं॒ यदायुः॑ ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+  "verseCount": 15,
+  "chapters": [
+    "1"
+  ],
+  "verses": [
+    {
+      "id": "ga-0",
+      "ref": "Śānti Pāṭha · Opening Peace Invocation",
+      "shortRef": "Śānti",
+      "chapter": "1",
+      "sectionTitle": "Śānti Pāṭha — Bhadraṃ Karṇebhiḥ & Svasti Na Indro",
+      "devanagari": "ॐ भ॒द्रं कर्णे॑भिः श‍ृणु॒याम॑ देवाः । भ॒द्रं प॑श्येमा॒क्षभि॒र्यज॑त्राः ।\nस्थि॒रैरङ्गै᳚स्तुष्टु॒वाꣳस॑स्त॒नूभिः॑ । व्यशे॑म दे॒वहि॑तं॒ यदायुः॑ ॥\nस्व॒स्ति न॒ इन्द्रो॑ वृ॒द्धश्र॑वाः । स्व॒स्ति नः॑ पू॒षा वि॒श्ववे॑दाः ।\nस्व॒स्ति न॒स्तार्क्ष्यो॒ अरि॑ष्टनेमिः । स्व॒स्ति नो॒ बृह॒स्पति॑र्दधातु ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ | bhadraṃ paśyemākṣabhir yajatrāḥ |\nsthirair aṅgais tuṣṭuvāṃsas tanūbhiḥ | vyaśema devahitaṃ yad āyuḥ ||\nsvasti na indro vṛddhaśravāḥ | svasti naḥ pūṣā viśvavedāḥ |\nsvasti nas tārkṣyo ariṣṭanemiḥ | svasti no bṛhaspatir dadhātu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "ॐ । भद्रम् । कर्णेभिः । श‍ृणुयाम । देवाः । भद्रम् । पश्येम । अक्षभिः । यजत्राः । स्थिरैः । अङ्गैः । तुष्टुवांसः । तनूभिः । वि-अशेम । देव-हितम् । यत् । आयुः । स्वस्ति । नः । इन्द्रः । वृद्ध-श्रवाः । स्वस्ति । नः । पूषा । विश्व-वेदाः । स्वस्ति । नः । तार्क्ष्यः । अरिष्ट-नेमिः । स्वस्ति । नः । बृहस्पतिः । दधातु । ॐ । शान्तिः । शान्तिः । शान्तिः ॥",
+      "anvaya": "हे देवाः, (वयं) कर्णेभिः भद्रम् श‍ृणुयाम; हे यजत्राः, अक्षभिः भद्रम् पश्येम; स्थिरैः अङ्गैः तनूभिः तुष्टुवांसः (सन्तः) यत् देवहितम् आयुः (तत्) व्यशेम । वृद्धश्रवाः इन्द्रः नः स्वस्ति (दधातु); विश्ववेदाः पूषा नः स्वस्ति (दधातु); अरिष्टनेमिः तार्क्ष्यः नः स्वस्ति (दधातु); बृहस्पतिः नः स्वस्ति दधातु ॥",
+      "anvayartha": "May we hear only what is auspicious with our ears and see only what is auspicious with our eyes; praising with steady limbs and bodies, may we enjoy the full span of life ordained for divine service. May Indra, Pūṣan, Garuḍa, and Bṛhaspati bestow well-being upon us.",
+      "translation": "Om. O Shining Ones, may we hear with our ears what is auspicious; O Worshipful Ones, may we behold with our eyes what is auspicious. With firm limbs and healthy bodies offering praise, may we attain the full lifespan allotted by the Divine. May Indra of ancient renown, all-knowing Pūṣan, Garuḍa of unobstructed motion, and Bṛhaspati grant us auspiciousness and peace. Om Peace, Peace, Peace.",
+      "philologicalNote": "The traditional Atharvavedic Śānti Pāṭha uniting Ṛgveda 1.89.8 and 1.89.6 precedes the recitation of Gaṇapati Atharvaśīrṣam. Note the archaic Vedic instrumental plural endings in -ebhiḥ / -abhiḥ (कर्णेभिः, अक्षभिः) corresponding to classical -aiḥ (कर्णैः, अक्षैः).",
+      "words": [
+        {
+          "word": "भद्रम्",
+          "iast": "bhadram",
+          "rootOrStem": "भद्र",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "what is auspicious, blessed, benign"
+        },
+        {
+          "word": "कर्णेभिः",
+          "iast": "karṇebhiḥ",
+          "rootOrStem": "कर्ण",
+          "grammarTag": "Vedic Tṛtīyā Bahuvacana, M.",
+          "meaning": "with the ears (classical कर्णैः)"
+        },
+        {
+          "word": "श‍ृणुयाम",
+          "iast": "śṛṇuyāma",
+          "rootOrStem": "श्रु (5P)",
+          "grammarTag": "Vidhiliṅ 1st Pl. P.",
+          "meaning": "may we hear"
+        },
+        {
+          "word": "स्वस्ति",
+          "iast": "svasti",
+          "rootOrStem": "सु + अस्ति",
+          "grammarTag": "Avyaya / N.",
+          "meaning": "well-being, blessing, auspiciousness"
+        }
+      ]
+    },
+    {
+      "id": "ga-1",
+      "ref": "Gaṇapati Atharvaśīrṣam 1",
+      "shortRef": "1",
+      "chapter": "1",
+      "sectionTitle": "1. Tvameva Pratyakṣaṃ Tattvamasi — Gaṇapati as Supreme Reality",
+      "devanagari": "ॐ नम॑स्ते ग॒णप॑तये । त्वमे॒व प्र॒त्यक्षं॒ तत्त्व॑मसि । त्वमे॒व के॒वलं॒ कर्ता॑सि ।\nत्वमे॒व के॒वलं॒ धर्ता॑सि । त्वमे॒व के॒वलं॒ हर्ता॑सि ।\nत्वमे॒व सर्वं खल्विदं॑ ब्रह्मासि । त्वं सा॒क्षादा॒त्मासि॒ नित्यम् ॥ १ ॥",
+      "iast": "oṃ namas te gaṇapataye | tvam eva pratyakṣaṃ tattvam asi | tvam eva kevalaṃ kartāsi |\ntvam eva kevalaṃ dhartāsi | tvam eva kevalaṃ hartāsi |\ntvam eva sarvaṃ khalv idaṃ brahmāsi | tvaṃ sākṣād ātmāsi nityam || 1 ||",
+      "padaccheda": "ॐ । नमः । ते । गणपतये । त्वम् । एव । प्रत्यक्षम् । तत्त्वम् । असि । त्वम् । एव । केवलम् । कर्ता । असि । त्वम् । एव । केवलम् । धर्ता । असि । त्वम् । एव । केवलम् । हर्ता । असि । त्वम् । एव । सर्वम् । खलु । इदम् । ब्रह्म । असि । त्वम् । साक्षात् । आत्मा । असि । नित्यम् ॥",
+      "anvaya": "हे गणपते, ते नमः । त्वम् एव प्रत्यक्षम् तत्त्वम् असि । त्वम् एव केवलम् कर्ता असि, धर्ता असि, हर्ता असि । इदम् सर्वम् खलु त्वम् एव ब्रह्म असि । त्वम् नित्यम् साक्षात् आत्मा असि ॥",
+      "anvayartha": "Salutation to You, O Lord of the cosmic hosts. You alone are the directly perceived Reality; You alone are Creator, Sustainer, and Dissolver. All this universe is indeed You, Brahman alone; You are forever the immediate Inner Self.",
+      "translation": "Om, salutations to You, O Gaṇapati! You alone are the manifest Truth (Tattvam). You alone are the sole Creator, the sole Sustainer, and the sole Dissolver. Verily, all this cosmos is You—Brahman itself. You are always the direct, unmistakable Self (Ātman).",
+      "philologicalNote": "Opens immediately with the mahāvākya declaration 'tvam eva pratyakṣaṃ tattvam asi' and the Chāndogya echo 'sarvaṃ khalv idaṃ brahma', uniting personal devotion (bhakti) to Gaṇapati with pure Advaita Vedānta.",
+      "words": [
+        {
+          "word": "गणपतये",
+          "iast": "gaṇapataye",
+          "rootOrStem": "गणपति",
+          "grammarTag": "Caturthī Ekavacana, M.",
+          "meaning": "unto Gaṇapati (governed by नमः)"
+        },
+        {
+          "word": "प्रत्यक्षम्",
+          "iast": "pratyakṣam",
+          "rootOrStem": "प्रति + अक्षि",
+          "grammarTag": "Prathamā Ekavacana, N.",
+          "meaning": "directly perceptible, immediate"
+        },
+        {
+          "word": "कर्तासि",
+          "iast": "kartāsi",
+          "rootOrStem": "कर्तृ + असि",
+          "grammarTag": "Sandhi (Nom. Agent + Laṭ 2nd Sg.)",
+          "meaning": "You are the Creator (similarly धर्तासि, हर्तासि)"
+        },
+        {
+          "word": "साक्षात्",
+          "iast": "sākṣāt",
+          "rootOrStem": "सह + अक्ष",
+          "grammarTag": "Avyaya",
+          "meaning": "manifestly, directly, unmistakably"
+        }
+      ]
+    },
+    {
+      "id": "ga-2",
+      "ref": "Gaṇapati Atharvaśīrṣam 2",
+      "shortRef": "2",
+      "chapter": "1",
+      "sectionTitle": "2. Ṛtaṃ Vacmi, Satyaṃ Vacmi — Vow of Cosmic Truth",
+      "devanagari": "ऋ॒तं व॑च्मि । स॒त्यं व॑च्मि ॥ २ ॥",
+      "iast": "ṛtaṃ vacmi | satyaṃ vacmi || 2 ||",
+      "padaccheda": "ऋतम् । वच्मि । सत्यम् । वच्मि ॥",
+      "anvaya": "(अहम्) ऋतम् वच्मि । (अहम्) सत्यम् वच्मि ॥",
+      "anvayartha": "I speak the cosmic order (ṛtam); I speak unshakeable truth (satyam).",
+      "translation": "I speak what is in harmony with cosmic order (Ṛta); I speak the Truth (Satya).",
+      "philologicalNote": "In Vedic usage, ṛtam is harmonious thought and cosmic law (inner truth), while satyam is truthful speech aligned with reality (outer expression). Both echo Taittirīya Upaniṣad 1.1.",
+      "words": [
+        {
+          "word": "ऋतम्",
+          "iast": "ṛtam",
+          "rootOrStem": "ऋत",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "cosmic order, rightness, inner truth"
+        },
+        {
+          "word": "वच्मि",
+          "iast": "vacmi",
+          "rootOrStem": "वच् (2P)",
+          "grammarTag": "Laṭ 1st Sg. P.",
+          "meaning": "I speak, I declare"
+        },
+        {
+          "word": "सत्यम्",
+          "iast": "satyam",
+          "rootOrStem": "सत्य",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "truth, reality"
+        }
+      ]
+    },
+    {
+      "id": "ga-3",
+      "ref": "Gaṇapati Atharvaśīrṣam 3",
+      "shortRef": "3",
+      "chapter": "1",
+      "sectionTitle": "3. Ava Tvaṃ Mām — Prayer for Protection in Every Direction",
+      "devanagari": "अव॒ त्वं माम्᳚ । अव॑ व॒क्तारम्᳚ । अव॑ श्रो॒तारम्᳚ । अव॑ दा॒तारम्᳚ । अव॑ धा॒तारम्᳚ ।\nअवा॑नूचा॒नमव॑ शि॒ष्यम् । अव॑ प॒श्चात्ता᳚त् । अव॑ पु॒रस्ता᳚त् ।\nअवो॑त्त॒रात्ता᳚त् । अव॑ दक्षि॒णात्ता᳚त् । अव॑ चो॒र्ध्वात्ता᳚त् ।\nअवा॑ध॒रात्ता᳚त् । सर्व॑तो मां पाहि पाहि सम॒न्तात् ॥ ३ ॥",
+      "iast": "ava tvaṃ mām | ava vaktāram | ava śrotāram | ava dātāram | ava dhātāram |\navānūcānam ava śiṣyam | ava paścāttāt | ava purastāt |\navottarāttāt | ava dakṣiṇāttāt | ava cordhvāttāt |\navādharāttāt | sarvato māṃ pāhi pāhi samantāt || 3 ||",
+      "padaccheda": "अव । त्वम् । माम् । अव । वक्तारम् । अव । श्रोतारम् । अव । दातारम् । अव । धातारम् । अव । अनूचानम् । अव । शिष्यम् । अव । पश्चात्तात् । अव । पुरस्तात् । अव । उत्तरात्तात् । अव । दक्षिणात्तात् । अव । च । ऊर्ध्वात्तात् । अव । अधरात्तात् । सर्वतः । माम् । पाहि । पाहि । समन्तात् ॥",
+      "anvaya": "त्वम् माम् अव; वक्तारम् अव; श्रोतारम् अव; दातारम् अव; धातारम् अव; अनूचानम् अव; शिष्यम् अव; पश्चात्तात्, पुरस्तात्, उत्तरात्तात्, दक्षिणात्तात्, ऊर्ध्वात्तात्, अधरात्तात् च अव । माम् सर्वतः समन्तात् पाहि पाहि ॥",
+      "anvayartha": "Protect me, the speaker, the listener, the giver, the supporter, the learned preceptor, and the disciple; guard from behind, before, north, south, above, and below—protect me completely on all sides.",
+      "translation": "Protect me! Protect the speaker and the listener; protect the giver and the sustainer; protect the Vedic teacher (anūcāna) and the student. Guard from behind and from before, from the north and from the south, from above and from below. Protect me from every side, protect me all around!",
+      "philologicalNote": "Notice the directional adverbs in -tāt (पश्चात्तात्, पुरस्तात्, उत्तरात्तात्, दक्षिणात्तात्, ऊर्ध्वात्तात्, अधरात्तात्) and the repeated imperative अव ('protect!'). The pair अनूचानम् ('learned teacher who recites after the master') and शिष्यम् encompasses the entire lineage of study.",
+      "words": [
+        {
+          "word": "अव",
+          "iast": "ava",
+          "rootOrStem": "अव् (1P)",
+          "grammarTag": "Loṭ 2nd Sg. P.",
+          "meaning": "protect! cherish! favor!"
+        },
+        {
+          "word": "अनूचानम्",
+          "iast": "anūcānam",
+          "rootOrStem": "अनु + वच् (क्वसु)",
+          "grammarTag": "Dvitīyā Ekavacana, M.",
+          "meaning": "learned teacher versed in scripture"
+        },
+        {
+          "word": "पाहि",
+          "iast": "pāhi",
+          "rootOrStem": "पा (2P रक्षणे)",
+          "grammarTag": "Loṭ 2nd Sg. P.",
+          "meaning": "guard! protect!"
+        },
+        {
+          "word": "समन्तात्",
+          "iast": "samantāt",
+          "rootOrStem": "सम् + अन्त",
+          "grammarTag": "Avyaya",
+          "meaning": "from every side, completely around"
+        }
+      ]
+    },
+    {
+      "id": "ga-4",
+      "ref": "Gaṇapati Atharvaśīrṣam 4",
+      "shortRef": "4",
+      "chapter": "1",
+      "sectionTitle": "4. Tvaṃ Vāṅmayas Tvaṃ Cinmayaḥ — Nature of Consciousness & Bliss",
+      "devanagari": "त्वं वाङ्म॑यस्त्वं चिन्म॒यः । त्वमा॑नन्दम॒यस्त्वं ब्रह्मम॒यः ।\nत्वं सच्चिदानन्दाद्वि॒तीयो॑ऽसि । त्वं प्र॒त्यक्षं॒ ब्रह्मा॑सि ।\nत्वं ज्ञानमयो विज्ञानम॒योऽसि ॥ ४ ॥",
+      "iast": "tvaṃ vāṅmayas tvaṃ cinmayaḥ | tvam ānandamayas tvaṃ brahmamayaḥ |\ntvaṃ saccidānandādvitīyo'si | tvaṃ pratyakṣaṃ brahmāsi |\ntvaṃ jñānamayo vijñānamayo'si || 4 ||",
+      "padaccheda": "त्वम् । वाङ्मयः । त्वम् । चिन्मयः । त्वम् । आनन्दमयः । त्वम् । ब्रह्ममयः । त्वम् । सत्-चित्-आनन्द-अद्वितीयः । असि । त्वम् । प्रत्यक्षम् । ब्रह्म । असि । त्वम् । ज्ञानमयः । विज्ञानमयः । असि ॥",
+      "anvaya": "त्वम् वाङ्मयः (असि), त्वम् चिन्मयः (असि), त्वम् आनन्दमयः (असि), त्वम् ब्रह्ममयः (असि) । त्वम् सत्-चित्-आनन्द-अद्वितीयः असि । त्वम् प्रत्यक्षम् ब्रह्म असि । त्वम् ज्ञानमयः विज्ञानमयः असि ॥",
+      "anvayartha": "You consist of sacred speech, pure awareness, boundless bliss, and absolute Brahman. You are Being-Consciousness-Bliss without a second, the visible Brahman, the essence of scriptural knowledge and direct realization.",
+      "translation": "You are all speech (Vāṅmaya) and pure consciousness (Cinmaya); You are pure bliss (Ānandamaya) and the essence of the Absolute (Brahmamaya). You are non-dual Existence-Consciousness-Bliss (Saccidānanda). You are the directly perceived Brahman; You are pure knowledge (Jñāna) and direct realization (Vijñāna).",
+      "philologicalNote": "Uses the -mayaṭ suffix ('consisting wholly of / overflowing with') across speech, consciousness, bliss, and knowledge, culminating in the classic Vedāntic formula Saccidānanda-advitīya.",
+      "words": [
+        {
+          "word": "वाङ्मयः",
+          "iast": "vāṅmayaḥ",
+          "rootOrStem": "वाच् + मयट्",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "consisting of speech and sacred sound"
+        },
+        {
+          "word": "चिन्मयः",
+          "iast": "cinmayaḥ",
+          "rootOrStem": "चित् + मयट्",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "consisting of pure consciousness"
+        },
+        {
+          "word": "सच्चिदानन्दाद्वितीयः",
+          "iast": "saccidānandādvitīyaḥ",
+          "rootOrStem": "सत् + चित् + आनन्द + अद्वितीय",
+          "grammarTag": "Karmadhāraya, Prathamā Sg. M.",
+          "meaning": "non-dual Being-Awareness-Bliss"
+        }
+      ]
+    },
+    {
+      "id": "ga-5",
+      "ref": "Gaṇapati Atharvaśīrṣam 5",
+      "shortRef": "5",
+      "chapter": "1",
+      "sectionTitle": "5. Sarvaṃ Jagad Idaṃ Tvatto Jāyate — Cosmic Source & Four Speech Levels",
+      "devanagari": "सर्वं जगदिदं त्वत्तो॑ जायते । सर्वं जगदिदं त्वत्त॑स्तिष्ठति ।\nसर्वं जगदिदं त्वयि लयमे॑ष्यति । सर्वं जगदिदं त्वयि॑ प्रत्येति ।\nत्वं भूमिरापोऽनलोऽनि॑लो नभः । त्वं चत्वारि वा᳚क्पदानि ॥ ५ ॥",
+      "iast": "sarvaṃ jagad idaṃ tvatto jāyate | sarvaṃ jagad idaṃ tvattas tiṣṭhati |\nsarvaṃ jagad idaṃ tvayi layam eṣyati | sarvaṃ jagad idaṃ tvayi pratyeti |\ntvaṃ bhūmir āpo'nalo'nilo nabhaḥ | tvaṃ catvāri vākpadāni || 5 ||",
+      "padaccheda": "सर्वम् । जगत् । इदम् । त्वत्तः । जायते । सर्वम् । जगत् । इदम् । त्वत्तः । तिष्ठति । सर्वम् । जगत् । इदम् । त्वयि । लयम् । एष्यति । सर्वम् । जगत् । इदम् । त्वयि । प्रति-एति । त्वम् । भूमिः । आपः । अनलः । अनिलः । नभः । त्वम् । चत्वारि । वाक्-पदानि ॥",
+      "anvaya": "इदम् सर्वम् जगत् त्वत्तः जायते; त्वत्तः तिष्ठति; त्वयि लयम् एष्यति; त्वयि प्रत्येति । त्वम् भूमिः आपः अनलः अनिलः नभः (च असि) । त्वम् चत्वारि वाक्-पदानि (असि) ॥",
+      "anvayartha": "This entire universe arises from You, abides in You, dissolves into You, and returns to You as its true ground. You are the five elements—earth, water, fire, air, and ether—and You are the four realms of speech.",
+      "translation": "This entire universe is born from You; this entire universe is sustained by You; into You this entire universe will dissolve; to You this entire universe returns in awareness. You are earth, water, fire, air, and space. You are the four stages of Speech (Parā, Paśyantī, Madhyamā, Vaikharī).",
+      "philologicalNote": "Synthesizes cosmology (sṛṣṭi-sthiti-laya), the five Mahābhūtas (note the crisp pair अनलः fire vs. अनिलः wind), and Vyākaraṇa philosophy of language—the 'four grades of speech' (चत्वारि वाक्पदानि) from Ṛgveda 1.164.45.",
+      "words": [
+        {
+          "word": "त्वत्तः",
+          "iast": "tvattaḥ",
+          "rootOrStem": "युष्मद् + तसिल्",
+          "grammarTag": "Pañcamī-sense Avyaya",
+          "meaning": "from You"
+        },
+        {
+          "word": "लयमेष्यति",
+          "iast": "layam eṣyati",
+          "rootOrStem": "लय + इ (2P)",
+          "grammarTag": "Lṛṭ 3rd Sg. P.",
+          "meaning": "will go to dissolution / merge"
+        },
+        {
+          "word": "वाक्पदानि",
+          "iast": "vākpadāni",
+          "rootOrStem": "वाच् + पद",
+          "grammarTag": "Tatpuruṣa, Prathamā Pl. N.",
+          "meaning": "four stages of speech (Parā, Paśyantī, Madhyamā, Vaikharī)"
+        }
+      ]
+    },
+    {
+      "id": "ga-6",
+      "ref": "Gaṇapati Atharvaśīrṣam 6",
+      "shortRef": "6",
+      "chapter": "1",
+      "sectionTitle": "6. Tvaṃ Guṇatrayātītaḥ — Transcendent Yet Immanent",
+      "devanagari": "त्वं गु॒णत्र॑यातीतः । त्वमवस्थात्र॑यातीतः । त्वं दे॒हत्र॑यातीतः । त्वं का॒लत्र॑यातीतः ।\nत्वं मूलाधारस्थितो॑ऽसि नित्यम् । त्वं शक्तित्र॑यात्मकः । त्वां योगिनो ध्याय॑न्ति नित्यम् ।\nत्वं ब्रह्मा त्वं विष्णुस्त्वं रुद्रस्त्वमिन्द्रस्त्वमग्निस्त्वं वायुस्त्वं सूर्यस्त्वं चन्द्रमास्त्वं ब्रह्म भूर्भुवः सुवरोम् ॥ ६ ॥",
+      "iast": "tvaṃ guṇatrayātītaḥ | tvam avasthātrayātītaḥ | tvaṃ dehatrayātītaḥ | tvaṃ kālatrayātītaḥ |\ntvaṃ mūlādhārasthito'si nityam | tvaṃ śaktitrayātmakaḥ | tvāṃ yogino dhyāyanti nityam |\ntvaṃ brahmā tvaṃ viṣṇus tvaṃ rudras tvam indras tvam agnis tvaṃ vāyus tvaṃ sūryas tvaṃ candramās tvaṃ brahma bhūr bhuvaḥ suvar om || 6 ||",
+      "padaccheda": "त्वम् । गुण-त्रय-अतीतः । त्वम् । अवस्था-त्रय-अतीतः । त्वम् । देह-त्रय-अतीतः । त्वम् । काल-त्रय-अतीतः । त्वम् । मूलाधार-स्थितः । असि । नित्यम् । त्वम् । शक्ति-त्रय-आत्मकः । त्वाम् । योगिनः । ध्यायन्ति । नित्यम् । त्वम् । ब्रह्मा । त्वम् । विष्णुः । त्वम् । रुद्रः । त्वम् । इन्द्रः । त्वम् । अग्निः । त्वम् । वायुः । त्वम् । सूर्यः । त्वम् । चन्द्रमाः । त्वम् । ब्रह्म । भूः । भुवः । सुवः । ओम् ॥",
+      "anvaya": "त्वम् गुणत्रयातीतः, अवस्थात्रयातीतः, देहत्रयातीतः, कालत्रयातीतः (च असि) । त्वम् नित्यम् मूलाधारस्थितः असि; शक्तित्रयात्मकः (असि) । योगिनः नित्यम् त्वाम् ध्यायन्ति । त्वम् ब्रह्मा, विष्णुः, रुद्रः, इन्द्रः, अग्निः, वायुः, सूर्यः, चन्द्रमाः, ब्रह्म भूः भुवः सुवः ओम् (असि) ॥",
+      "anvayartha": "You transcend the three guṇas, three states of awareness, three bodies, and three divisions of time; yet You abide ever at the Mūlādhāra center as the unity of the three powers. Contemplatives meditate on You perpetually—You are Brahmā, Viṣṇu, Rudra, all cosmic powers, the three Vyāhṛtis, and Praṇava Om.",
+      "translation": "You are beyond the three guṇas (Sattva, Rajas, Tamas), beyond the three states of consciousness (waking, dream, deep sleep), beyond the three bodies (gross, subtle, causal), and beyond the three times (past, present, future). Yet You abide eternally in the Mūlādhāra and embody the threefold Śakti (Icchā, Jñāna, Kriyā). Yogīs meditate upon You ceaselessly. You are Brahmā, Viṣṇu, Rudra, Indra, Agni, Vāyu, Sūrya, Candra; You are Brahman, the three worlds Bhūḥ, Bhuvaḥ, Suvaḥ, and Om.",
+      "philologicalNote": "Connects Vedāntic transcendence (अतीत = 'gone beyond' the four triads) with Kuṇḍalinī yoga (मूलाधारस्थितः) and Vedic cosmology (the Mahāvyāhṛtis Bhūḥ-Bhuvaḥ-Suvaḥ).",
+      "words": [
+        {
+          "word": "गुणत्रयातीतः",
+          "iast": "guṇatrayātītaḥ",
+          "rootOrStem": "गुण + त्रय + अतीत",
+          "grammarTag": "Tatpuruṣa, Prathamā Sg. M.",
+          "meaning": "transcending the three guṇas (Sattva, Rajas, Tamas)"
+        },
+        {
+          "word": "मूलाधारस्थितः",
+          "iast": "mūlādhārasthitaḥ",
+          "rootOrStem": "मूलाधार + स्थित",
+          "grammarTag": "Tatpuruṣa, Prathamā Sg. M.",
+          "meaning": "abiding at the root-support (Mūlādhāra center)"
+        },
+        {
+          "word": "शक्तित्रयात्मकः",
+          "iast": "śaktitrayātmakaḥ",
+          "rootOrStem": "शक्ति + त्रय + आत्मक",
+          "grammarTag": "Bahuvrīhi, Prathamā Sg. M.",
+          "meaning": "embodying the three powers (Will, Knowledge, Action)"
+        }
+      ]
+    },
+    {
+      "id": "ga-7",
+      "ref": "Gaṇapati Atharvaśīrṣam 7",
+      "shortRef": "7",
+      "chapter": "1",
+      "sectionTitle": "7. Gaṇādiṃ Pūrvam Uccārya — Encoding of the Gaṇeśa Bīja Vidyā",
+      "devanagari": "ग॒णादिं᳚ पूर्वमु॒च्चार्य॒ वर्णा॑दींस्तद॒नन्त॑रम् ।\nअनुस्वारः प॑रतरः । अर्धे᳚न्दुलसितम् । तारे॑ण ऋद्धम् । एतत्तव मनु॑स्वरूपम् ।\nगकारः पू᳚र्वरूपम् । अकारो मध्य॑मरूपम् । अनुस्वारश्चान्त्य॑रूपम् ।\nबिन्दुरुत्त॑ररूपम् । नादः॑ सन्धानम् । सꣳहि॑ता सन्धिः ।\nसैषा गणेश॑विद्या । गणक॑ ऋषिः । निचृद्गायत्री॑ च्छन्दः । गणपतिर्दे॑वता ।\nॐ गँ गणप॑तये नमः ॥ ७ ॥",
+      "iast": "gaṇādiṃ pūrvam uccārya varṇādīṃs tadanantaram |\nanusvāraḥ parataraḥ | ardhendulasitam | tāreṇa ṛddham | etat tava manusvarūpam |\ngakāraḥ pūrvarūpam | akāro madhyamarūpam | anusvāraś cāntyarūpam |\nbindur uttararūpam | nādaḥ sandhānam | saṃhitā sandhiḥ |\nsaiṣā gaṇeśavidyā | gaṇaka ṛṣiḥ | nicṛdgāyatrī cchandaḥ | gaṇapatir devatā |\noṃ gaṃ gaṇapataye namaḥ || 7 ||",
+      "padaccheda": "गण-आदिम् । पूर्वम् । उच्चार्य । वर्ण-आदीन् । तद्-अनन्तरम् । अनुस्वारः । परतरः । अर्ध-इन्दु-लसितम् । तारेण । ऋद्धम् । एतत् । तव । मनु-स्वरूपम् । ग-कारः । पूर्व-रूपम् । अ-कारः । मध्यम-रूपम् । अनुस्वारः । च । अन्त्य-रूपम् । बिन्दुः । उत्तर-रूपम् । नादः । सन्धानम् । संहिता । सन्धिः । सा । एषा । गणेश-विद्या । गणकः । ऋषिः । निचृत्-गायत्री । छन्दः । गणपतिः । देवता । ॐ । गम् । गणपतये । नमः ॥",
+      "anvaya": "पूर्वम् गणादिम् (ग-कारम्), तदनन्तरम् वर्णादीन् (अ-कारम्) उच्चार्य, परतरः अनुस्वारः (भवति); (तत्) अर्धेन्दुलसितम्, तारेण ऋद्धम्—एतत् तव मनुस्वरूपम् (ॐ गँ) । गकारः पूर्वरूपम्, अकारः मध्यमरूपम्, अनुस्वारः अन्त्यरूपम्, बिन्दुः उत्तररूपम्, नादः सन्धानम्, संहिता सन्धिः । सा एषा गणेशविद्या; अस्याः गणकः ऋषिः, निचृद्गायत्री छन्दः, गणपतिः देवता । ॐ गँ गणपतये नमः ॥",
+      "anvayartha": "Pronouncing the first sound of 'gaṇa' (g), followed by the first vowel of the alphabet (a), topped by the nasal resonance (ṃ) gleaming with the crescent and joined with the praṇava (Om)—this is Your mantra form (Oṃ Gaṃ). Its seer is Gaṇaka, meter is Nicṛd-Gāyatrī, and deity is Gaṇapati.",
+      "translation": "First uttering the initial letter of ‘Gaṇa’ (ग), followed immediately by the first of the vowels (अ), then the nasal Anusvāra shining with the crescent moon (ँ), and enriched by the Praṇava (ॐ)—this is the true form of Your Mantra (ॐ गँ). The consonant ‘ग’ is its prior form, ‘अ’ is its middle form, Anusvāra is its final form, Bindu is its upper form, Nāda is its joining sound, and Saṃhitā is its union. Such is this Gaṇeśa Vidyā: Gaṇaka is the Ṛṣi, Nicṛd-Gāyatrī is the Chandas (meter), and Gaṇapati is the Devatā. Oṃ Gaṃ Gaṇapataye Namaḥ.",
+      "philologicalNote": "A classic Vedic phonetic cipher (uddhāra) blending Śikṣā and Mantra-śāstra: ग् (गणादि = first consonant of 'gaṇa') + अ (वर्णादि = first letter of the Varṇamālā) + अनुस्वार-चन्द्रबिन्दु = गँ, preceded by तारा (ॐ) = 'ॐ गँ', followed by the traditional Ṛṣi-Chandas-Devatā statement.",
+      "words": [
+        {
+          "word": "मनुस्वरूपम्",
+          "iast": "manusvarūpam",
+          "rootOrStem": "मनु (मन्त्र) + स्वरूप",
+          "grammarTag": "Tatpuruṣa, Prathamā Sg. N.",
+          "meaning": "essential form of the mantra (मनु = mantra)"
+        },
+        {
+          "word": "तारेण",
+          "iast": "tāreṇa",
+          "rootOrStem": "तार (ओङ्कार)",
+          "grammarTag": "Tṛtīyā Ekavacana, M.",
+          "meaning": "by the Praṇava (ॐ, literally 'deliverer')"
+        },
+        {
+          "word": "उच्चार्य",
+          "iast": "uccārya",
+          "rootOrStem": "उत् + चर् + णिच् + ल्यप्",
+          "grammarTag": "Absolutive Avyaya",
+          "meaning": "having pronounced / uttered"
+        },
+        {
+          "word": "संहिता",
+          "iast": "saṃhitā",
+          "rootOrStem": "सम् + धा + क्त",
+          "grammarTag": "Prathamā Ekavacana, F.",
+          "meaning": "euphonic union, continuous sacred sound"
+        }
+      ]
+    },
+    {
+      "id": "ga-8",
+      "ref": "Gaṇapati Atharvaśīrṣam 8",
+      "shortRef": "8",
+      "chapter": "1",
+      "sectionTitle": "8. Ekadantāya Vidmahe — Gaṇeśa Gāyatrī Mantra",
+      "devanagari": "ए॒क॒द॒न्ताय॑ वि॒द्महे॑ वक्रतु॒ण्डाय॑ धीमहि ।\nतन्नो॑ दन्तिः प्रचो॒दया᳚त् ॥ ८ ॥",
+      "iast": "ekadantāya vidmahe vakratuṇḍāya dhīmahi |\ntan no dantiḥ pracodayāt || 8 ||",
+      "padaccheda": "एक-दन्ताय । विद्महे । वक्र-तुण्डाय । धीमहि । तत् । नः । दन्तिः । प्र-चोदयात् ॥",
+      "anvaya": "(वयं) एकदन्ताय विद्महे, वक्रतुण्डाय धीमहि । तत् (हेतुना) नः सः दन्तिः (बुद्धिम्) प्रचोदयात् ॥",
+      "anvayartha": "We contemplate the Single-Tusked Lord; we meditate upon the Curved-Trunked One. May that Elephant-Faced Lord inspire and illumine our intellect.",
+      "translation": "We know and contemplate the One-Tusked Lord (Ekadanta); we meditate upon Him of the curved trunk (Vakratuṇḍa). May that Tusked Lord (Dantiḥ) awaken and inspire our understanding.",
+      "philologicalNote": "Follows the exact three-pāda Vedic Gāyatrī mantra pattern (विद्महे / धीमहि / तन्नः ... प्रचोदयात्) found in the Taittirīya Āraṇyaka, using Caturthī (एकदन्ताय, वक्रतुण्डाय) in the sense of meditative dedication.",
+      "words": [
+        {
+          "word": "एकदन्ताय",
+          "iast": "ekadantāya",
+          "rootOrStem": "एक + दन्त",
+          "grammarTag": "Bahuvrīhi, Caturthī Sg. M.",
+          "meaning": "unto the Single-Tusked One"
+        },
+        {
+          "word": "विद्महे",
+          "iast": "vidmahe",
+          "rootOrStem": "विद् (2Ā/P)",
+          "grammarTag": "Vedic Laṭ 1st Pl. Ā.",
+          "meaning": "we know, we contemplate"
+        },
+        {
+          "word": "धीमहि",
+          "iast": "dhīmahi",
+          "rootOrStem": "ध्यै / धी",
+          "grammarTag": "Vedic Liṅ/Luṅ 1st Pl. Ā.",
+          "meaning": "we meditate upon"
+        },
+        {
+          "word": "प्रचोदयात्",
+          "iast": "pracodayāt",
+          "rootOrStem": "प्र + चुद् + णिच्",
+          "grammarTag": "Vedic Leṭ/Liṅ 3rd Sg. P.",
+          "meaning": "may He inspire, impel, illumine"
+        }
+      ]
+    },
+    {
+      "id": "ga-9",
+      "ref": "Gaṇapati Atharvaśīrṣam 9",
+      "shortRef": "9",
+      "chapter": "1",
+      "sectionTitle": "9. Ekadantaṃ Caturhastam — Iconographic Meditation (Dhyāna)",
+      "devanagari": "ए॒क॒द॒न्तं च॑तुर्ह॒स्तं पा॒शम॑ङ्कुश॒धारि॑णम् ।\nरदं॑ च॒ वर॑दं ह॒स्तैर्बिभ्रा॑णं मूषक॒ध्वजम् ।\nर॒क्तं ल॑म्बोदरं शू॒र्पकर्ण॑कं रक्त॒वास॑सम् ।\nर॒क्तग॑न्धानु॒लिप्ता॑ङ्गं र॒क्तपु॑ष्पैः सु॒पूजि॑तम् ।\nभ॒क्तानु॑कम्पिनं दे॒वं ज॒गत्का॑रणम॒च्युतम् ।\nआ॒विर्भू॑तं च सृ॒ष्ट्यादौ प्र॒कृतेः᳚ पुरु॒षात्प॑रम् ।\nए॒वं ध्या॑यति यो नि॒त्यं स यो॑गी योगि॒नां व॑रः ॥ ९ ॥",
+      "iast": "ekadantaṃ caturhastaṃ pāśam aṅkuśadhāriṇam |\nradaṃ ca varadaṃ hastair bibhrāṇaṃ mūṣakadhvajam |\nraktaṃ lambodaraṃ śūrpakarṇakaṃ raktavāsasam |\nraktagandhānuliptāṅgaṃ raktapuṣpaiḥ supūjitam |\nbhaktānukampinaṃ devaṃ jagatkāraṇam acyutam |\nāvirbhūtaṃ ca sṛṣṭyādau prakṛteḥ puruṣāt param |\nevaṃ dhyāyati yo nityaṃ sa yogī yogināṃ varaḥ || 9 ||",
+      "padaccheda": "एक-दन्तम् । चतुः-हस्तम् । पाशम् । अङ्कुश-धारिणम् । रदम् । च । वरदम् । हस्तैः । बिभ्राणम् । मूषक-ध्वजम् । रक्तम् । लम्ब-उदरम् । शूर्प-कर्णकम् । रक्त-वाससम् । रक्त-गन्ध-अनुलिप्त-अङ्गम् । रक्त-पुष्पैः । सु-पूजितम् । भक्त-अनुकम्पिनम् । देवम् । जगत्-कारणम् । अच्युतम् । आविर्भूतम् । च । सृष्टि-आदौ । प्रकृतेः । पुरुषात् । परम् । एवम् । ध्यायति । यः । नित्यम् । सः । योगी । योगिनाम् । वरः ॥",
+      "anvaya": "यः एकदन्तम्, चतुर्हस्तम्, हस्तैः पाशम्, अङ्कुशधारिणम् (अङ्कुशम्), रदम्, वरदम् च बिभ्राणम्, मूषकध्वजम्, रक्तम्, लम्बोदरम्, शूर्पकर्णकम्, रक्तवाससम्, रक्तगन्धानुलिप्ताङ्गम्, रक्तपुष्पैः सुपूजितम्, भक्तानुकम्पिनम्, देवम्, जगत्कार्यकारणम् अच्युतम्, सृष्ट्यादौ आविर्भूतम्, प्रकृतेः पुरुषात् परम् (गणपतिम्) एवम् नित्यम् ध्यायति, सः योगी योगिनाम् वरः (भवति) ॥",
+      "anvayartha": "Whoever meditates daily upon the four-armed, single-tusked Lord holding noose, goad, broken tusk, and boon-giving gesture—whose banner bears the mouse, radiant red in hue, broad-bellied, winnow-eared, arrayed and anointed in auspicious red, compassionate to devotees, the changeless Cause of the universe transcending both Prakṛti and Puruṣa—that contemplative is the foremost among yogīs.",
+      "translation": "He who constantly meditates upon the Single-Tusked, Four-Armed Lord—who bears in His hands the noose, the goad, the tusk, and the gesture of granting boons, whose emblem is the mouse; who is radiant red, full-bellied, with ears like winnowing fans, clad in red garments, anointed with red sandalwood paste, and worshipped with red blossoms; the compassionate Deity, imperishable Cause of the cosmos, manifested at the dawn of creation beyond both Prakṛti and Puruṣa—that yogī is the noblest among yogīs.",
+      "philologicalNote": "Presents the full iconographic contemplation (dhyāna) in Anuṣṭubh meter: the four attributes represent mastery over attachment (पाश), discernment/control (अङ्कुश), sacrifice/wisdom (रद), and grace (वरद).",
+      "words": [
+        {
+          "word": "बिभ्राणम्",
+          "iast": "bibhrāṇam",
+          "rootOrStem": "भृ (3P) + शानच्",
+          "grammarTag": "Dvitīyā Ekavacana, M.",
+          "meaning": "holding, bearing (in His hands)"
+        },
+        {
+          "word": "शूर्पकर्णकम्",
+          "iast": "śūrpakarṇakam",
+          "rootOrStem": "शूर्प + कर्ण + कन्",
+          "grammarTag": "Bahuvrīhi, Dvitīyā Sg. M.",
+          "meaning": "having ears shaped like winnowing fans"
+        },
+        {
+          "word": "भक्तानुकम्पिनम्",
+          "iast": "bhaktānukampinam",
+          "rootOrStem": "भक्त + अनु + कम्प् + णिनि",
+          "grammarTag": "Dvitīyā Ekavacana, M.",
+          "meaning": "full of tender compassion toward devotees"
+        },
+        {
+          "word": "प्रकृतेः पुरुषात् परम्",
+          "iast": "prakṛteḥ puruṣāt param",
+          "rootOrStem": "पर + Pañcamī",
+          "grammarTag": "Sāṃkhya-Vedānta Phrase",
+          "meaning": "transcendent beyond both Nature (Prakṛti) and individual Spirit (Puruṣa)"
+        }
+      ]
+    },
+    {
+      "id": "ga-10",
+      "ref": "Gaṇapati Atharvaśīrṣam 10",
+      "shortRef": "10",
+      "chapter": "1",
+      "sectionTitle": "10. Namo Vrātapataye — Eight-Fold Salutation Mantra",
+      "devanagari": "नमो॑ व्रात॒पत॑ये नमो ग॒णप॑तये नमः प्र॒मथ॑पतये\nनमस्ते अस्तु लम्बोदरायैकदन्ताय विघ्ननाशिने शिवसुताय\nवरदमूर्तये नमः ॥ १० ॥",
+      "iast": "namo vrātapataye namo gaṇapataye namaḥ pramathapataye\nnamas te astu lambodarāyaikadantāya vighnanāśine śivasutāya\nvaradamūrtaye namaḥ || 10 ||",
+      "padaccheda": "नमः । व्रात-पतये । नमः । गण-पतये । नमः । प्रमथ-पतये । नमः । ते । अस्तु । लम्ब-उदराय । एक-दन्ताय । विघ्न-नाशिने । शिव-सुताय । वरद-मूर्तये । नमः ॥",
+      "anvaya": "व्रातपतये नमः, गणपतये नमः, प्रमथपतये नमः; लम्बोदराय, एकदन्ताय, विघ्ननाशिने, शिवसुताय, वरदमूर्तये ते नमः अस्तु; नमः ॥",
+      "anvayartha": "Salutation to the Lord of all assemblies, Lord of the Gaṇas, and Lord of Śiva's attendants; salutation to You—Lambodara, Ekadanta, Remover of obstacles, Son of Śiva, and Embodiment of Grace.",
+      "translation": "Salutations to the Lord of all assemblies (Vrātapati); salutations to the Lord of cosmic hosts (Gaṇapati); salutations to the Lord of the Pramathas (Pramathapati). Salutations be unto You—the Broad-Bellied One (Lambodara), the One-Tusked One (Ekadanta), Destroyer of obstacles (Vighnanāśin), Son of Śiva (Śivasuta), and Embodiment of Boon-Giving Grace (Varadamūrti)! Salutations!",
+      "philologicalNote": "Concludes the Upaniṣadic core with a cascade of Caturthī (dative) epithets governed by 'namaḥ' (Aṣṭādhyāyī 2.3.16 नमःस्वस्तिस्वाहास्वधाऽलंवषड्योगाच्च). Note also 'वरदमूर्तये' (often chanted 'श्रीवरदमूर्तये नमः' in ritual tradition).",
+      "words": [
+        {
+          "word": "व्रातपतये",
+          "iast": "vrātapataye",
+          "rootOrStem": "व्रात + पति",
+          "grammarTag": "Tatpuruṣa, Caturthī Sg. M.",
+          "meaning": "unto the Lord of companies / assemblies"
+        },
+        {
+          "word": "विघ्ननाशिने",
+          "iast": "vighnanāśine",
+          "rootOrStem": "विघ्न + नाशिन्",
+          "grammarTag": "Upapada Tatpuruṣa, Caturthī Sg. M.",
+          "meaning": "unto the destroyer of obstacles"
+        },
+        {
+          "word": "वरदमूर्तये",
+          "iast": "varadamūrtaye",
+          "rootOrStem": "वरद + मूर्ति",
+          "grammarTag": "Karmadhāraya, Caturthī Sg. M.",
+          "meaning": "unto the Embodiment of Grace"
+        }
+      ]
+    },
+    {
+      "id": "ga-11",
+      "ref": "Gaṇapati Atharvaśīrṣam 11 (Phalaśruti 1)",
+      "shortRef": "11",
+      "chapter": "1",
+      "sectionTitle": "11. Phalaśruti — Fruit of Studying This Atharvaśīrṣa",
+      "devanagari": "एतदथर्वशीर्षं यो॑ऽधीते स ब्रह्मभूयाय॑ कल्पते ।\nस सर्वविघ्नैर्न॑ बाध्यते । स सर्वत्र सुख॑मेधते ।\nस पञ्चमहापापात्प्र॑मुच्यते ॥ ११ ॥",
+      "iast": "etad atharvaśīrṣaṃ yo'dhīte sa brahmabhūyāya kalpate |\nsa sarvavighnair na bādhyate | sa sarvatra sukham edhate |\nsa pañcamahāpāpāt pramucyate || 11 ||",
+      "padaccheda": "एतत् । अथर्व-शीर्षम् । यः । अधीते । सः । ब्रह्म-भूयाय । कल्पते । सः । सर्व-विघ्नैः । न । बाध्यते । सः । सर्वत्र । सुखम् । एधते । सः । पञ्च-महा-पापात् । प्र-मुच्यते ॥",
+      "anvaya": "यः एतत् अथर्वशीर्षम् अधीते, सः ब्रह्मभूयाय कल्पते; सः सर्वविघ्नैः न बाध्यते; सः सर्वत्र सुखम् एधते; सः पञ्चमहापापात् प्रमुच्यते ॥",
+      "anvayartha": "Whoever studies this Atharvaśīrṣa becomes fit for union with Brahman; unobstructed by any obstacles, that seeker prospers joyfully everywhere and is freed from deep karmic faults.",
+      "translation": "Whoever studies and recites this Atharvaśīrṣa becomes worthy of attaining the state of Brahman (Brahmabhūya). Never is such a one hindered by any obstacles; everywhere that person prospers in happiness, and is liberated even from the five great transgressions.",
+      "philologicalNote": "'कल्पते' ('is fit for / conduces to') governs the Caturthī (dative) 'ब्रह्मभूयाय' by Pāṇinian vārttika क्लृपि सम्पद्यमाने च.",
+      "words": [
+        {
+          "word": "अधीते",
+          "iast": "adhīte",
+          "rootOrStem": "अधि + इ (2Ā)",
+          "grammarTag": "Laṭ 3rd Sg. Ā.",
+          "meaning": "studies, recites, memorizes"
+        },
+        {
+          "word": "ब्रह्मभूयाय",
+          "iast": "brahmabhūyāya",
+          "rootOrStem": "ब्रह्म + भूय",
+          "grammarTag": "Caturthī Ekavacana, N.",
+          "meaning": "for becoming one with Brahman"
+        },
+        {
+          "word": "एधते",
+          "iast": "edhate",
+          "rootOrStem": "एध् (1Ā)",
+          "grammarTag": "Laṭ 3rd Sg. Ā.",
+          "meaning": "thrives, grows, prospers"
+        }
+      ]
+    },
+    {
+      "id": "ga-12",
+      "ref": "Gaṇapati Atharvaśīrṣam 12 (Phalaśruti 2)",
+      "shortRef": "12",
+      "chapter": "1",
+      "sectionTitle": "12. Phalaśruti — Dawn, Dusk & Constant Recitation",
+      "devanagari": "सा॒यमधीयानो दिवसकृतं पापं॑ नाशयति ।\nप्रा॒तरधीयानो रात्रिकृतं पापं॑ नाशयति ।\nसा॒यं प्रा॒तः प्रयुञ्जानो अपापो॑ भवति ।\nसर्वत्राधीयानोऽपविघ्नो॑ भवति । धर्मार्थकाममोक्षं च॑ विन्दति ॥ १२ ॥",
+      "iast": "sāyam adhīyāno divasakṛtaṃ pāpaṃ nāśayati |\nprātar adhīyāno rātrikṛtaṃ pāpaṃ nāśayati |\nsāyaṃ prātaḥ prayuñjāno apāpo bhavati |\nsarvatrādhīyāno'pavighno bhavati | dharmārthakāmamokṣaṃ ca vindati || 12 ||",
+      "padaccheda": "सायम् । अधीयानः । दिवस-कृतम् । पापम् । नाशयति । प्रातः । अधीयानः । रात्रि-कृतम् । पापम् । नाशयति । सायम् । प्रातः । प्रयुञ्जानः । अपापः । भवति । सर्वत्र । अधीयानः । अप-विघ्नः । भवति । धर्म-अर्थ-काम-मोक्षम् । च । विन्दति ॥",
+      "anvaya": "सायम् अधीयानः दिवसकृतम् पापम् नाशयति; प्रातः अधीयानः रात्रिकृतम् पापम् नाशयति । सायम् प्रातः प्रयुञ्जानः अपापः भवति । सर्वत्र अधीयानः अपविघ्नः भवति, धर्मार्थकाममोक्षम् च विन्दति ॥",
+      "anvayartha": "Reciting at dusk removes the errors of the day; reciting at dawn removes the errors of the night. Practicing at both sandhyās renders one pure; reciting everywhere clears all obstacles and fulfills the four goals of human life.",
+      "translation": "Chanting it in the evening destroys faults committed during the day; chanting it in the morning destroys faults committed during the night. Practicing it both evening and morning renders one free of blemish. Chanting it at all times clears every obstacle, and one attains Dharma, Artha, Kāma, and Mokṣa.",
+      "philologicalNote": "Showcases the present participle Ātmanepada suffix -āna (अधीयानः 'reciting', प्रयुञ्जानः 'practicing') alongside the four puruṣārthas (धर्म-अर्थ-काम-मोक्ष).",
+      "words": [
+        {
+          "word": "अधीयानः",
+          "iast": "adhīyānaḥ",
+          "rootOrStem": "अधि + इ + शानच्",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "one who is studying / chanting"
+        },
+        {
+          "word": "अपापः",
+          "iast": "apāpaḥ",
+          "rootOrStem": "अ + पाप",
+          "grammarTag": "Bahuvrīhi, Prathamā Sg. M.",
+          "meaning": "spotless, free from transgression"
+        },
+        {
+          "word": "विन्दति",
+          "iast": "vindati",
+          "rootOrStem": "विद् (6P लाभे)",
+          "grammarTag": "Laṭ 3rd Sg. P.",
+          "meaning": "obtains, realizes"
+        }
+      ]
+    },
+    {
+      "id": "ga-13",
+      "ref": "Gaṇapati Atharvaśīrṣam 13 (Phalaśruti 3)",
+      "shortRef": "13",
+      "chapter": "1",
+      "sectionTitle": "13. Phalaśruti — Discipline, Sharing & Sacred Offerings",
+      "devanagari": "इदमथर्वशीर्षमशिष्याय न॑ देयम् ।\nयो यदि मोहाद्दास्यति स पापीयान्॑ भवति ।\nसहस्रावर्तनात् यं यं काममधीते तं तमनेन॑ साधयेत् ॥\nअनेन गणपतिमभिषिञ्चति स वाग्मी॑ भवति ।\nचतुर्थ्यामनश्नञ्जपति स विद्यावान्॑ भवति । इत्याथर्वण॑वाक्यम् ।\nब्रह्माद्यावरणं विद्यान्न बिभेति कदाच॑नेति ॥ १३ ॥",
+      "iast": "idam atharvaśīrṣam aśiṣyāya na deyam |\nyo yadi mohād dāsyati sa pāpīyān bhavati |\nsahasrāvartanāt yaṃ yaṃ kāmam adhīte taṃ tam anena sādhayet ||\nanena gaṇapatim abhiṣiñcati sa vāgmī bhavati |\ncaturthyām anaśnañ japati sa vidyāvān bhavati | ity ātharvaṇavākyam |\nbrahmādyāvaraṇaṃ vidyān na bibheti kadācaneti || 13 ||",
+      "padaccheda": "इदम् । अथर्व-शीर्षम् । अशिष्याय । न । देयम् । यः । यदि । मोहात् । दास्यति । सः । पापीयान् । भवति । सहस्र-आवर्तनात् । यम् । यम् । कामम् । अधीते । तम् । तम् । अनेन । साधयेत् । अनेन । गणपतिम् । अभिषिञ्चति । सः । वाग्मी । भवति । चतुर्थ्याम् । अनश्नन् । जपति । सः । विद्यावान् । भवति । इति । आथर्वण-वाक्यम् । ब्रह्म-आदि-आवरणम् । विद्यात् । न । बिभेति । कदाचन । इति ॥",
+      "anvaya": "इदम् अथर्वशीर्षम् अशिष्याय न देयम्; यः यदि मोहात् दास्यति सः पापीयान् भवति । सहस्रावर्तनात् यम् यम् कामम् अधीते, तम् तम् अनेन साधयेत् । यः अनेन गणपतिम् अभिषिञ्चति सः वाग्मी भवति; यः चतुर्थ्याम् अनश्नन् जपति सः विद्यावान् भवति । इति आथर्वणवाक्यम्—यः ब्रह्माद्यावरणम् विद्यात् सः कदाचन न बिभेति इति ॥",
+      "anvayartha": "This teaching should be entrusted only to a sincere student; through a thousand repetitions one fulfills noble aims; bathing Gaṇapati with this hymn bestows eloquence; fasting and repeating it on Caturthī confers wisdom. Knowing the protective envelope of Brahman, one has no fear at any time.",
+      "translation": "This Atharvaśīrṣa should not be imparted to an unprepared or irreverent person; whoever gives it out of delusion incurs fault. Through a thousand repetitions, whatever worthy aspiration one holds in mind is accomplished hereby. Whoever performs abhiṣeka to Gaṇapati while chanting this becomes eloquent (vāgmī); whoever fasts on Caturthī and recites it becomes endowed with wisdom. Thus declares the Atharvaṇa utterance: one who realizes the protective shield of Brahman and all things never fears at any time.",
+      "philologicalNote": "Preserves traditional Ātharvaṇa ritual guidance: 'सहस्रावर्तनात्' (abhiṣeka and Sahasrāvartana on Gaṇeśa Caturthī) and 'ब्रह्माद्यावरणम्' (realizing Brahman as the encompassing Reality beyond fear, echoing Taittirīya 2.9).",
+      "words": [
+        {
+          "word": "देयम्",
+          "iast": "deyam",
+          "rootOrStem": "दा + यत्",
+          "grammarTag": "Kṛtya (Gerundive), N.",
+          "meaning": "ought to be given / imparted"
+        },
+        {
+          "word": "वाग्मी",
+          "iast": "vāgmī",
+          "rootOrStem": "वाच् + ग्मिनि",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "eloquent, master of speech"
+        },
+        {
+          "word": "अनश्नन्",
+          "iast": "anaśnan",
+          "rootOrStem": "नञ् + अश् (9P) + शतृ",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "not eating, fasting"
+        },
+        {
+          "word": "बिभेति",
+          "iast": "bibheti",
+          "rootOrStem": "भी (3P)",
+          "grammarTag": "Laṭ 3rd Sg. P.",
+          "meaning": "fears"
+        }
+      ]
+    },
+    {
+      "id": "ga-14",
+      "ref": "Gaṇapati Atharvaśīrṣam 14 (Phalaśruti 4 & Closing Śānti)",
+      "shortRef": "14 · Śānti",
+      "chapter": "1",
+      "sectionTitle": "14. Dūrvāṅkurair Yajati & Closing Śānti Pāṭha",
+      "devanagari": "यो दूर्वाङ्कुरैर्यजति स वैश्रवणोपमो॑ भवति ।\nयो लाजैर्यजति स यशोवान् भवति स मेधावान्॑ भवति ।\nयो मोदकसहस्रेण यजति स वाञ्छितफलमवा᳚प्नोति ।\nयः साज्यसमिद्भिर्यजति स सर्वं लभते स सर्वं ल॑भते ॥\nअष्टौ ब्राह्मणान् सम्यग् ग्राहयित्वा सूर्यवर्चस्वी॑ भवति ।\nसूर्यग्रहे महानद्यां प्रतिमासन्निधौ वा जप्त्वा सिद्धमन्त्रो॑ भवति ।\nमहाविघ्नात्प्रमुच्यते । महादोषात्प्रमुच्यते । महाप्रत्यवायात्प्रमुच्यते ।\nस सर्वविद्भवति स सर्वविद्भवति । य एवं वेद । इत्युपनिषत् ॥\nॐ स॒ह ना॑ववतु । स॒ह नौ॑ भुनक्तु । स॒ह वी॒र्यं॑ करवावहै ।\nते॒ज॒स्वि ना॒वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "yo dūrvāṅkurair yajati sa vaiśravaṇopamo bhavati |\nyo lājair yajati sa yaśovān bhavati sa medhāvān bhavati |\nyo modakasahasreṇa yajati sa vāñchitaphalam avāpnoti |\nyaḥ sājyasamidbhir yajati sa sarvaṃ labhate sa sarvaṃ labhate ||\naṣṭau brāhmaṇān samyag grāhayitvā sūryavarcasvī bhavati |\nsūryagrahe mahānadyāṃ pratimāsannidhau vā japtvā siddhamantro bhavati |\nmahāvighnāt pramucyate | mahādoṣāt pramucyate | mahāpratyavāyāt pramucyate |\nsa sarvavid bhavati sa sarvavid bhavati | ya evaṃ veda | ity upaniṣat ||\noṃ saha nāv avatu | saha nau bhunaktu | saha vīryaṃ karavāvahai |\ntejasvi nāv adhītam astu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "यः । दूर्वा-अङ्कुरैः । यजति । सः । वैश्रवण-उपमः । भवति । यः । लाजैः । यजति । सः । यशोवान् । भवति । सः । मेधावान् । भवति । यः । मोदक-सहस्रेण । यजति । सः । वाञ्छित-फलम् । अव-आप्नोति । यः । स-आज्य-समिद्भिः । यजति । सः । सर्वम् । लभते । अष्टौ । ब्राह्मणान् । सम्यक् । ग्राहयित्वा । सूर्य-वर्चस्वी । भवति । सूर्य-ग्रहे । महा-नद्याम् । प्रतिमा-सन्निधौ । वा । जप्त्वा । सिद्ध-मन्त्रः । भवति । महा-विघ्नात् । प्र-मुच्यते । महा-दोषात् । प्र-मुच्यते । महा-प्रत्यवायात् । प्र-मुच्यते । सः । सर्व-वित् । भवति । यः । एवम् । वेद । इति । उपनिषत् । ॐ । सह । नौ । अवतु । सह । नौ । भुनक्तु । सह । वीर्यम् । करवावहै । तेजस्वि । नौ । अधीतम् । अस्तु । मा । विद्विषावहै । ॐ । शान्तिः । शान्तिः । शान्तिः ॥",
+      "anvaya": "यः दूर्वाङ्कुरैः यजति सः वैश्रवणोपमः भवति; यः लाजैः यजति सः यशोवान् मेधावान् च भवति; यः मोदकसहस्रेण यजति सः वाञ्छितफलम् अवाप्नोति; यः साज्यसमिद्भिः यजति सः सर्वम् लभते । अष्टौ ब्राह्मणान् सम्यक् ग्राहयित्वा सूर्यवर्चस्वी भवति; सूर्यग्रहे महानद्याम् प्रतिमासन्निधौ वा जप्त्वा सिद्धमन्त्रः भवति । महाविघ्नात्, महादोषात्, महाप्रत्यवायात् च प्रमुच्यते; यः एवम् वेद सः सर्ववित् भवति । इत्युपनिषत् ॥",
+      "anvayartha": "Worshipping with dūrvā shoots brings prosperity like Kubera; parched rice brings renown and intelligence; modakas fulfill noble desires; ghee-dipped twigs grant all blessings. Sharing the hymn and reciting earnestly frees one from obstacles and leads to all-knowing realization (Upaniṣad), closing with the Saha Nāv Avatu peace prayer.",
+      "translation": "He who worships with tender dūrvā grass shoots becomes prosperous like Vaiśravaṇa (Kubera). He who worships with parched rice grains becomes renowned and endowed with keen intellect. He who offers a thousand modakas attains desired fruits; he who offers sacred samidh twigs dipped in clarified butter attains all blessings. Having taught this properly to eight worthy scholars, one shines like the sun; chanting it during a solar eclipse beside a great river or before an image brings perfection of mantra. One is freed from grave obstacles, blemishes, and obstructions, and—knowing thus—attains omniscience. Thus ends the Upaniṣad. Om, may He protect us both together; may He nourish us together; may we work together with vigor; may our study shine with brilliance; may we never harbor ill-will. Om Peace, Peace, Peace.",
+      "philologicalNote": "Lists the classic Gaṇapati ritual offerings (दूर्वाङ्कुर, लाजाः, मोदक, साज्य-समिधः) before concluding with the Upaniṣadic colophon 'इत्युपनिषत्' and the universal teacher-student peace prayer 'सह नाववतु'.",
+      "words": [
+        {
+          "word": "दूर्वाङ्कुरैः",
+          "iast": "dūrvāṅkuraiḥ",
+          "rootOrStem": "दूर्वा + अङ्कुर",
+          "grammarTag": "Tṛtīyā Bahuvacana, M.",
+          "meaning": "with tender shoots of dūrvā grass"
+        },
+        {
+          "word": "वैश्रवणोपमः",
+          "iast": "vaiśravaṇopamaḥ",
+          "rootOrStem": "वैश्रवण + उपमा",
+          "grammarTag": "Bahuvrīhi, Prathamā Sg. M.",
+          "meaning": "comparable to Kubera (Vaiśravaṇa) in abundance"
+        },
+        {
+          "word": "लाजैः",
+          "iast": "lājaiḥ",
+          "rootOrStem": "लाज (m. pl.)",
+          "grammarTag": "Tṛtīyā Bahuvacana, M.",
+          "meaning": "with parched/puffed rice"
+        },
+        {
+          "word": "सर्ववित्",
+          "iast": "sarvavit",
+          "rootOrStem": "सर्व + विद् + क्विप्",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "knower of all, all-wise"
+        }
+      ]
+    }
+  ]
+}

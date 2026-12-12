@@ -2,8 +2,8 @@
   "title": "Sanskrit Word Bank",
   "sanskritTitle": "शब्दकोशः",
   "description": "Thematic vocabulary packs spanning everyday Sanskrit (fruits, vegetables, colors, daily items, Jyotiṣa & Pañcāṅga timekeeping, nature, verbs) and classical texts (Bhagavad Gītā, Upaniṣads, Kāvya, Vedas) enriched with Pāṇinian derivations.",
-  "totalEntries": 713,
-  "distinctWords": 713,
+  "totalEntries": 760,
+  "distinctWords": 760,
   "packs": [
     {
       "id": "fruits",
@@ -360,12 +360,13 @@
           "padavibhaga": "सुबन्त (Nominal)",
           "genderOrClass": "नपुंसकलिङ्गम्",
           "analysis": "नपुंसकलिङ्गम् · guava",
-          "meaning": "guava",
+          "meaning": "guava (also अमृतफलम्)",
           "morphology": "पेरुक + सु",
           "relatedForms": [
             "पेरुकम्",
             "पेरुके",
-            "पेरुकानि"
+            "पेरुकानि",
+            "अमृतफलम्"
           ],
           "example": {
             "sa": "पक्वं पेरुकम् अतीव मधुरं भवति।",
@@ -615,6 +616,294 @@
             "en": "Walnut trees grow in the Himalayan region."
           },
           "source": "Everyday Sanskrit · Fruits"
+        },
+        {
+          "id": "wb-fruits-29",
+          "word": "अमृतफलम्",
+          "iast": "amṛtaphalam",
+          "rootOrStem": "अमृत + फल",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · guava; pear",
+          "meaning": "guava; ambrosial fruit (also पेरुकम्)",
+          "morphology": "अमृत + फल + सु",
+          "relatedForms": [
+            "अमृतफलम्",
+            "अमृतफले",
+            "अमृतफलानि",
+            "पेरुकम्"
+          ],
+          "example": {
+            "sa": "हरितम् अमृतफलम् आरोग्याय हितकरम् अस्ति।",
+            "iast": "haritam amṛtaphalam ārogyāya hitakaram asti|",
+            "en": "Green guava is wholesome for health."
+          },
+          "source": "Everyday Sanskrit · Fruits"
+        },
+        {
+          "id": "wb-fruits-30",
+          "word": "नाशपातिः",
+          "iast": "nāśapātiḥ",
+          "rootOrStem": "नाशपाति",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · pear",
+          "meaning": "pear",
+          "morphology": "नाशपाति + सु",
+          "relatedForms": [
+            "नाशपातिः",
+            "नाशपाती",
+            "नाशपातयः"
+          ],
+          "example": {
+            "sa": "मृद्वी नाशपातिः रसमयी भवति।",
+            "iast": "mṛdvī nāśapātiḥ rasamayī bhavati|",
+            "en": "A ripe pear is full of juice."
+          },
+          "source": "Everyday Sanskrit · Fruits"
+        },
+        {
+          "id": "wb-fruits-31",
+          "word": "तृणबदरम्",
+          "iast": "tṛṇabadaram",
+          "rootOrStem": "तृण + बदर",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · strawberry",
+          "meaning": "strawberry",
+          "morphology": "तृण + बदर + सु",
+          "relatedForms": [
+            "तृणबदरम्",
+            "तृणबदरे",
+            "तृणबदराणि"
+          ],
+          "example": {
+            "sa": "रक्तं तृणबदरं बालेभ्यः रोचते।",
+            "iast": "raktaṃ tṛṇabadaraṃ bālebhyaḥ rocate|",
+            "en": "Children love red strawberries."
+          },
+          "source": "Everyday Sanskrit · Fruits"
+        },
+        {
+          "id": "wb-fruits-32",
+          "word": "तालफलम्",
+          "iast": "tālaphalam",
+          "rootOrStem": "ताल + फल",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · palmyra fruit / ice apple",
+          "meaning": "palmyra fruit; ice apple (tāḍgolā)",
+          "morphology": "ताल + फल + सु",
+          "relatedForms": [
+            "तालफलम्",
+            "तालफले",
+            "तालफलानि"
+          ],
+          "example": {
+            "sa": "ग्रीष्मकाले शीतलं तालफलं सेव्यते।",
+            "iast": "grīṣmakāle śītalaṃ tālaphalaṃ sevyate|",
+            "en": "Cooling ice-apple fruit is enjoyed in summer."
+          },
+          "source": "Everyday Sanskrit · Fruits"
+        },
+        {
+          "id": "wb-fruits-33",
+          "word": "शृङ्गाटकम्",
+          "iast": "śṛṅgāṭakam",
+          "rootOrStem": "शृङ्गाटक",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · water chestnut",
+          "meaning": "water chestnut (siṅghāṛā)",
+          "morphology": "शृङ्गाटक + सु",
+          "relatedForms": [
+            "शृङ्गाटकम्",
+            "शृङ्गाटके",
+            "शृङ्गाटकानि"
+          ],
+          "example": {
+            "sa": "सरसि जातं शृङ्गाटकं शीतवीर्यम् अस्ति।",
+            "iast": "sarasi jātaṃ śṛṅgāṭakaṃ śītavīryam asti|",
+            "en": "Water chestnut grown in ponds has cooling potency."
+          },
+          "source": "Classical Lexicon · Caraka / Suśruta"
+        },
+        {
+          "id": "wb-fruits-34",
+          "word": "मृद्वीका",
+          "iast": "mṛdvīkā",
+          "rootOrStem": "मृद्वीका",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · raisin; dried grape",
+          "meaning": "raisin; sweet dried grape (drākṣā)",
+          "morphology": "मृद्वीका + सु (आकारान्त)",
+          "relatedForms": [
+            "मृद्वीका",
+            "मृद्वीके",
+            "मृद्वीकाः"
+          ],
+          "example": {
+            "sa": "पायसे मृद्वीकाः क्षिप्यन्ते।",
+            "iast": "pāyase mṛdvīkāḥ kṣipyante|",
+            "en": "Raisins are added to sweet milk pudding."
+          },
+          "source": "Classical Lexicon · Amarakośa"
+        },
+        {
+          "id": "wb-fruits-35",
+          "word": "वातादः",
+          "iast": "vātādaḥ",
+          "rootOrStem": "वाताद",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम्",
+          "analysis": "पुँल्लिङ्गम् · almond",
+          "meaning": "almond",
+          "morphology": "वाताद + सु",
+          "relatedForms": [
+            "वातादः",
+            "वातादौ",
+            "वातादाः"
+          ],
+          "example": {
+            "sa": "प्रातःकाले जलसिक्तः वातादः बलप्रदः।",
+            "iast": "prātaḥkāle jalasiktaḥ vātādaḥ balapradaḥ|",
+            "en": "Soaked almond eaten in the morning gives strength."
+          },
+          "source": "Everyday Sanskrit · Dry Fruits"
+        },
+        {
+          "id": "wb-fruits-36",
+          "word": "काजूतकम्",
+          "iast": "kājūtakam",
+          "rootOrStem": "काजूतक",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · cashew nut",
+          "meaning": "cashew nut",
+          "morphology": "काजूतक + सु",
+          "relatedForms": [
+            "काजूतकम्",
+            "काजूतके",
+            "काजूतकानि"
+          ],
+          "example": {
+            "sa": "नैवेद्ये काजूतकं मधुराणि च दत्तानि।",
+            "iast": "naivedye kājūtakaṃ madhurāṇi ca dattāni|",
+            "en": "Cashew nuts and sweets were offered as naivedyam."
+          },
+          "source": "Everyday Sanskrit · Dry Fruits"
+        },
+        {
+          "id": "wb-fruits-37",
+          "word": "लीचिका",
+          "iast": "līcikā",
+          "rootOrStem": "लीचिका",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · lychee",
+          "meaning": "lychee",
+          "morphology": "लीचिका + सु",
+          "relatedForms": [
+            "लीचिका",
+            "लीचिके",
+            "लीचिकाः"
+          ],
+          "example": {
+            "sa": "श्वेता रसमयी लीचिका ग्रीष्मे प्राप्यते।",
+            "iast": "śvetā rasamayī līcikā grīṣme prāpyate|",
+            "en": "Sweet juicy lychee is available in summer."
+          },
+          "source": "Everyday Sanskrit · Fruits"
+        },
+        {
+          "id": "wb-fruits-38",
+          "word": "तूतम्",
+          "iast": "tūtam",
+          "rootOrStem": "तूत",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · mulberry",
+          "meaning": "mulberry",
+          "morphology": "तूत + सु",
+          "relatedForms": [
+            "तूतम्",
+            "तूते",
+            "तूतानि"
+          ],
+          "example": {
+            "sa": "तूतवृक्षे पक्वानि तूतानि लम्बन्ते।",
+            "iast": "tūtavṛkṣe pakvāni tūtāni lambante|",
+            "en": "Ripe mulberries hang on the mulberry tree."
+          },
+          "source": "Classical Lexicon · Āyurveda"
+        },
+        {
+          "id": "wb-fruits-39",
+          "word": "करमर्दः",
+          "iast": "karamardaḥ",
+          "rootOrStem": "करमर्द",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम्",
+          "analysis": "पुँल्लिङ्गम् · karonda / Bengal currant",
+          "meaning": "Bengal currant; karonda berry",
+          "morphology": "करमर्द + सु",
+          "relatedForms": [
+            "करमर्दः",
+            "करमर्दौ",
+            "करमर्दाः"
+          ],
+          "example": {
+            "sa": "अम्लरसः करमर्दः व्यञ्जनार्थं प्रयुज्यते।",
+            "iast": "amlarasaḥ karamardaḥ vyañjanārthaṃ prayujyate|",
+            "en": "Tangy karonda is used in preparing side dishes."
+          },
+          "source": "Classical Lexicon · Caraka"
+        },
+        {
+          "id": "wb-fruits-40",
+          "word": "अञ्जीरम्",
+          "iast": "añjīram",
+          "rootOrStem": "अञ्जीर",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · fig (sweet culinary fig)",
+          "meaning": "fig (everyday sweet fig; cf. उदुम्बरम्)",
+          "morphology": "अञ्जीर + सु",
+          "relatedForms": [
+            "अञ्जीरम्",
+            "अञ्जीरे",
+            "अञ्जीराणि",
+            "उदुम्बरम्"
+          ],
+          "example": {
+            "sa": "शुष्कम् अञ्जीरं पौष्टिकं फलम् अस्ति।",
+            "iast": "śuṣkam añjīraṃ pauṣṭikaṃ phalam asti|",
+            "en": "Dried fig is a nourishing fruit."
+          },
+          "source": "Everyday Sanskrit · Dry Fruits"
+        },
+        {
+          "id": "wb-fruits-41",
+          "word": "परूषकम्",
+          "iast": "parūṣakam",
+          "rootOrStem": "परूषक",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · phalsa berry",
+          "meaning": "phalsa berry (Grewia asiatica)",
+          "morphology": "परूषक + सु",
+          "relatedForms": [
+            "परूषकम्",
+            "परूषके",
+            "परूषकानि"
+          ],
+          "example": {
+            "sa": "तृष्णाशमनाय परूषकपानकं पीयते।",
+            "iast": "tṛṣṇāśamanāya parūṣakapānakaṃ pīyate|",
+            "en": "Phalsa drink is taken to quench summer thirst."
+          },
+          "source": "Classical Lexicon · Caraka Saṃhitā"
         }
       ]
     },
@@ -1955,28 +2244,6 @@
           "source": "Everyday Sanskrit · Colors"
         },
         {
-          "id": "wb-colors-25",
-          "word": "हरिद्रः",
-          "iast": "haridraḥ",
-          "rootOrStem": "हरिद्र",
-          "padavibhaga": "सुबन्त (Adjective)",
-          "genderOrClass": "त्रिषु लिङ्गेषु",
-          "analysis": "त्रिषु लिङ्गेषु · turmeric-yellow",
-          "meaning": "turmeric-yellow",
-          "morphology": "हरिद्रा + अण्",
-          "relatedForms": [
-            "हरिद्रः",
-            "हरिद्रा",
-            "हरिद्रम्"
-          ],
-          "example": {
-            "sa": "उत्सवे हरिद्रं वस्त्रं धार्यते।",
-            "iast": "utsave haridraṃ vastraṃ dhāryate|",
-            "en": "Turmeric-yellow garments are worn at festivals."
-          },
-          "source": "Everyday Sanskrit · Colors"
-        },
-        {
           "id": "wb-colors-26",
           "word": "स्वर्णवर्णः",
           "iast": "svarṇavarṇaḥ",
@@ -2874,6 +3141,781 @@
             "en": "The teacher writes the sūtra on the blackboard."
           },
           "source": "Everyday Sanskrit · Daily Items"
+        }
+      ]
+    },
+    {
+      "id": "puja_ritual",
+      "title": "Pūjā, Naivedyam & Homam",
+      "sanskritTitle": "पूजाद्रव्याणि हविश्च",
+      "group": "everyday",
+      "description": "Sacred offerings, upacāra items, patra-puṣpa leaves, naivedyam preparations, and homam dravyas.",
+      "words": [
+        {
+          "id": "wb-puja-1",
+          "word": "पाद्यम्",
+          "iast": "pādyam",
+          "rootOrStem": "पाद्य (पाद + यत्)",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · water for washing feet",
+          "meaning": "water offered for washing the feet (upacāra)",
+          "morphology": "पाद + यत् + सु",
+          "relatedForms": [
+            "पाद्यम्",
+            "पाद्ये",
+            "पाद्यानि"
+          ],
+          "example": {
+            "sa": "देवाय भक्त्या पाद्यं समर्पयामि।",
+            "iast": "devāya bhaktyā pādyaṃ samarpayāmi|",
+            "en": "With devotion I offer water for washing the feet of the Lord."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā · Upacāra"
+        },
+        {
+          "id": "wb-puja-2",
+          "word": "आचमनीयम्",
+          "iast": "ācamanīyam",
+          "rootOrStem": "आ + चम् + अनीयर्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · sipping water for purification",
+          "meaning": "purificatory sipping water (ācamana offering)",
+          "morphology": "आङ् + चमुँ + अनीयर् + सु",
+          "relatedForms": [
+            "आचमनीयम्",
+            "आचमनम्"
+          ],
+          "example": {
+            "sa": "पाद्यानन्तरं शुद्धम् आचमनीयं दीयते।",
+            "iast": "pādyānantaṃ śuddham ācamanīyaṃ dīyate|",
+            "en": "After pādyam, pure sipping water is offered."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā · Upacāra"
+        },
+        {
+          "id": "wb-puja-3",
+          "word": "स्नानम्",
+          "iast": "snānam",
+          "rootOrStem": "स्ना + ल्युट्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · sacred bath",
+          "meaning": "sacred bath; ritual ablution",
+          "morphology": "स्ना (शौचे) + ल्युट् (अन)",
+          "relatedForms": [
+            "स्नानम्",
+            "स्नाने",
+            "स्नानानि"
+          ],
+          "example": {
+            "sa": "प्रातः स्नानं कृत्वा देवपूजां करोति।",
+            "iast": "prātaḥ snānaṃ kṛtvā devapūjāṃ karoti|",
+            "en": "After taking a morning bath, one performs worship."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā · Upacāra"
+        },
+        {
+          "id": "wb-puja-4",
+          "word": "अभिषेकः",
+          "iast": "abhiṣekaḥ",
+          "rootOrStem": "अभि + सिच् + घञ्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम्",
+          "analysis": "पुँल्लिङ्गम् · consecrated bathing",
+          "meaning": "consecrated pouring/bathing of the deity",
+          "morphology": "अभि + षिचँ + घञ्",
+          "relatedForms": [
+            "अभिषेकः",
+            "अभिषेकम्",
+            "अभिषेकाः"
+          ],
+          "example": {
+            "sa": "रुद्रमन्त्रैः शिवलिङ्गस्य अभिषेकः क्रियते।",
+            "iast": "rudramantraiḥ śivaliṅgasya abhiṣekaḥ kriyate|",
+            "en": "Consecrated bathing of the Śivaliṅga is performed with Rudra mantras."
+          },
+          "source": "Vedic & Āgama Ritual"
+        },
+        {
+          "id": "wb-puja-5",
+          "word": "कलभम्",
+          "iast": "kalabham",
+          "rootOrStem": "कलभ",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · fragrant sandalwood paste (gandham)",
+          "meaning": "sandalwood-saffron paste; fragrant unguent (kalabham / gandham)",
+          "morphology": "कलभ + सु",
+          "relatedForms": [
+            "कलभम्",
+            "गन्धम्",
+            "चन्दनगन्धः"
+          ],
+          "example": {
+            "sa": "दिव्यं चन्दनकलभं देवाय अनुलिप्यते।",
+            "iast": "divyaṃ candanakalabhaṃ devāya anulipyate|",
+            "en": "Fragrant sandalwood paste is applied to the deity."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā · Upacāra"
+        },
+        {
+          "id": "wb-puja-6",
+          "word": "अक्षताः",
+          "iast": "akṣatāḥ",
+          "rootOrStem": "अ + क्षत",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम् (बहुवचनम्)",
+          "analysis": "पुँ. बहुवचनम् · unbroken rice grains",
+          "meaning": "turmeric-coated unbroken sacred rice grains",
+          "morphology": "नञ् + क्षत + जस् (नित्यबहुवचनम्)",
+          "relatedForms": [
+            "अक्षताः",
+            "अक्षतान्",
+            "अक्षतैः"
+          ],
+          "example": {
+            "sa": "हरिद्रामिश्रिताः अक्षताः पूजने अर्प्यन्ते।",
+            "iast": "haridrāmiśritāḥ akṣatāḥ pūjane arpyante|",
+            "en": "Turmeric-mixed unbroken rice grains are offered in worship."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā · Upacāra"
+        },
+        {
+          "id": "wb-puja-7",
+          "word": "मङ्गलाक्षताः",
+          "iast": "maṅgalākṣatāḥ",
+          "rootOrStem": "मङ्गल + अक्षत",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम् (बहुवचनम्)",
+          "analysis": "पुँ. बहुवचनम् · auspicious blessing rice",
+          "meaning": "auspicious turmeric-vermilion unbroken rice grains",
+          "morphology": "मङ्गल + अक्षत + जस्",
+          "relatedForms": [
+            "मङ्गलाक्षताः",
+            "अक्षताः"
+          ],
+          "example": {
+            "sa": "वृद्धाः बालेभ्यः मङ्गलाक्षतान् ददति।",
+            "iast": "vṛddhāḥ bālebhyaḥ maṅgalākṣatān dadati|",
+            "en": "Elders shower auspicious akṣata rice while blessing children."
+          },
+          "source": "Vedic & Gṛhya Ritual"
+        },
+        {
+          "id": "wb-puja-8",
+          "word": "भस्म",
+          "iast": "bhasma",
+          "rootOrStem": "भस्मन् (नपुं.)",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · sacred ash (vibhūti)",
+          "meaning": "sacred ash (bhasma / vibhūti)",
+          "morphology": "भस्मन् + सु (लुप्यते)",
+          "relatedForms": [
+            "भस्म",
+            "भस्मना",
+            "भस्मनि",
+            "विभूतिः"
+          ],
+          "example": {
+            "sa": "ललाटे पवित्रं भस्म धार्यते।",
+            "iast": "lalāṭe pavitraṃ bhasma dhāryate|",
+            "en": "Sacred ash is worn upon the forehead."
+          },
+          "source": "Śaiva & Vedic Ritual"
+        },
+        {
+          "id": "wb-puja-9",
+          "word": "धूपः",
+          "iast": "dhūpaḥ",
+          "rootOrStem": "धूप् + क / घञ्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम्",
+          "analysis": "पुँल्लिङ्गम् · incense / dhoop",
+          "meaning": "fragrant incense smoke or stick offered in pūjā",
+          "morphology": "धूपँ (सन्तापे) + घञ्",
+          "relatedForms": [
+            "धूपः",
+            "धूपम्",
+            "धूपेन"
+          ],
+          "example": {
+            "sa": "दशाङ्गं धूपम् आघ्रापयामि।",
+            "iast": "daśāṅgaṃ dhūpam āghrāpayāmi|",
+            "en": "I offer fragrant ten-ingredient incense."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā · Upacāra"
+        },
+        {
+          "id": "wb-puja-10",
+          "word": "कर्पूरम्",
+          "iast": "karpūram",
+          "rootOrStem": "कर्पूर",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · camphor",
+          "meaning": "camphor (karpūra, burned for āratī)",
+          "morphology": "कर्पूर + सु",
+          "relatedForms": [
+            "कर्पूरम्",
+            "कर्पूरेण",
+            "कर्पूरः"
+          ],
+          "example": {
+            "sa": "कर्पूरगौरं करुणावतारं स्तुमः।",
+            "iast": "karpūragauraṃ karuṇāvatāraṃ stumaḥ|",
+            "en": "We praise the Lord who is white like pure camphor and the embodiment of compassion."
+          },
+          "source": "Classical Stotra & Pūjā"
+        },
+        {
+          "id": "wb-puja-11",
+          "word": "नीराजनम्",
+          "iast": "nīrājanam",
+          "rootOrStem": "निः + राज् + णिच् + ल्युट्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · waving of sacred lamp (āratī)",
+          "meaning": "waving of camphor or oil lamp (āratī / maṅgala-nīrājana)",
+          "morphology": "निः + राजृँ + णिच् + ल्युट्",
+          "relatedForms": [
+            "नीराजनम्",
+            "कर्पूरनीराजनम्",
+            "आरार्तिकम्"
+          ],
+          "example": {
+            "sa": "मन्त्रपुष्पात् पूर्वं कर्पूरनीराजनं क्रियते।",
+            "iast": "mantrapuṣpāt pūrvaṃ karpūranīrājanaṃ kriyate|",
+            "en": "Camphor āratī is waved prior to Mantrapuṣpam."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā · Upacāra"
+        },
+        {
+          "id": "wb-puja-12",
+          "word": "घण्टा",
+          "iast": "ghaṇṭā",
+          "rootOrStem": "घण्ट् + अच् + टाप्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · ritual bell",
+          "meaning": "sacred temple/pūjā bell",
+          "morphology": "घण्टा + सु",
+          "relatedForms": [
+            "घण्टा",
+            "घण्टे",
+            "घण्टाः",
+            "घण्टानादः"
+          ],
+          "example": {
+            "sa": "आगमार्थं तु देवानां गमनार्थं तु रक्षसाम् घण्टां वादयामि।",
+            "iast": "āgamārthaṃ tu devānāṃ gamanārthaṃ tu rakṣasām ghaṇṭāṃ vādayāmi|",
+            "en": "I ring the sacred bell to invite divine presence and dispel negativity."
+          },
+          "source": "Āgama Pūjā · Ghaṇṭānāda"
+        },
+        {
+          "id": "wb-puja-13",
+          "word": "कलशः",
+          "iast": "kalaśaḥ",
+          "rootOrStem": "कलश",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम्",
+          "analysis": "पुँल्लिङ्गम् · consecrated water pot",
+          "meaning": "sacred water pot crowned with mango leaves and coconut",
+          "morphology": "कलश + सु",
+          "relatedForms": [
+            "कलशः",
+            "कलशम्",
+            "कलशाः"
+          ],
+          "example": {
+            "sa": "कलशस्य मुखे विष्णुः कण्ठे रुद्रः समाश्रितः।",
+            "iast": "kalaśasya mukhe viṣṇuḥ kaṇṭhe rudraḥ samāśritaḥ|",
+            "en": "At the mouth of the sacred kalaśa abides Viṣṇu, and at its neck abides Rudra."
+          },
+          "source": "Vedic & Smārta Ritual"
+        },
+        {
+          "id": "wb-puja-14",
+          "word": "माङ्गल्यसूत्रम्",
+          "iast": "māṅgalyasūtram",
+          "rootOrStem": "मङ्गल + ष्यञ् + सूत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · auspicious wedding thread/necklace",
+          "meaning": "sacred wedding thread or necklace (maṅgalasūtra)",
+          "morphology": "माङ्गल्य + सूत्र + सु",
+          "relatedForms": [
+            "माङ्गल्यसूत्रम्",
+            "मङ्गलसूत्रम्"
+          ],
+          "example": {
+            "sa": "विवाहसंस्कारे वरः माङ्गल्यसूत्रं बध्नाति।",
+            "iast": "vivāhasaṃskāre varaḥ māṅgalyasūtraṃ badhnāti|",
+            "en": "In the wedding rite, the groom ties the auspicious māṅgalyasūtra."
+          },
+          "source": "Gṛhya & Vivāha Saṃskāra"
+        },
+        {
+          "id": "wb-puja-15",
+          "word": "जवन्ती",
+          "iast": "javantī",
+          "rootOrStem": "जवन्ती",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · chrysanthemum",
+          "meaning": "chrysanthemum flower used in garlands and pūjā",
+          "morphology": "जवन्ती + सु",
+          "relatedForms": [
+            "जवन्ती",
+            "जवन्त्यौ",
+            "जवन्त्यः"
+          ],
+          "example": {
+            "sa": "पीतजवन्तीपुष्पैः माला गुम्फ्यते।",
+            "iast": "pītajavantīpuṣpaiḥ mālā gumphyate|",
+            "en": "A garland is woven with golden chrysanthemum blossoms."
+          },
+          "source": "Everyday & Pūjā Flora"
+        },
+        {
+          "id": "wb-puja-16",
+          "word": "बिल्वपत्रम्",
+          "iast": "bilvapatram",
+          "rootOrStem": "बिल्व + पत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · bilva (bael) leaf",
+          "meaning": "trifoliate bilva leaf sacred to Śiva worship",
+          "morphology": "बिल्व + पत्र + सु",
+          "relatedForms": [
+            "बिल्वपत्रम्",
+            "बिल्वपत्राणि",
+            "त्रिदलम्"
+          ],
+          "example": {
+            "sa": "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च बिल्वपत्रं शिवार्पणम्।",
+            "iast": "tridalaṃ triguṇākāraṃ trinetraṃ ca bilvapatraṃ śivārpaṇam|",
+            "en": "The three-leafed bilva leaf is offered in devotion to Lord Śiva."
+          },
+          "source": "Bilvāṣṭakam & Śiva Pūjā"
+        },
+        {
+          "id": "wb-puja-17",
+          "word": "तुलसीपत्रम्",
+          "iast": "tulasīpatram",
+          "rootOrStem": "तुलसी + पत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · tulasī (holy basil) leaf",
+          "meaning": "holy basil leaf sacred to Viṣṇu and Kṛṣṇa worship",
+          "morphology": "तुलसी + पत्र + सु",
+          "relatedForms": [
+            "तुलसीपत्रम्",
+            "तुलसीदलम्",
+            "तुलसी"
+          ],
+          "example": {
+            "sa": "तुलसीपत्रसहितं तीर्थं सर्वपापहरम्।",
+            "iast": "tulasīpatrasahitaṃ tīrthaṃ sarvapāpaharam|",
+            "en": "Sanctified water infused with tulasī leaf purifies the devotee."
+          },
+          "source": "Vaiṣṇava Pūjā"
+        },
+        {
+          "id": "wb-puja-18",
+          "word": "शमीपत्रम्",
+          "iast": "śamīpatram",
+          "rootOrStem": "शमी + पत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · śamī leaf",
+          "meaning": "sacred śamī leaf offered to Gaṇeśa, Devī, and on Vijayadaśamī",
+          "morphology": "शमी + पत्र + सु",
+          "relatedForms": [
+            "शमीपत्रम्",
+            "शमीपत्राणि",
+            "शमी"
+          ],
+          "example": {
+            "sa": "गणेशपूजायां दूर्वा शमीपत्रं च अर्प्यते।",
+            "iast": "gaṇeśapūjāyāṃ dūrvā śamīpatraṃ ca arpyate|",
+            "en": "Dūrvā grass and śamī leaves are offered in Gaṇeśa worship."
+          },
+          "source": "Pūjā Patra"
+        },
+        {
+          "id": "wb-puja-19",
+          "word": "नैवेद्यम्",
+          "iast": "naivedyam",
+          "rootOrStem": "निवेदन + ष्यञ्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · consecrated food offering",
+          "meaning": "food and sweets offered to the deity (becomes prasāda)",
+          "morphology": "नि + विद् + णिच् + यत् / ष्यञ्",
+          "relatedForms": [
+            "नैवेद्यम्",
+            "नैवेद्यानि",
+            "प्रसादः"
+          ],
+          "example": {
+            "sa": "फलमिश्रितं नैवेद्यं देवाय निवेदयामि।",
+            "iast": "phalamiśritaṃ naivedyaṃ devāya nivedayāmi|",
+            "en": "I offer consecrated food and fruits unto the deity."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā · Upacāra"
+        },
+        {
+          "id": "wb-puja-20",
+          "word": "आज्यम्",
+          "iast": "ājyam",
+          "rootOrStem": "अञ्ज् + यत्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · sacrificial clarified butter (ghee)",
+          "meaning": "consecrated clarified butter used in homa and lamp offering (cf. घृतम्)",
+          "morphology": "अञ्ज् + ण्यत्",
+          "relatedForms": [
+            "आज्यम्",
+            "आज्येन",
+            "घृतम्"
+          ],
+          "example": {
+            "sa": "आज्यं जुह्वतः अग्नेः तेजः वर्धते।",
+            "iast": "ājyaṃ juhvataḥ agneḥ tejaḥ vardhate|",
+            "en": "The brilliance of the sacred fire grows as clarified butter is poured."
+          },
+          "source": "Vedic Yajña & Homa"
+        },
+        {
+          "id": "wb-puja-21",
+          "word": "गुडम्",
+          "iast": "guḍam",
+          "rootOrStem": "गुड",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · jaggery",
+          "meaning": "jaggery; unrefined cane sugar (also पुँ. गुडः)",
+          "morphology": "गुड + सु",
+          "relatedForms": [
+            "गुडम्",
+            "गुडः",
+            "गुडपायसम्"
+          ],
+          "example": {
+            "sa": "नैवेद्ये शुद्धं गुडं नारिकेलं च स्थाप्यते।",
+            "iast": "naivedye śuddhaṃ guḍaṃ nārikelaṃ ca sthāpyate|",
+            "en": "Pure jaggery and coconut are placed in the naivedyam offering."
+          },
+          "source": "Naivedyam & Everyday Kitchen"
+        },
+        {
+          "id": "wb-puja-22",
+          "word": "शर्करा",
+          "iast": "śarkarā",
+          "rootOrStem": "शर्करा",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · sugar",
+          "meaning": "granulated sugar",
+          "morphology": "शर्करा + सु",
+          "relatedForms": [
+            "शर्करा",
+            "शर्करया",
+            "शर्कराम्"
+          ],
+          "example": {
+            "sa": "क्षीरे शर्करां योजयित्वा पायसं पचति।",
+            "iast": "kṣīre śarkarāṃ yojayitvā pāyasaṃ pacati|",
+            "en": "Adding sugar to milk, one prepares sweet pāyasam."
+          },
+          "source": "Classical Lexicon · Amarakośa"
+        },
+        {
+          "id": "wb-puja-23",
+          "word": "रसकण्डाली",
+          "iast": "rasakaṇḍālī",
+          "rootOrStem": "रस + कण्डाली",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · rock sugar / kalkandu",
+          "meaning": "rock sugar candy (miśrī / kalkaṇḍu)",
+          "morphology": "रसकण्डाली + सु",
+          "relatedForms": [
+            "रसकण्डाली",
+            "सिता",
+            "खण्डशर्करा"
+          ],
+          "example": {
+            "sa": "बालगोपालाय रसकण्डाली रोचते।",
+            "iast": "bālagopālāya rasakaṇḍālī rocate|",
+            "en": "Sweet rock sugar is a beloved offering for Child Kṛṣṇa."
+          },
+          "source": "Naivedyam & Traditional Usage"
+        },
+        {
+          "id": "wb-puja-24",
+          "word": "पानकम्",
+          "iast": "pānakam",
+          "rootOrStem": "पा + ल्युट् + कन्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · spiced jaggery drink",
+          "meaning": "traditional sweet spiced drink of jaggery, ginger, and cardamom",
+          "morphology": "पान + कन् + सु",
+          "relatedForms": [
+            "पानकम्",
+            "पानके",
+            "पानकानि"
+          ],
+          "example": {
+            "sa": "रामनवम्यां भक्तेभ्यः शीतलं पानकं वितर्यते।",
+            "iast": "rāmanavamyāṃ bhaktebhyaḥ śītalaṃ pānakaṃ vitaryate|",
+            "en": "On Rāma Navamī, cool spiced pānakam is distributed to devotees."
+          },
+          "source": "Naivedyam & Festival Tradition"
+        },
+        {
+          "id": "wb-puja-25",
+          "word": "पञ्चामृतम्",
+          "iast": "pañcāmṛtam",
+          "rootOrStem": "पञ्चन् + अमृत",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · five-nectar blend",
+          "meaning": "five-nectar blend of milk, curd, ghee, honey, and sugar/jaggery",
+          "morphology": "द्विगुसमासः (पञ्चानाम् अमृतानां समाहारः)",
+          "relatedForms": [
+            "पञ्चामृतम्",
+            "पञ्चामृतेन"
+          ],
+          "example": {
+            "sa": "पञ्चामृतेन देवस्य स्नानं कारयन्ति।",
+            "iast": "pañcāmṛtena devasya snānaṃ kārayanti|",
+            "en": "They bathe the deity with the five-nectar pañcāmṛtam."
+          },
+          "source": "Pūjā & Abhiṣeka"
+        },
+        {
+          "id": "wb-puja-26",
+          "word": "सुधान्नम्",
+          "iast": "sudhānnam",
+          "rootOrStem": "सुधा + अन्न",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · cooked plain rice offering",
+          "meaning": "pure cooked plain rice offered as naivedyam",
+          "morphology": "सुधा + अन्न + सु",
+          "relatedForms": [
+            "सुधान्नम्",
+            "शुद्धान्नम्",
+            "ओदनम्"
+          ],
+          "example": {
+            "sa": "मध्याह्नपूजायां घृतसहितं सुधान्नं निवेद्यते।",
+            "iast": "madhyāhnapūjāyāṃ ghṛtasahitaṃ sudhānnaṃ nivedyate|",
+            "en": "During midday worship, pure cooked rice with ghee is offered."
+          },
+          "source": "Naivedyam"
+        },
+        {
+          "id": "wb-puja-27",
+          "word": "पायसम्",
+          "iast": "pāyasam",
+          "rootOrStem": "पयस् + अण्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · sweet milk pudding (kheer)",
+          "meaning": "sweet milk-and-rice pudding (pāyasam / kṣīrapāyasam)",
+          "morphology": "पयस् + अण् + सु",
+          "relatedForms": [
+            "पायसम्",
+            "क्षीरपायसम्",
+            "पायसेन"
+          ],
+          "example": {
+            "sa": "उत्सवे देवाय मधुरं क्षीरपायसं समर्प्यते।",
+            "iast": "utsave devāya madhuraṃ kṣīrapāyasaṃ samarpyate|",
+            "en": "On festivals, sweet milk pāyasam is offered to the deity."
+          },
+          "source": "Naivedyam & Classical Sanskrit"
+        },
+        {
+          "id": "wb-puja-28",
+          "word": "ताम्बूलम्",
+          "iast": "tāmbūlam",
+          "rootOrStem": "ताम्बूल",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · betel leaf and areca nut",
+          "meaning": "betel leaf with areca nut (pūgīphala) offered at the close of naivedyam",
+          "morphology": "ताम्बूल + सु",
+          "relatedForms": [
+            "ताम्बूलम्",
+            "पूगीफलम्",
+            "नागवल्लीदलम्"
+          ],
+          "example": {
+            "sa": "भोजनान्ते पूगीफलसमेतं ताम्बूलं समर्पयामि।",
+            "iast": "bhojanānte pūgīphalasametaṃ tāmbūlaṃ samarpayāmi|",
+            "en": "After the meal offering, I offer tāmbūlam with areca nut."
+          },
+          "source": "Ṣoḍaśopacāra Pūjā"
+        },
+        {
+          "id": "wb-puja-29",
+          "word": "व्रीहिः",
+          "iast": "vrīhiḥ",
+          "rootOrStem": "व्रीहि",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम्",
+          "analysis": "पुँल्लिङ्गम् · paddy; unhusked rice",
+          "meaning": "paddy / unhusked rice grains used in homa and rituals (cf. तण्डुलः)",
+          "morphology": "व्रीहि + सु (इकारान्त)",
+          "relatedForms": [
+            "व्रीहिः",
+            "व्रीहयः",
+            "तण्डुलः"
+          ],
+          "example": {
+            "sa": "हवने व्रीहयः तिलाः यवाश्च हूयन्ते।",
+            "iast": "havane vrīhayaḥ tilāḥ yavāśca hūyante|",
+            "en": "In the sacred fire ritual, paddy, sesame, and barley are offered."
+          },
+          "source": "Vedic Yajña & Kalpa"
+        },
+        {
+          "id": "wb-puja-30",
+          "word": "अगुरुः",
+          "iast": "aguruḥ",
+          "rootOrStem": "अगुरु",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम्",
+          "analysis": "पुँल्लिङ्गम् · agarwood",
+          "meaning": "fragrant agarwood used in homa and incense",
+          "morphology": "अगुरु + सु",
+          "relatedForms": [
+            "अगुरुः",
+            "कालागुरुः",
+            "अगुरोः"
+          ],
+          "example": {
+            "sa": "चन्दनागुरुधूपेन मन्दिरं सुरभीकृतम्।",
+            "iast": "candanāgurudhūpena mandiraṃ surabhīkṛtam|",
+            "en": "The temple was scented with sandalwood and agarwood incense."
+          },
+          "source": "Homam & Kāvya"
+        },
+        {
+          "id": "wb-puja-31",
+          "word": "गुग्गुलुः",
+          "iast": "gugguluḥ",
+          "rootOrStem": "गुग्गुलु",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुँल्लिङ्गम्",
+          "analysis": "पुँल्लिङ्गम् · guggul fragrant resin",
+          "meaning": "aromatic guggul resin burned in homa and purification",
+          "morphology": "गुग्गुलु + सु",
+          "relatedForms": [
+            "गुग्गुलुः",
+            "गुग्गुलुम्",
+            "गुग्गुलवः"
+          ],
+          "example": {
+            "sa": "होमकर्मणि पवित्रः गुग्गुलुः समिद्भिः सह प्रक्षिप्यते।",
+            "iast": "homakarmaṇi pavitraḥ gugguluḥ samidbhiḥ saha prakṣipyate|",
+            "en": "In homa, sacred guggul resin is offered with samidh twigs."
+          },
+          "source": "Homam & Āyurveda"
+        },
+        {
+          "id": "wb-puja-32",
+          "word": "कुङ्कुमम्",
+          "iast": "kuṅkumam",
+          "rootOrStem": "कुङ्कुम",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · saffron; vermilion kumkum",
+          "meaning": "saffron strands and auspicious vermilion kumkum powder",
+          "morphology": "कुङ्कुम + सु",
+          "relatedForms": [
+            "कुङ्कुमम्",
+            "हरिद्राकुङ्कुमम्"
+          ],
+          "example": {
+            "sa": "सौभाग्यसूचकं कुङ्कुमं ललाटे तिलकरूपेण धार्यते।",
+            "iast": "saubhāgyasūcakaṃ kuṅkumaṃ lalāṭe tilakarūpeṇa dhāryate|",
+            "en": "Auspicious kumkum is worn as a tilaka on the forehead."
+          },
+          "source": "Pūjā & Kāvya"
+        },
+        {
+          "id": "wb-puja-33",
+          "word": "लवङ्गम्",
+          "iast": "lavaṅgam",
+          "rootOrStem": "लवङ्ग",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · clove",
+          "meaning": "aromatic clove bud used in homa, tāmbūlam, and spice blends",
+          "morphology": "लवङ्ग + सु",
+          "relatedForms": [
+            "लवङ्गम्",
+            "लवङ्गे",
+            "लवङ्गानि"
+          ],
+          "example": {
+            "sa": "ताम्बूले एला लवङ्गं च रोचन्ते।",
+            "iast": "tāmbūle elā lavaṅgaṃ ca rocante|",
+            "en": "Cardamom and clove add fragrance to tāmbūlam."
+          },
+          "source": "Homam & Āyurveda"
+        },
+        {
+          "id": "wb-puja-34",
+          "word": "एला",
+          "iast": "elā",
+          "rootOrStem": "एला",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · cardamom",
+          "meaning": "fragrant cardamom used in pāyasam, pānakam, and homa",
+          "morphology": "एला + सु",
+          "relatedForms": [
+            "एला",
+            "एलाबीजम्",
+            "एलाः"
+          ],
+          "example": {
+            "sa": "पायसे चूर्णिता एला सुगन्धं ददाति।",
+            "iast": "pāyase cūrṇitā elā sugandhaṃ dadāti|",
+            "en": "Powdered cardamom imparts sweet fragrance to pāyasam."
+          },
+          "source": "Naivedyam & Homam"
+        },
+        {
+          "id": "wb-puja-35",
+          "word": "पञ्चगव्यम्",
+          "iast": "pañcagavyam",
+          "rootOrStem": "पञ्चन् + गो + यत्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · five sacred cow products",
+          "meaning": "five sacred cow products (milk, curd, ghee, etc.) used in purification",
+          "morphology": "पञ्चन् + गव्य + सु",
+          "relatedForms": [
+            "पञ्चगव्यम्",
+            "पञ्चगव्येन"
+          ],
+          "example": {
+            "sa": "पुण्याहवाचने पञ्चगव्येन शुद्धिः क्रियते।",
+            "iast": "puṇyāhavācane pañcagavyena śuddhiḥ kriyate|",
+            "en": "During puṇyāhavācana, purification is done with pañcagavyam."
+          },
+          "source": "Vedic & Smārta Kalpa"
         }
       ]
     },
