@@ -16,7 +16,7 @@ import {
   X,
 } from 'lucide-react';
 import {stripVedicAccents} from '../data/corpus';
-import {groupCorpusTexts, sortCorpusTexts} from '../data/corpusOrder';
+import {groupCorpusTexts} from '../data/corpusOrder';
 import type {
   FlashcardItem,
   ScriptDisplayMode,
@@ -47,13 +47,6 @@ interface ScriptureReaderProps {
 }
 
 type ReaderLayoutMode = 'focus' | 'list';
-type CorpusGroup =
-  | 'all'
-  | 'stories-prose'
-  | 'gita-advaita'
-  | 'kavya-drama'
-  | 'veda-stotra'
-  | 'upanishads';
 type ExtraPanel = 'bhashya' | 'karaka' | null;
 type CommentarySource = 'shankara' | 'ramanuja' | 'madhva';
 
@@ -91,7 +84,7 @@ export default function ScriptureReader({
   const [showLibraryDrawer, setShowLibraryDrawer] = useState(false);
   const [showVersePicker, setShowVersePicker] = useState(false);
 
-  const [corpusGroup, setCorpusGroup] = useState<CorpusGroup>('all');
+  const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [onlyBookmarked, setOnlyBookmarked] = useState(false);
   const [selectedChapter, setSelectedChapter] = useState<string>('all');
@@ -146,29 +139,14 @@ export default function ScriptureReader({
     setShowEarlierChapterTrace({});
   }, [selectedTextId]);
 
-  const filteredCatalogTexts = useMemo(() => {
-    const subset =
-      corpusGroup === 'all'
-        ? texts
-        : corpusGroup === 'upanishads'
-          ? texts.filter((t) => t.category === 'Upaniṣad')
-          : corpusGroup === 'kavya-drama'
-            ? texts.filter((t) => t.category === 'Kāvya & Drama')
-            : corpusGroup === 'gita-advaita'
-              ? texts.filter((t) => t.category === 'Itihāsa / Gītā' || t.category === 'Advaita')
-              : corpusGroup === 'veda-stotra'
-                ? texts.filter((t) => t.category === 'Veda (Yajurveda)' || t.category === 'Stotra')
-                : texts.filter(
-                    (t) =>
-                      t.category === 'Fables & Stories / Niti Shastra' ||
-                      t.category === 'Classical Prose & Kathā',
-                  );
-    return sortCorpusTexts(subset);
-  }, [texts, corpusGroup]);
+  const allGroupedCatalogTexts = useMemo(() => groupCorpusTexts(texts), [texts]);
 
   const groupedCatalogTexts = useMemo(
-    () => groupCorpusTexts(filteredCatalogTexts),
-    [filteredCatalogTexts],
+    () =>
+      selectedCategory === 'all'
+        ? allGroupedCatalogTexts
+        : allGroupedCatalogTexts.filter((g) => g.category === selectedCategory),
+    [allGroupedCatalogTexts, selectedCategory],
   );
 
   const availableChapters = useMemo(() => {
@@ -941,27 +919,29 @@ export default function ScriptureReader({
         <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-4 sm:p-5 space-y-4 min-w-0">
           <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#E6E1D6] dark:border-white/[0.08]">
             <div className="flex flex-wrap items-center gap-1 p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl">
-              {(
-                [
-                  ['all', `All (${texts.length})`],
-                  ['stories-prose', 'Stories & Fables'],
-                  ['gita-advaita', 'Gītā & Advaita'],
-                  ['kavya-drama', 'Kāvya & Drama'],
-                  ['veda-stotra', 'Veda & Stotra'],
-                  ['upanishads', 'Upaniṣads'],
-                ] as const
-              ).map(([groupId, label]) => (
+              <button
+                type="button"
+                onClick={() => setSelectedCategory('all')}
+                className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 tabular-nums ${
+                  selectedCategory === 'all'
+                    ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
+                    : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
+                }`}
+              >
+                All ({texts.length})
+              </button>
+              {allGroupedCatalogTexts.map((group) => (
                 <button
-                  key={groupId}
+                  key={group.category}
                   type="button"
-                  onClick={() => setCorpusGroup(groupId)}
+                  onClick={() => setSelectedCategory(group.category)}
                   className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 tabular-nums ${
-                    corpusGroup === groupId
+                    selectedCategory === group.category
                       ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
                       : 'text-[#57534E] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9]'
                   }`}
                 >
-                  {label}
+                  {group.heading} ({group.items.length})
                 </button>
               ))}
             </div>
@@ -993,7 +973,8 @@ export default function ScriptureReader({
                       {group.heading}
                     </h3>
                     <span className="text-[11px] text-[#78716C] dark:text-[#8C877E] tabular-nums">
-                      {group.items.length} {group.items.length === 1 ? 'work' : 'works'}
+                      {group.levelHint} · {group.items.length}{' '}
+                      {group.items.length === 1 ? 'work' : 'works'}
                     </span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
@@ -1027,6 +1008,7 @@ export default function ScriptureReader({
                           </p>
                           <p className="text-[11px] text-[#78716C] dark:text-[#8C877E] mt-1 truncate">
                             {text.vedaTradition || text.category}
+                            {text.subTitle ? ` · ${text.subTitle}` : ''}
                           </p>
                         </button>
                       );

@@ -605,5 +605,18 @@
     "shanti": "ॐ यो॑ऽपां पुष्पं॒ वेद॑ । पुष्प॑वान् प्र॒जावा᳚न् पशु॒मान् भ॑वति ॥",
     "verseCount": 9,
     "chapters": ["1"]
+  },
+  {
+    "id": "shodashopachara-mantras",
+    "title": "Śoḍaśopacāra Pūjā Mantrāḥ (16 Traditional Offerings)",
+    "sanskritTitle": "षोडशोपचारपूजामन्त्राः",
+    "category": "Veda (Yajurveda)",
+    "vedaTradition": "Smārta & Vaidika Pūjāvidhi (Purāṇokta & Traditional)",
+    "subTitle": "16 canonical steps · From Āvāhana to Kṣamāprārthanā & Samarpaṇa",
+    "description": "The traditional sixteen-step daily worship sequence (Ṣoḍaśopacāra Pūjā)—from invocation (Āvāhana) and seat (Āsana) to lamp, naivedya, camphor light (Nīrājana), circumambulation, and samarpaṇa—with Padaccheda, Anvaya, translation, and word analysis.",
+    "hasVedicAccents": false,
+    "shanti": "ॐ शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम् ।\nप्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये ॥",
+    "verseCount": 16,
+    "chapters": ["1"]
   }
 ]

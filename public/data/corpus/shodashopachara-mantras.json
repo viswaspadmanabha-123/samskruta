@@ -1,0 +1,620 @@
+{
+  "id": "shodashopachara-mantras",
+  "title": "Śoḍaśopacāra Pūjā Mantrāḥ (16 Traditional Offerings)",
+  "sanskritTitle": "षोडशोपचारपूजामन्त्राः",
+  "category": "Veda (Yajurveda)",
+  "vedaTradition": "Smārta & Vaidika Pūjāvidhi (Purāṇokta & Traditional)",
+  "subTitle": "16 canonical steps · From Āvāhana to Kṣamāprārthanā & Samarpaṇa",
+  "description": "The traditional sixteen-step daily worship sequence (Ṣoḍaśopacāra Pūjā)—covering invocation (Āvāhana), seat (Āsana), foot-wash (Pādya), hand-offering (Arghya), sipping water (Ācamanīya), bath (Snāna), garment (Vastra), sacred thread (Yajñopavīta), sandalwood (Gandha), flowers (Puṣpa), incense (Dhūpa), lamp (Dīpa), food offering (Naivedya), betel offering (Tāmbūla), waving of light (Nīrājana), and circumambulation with prayer for completeness (Pradakṣiṇā & Kṣamāprārthanā).",
+  "hasVedicAccents": false,
+  "shanti": "ॐ शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम् ।\nप्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये ॥",
+  "verseCount": 16,
+  "chapters": ["1"],
+  "verses": [
+    {
+      "id": "sho-1",
+      "ref": "Ṣoḍaśopacāra 1 (Dhyānam & Āvāhanam)",
+      "shortRef": "1",
+      "chapter": "1",
+      "sectionTitle": "1. Āvāhanam — Meditation & Invocation",
+      "devanagari": "आगच्छ देवदेवेश तेजोराशे जगत्पते ।\nक्रियमाणां मया पूजां गृहाण सुरसत्तम ॥\nअत्र आगच्छ, आवाहयामि, ध्यायामि ॥",
+      "iast": "āgaccha devadeveśa tejorāśe jagatpate |\nkriyamāṇāṃ mayā pūjāṃ gṛhāṇa surasattama ||\natra āgaccha, āvāhayāmi, dhyāyāmi ||",
+      "padaccheda": "आगच्छ । देवदेवेश । तेजोराशे । जगत्पते । क्रियमाणाम् । मया । पूजाम् । गृहाण । सुरसत्तम । अत्र । आगच्छ । आवाहयामि । ध्यायामि ॥",
+      "anvaya": "हे देवदेवेश, हे तेजोराशे, हे जगत्पते, हे सुरसत्तम ! (त्वं) आगच्छ, मया क्रियमाणां पूजां गृहाण । (त्वाम्) आवाहयामि, ध्यायामि ।",
+      "translation": "Come, O Lord of lords, Ocean of radiance, Master of the universe, Best among immortals! Graciously accept this worship being offered by me. Come hither; I invoke You and meditate upon You.",
+      "philologicalNote": "आगच्छ and गृहाण are Loṭ (imperative) 2nd singular verbs. क्रियमाणाम् (कृ + शानच्, feminine accusative) agrees with पूजाम्, while मया marks the agent in Tṛtīyā.",
+      "words": [
+        {
+          "word": "आगच्छ",
+          "iast": "āgaccha",
+          "rootOrStem": "आ + गम् (1P)",
+          "grammarTag": "Loṭ 2nd Sg. P.",
+          "meaning": "come!"
+        },
+        {
+          "word": "देवदेवेश",
+          "iast": "devadeveśa",
+          "rootOrStem": "देवदेव + ईश",
+          "grammarTag": "Ṣaṣṭhī Tatpuruṣa, Sambodhana Sg. M.",
+          "meaning": "O Lord of the gods of gods"
+        },
+        {
+          "word": "क्रियमाणाम्",
+          "iast": "kriyamāṇām",
+          "rootOrStem": "कृ + शानच् (Karmaṇi)",
+          "grammarTag": "Dvitīyā Ekavacana, F.",
+          "meaning": "being performed / offered"
+        },
+        {
+          "word": "गृहाण",
+          "iast": "gṛhāṇa",
+          "rootOrStem": "ग्रह् (9P)",
+          "grammarTag": "Loṭ 2nd Sg. P.",
+          "meaning": "accept! receive!"
+        }
+      ]
+    },
+    {
+      "id": "sho-2",
+      "ref": "Ṣoḍaśopacāra 2 (Āsanam)",
+      "shortRef": "2",
+      "chapter": "1",
+      "sectionTitle": "2. Āsanam — Offering a Sacred Seat",
+      "devanagari": "नानारत्नसमायुक्तं कार्तस्वरविभूषितम् ।\nआसनं देव देवेश प्रीत्यर्थं प्रतिगृह्यताम् ॥\nइदम् आसनं समर्पयामि ॥",
+      "iast": "nānāratnasamāyuktaṃ kārtasvaravibhūṣitam |\nāsanaṃ deva deveśa prītyarthaṃ pratigṛhyatām ||\nidam āsanaṃ samarpayāmi ||",
+      "padaccheda": "नानारत्नसमायुक्तम् । कार्तस्वरविभूषितम् । आसनम् । देव । देवेश । प्रीत्यर्थम् । प्रतिगृह्यताम् । इदम् । आसनम् । समर्पयामि ॥",
+      "anvaya": "हे देव, हे देवेश ! नानारत्नसमायुक्तं कार्तस्वरविभूषितम् आसनं प्रीत्यर्थं प्रतिगृह्यताम् । इदम् आसनं समर्पयामि ।",
+      "translation": "O Lord, Supreme among the Devas, may this seat—adorned with diverse gems and embellished with pure gold (kārtasvara)—be graciously accepted for Your delight. I offer this seat.",
+      "philologicalNote": "प्रतिगृह्यताम् (प्रति + ग्रह्, Karmaṇi Loṭ 3rd Sg.) expresses respectful invitation ('may it be accepted').",
+      "words": [
+        {
+          "word": "कार्तस्वरविभूषितम्",
+          "iast": "kārtasvaravibhūṣitam",
+          "rootOrStem": "कार्तस्वर + विभूषित",
+          "grammarTag": "Tṛtīyā Tatpuruṣa, Prathamā Sg. N.",
+          "meaning": "ornamented with pure gold"
+        },
+        {
+          "word": "आसनम्",
+          "iast": "āsanam",
+          "rootOrStem": "आस् + ल्युट्",
+          "grammarTag": "Prathamā / Dvitīyā Sg. N.",
+          "meaning": "seat, throne"
+        },
+        {
+          "word": "प्रतिगृह्यताम्",
+          "iast": "pratigṛhyatām",
+          "rootOrStem": "प्रति + ग्रह् (Karmaṇi)",
+          "grammarTag": "Loṭ 3rd Sg. Ā.",
+          "meaning": "may it be accepted"
+        },
+        {
+          "word": "समर्पयामि",
+          "iast": "samarpayāmi",
+          "rootOrStem": "सम् + ऋ + णिच्",
+          "grammarTag": "Laṭ Causative, 1st Sg. P.",
+          "meaning": "I respectfully offer"
+        }
+      ]
+    },
+    {
+      "id": "sho-3",
+      "ref": "Ṣoḍaśopacāra 3 (Pādyam)",
+      "shortRef": "3",
+      "chapter": "1",
+      "sectionTitle": "3. Pādyam — Water for Washing the Feet",
+      "devanagari": "पाद्यं गृहाण देवेश सर्वक्षेमसमर्थ भोः ।\nभक्त्या समर्पितं देव लोकनाथ नमोऽस्तु ते ॥\nइदं पाद्यं समर्पयामि ॥",
+      "iast": "pādyaṃ gṛhāṇa deveśa sarvakṣemasamartha bhoḥ |\nbhaktyā samarpitaṃ deva lokanātha namo'stu te ||\nidaṃ pādyaṃ samarpayāmi ||",
+      "padaccheda": "पाद्यम् । गृहाण । देवेश । सर्वक्षेमसमर्थ । भोः । भक्त्या । समर्पितम् । देव । लोकनाथ । नमः । अस्तु । ते । इदम् । पाद्यम् । समर्पयामि ॥",
+      "anvaya": "भोः सर्वक्षेमसमर्थ देवेश, भक्त्या समर्पितं पाद्यं गृहाण । हे देव, हे लोकनाथ, ते नमः अस्तु । इदं पाद्यं समर्पयामि ।",
+      "translation": "O Lord of the gods, capable of bestowing all welfare, accept this foot-washing water offered with devotion. O Lord of the worlds, salutations unto You. I offer this pādya.",
+      "philologicalNote": "पाद्यम् is a Taddhita derivative from पाद ('pertaining to the feet'). नमः governs Caturthī ते ('to You').",
+      "words": [
+        {
+          "word": "पाद्यम्",
+          "iast": "pādyam",
+          "rootOrStem": "पाद + यत्",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "water for washing the feet"
+        },
+        {
+          "word": "भक्त्या",
+          "iast": "bhaktyā",
+          "rootOrStem": "भक्ति (f.)",
+          "grammarTag": "Tṛtīyā Ekavacana, F.",
+          "meaning": "with devotion"
+        },
+        {
+          "word": "लोकनाथ",
+          "iast": "lokanātha",
+          "rootOrStem": "लोक + नाथ",
+          "grammarTag": "Ṣaṣṭhī Tatpuruṣa, Sambodhana Sg. M.",
+          "meaning": "O Lord of the worlds"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "युष्मद्",
+          "grammarTag": "Caturthī Ekavacana (enclitic)",
+          "meaning": "unto You"
+        }
+      ]
+    },
+    {
+      "id": "sho-4",
+      "ref": "Ṣoḍaśopacāra 4 (Arghyam)",
+      "shortRef": "4",
+      "chapter": "1",
+      "sectionTitle": "4. Arghyam — Water Offering for the Hands",
+      "devanagari": "नमस्ते देवदेवेश नमस्ते धरणीधर ।\nनमस्ते जगदाधार अर्घ्यं नः प्रतिगृह्यताम् ॥\nइदम् अर्घ्यं समर्पयामि ॥",
+      "iast": "namas te devadeveśa namas te dharaṇīdhara |\nnamas te jagadādhāra arghyaṃ naḥ pratigṛhyatām ||\nidam arghyaṃ samarpayāmi ||",
+      "padaccheda": "नमः । ते । देवदेवेश । नमः । ते । धरणीधर । नमः । ते । जगदाधार । अर्घ्यम् । नः । प्रतिगृह्यताम् । इदम् । अर्घ्यम् । समर्पयामि ॥",
+      "anvaya": "हे देवदेवेश, ते नमः । हे धरणीधर, ते नमः । हे जगदाधार, ते नमः । नः अर्घ्यं प्रतिगृह्यताम् । इदम् अर्घ्यं समर्पयामि ।",
+      "translation": "Salutations to You, O Lord of lords! Salutations to You, O Upholder of the earth! Salutations to You, O Foundation of the universe! May our respectful water offering (arghyam) be accepted.",
+      "philologicalNote": "नः is the enclitic genitive/dative plural of अस्मद् ('of us / our'). जगदाधार shows Jaśtva sandhi: जगत् + आधार → जगदाधार.",
+      "words": [
+        {
+          "word": "धरणीधर",
+          "iast": "dharaṇīdhara",
+          "rootOrStem": "धरणी + धर",
+          "grammarTag": "Upapada Tatpuruṣa, Sambodhana Sg. M.",
+          "meaning": "O Upholder of the earth"
+        },
+        {
+          "word": "जगदाधार",
+          "iast": "jagadādhāra",
+          "rootOrStem": "जगत् + आधार",
+          "grammarTag": "Ṣaṣṭhī Tatpuruṣa, Sambodhana Sg. M.",
+          "meaning": "O Support of the universe"
+        },
+        {
+          "word": "अर्घ्यम्",
+          "iast": "arghyam",
+          "rootOrStem": "अर्घ + यत्",
+          "grammarTag": "Prathamā / Dvitīyā Sg. N.",
+          "meaning": "respectful water offering (for hands)"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "Ṣaṣṭhī Bahuvacana (enclitic)",
+          "meaning": "our"
+        }
+      ]
+    },
+    {
+      "id": "sho-5",
+      "ref": "Ṣoḍaśopacāra 5 (Ācamanīyam)",
+      "shortRef": "5",
+      "chapter": "1",
+      "sectionTitle": "5. Ācamanīyam — Pure Sipping Water",
+      "devanagari": "कर्पूरेण सुगन्धेन वासितं स्वादु शीतलम् ।\nतोयमाचमनीयार्थं गृहाण परमेश्वर ॥\nइदम् आचमनीयं समर्पयामि ॥",
+      "iast": "karpūreṇa sugandhena vāsitaṃ svādu śītalam |\ntoyam ācamanīyārthaṃ gṛhāṇa parameśvara ||\nidam ācamanīyaṃ samarpayāmi ||",
+      "padaccheda": "कर्पूरेण । सुगन्धेन । वासितम् । स्वादु । शीतलम् । तोयम् । आचमनीय-अर्थम् । गृहाण । परमेश्वर । इदम् । आचमनीयम् । समर्पयामि ॥",
+      "anvaya": "हे परमेश्वर ! सुगन्धेन कर्पूरेण वासितं स्वादु शीतलं तोयम् आचमनीयार्थं गृहाण । इदम् आचमनीयं समर्पयामि ।",
+      "translation": "O Supreme Lord, accept this sweet, cool water—fragrantly scented with camphor—for auspicious sipping (ācamanam). I offer this ācamanīya water.",
+      "words": [
+        {
+          "word": "वासितम्",
+          "iast": "vāsitam",
+          "rootOrStem": "वास् + क्त",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "perfumed, scented"
+        },
+        {
+          "word": "स्वादु",
+          "iast": "svādu",
+          "rootOrStem": "स्वादु",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "palatable, sweet"
+        },
+        {
+          "word": "तोयम्",
+          "iast": "toyam",
+          "rootOrStem": "तोय",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "water"
+        },
+        {
+          "word": "आचमनीयम्",
+          "iast": "ācamanīyam",
+          "rootOrStem": "आ + चम् + अनीयर्",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "water fit for ceremonial sipping"
+        }
+      ]
+    },
+    {
+      "id": "sho-6",
+      "ref": "Ṣoḍaśopacāra 6 (Snānam)",
+      "shortRef": "6",
+      "chapter": "1",
+      "sectionTitle": "6. Snānam — Sacred Bath",
+      "devanagari": "गङ्गादिसर्वतीर्थेभ्य आनीतैर्विमलैर्जलैः ।\nस्नानं कुरुष्व देवेश मया दत्तं नमोऽस्तु ते ॥\nइदं स्नानं समर्पयामि ॥",
+      "iast": "gaṅgādisarvatīrthebhya ānītair vimalair jalaiḥ |\nsnānaṃ kuruṣva deveśa mayā dattaṃ namo'stu te ||\nidaṃ snānaṃ samarpayāmi ||",
+      "padaccheda": "गङ्गा-आदि-सर्व-तीर्थेभ्यः । आनीतैः । विमलैः । जलैः । स्नानम् । कुरुष्व । देवेश । मया । दत्तम् । नमः । अस्तु । ते । इदम् । स्नानम् । समर्पयामि ॥",
+      "anvaya": "हे देवेश ! गङ्गादिसर्वतीर्थेभ्यः आनीतैः विमलैः जलैः मया दत्तं स्नानं कुरुष्व । ते नमः अस्तु । इदं स्नानं समर्पयामि ।",
+      "translation": "O Lord of the gods, perform Your sacred bath with these pure waters brought from the Gaṅgā and all sacred rivers, offered by me. Salutations unto You. I offer this snānam.",
+      "philologicalNote": "तीर्थेभ्यः + आनीतैः → तीर्थेभ्य आनीतैः (visarga drops before a vowel other than short अ). कुरुष्व is कृ (8U) Loṭ 2nd Sg. Ātmanepada.",
+      "words": [
+        {
+          "word": "तीर्थेभ्यः",
+          "iast": "tīrthebhyaḥ",
+          "rootOrStem": "तीर्थ",
+          "grammarTag": "Pañcamī Bahuvacana, N.",
+          "meaning": "from sacred rivers / waters"
+        },
+        {
+          "word": "विमलैः",
+          "iast": "vimalaiḥ",
+          "rootOrStem": "विमल",
+          "grammarTag": "Tṛtīyā Bahuvacana, N.",
+          "meaning": "with spotless, pure"
+        },
+        {
+          "word": "जलैः",
+          "iast": "jalaiḥ",
+          "rootOrStem": "जल",
+          "grammarTag": "Tṛtīyā Bahuvacana, N.",
+          "meaning": "with waters"
+        },
+        {
+          "word": "कुरुष्व",
+          "iast": "kuruṣva",
+          "rootOrStem": "कृ (8U)",
+          "grammarTag": "Loṭ 2nd Sg. Ā.",
+          "meaning": "perform! partake of!"
+        }
+      ]
+    },
+    {
+      "id": "sho-7",
+      "ref": "Ṣoḍaśopacāra 7 (Vastram)",
+      "shortRef": "7",
+      "chapter": "1",
+      "sectionTitle": "7. Vastram — Offering Garments",
+      "devanagari": "शीतवातोष्णसन्त्राणं लज्जाया रक्षणं परम् ।\nदेहालङ्करणं वस्त्रमतः शान्तिं प्रयच्छ मे ॥\nवस्त्रयुग्मं समर्पयामि ॥",
+      "iast": "śītavātoṣṇasantrāṇaṃ lajjāyā rakṣaṇaṃ param |\ndehālaṅkaraṇaṃ vastram ataḥ śāntiṃ prayaccha me ||\nvastrayugmaṃ samarpayāmi ||",
+      "padaccheda": "शीत-वात-उष्ण-सन्त्राणम् । लज्जायाः । रक्षणम् । परम् । देह-अलङ्करणम् । वस्त्रम् । अतः । शान्तिम् । प्रयच्छ । मे । वस्त्रयुग्मम् । समर्पयामि ॥",
+      "anvaya": "वस्त्रं शीतवातोष्णसन्त्राणं, लज्जायाः परं रक्षणं, देहालङ्करणं (च अस्ति) । अतः मे शान्तिं प्रयच्छ । वस्त्रयुग्मं समर्पयामि ।",
+      "translation": "Garment is a shield against cold, wind, and heat, the supreme protector of modesty, and an adornment of the form; therefore grant me inner peace. I offer this pair of garments.",
+      "philologicalNote": "प्रयच्छ is from प्र + यम् (taking the stem यच्छ् in present and imperative). In लज्जायाः + रक्षणम् → लज्जाया रक्षणम्, the visarga drops after आ before a voiced consonant (including र) while preserving the long आ.",
+      "words": [
+        {
+          "word": "सन्त्राणम्",
+          "iast": "santrāṇam",
+          "rootOrStem": "सम् + त्रै + ल्युट्",
+          "grammarTag": "Prathamā Ekavacana, N.",
+          "meaning": "protection, shelter"
+        },
+        {
+          "word": "वस्त्रयुग्मम्",
+          "iast": "vastrayugmam",
+          "rootOrStem": "वस्त्र + युग्म",
+          "grammarTag": "Ṣaṣṭhī Tatpuruṣa, Acc. Sg. N.",
+          "meaning": "pair of garments (upper & lower)"
+        },
+        {
+          "word": "प्रयच्छ",
+          "iast": "prayaccha",
+          "rootOrStem": "प्र + यम् (1P)",
+          "grammarTag": "Loṭ 2nd Sg. P.",
+          "meaning": "bestow! grant!"
+        }
+      ]
+    },
+    {
+      "id": "sho-8",
+      "ref": "Ṣoḍaśopacāra 8 (Yajñopavītam)",
+      "shortRef": "8",
+      "chapter": "1",
+      "sectionTitle": "8. Yajñopavītam — Offering the Sacred Thread",
+      "devanagari": "नवभिस्तन्तुभिर्युक्तं त्रिगुणं देवतामयम् ।\nउपवीतं मया दत्तं गृहाण परमेश्वर ॥\nयज्ञोपवीतं समर्पयामि ॥",
+      "iast": "navabhis tantubhir yuktaṃ triguṇaṃ devatāmayam |\nupavītaṃ mayā dattaṃ gṛhāṇa parameśvara ||\nyajñopavītaṃ samarpayāmi ||",
+      "padaccheda": "नवभिः । तन्तुभिः । युक्तम् । त्रिगुणम् । देवतामयम् । उपवीतम् । मया । दत्तम् । गृहाण । परमेश्वर । यज्ञोपवीतम् । समर्पयामि ॥",
+      "anvaya": "हे परमेश्वर ! नवभिः तन्तुभिः युक्तं त्रिगुणं देवतामयं मया दत्तम् उपवीतं गृहाण । यज्ञोपवीतं समर्पयामि ।",
+      "translation": "O Supreme Lord, accept this sacred thread offered by me—woven of nine strands, threefold, and consecrated by the presiding deities. I offer the yajñopavīta.",
+      "words": [
+        {
+          "word": "नवभिः",
+          "iast": "navabhiḥ",
+          "rootOrStem": "नवन्",
+          "grammarTag": "Tṛtīyā Bahuvacana",
+          "meaning": "with nine"
+        },
+        {
+          "word": "तन्तुभिः",
+          "iast": "tantubhiḥ",
+          "rootOrStem": "तन्तु (m.)",
+          "grammarTag": "Tṛtīyā Bahuvacana, M.",
+          "meaning": "with threads / strands"
+        },
+        {
+          "word": "देवतामयम्",
+          "iast": "devatāmayam",
+          "rootOrStem": "देवता + मयट्",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "embodiment of the deities"
+        }
+      ]
+    },
+    {
+      "id": "sho-9",
+      "ref": "Ṣoḍaśopacāra 9 (Gandhaḥ)",
+      "shortRef": "9",
+      "chapter": "1",
+      "sectionTitle": "9. Gandhaḥ — Sandalwood Paste",
+      "devanagari": "श्रीखण्डं चन्दनं दिव्यं गन्धाढ्यं सुमनोहरम् ।\nविलेपनं सुरश्रेष्ठ चन्दनं प्रतिगृह्यताम् ॥\nदिव्यगन्धं समर्पयामि ॥",
+      "iast": "śrīkhaṇḍaṃ candanaṃ divyaṃ gandhāḍhyaṃ sumanoharam |\nvilepanaṃ suraśreṣṭha candanaṃ pratigṛhyatām ||\ndivyagandhaṃ samarpayāmi ||",
+      "padaccheda": "श्रीखण्डम् । चन्दनम् । दिव्यम् । गन्धाढ्यम् । सुमनोहरम् । विलेपनम् । सुरश्रेष्ठ । चन्दनम् । प्रतिगृह्यताम् । दिव्यगन्धम् । समर्पयामि ॥",
+      "anvaya": "हे सुरश्रेष्ठ ! गन्धाढ्यं सुमनोहरं दिव्यं विलेपनं श्रीखण्डं चन्दनं प्रतिगृह्यताम् । दिव्यगन्धं समर्पयामि ।",
+      "translation": "O Foremost among the immortals, may this auspicious, richly fragrant, heart-delighting sandalwood unguent (śrīkhaṇḍa candanam) be graciously accepted. I offer divine sandalwood paste.",
+      "words": [
+        {
+          "word": "गन्धाढ्यम्",
+          "iast": "gandhāḍhyam",
+          "rootOrStem": "गन्ध + आढ्य",
+          "grammarTag": "Tṛtīyā Tatpuruṣa, Prathamā Sg. N.",
+          "meaning": "rich in fragrance"
+        },
+        {
+          "word": "विलेपनम्",
+          "iast": "vilepanam",
+          "rootOrStem": "वि + लिप् + ल्युट्",
+          "grammarTag": "Prathamā Ekavacana, N.",
+          "meaning": "anointing unguent / paste"
+        },
+        {
+          "word": "सुरश्रेष्ठ",
+          "iast": "suraśreṣṭha",
+          "rootOrStem": "सुर + श्रेष्ठ",
+          "grammarTag": "Saptamī Tatpuruṣa, Sambodhana Sg. M.",
+          "meaning": "O Foremost among the gods"
+        }
+      ]
+    },
+    {
+      "id": "sho-10",
+      "ref": "Ṣoḍaśopacāra 10 (Puṣpam)",
+      "shortRef": "10",
+      "chapter": "1",
+      "sectionTitle": "10. Puṣpam — Fresh Flowers",
+      "devanagari": "माल्यादीनि सुगन्धीनि मालत्यादीनि वै प्रभो ।\nमयाऽऽहृतानि पूजार्थं पुष्पाणि प्रतिगृह्यताम् ॥\nनानाविधपुष्पाणि समर्पयामि ॥",
+      "iast": "mālyādīni sugandhīni mālatyādīni vai prabho |\nmayā''hṛtāni pūjārthaṃ puṣpāṇi pratigṛhyatām ||\nnānāvidhapuṣpāṇi samarpayāmi ||",
+      "padaccheda": "माल्य-आदीनि । सुगन्धीनि । मालती-आदीनि । वै । प्रभो । मया । आहृतानि । पूजार्थम् । पुष्पाणि । प्रतिगृह्यताम् । नानाविधपुष्पाणि । समर्पयामि ॥",
+      "anvaya": "हे प्रभो ! मया पूजार्थम् आहृतानि सुगन्धीनि माल्यादीनि मालत्यादीनि पुष्पाणि वै प्रतिगृह्यताम् । नानाविधपुष्पाणि समर्पयामि ।",
+      "translation": "O Lord, may these fragrant garlands and jasmine and varied blossoms brought by me for worship be graciously accepted. I offer various flowers.",
+      "philologicalNote": "मया + आहृतानि → मयाऽऽहृतानि (Savarṇadīrgha sandhi). In classical Karmaṇi usage with plural neuter subject पुष्पाणि, traditional liturgy often preserves the formulaic singular प्रतिगृह्यताम् (or plural प्रतिगृह्यन्ताम्).",
+      "words": [
+        {
+          "word": "सुगन्धीनि",
+          "iast": "sugandhīni",
+          "rootOrStem": "सुगन्धिन्",
+          "grammarTag": "Prathamā Bahuvacana, N.",
+          "meaning": "fragrant, sweet-smelling"
+        },
+        {
+          "word": "आहृतानि",
+          "iast": "āhṛtāni",
+          "rootOrStem": "आ + हृ + क्त",
+          "grammarTag": "Prathamā Bahuvacana, N.",
+          "meaning": "gathered, brought"
+        },
+        {
+          "word": "पुष्पाणि",
+          "iast": "puṣpāṇi",
+          "rootOrStem": "पुष्प",
+          "grammarTag": "Prathamā / Dvitīyā Bahuvacana, N.",
+          "meaning": "flowers, blossoms"
+        }
+      ]
+    },
+    {
+      "id": "sho-11",
+      "ref": "Ṣoḍaśopacāra 11 (Dhūpaḥ)",
+      "shortRef": "11",
+      "chapter": "1",
+      "sectionTitle": "11. Dhūpaḥ — Fragrant Incense",
+      "devanagari": "वनस्पतिरसोद्भूतो गन्धाढ्यो गन्ध उत्तमः ।\nआघ्रेयः सर्वदेवानां धूपोऽयं प्रतिगृह्यताम् ॥\nधूपमाघ्रापयामि ॥",
+      "iast": "vanaspatirasodbhūto gandhāḍhyo gandha uttamaḥ |\nāghreyaḥ sarvadevānāṃ dhūpo'yaṃ pratigṛhyatām ||\ndhūpam āghrāpayāmi ||",
+      "padaccheda": "वनस्पति-रस-उद्भूतः । गन्ध-आढ्यः । गन्धः । उत्तमः । आघ्रेयः । सर्व-देवानाम् । धूपः । अयम् । प्रतिगृह्यताम् । धूपम् । आघ्रापयामि ॥",
+      "anvaya": "वनस्पतिरसोद्भूतः गन्धाढ्यः उत्तमः गन्धः सर्वदेवानाम् आघ्रेयः अयं धूपः प्रतिगृह्यताम् । धूपम् आघ्रापयामि ।",
+      "translation": "Born of the fragrant sap of forest trees, rich in aroma and supreme among scents, worthy to be inhaled by all the gods—may this incense (dhūpa) be accepted. I wave this fragrant incense.",
+      "philologicalNote": "आघ्रापयामि is causative of आ + घ्रा ('I offer the fragrance to be smelled / inhaled').",
+      "words": [
+        {
+          "word": "वनस्पतिरसोद्भूतः",
+          "iast": "vanaspatirasodbhūtaḥ",
+          "rootOrStem": "वनस्पति + रस + उद्भूत",
+          "grammarTag": "Pañcamī Tatpuruṣa, Prathamā Sg. M.",
+          "meaning": "born from the resin/sap of forest trees"
+        },
+        {
+          "word": "आघ्रेयः",
+          "iast": "āghreyaḥ",
+          "rootOrStem": "आ + घ्रा + यत्",
+          "grammarTag": "Kṛtya Participle, Prathamā Sg. M.",
+          "meaning": "worthy to be inhaled / offered as scent"
+        },
+        {
+          "word": "धूपः",
+          "iast": "dhūpaḥ",
+          "rootOrStem": "धूप",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "incense"
+        }
+      ]
+    },
+    {
+      "id": "sho-12",
+      "ref": "Ṣoḍaśopacāra 12 (Dīpaḥ)",
+      "shortRef": "12",
+      "chapter": "1",
+      "sectionTitle": "12. Dīpaḥ — Auspicious Ghee Lamp",
+      "devanagari": "साज्यं त्रिवर्तिसंयुक्तं वह्निना योजितं मया ।\nदीपं गृहाण देवेश त्रैलोक्यतिमिरापह ॥\nदीपं दर्शयामि ॥",
+      "iast": "sājyaṃ trivartisaṃyuktaṃ vahninā yojitaṃ mayā |\ndīpaṃ gṛhāṇa deveśa trailokyatimirāpaha ||\ndīpaṃ darśayāmi ||",
+      "padaccheda": "स-आज्यम् । त्रि-वर्ति-संयुक्तम् । वह्निना । योजितम् । मया । दीपम् । गृहाण । देवेश । त्रैलोक्य-तिमिर-अपह । दीपम् । दर्शयामि ॥",
+      "anvaya": "हे त्रैलोक्यतिमिरापह देवेश ! साज्यं त्रिवर्तिसंयुक्तं मया वह्निना योजितं दीपं गृहाण । दीपं दर्शयामि ।",
+      "translation": "O Lord of lords, dispeller of the darkness of the three worlds, accept this lamp filled with clarified butter (sājyam), fitted with three wicks, and lit by me with sacred flame. I wave this lamp before You.",
+      "words": [
+        {
+          "word": "साज्यम्",
+          "iast": "sājyam",
+          "rootOrStem": "स + आज्य",
+          "grammarTag": "Bahuvrīhi, Dvitīyā Sg. M.",
+          "meaning": "accompanied with clarified butter (ghee)"
+        },
+        {
+          "word": "त्रैलोक्यतिमिरापह",
+          "iast": "trailokyatimirāpaha",
+          "rootOrStem": "त्रैलोक्य + तिमिर + अपह",
+          "grammarTag": "Upapada Tatpuruṣa, Sambodhana Sg. M.",
+          "meaning": "O remover of the darkness of the three worlds"
+        },
+        {
+          "word": "दर्शयामि",
+          "iast": "darśayāmi",
+          "rootOrStem": "दृश् + णिच्",
+          "grammarTag": "Laṭ Causative, 1st Sg. P.",
+          "meaning": "I present / show before You"
+        }
+      ]
+    },
+    {
+      "id": "sho-13",
+      "ref": "Ṣoḍaśopacāra 13 (Naivedyam)",
+      "shortRef": "13",
+      "chapter": "1",
+      "sectionTitle": "13. Naivedyam — Sacred Food Offering",
+      "devanagari": "शर्कराखण्डखाद्यानि दधिक्षीरघृतानि च ।\nआहारो भक्ष्यभोज्यं च नैवेद्यं प्रतिगृह्यताम् ॥\nनैवेद्यं समर्पयामि ॥",
+      "iast": "śarkarākhaṇḍakhādyāni dadhikṣīraghṛtāni ca |\nāhāro bhakṣyabhojyaṃ ca naivedyaṃ pratigṛhyatām ||\nnaivedyaṃ samarpayāmi ||",
+      "padaccheda": "शर्करा-खण्ड-खाद्यानि । दधि-क्षीर-घृतानि । च । आहारः । भक्ष्य-भोज्यम् । च । नैवेद्यम् । प्रतिगृह्यताम् । नैवेद्यम् । समर्पयामि ॥",
+      "anvaya": "शर्कराखण्डखाद्यानि, दधिक्षीरघृतानि, आहारः भक्ष्यभोज्यं च (एतत्) नैवेद्यं प्रतिगृह्यताम् । नैवेद्यं समर्पयामि ।",
+      "translation": "May this sacred food offering—sweet delicacies, curds, milk, ghee, and nourishing foods of varied kinds—be graciously accepted. I offer this naivedyam.",
+      "words": [
+        {
+          "word": "दधिक्षीरघृतानि",
+          "iast": "dadhikṣīraghṛtāni",
+          "rootOrStem": "दधि + क्षीर + घृत",
+          "grammarTag": "Itaretara Dvandva, Prathamā Pl. N.",
+          "meaning": "curds, milk, and ghee"
+        },
+        {
+          "word": "नैवेद्यम्",
+          "iast": "naivedyam",
+          "rootOrStem": "निवेदन + ष्यञ् / ण्यत्",
+          "grammarTag": "Prathamā / Dvitīyā Sg. N.",
+          "meaning": "consecrated food offering"
+        }
+      ]
+    },
+    {
+      "id": "sho-14",
+      "ref": "Ṣoḍaśopacāra 14 (Tāmbūlam & Dakṣiṇā)",
+      "shortRef": "14",
+      "chapter": "1",
+      "sectionTitle": "14. Tāmbūlam — Betel Leaf & Fragrant Spices",
+      "devanagari": "पूगीफलं महद्दिव्यं नागवल्लीदलैर्युतम् ।\nएलादिचूर्णसंयुक्तं ताम्बूलं प्रतिगृह्यताम् ॥\nताम्बूलं सफलां दक्षिणां च समर्पयामि ॥",
+      "iast": "pūgīphalaṃ mahad divyaṃ nāgavallīdalair yutam |\nelādicūrṇasaṃyuktaṃ tāmbūlaṃ pratigṛhyatām ||\ntāmbūlaṃ saphalāṃ dakṣiṇāṃ ca samarpayāmi ||",
+      "padaccheda": "पूगीफलम् । महत् । दिव्यम् । नागवल्ली-दलैः । युतम् । एला-आदि-चूर्ण-संयुक्तम् । ताम्बूलम् । प्रतिगृह्यताम् । ताम्बूलम् । सफलाम् । दक्षिणाम् । च । समर्पयामि ॥",
+      "anvaya": "नागवल्लीदलैः युतम्, एलादिचूर्णसंयुक्तं महद्दिव्यं पूगीफलं ताम्बूलं प्रतिगृह्यताम् । ताम्बूलं सफलां दक्षिणां च समर्पयामि ।",
+      "translation": "May this auspicious tāmbūla offering—areca nut joined with fresh betel leaves and aromatic spices like cardamom—be graciously accepted. I offer tāmbūla together with fruit and dakṣiṇā.",
+      "words": [
+        {
+          "word": "नागवल्लीदलैः",
+          "iast": "nāgavallīdalaiḥ",
+          "rootOrStem": "नागवल्ली + दल",
+          "grammarTag": "Tṛtīyā Bahuvacana, N.",
+          "meaning": "with betel leaves"
+        },
+        {
+          "word": "ताम्बूलम्",
+          "iast": "tāmbūlam",
+          "rootOrStem": "ताम्बूल",
+          "grammarTag": "Prathamā / Dvitīyā Sg. N.",
+          "meaning": "betel leaf offering"
+        }
+      ]
+    },
+    {
+      "id": "sho-15",
+      "ref": "Ṣoḍaśopacāra 15 (Nīrājanam / Ārātrikam)",
+      "shortRef": "15",
+      "chapter": "1",
+      "sectionTitle": "15. Nīrājanam — Waving of the Camphor Light",
+      "devanagari": "कदलीगर्भसम्भूतं कर्पूरं तु प्रदीपितम् ।\nआरार्तिकमहं कुर्वे पश्य मे वरदो भव ॥\nकर्पूरनीराजनं दर्शयामि, मन्त्रपुष्पाञ्जलिं समर्पयामि ॥",
+      "iast": "kadalīgarbhasambhūtaṃ karpūraṃ tu pradīpitam |\nārārtikam ahaṃ kurve paśya me varado bhava ||\nkarpūranīrājanaṃ darśayāmi, mantrapuṣpāñjaliṃ samarpayāmi ||",
+      "padaccheda": "कदली-गर्भ-सम्भूतम् । कर्पूरम् । तु । प्रदीपितम् । आरार्तिकम् । अहम् । कुर्वे । पश्य । मे । वरदः । भव । कर्पूर-नीराजनम् । दर्शयामि । मन्त्र-पुष्पाञ्जलिम् । समर्पयामि ॥",
+      "anvaya": "कदलीगर्भसम्भूतं प्रदीपितं कर्पूरम् आरार्तिकम् अहं कुर्वे । (हे देव) पश्य, मे वरदः भव । कर्पूरनीराजनं दर्शयामि, मन्त्रपुष्पाञ्जलिं समर्पयामि ।",
+      "translation": "Kindling fragrant camphor (karpūra, born from the heart of the plantain/tree) in the ritual lamp, I perform this auspicious waving of light (ārārtikam). Look graciously upon me and be the bestower of blessings. I offer this camphor light and floral mantra-homage.",
+      "philologicalNote": "कुर्वे is कृ (8U) Laṭ 1st Sg. Ātmanepada ('I perform'). वरदः ('boon-giver') is an Upapada Tatpuruṣa from वर + दा.",
+      "words": [
+        {
+          "word": "प्रदीपितम्",
+          "iast": "pradīpitam",
+          "rootOrStem": "प्र + दीप् + णिच् + क्त",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "kindled, brightly lit"
+        },
+        {
+          "word": "कुर्वे",
+          "iast": "kurve",
+          "rootOrStem": "कृ (8U)",
+          "grammarTag": "Laṭ 1st Sg. Ā.",
+          "meaning": "I perform"
+        },
+        {
+          "word": "वरदः",
+          "iast": "varadaḥ",
+          "rootOrStem": "वर + दा + क",
+          "grammarTag": "Upapada Tatpuruṣa, Prathamā Sg. M.",
+          "meaning": "giver of blessings"
+        }
+      ]
+    },
+    {
+      "id": "sho-16",
+      "ref": "Ṣoḍaśopacāra 16 (Pradakṣiṇā, Namaskāraḥ & Kṣamāprārthanā)",
+      "shortRef": "16",
+      "chapter": "1",
+      "sectionTitle": "16. Pradakṣiṇā, Namaskāraḥ & Dedication (Samarpaṇam)",
+      "devanagari": "यानि कानि च पापानि जन्मान्तरकृतानि च ।\nतानि सर्वाणि नश्यन्तु प्रदक्षिणपदे पदे ॥\nमन्त्रहीनं क्रियाहीनं भक्तिहीनं सुरेश्वर ।\nयत्पूजितं मया देव परिपूर्णं तदस्तु मे ॥\nकायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वा प्रकृतेः स्वभावात् ।\nकरोमि यद्यत्सकलं परस्मै नारायणायेति समर्पयामि ॥",
+      "iast": "yāni kāni ca pāpāni janmāntarakṛtāni ca |\ntāni sarvāṇi naśyantu pradakṣiṇapade pade ||\nmantrahīnaṃ kriyāhīnaṃ bhaktihīnaṃ sureśvara |\nyat pūjitaṃ mayā deva paripūrṇaṃ tad astu me ||\nkāyena vācā manasendriyair vā buddhyātmanā vā prakṛteḥ svabhāvāt |\nkaromi yad yat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi ||",
+      "padaccheda": "यानि । कानि । च । पापानि । जन्मान्तर-कृतानि । च । तानि । सर्वाणि । नश्यन्तु । प्रदक्षिण-पदे । पदे । मन्त्रहीनम् । क्रियाहीनम् । भक्तिहीनम् । सुरेश्वर । यत् । पूजितम् । मया । देव । परिपूर्णम् । तत् । अस्तु । मे । कायेन । वाचा । मनसा । इन्द्रियैः । वा । बुद्ध्या । आत्मना । वा । प्रकृतेः । स्वभावात् । करोमि । यत् । यत् । सकलम् । परस्मै । नारायणाय । इति । समर्पयामि ॥",
+      "anvaya": "यानि कानि च जन्मान्तरकृतानि पापानि (सन्ति), तानि सर्वाणि प्रदक्षिणपदे पदे नश्यन्तु । हे सुरेश्वर, हे देव ! मया यत् मन्त्रहीनं क्रियाहीनं भक्तिहीनम् अपि पूजितम्, तत् मे परिपूर्णम् अस्तु । कायेन वाचा मनसा इन्द्रियैः वा बुद्ध्या आत्मना वा प्रकृतेः स्वभावात् यत् यत् करोमि, तत् सकलं परस्मै नारायणाय इति समर्पयामि ।",
+      "translation": "May all transgressions whatsoever committed across past births dissolve at every step of this circumambulation. O Lord of the immortals, though lacking in perfect mantra, ritual, or devotion, may whatever I have worshipped become complete for me. Whatever I perform by body, speech, mind, senses, intellect, self, or the impulse of nature—all that I dedicate unto the Supreme Lord Nārāyaṇa.",
+      "philologicalNote": "Notice the sequence of Tṛtīyā instrumentals (कायेन, वाचा, मनसा, इन्द्रियैः, बुद्ध्या, आत्मना) expressing all faculties of action, followed by Caturthī (परस्मै नारायणाय) marking the recipient of dedication.",
+      "words": [
+        {
+          "word": "नश्यन्तु",
+          "iast": "naśyantu",
+          "rootOrStem": "नश् (4P)",
+          "grammarTag": "Loṭ 3rd Pl. P.",
+          "meaning": "may they perish / dissolve"
+        },
+        {
+          "word": "परिपूर्णम्",
+          "iast": "paripūrṇam",
+          "rootOrStem": "परि + पॄ + क्त",
+          "grammarTag": "Prathamā Ekavacana, N.",
+          "meaning": "completely fulfilled, whole"
+        },
+        {
+          "word": "वाचा",
+          "iast": "vācā",
+          "rootOrStem": "वाच् (f.)",
+          "grammarTag": "Tṛtīyā Ekavacana, F.",
+          "meaning": "by speech"
+        },
+        {
+          "word": "परस्मै",
+          "iast": "parasmai",
+          "rootOrStem": "पर (pron. adj.)",
+          "grammarTag": "Caturthī Ekavacana, M.",
+          "meaning": "unto the Supreme"
+        }
+      ]
+    }
+  ]
+}

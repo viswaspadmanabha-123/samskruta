@@ -78,6 +78,7 @@ export const ORDERED_CATEGORY_GROUPS: CategoryGroupConfig[] = [
       'ganapati-suktam',
       'shanti-mantras',
       'mantrapushpam',
+      'shodashopachara-mantras',
     ],
   },
 ];

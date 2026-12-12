@@ -76,7 +76,7 @@ export default function App() {
 
   const [catalogTexts, setCatalogTexts] = useState<ScriptureText[]>(CORPUS_TEXTS);
   const [loadedVersesByText, setLoadedVersesByText] = useState<Record<string, VerseEntry[]>>({});
-  const [selectedTextId, setSelectedTextId] = useState<string>('isha');
+  const [selectedTextId, setSelectedTextId] = useState<string>('shanti-mantras');
   const [isLoadingCorpus, setIsLoadingCorpus] = useState<boolean>(false);
   const [corpusLoadError, setCorpusLoadError] = useState<string | null>(null);
 
@@ -159,7 +159,13 @@ export default function App() {
       .then((catalog) => {
         if (cancelled || catalog.length === 0) return;
         setCatalogTexts(catalog);
-        setSelectedTextId((prev) => (catalog.some((t) => t.id === prev) ? prev : catalog[0].id));
+        setSelectedTextId((prev) =>
+          catalog.some((t) => t.id === prev)
+            ? prev
+            : catalog.some((t) => t.id === 'shanti-mantras')
+              ? 'shanti-mantras'
+              : catalog[0].id,
+        );
       })
       .catch(() => {
         // Keep built-in fallback texts if catalog JSON is unavailable

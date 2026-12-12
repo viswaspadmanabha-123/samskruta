@@ -1,6 +1,6 @@
 {
   "title": "Conversational Sanskrit — संभाषणं पत्रव्यवहारश्च",
-  "subtitle": "Everyday spoken dialogues—from casual banter with friends, spouse, and colleagues to market shopping, classroom interactions, daily Śoḍaśopacāra karma mantras, and Sanskrit correspondence.",
+  "subtitle": "Everyday spoken dialogues—from casual banter with friends, spouse, and colleagues to market shopping, classroom interactions, and Sanskrit correspondence.",
   "dialogues": [
     {
       "id": "conv-intro",
@@ -1667,92 +1667,6 @@
           "iast": "vilambaṃ mā kuru!",
           "en": "Don't be late!",
           "usage": "Friendly reminder when making plans"
-        }
-      ]
-    },
-    {
-      "id": "conv-shodashopachara",
-      "levelNum": 5,
-      "levelLabel": "Level 05 · Daily Karma & Ritual",
-      "title": "Daily Śoḍaśopacāra Karma Mantras (16-Step Pūjā)",
-      "sanskritTitle": "नित्य-षोडशोपचार-पूजामन्त्राः",
-      "setting": "Practical daily Sanskrit mantras used in traditional sixteen-step household worship—notice how Caturthī (dative: 'unto the Deity') and Tṛtīyā ('with water/flowers') repeat across every offering",
-      "lines": [
-        {
-          "speakerSa": "१–२. आवाहनम् · आसनम्",
-          "speakerEn": "1–2. Invocation & Seat",
-          "sa": "आगच्छ देवदेवेश तेजोराशे जगत्पते । क्रियमाणां मया पूजां गृहाण सुरसत्तम ॥ इदम् आसनं समर्पयामि ॥",
-          "iast": "āgaccha devadeveśa tejorāśe jagatpate | kriyamāṇāṃ mayā pūjāṃ gṛhāṇa surasattama || idam āsanaṃ samarpayāmi ||",
-          "en": "Come, O Lord of lords, Ocean of radiance, Master of the universe! Accept this worship being offered by me. I offer this sacred seat (āsanam).",
-          "grammarNote": "आगच्छ and गृहाण are Loṭ imperatives; मया (Tṛtīyā) marks the worshipper as agent of क्रियमाणाम्."
-        },
-        {
-          "speakerSa": "३–५. पाद्यम् · अर्घ्यम् · आचमनीयम्",
-          "speakerEn": "3–5. Foot-Wash, Hand-Offering & Sipping Water",
-          "sa": "पाद्यं गृहाण देवेश सर्वक्षेमसमर्थ भोः । भक्त्या समर्पितं देव लोकनाथ नमोऽस्तु ते ॥ पाद्यं, अर्घ्यं, आचमनीयं च समर्पयामि ॥",
-          "iast": "pādyaṃ gṛhāṇa deveśa sarvakṣemasamartha bhoḥ | bhaktyā samarpitaṃ deva lokanātha namo'stu te || pādyaṃ, arghyaṃ, ācamanīyaṃ ca samarpayāmi ||",
-          "en": "Accept water for washing the feet (pādyam), respectful water for the hands (arghyam), and pure sipping water (ācamanīyam), offered with devotion.",
-          "grammarNote": "भक्त्या is Tṛtīyā Sg. of भक्ति ('with devotion'); ते (Caturthī enclitic) is governed by नमः."
-        },
-        {
-          "speakerSa": "६–८. स्नानम् · वस्त्रम् · यज्ञोपवीतम्",
-          "speakerEn": "6–8. Bath, Garment & Sacred Thread",
-          "sa": "गङ्गादि-सर्वतीर्थेभ्यः आनीतैर्विमलैर्जलैः । स्नानं कुरुष्व देवेश मया दत्तं नमोऽस्तु ते ॥ स्नानं, वस्त्रयुग्मं, यज्ञोपवीतं च समर्पयामि ॥",
-          "iast": "gaṅgādi-sarvatīrthebhyaḥ ānītair vimalair jalaiḥ | snānaṃ kuruṣva deveśa mayā dattaṃ namo'stu te || snānaṃ, vastrayugmaṃ, yajñopavītaṃ ca samarpayāmi ||",
-          "en": "With pure waters brought from the Gaṅgā and all sacred streams, bathe, O Lord; I offer the sacred bath (snānam), pair of garments (vastra), and sacred thread (yajñopavītam).",
-          "grammarNote": "आनीतैः विमलैः जलैः shows Tṛtīyā plural agreement ('with pure brought waters')."
-        },
-        {
-          "speakerSa": "९–१०. गन्धः · पुष्पम्",
-          "speakerEn": "9–10. Sandalwood Paste & Flowers",
-          "sa": "श्रीखण्डं चन्दनं दिव्यं गन्धाढ्यं सुमनोहरम् । विलेपनं सुरश्रेष्ठ चन्दनं प्रतिगृह्यताम् ॥ दिव्यगन्धं पुष्पाणि च समर्पयामि ॥",
-          "iast": "śrīkhaṇḍaṃ candanaṃ divyaṃ gandhāḍhyaṃ sumanoharam | vilepanaṃ suraśreṣṭha candanaṃ pratigṛhyatām || divyagandhaṃ puṣpāṇi ca samarpayāmi ||",
-          "en": "May this fragrant, auspicious sandalwood paste (gandha) and fresh flowers (puṣpāṇi) be graciously accepted.",
-          "grammarNote": "प्रतिगृह्यताम् is polite Karmaṇi imperative ('may it be accepted')."
-        },
-        {
-          "speakerSa": "११–१२. धूपः · दीपः",
-          "speakerEn": "11–12. Incense & Oil Lamp",
-          "sa": "वनस्पतिरसोद्भूतो गन्धाढ्यो गन्ध उत्तमः । आघ्रेयः सर्वदेवानां धूपोऽयं प्रतिगृह्यताम् ॥ साज्यं त्रिवर्तिसंयुक्तं वह्निना योजितं मया । दीपं गृहाण देवेश त्रैलोक्यतिमिरापह ॥",
-          "iast": "vanaspatirasodbhūto gandhāḍhyo gandha uttamaḥ | āghreyaḥ sarvadevānāṃ dhūpo'yaṃ pratigṛhyatām || sājyaṃ trivartisaṃyuktaṃ vahninā yojitaṃ mayā | dīpaṃ gṛhāṇa deveśa trailokyatimirāpaha ||",
-          "en": "May this fragrant incense born of forest resins (dhūpa) and this ghee-lit lamp dispelling the darkness of the three worlds (dīpa) be accepted.",
-          "grammarNote": "त्रैलोक्यतिमिरापह is an Upapada Tatpuruṣa vocative ('O remover of the darkness of the three worlds')."
-        },
-        {
-          "speakerSa": "१३–१४. नैवेद्यम् · ताम्बूलम् / प्रदक्षिणा",
-          "speakerEn": "13–14. Food Offering & Circumambulation",
-          "sa": "नैवेद्यं गृह्यतां देव भक्तिं मे ह्यचलां कुरु । ईप्सितं मे वरं देहि परत्र च परां गतिम् ॥ यानी कानि च पापानि जन्मान्तरकृतानि च । तानि सर्वाणि नश्यन्तु प्रदक्षिणपदे पदे ॥",
-          "iast": "naivedyaṃ gṛhyatāṃ deva bhaktiṃ me hy acalāṃ kuru | īpsitaṃ me varaṃ dehi paratra ca parāṃ gatim || yānī kāni ca pāpāni janmāntarakṛtāni ca | tāni sarvāṇi naśyantu pradakṣiṇapade pade ||",
-          "en": "Accept this sacred food offering (naivedyam) and make my devotion steady; at every step of circumambulation (pradakṣiṇā), may all past errors dissolve.",
-          "grammarNote": "देहि is Loṭ 2nd sg. of दा ('grant!'); नश्यन्तु is Loṭ 3rd pl. ('may they perish')."
-        },
-        {
-          "speakerSa": "१५–१६. नमस्कारः · क्षमाप्रार्थना (समर्पणम्)",
-          "speakerEn": "15–16. Prostration & Prayer for Forgiveness",
-          "sa": "मन्त्रहीनं क्रियाहीनं भक्तिहीनं सुरेश्वर । यत्पूजितं मया देव परिपूर्णं तदस्तु मे ॥ कायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वा प्रकृतेः स्वभावात् । करोमि यद्यत्सकलं परस्मै नारायणायेति समर्पयामि ॥",
-          "iast": "mantrahīnaṃ kriyāhīnaṃ bhaktihīnaṃ sureśvara | yat pūjitaṃ mayā deva paripūrṇaṃ tad astu me || kāyena vācā manasendriyair vā buddhyātmanā vā prakṛteḥ svabhāvāt | karomi yad yat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi ||",
-          "en": "Devoid though it be of perfect mantra, ritual, or devotion, may whatever I have offered become complete by Your grace. Whatever I do by body, speech, mind, senses, or intellect—all that I dedicate unto the Supreme Nārāyaṇa.",
-          "grammarNote": "कायेन, वाचा, मनसा, इन्द्रियैः, बुद्ध्या, आत्मना chain Tṛtīyā instrumentals ('by means of...'); परस्मै नारायणाय uses Caturthī ('unto Supreme Nārāyaṇa')."
-        }
-      ],
-      "keyPhrases": [
-        {
-          "sa": "इदम् आसनं / पाद्यं / अर्घ्यं समर्पयामि",
-          "iast": "idam āsanaṃ / pādyaṃ / arghyaṃ samarpayāmi",
-          "en": "I offer this seat / foot-water / guest-water",
-          "usage": "Core daily offering formula"
-        },
-        {
-          "sa": "परिपूर्णं तदस्तु मे",
-          "iast": "paripūrṇaṃ tad astu me",
-          "en": "May that offering be complete for me",
-          "usage": "Closing kṣamā-prārthanā prayer"
-        },
-        {
-          "sa": "परस्मै नारायणायेति समर्पयामि",
-          "iast": "parasmai nārāyaṇāyeti samarpayāmi",
-          "en": "I dedicate it all unto Supreme Nārāyaṇa",
-          "usage": "Concluding dedication (samarpaṇam)"
         }
       ]
     }

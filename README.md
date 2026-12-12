@@ -1,6 +1,33 @@
-# Prajñā (प्रज्ञा) — Maintenance, Content & Publishing Guide
+# Prajñā (प्रज्ञा) — Sanskrit Study Companion & Maintenance Guide
 
-This guide explains how every section of the app works, which files to edit, which helper scripts to run, and how changes publish automatically via GitHub and Render.
+## About This App & How to Use It
+
+**Prajñā (प्रज्ञा)** is a structured Sanskrit study environment uniting graded grammar lessons, conversational dialogues, a thematic Word Bank (`शब्दकोशः`), spaced-repetition flashcards, grammatical reference tables & Chandas meter analysis, and an annotated literary & scriptural reader.
+
+### Systematic Study Paths
+- **Complete Beginners**: Start in **Learn** (Levels 01–10) to master Devanāgarī sounds, *vibhakti* declensions, verb *lakāras*, *sandhi*, *samāsa*, and everyday conversation. Add thematic packs from **Word Bank** directly into **Flashcards** for spaced-repetition recall, then begin reading *Hitopadeśa* and *Pañcatantra* in **Read Texts**.
+- **Intermediate & Advanced Readers**: Open **Read Texts** directly (defaults to *Śānti Mantrāḥ* and mirrors the exact categorized Home library) to study verses with clickable *Padapāṭha* word breakdowns, *Anvaya* prose order, *Kāraka* syntax wheels, and traditional *Bhāṣya* notes—using **Grammar** (10-*lakāra* tables, *Chandas* meter scansion, and drills) and **Word Bank** as live companions.
+
+### Important Note & Study Disclaimer
+> **Prajñā is a self-study and reference aid—it is not a substitute for formal schooling, learning directly from a qualified Sanskrit teacher (Ācārya / Guru), or studying traditional Sanskrit books and critical editions.**
+>
+> Proper oral pronunciation, Vedic *svara* intonation (preserved through living *guru-śiṣya* recitation), nuanced *vyākaraṇa* reasoning, and deep *śāstric* commentary require direct guidance from a teacher and authoritative printed books. Please treat digital glosses and automated verse analyses as supportive study scaffolding rather than final authority.
+
+### Attributions & Traditional Foundations
+- **Vedic & Liturgical Texts**: Traditional *Śākhā* recensions of the Ṛgveda, Śukla & Kṛṣṇa Yajurveda (*Taittirīya Saṃhitā* & *Āraṇyaka*), Sāmaveda, Atharvaveda, Principal Upaniṣads, and Smārta/Purāṇokta *Ṣoḍaśopacāra Pūjāvidhi* traditions.
+- **Classical Literature & Itihāsa**: Vyāsa (*Mahābhārata*, *Bhagavad Gītā*, *Viṣṇu Sahasranāma*), Vālmīki (*Rāmāyaṇa*), Viṣṇuśarman (*Pañcatantra*), Nārāyaṇa (*Hitopadeśa*), Kālidāsa (*Meghadūtam*, *Ṛtusaṃhāra*, *Kumārasambhavam*, *Abhijñānaśākuntalam*), Bhāsa (*Karṇabhāram*, *Ūrubhaṅgam*), and Gauḍapāda (*Māṇḍūkya Kārikā*).
+- **Grammar, Prosody & Commentarial Traditions**: Pāṇini's *Aṣṭādhyāyī* (*Śikṣā* and *Vyākaraṇa* paradigm conventions), Piṅgala's *Chandasśāstra* (*laghu–guru* and *gaṇa* scansion rules), and Vedāntic commentarial traditions of Ādi Śaṅkarācārya, Rāmānujācārya, and Madhvācārya, alongside community digital Sanskrit editions.
+
+### Feedback, Content Corrections & Suggestions (Placeholder)
+If you notice a *sandhi* or *svara* typo, translation discrepancy, grammatical error, or have a complaint or feature suggestion:
+- **In-App**: Use the **Feedback, Content Corrections & Suggestions** box at the bottom of the **Home** page to save a local note or copy a formatted report.
+- **Repository / Maintainer Placeholder**: `[Add your GitHub Issues URL, maintainer email, or feedback form link here when ready to collect external submissions.]`
+
+---
+
+## Maintenance, Content & Publishing Guide
+
+This section explains how every module of the app works, which files to edit, which helper scripts to run, and how changes publish via GitHub and Render.
 
 ---
 
@@ -31,7 +58,8 @@ src/
   data/exercises.ts              # Built-in scripture grammar drills & seed flashcards
   components/HomeLanding.tsx     # Home page layout & categorized directory
   components/ScriptureReader.tsx # Read Texts UI, Word Inspector, Commentaries & Kāraka wheel
-  components/GrammarExercises.tsx# Grammar Drills & Reference Tables UI
+  components/GrammarExercises.tsx# Grammar Reference Tables, Chandas Studio & Drills UI
+  components/ChandasStudio.tsx   # Interactive Laghu-Guru & Gaṇa meter analyzer (Chandas)
   components/LearningPath.tsx    # Learn levels, Conversational Sanskrit & lesson viewer
   components/LessonBlockRenderer.tsx # Renders structured lesson content blocks
   components/WordBank.tsx        # Word Bank (शब्दकोशः), Word Explorer & Flashcards pack export
@@ -98,16 +126,15 @@ python3 scripts/import_sanskrit_text.py path/to/text.txt \
 - **`src/data/corpusOrder.ts`**: Add `<text_id>` to `textOrder` inside its category group so it appears in a specific beginner-to-advanced spot instead of alphabetically at the end of that category.
 - **If creating a brand-new category** (beyond existing ones):
   1. Add the category string to `ScriptureText['category']` in `src/types/sanskrit.ts`.
-  2. Add a group object in `ORDERED_CATEGORY_GROUPS` in `src/data/corpusOrder.ts` (for Home & Reader ordering).
-  3. Add its filter tab in `src/components/ScriptureReader.tsx` (`CorpusGroup`, `filteredCatalogTexts`, and the drawer button array).
-  4. Add the string to `ALLOWED_CATEGORIES` in `scripts/import_sanskrit_text.py`.
+  2. Add a group object in `ORDERED_CATEGORY_GROUPS` in `src/data/corpusOrder.ts` (automatically updates both **Home** and the **Read Texts** Library Drawer).
+  3. Add the string to `ALLOWED_CATEGORIES` in `scripts/import_sanskrit_text.py`.
 - **`public/data/learning/curriculum-index.json`**: Optionally add `<text_id>` to `recommendedTextIds` for any level (`level-01` .. `level-10`).
 
 ---
 
 ## 3. Adding More to the Grammar Section
 
-The **Grammar** tab has two modes (`GrammarExercises.tsx`): **Interactive Drills** and **Reference Tables**.
+The **Grammar** tab has three modes (`GrammarExercises.tsx`): **Reference Tables** (default), **Chandas (Meter)** (`ChandasStudio.tsx`), and **Practice Drills**.
 
 - **Add Noun Declensions (`Śabdarūpa`), Verb Conjugations (`Dhāturūpa`), or Root Derivatives (`धातुः कृदन्तं च`)**:
   - Edit **`public/data/learning/grammar-bundle.json`**:
@@ -148,7 +175,8 @@ The **Grammar** tab has two modes (`GrammarExercises.tsx`): **Interactive Drills
 ## 5. Adding / Changing the Read Texts Section
 
 - **Main Reader UI (`src/components/ScriptureReader.tsx`)**:
-  - Library drawer tabs & empty states (`CorpusGroup`, `filteredCatalogTexts`, drawer grid).
+  - Defaults to `shanti-mantras` (*Śānti Mantrāḥ*) in `src/App.tsx`.
+  - Library drawer dynamically mirrors `ORDERED_CATEGORY_GROUPS` and `groupCorpusTexts` so **Read Texts** always matches the **Home** directory.
   - Focus View vs. List View (`LIST_PAGE_SIZE = 15`), Chapter picker, and Verse search.
   - Verse Card sections: Devanāgarī / IAST, Padaccheda clickable tokens, Anvaya, English Translation, Traditional Commentaries (`shankara`, `ramanuja`, `madhva`), and Kāraka Syntax Wheel (`wheels`).
 - **Sorting & Category Groupings (`src/data/corpusOrder.ts`)**:
