@@ -413,6 +413,14 @@ export default function ScriptureReader({
   const formatDevanagari = (text: string) =>
     !showVedicAccents ? stripVedicAccents(text) : text;
 
+  const hasChapterContinuity =
+    activeText.category === 'Upaniṣad' ||
+    activeText.category === 'Advaita' ||
+    activeText.id === 'bhagavad_gita';
+
+  const isVedicMantraText =
+    /veda|vedic/i.test(activeText.category) || activeText.id === 'shodashopachara-mantras';
+
   const getChapterArcInfo = useCallback(
     (verse: VerseEntry) => {
       const ch = getVerseChapter(verse);
@@ -696,11 +704,33 @@ export default function ScriptureReader({
     );
   };
 
-  // Reusable renderer for Anvaya -> Translation -> Advaita Synthesis -> Summary of the Chapter So Far -> Commentaries/Karaka
+  // Reusable renderer for Anvaya -> Translation -> Advaita Synthesis -> Chapter Summary / Mantra Explanation -> Commentaries/Karaka
   const renderOrderedStudySections = (verse: VerseEntry) => {
-    const arc = getChapterArcInfo(verse);
+    const arc = hasChapterContinuity ? getChapterArcInfo(verse) : null;
     const traceExpanded = Boolean(showEarlierChapterTrace[verse.id]);
     const advaitaSynthesis = verse.commentaries?.advaitaDeep;
+    const wheelNotes = (verse.wheels ?? [])
+      .map((w) => w.note?.trim())
+      .filter((n): n is string => Boolean(n));
+    const hasDistinctAnvayartha = Boolean(
+      verse.anvayartha &&
+        verse.anvayartha.trim() !== '' &&
+        (!showAnvaya || verse.anvayartha.trim() !== verse.translation.trim()),
+    );
+    const mantraExplanationParts: string[] = [];
+    if (isVedicMantraText) {
+      if (!showAnvaya && verse.anvayartha?.trim()) {
+        mantraExplanationParts.push(verse.anvayartha.trim());
+      }
+      if (verse.philologicalNote?.trim()) {
+        mantraExplanationParts.push(verse.philologicalNote.trim());
+      } else if (hasDistinctAnvayartha && showAnvaya && verse.anvayartha?.trim()) {
+        mantraExplanationParts.push(verse.anvayartha.trim());
+      }
+      if (mantraExplanationParts.length === 0 && wheelNotes.length > 0) {
+        mantraExplanationParts.push(wheelNotes.join(' '));
+      }
+    }
 
     return (
       <>
@@ -743,56 +773,87 @@ export default function ScriptureReader({
           </div>
         )}
 
-        {/* 7. Summary of the Chapter So Far directly after Advaita Synthesis */}
-        <div className="pt-3.5 border-t border-[#E6E1D6] dark:border-white/[0.08] space-y-2 min-w-0">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">
-              Summary of the Chapter So Far
-            </h2>
-            <span className="text-[11px] text-[#78716C] dark:text-[#8C877E] tabular-nums">
-              Section {arc.chapter} · {arc.position} of {arc.totalInChapter}
-            </span>
-          </div>
-          <p className="font-reading text-[15px] leading-[1.75] text-[#44403C] dark:text-[#C9C4BA]">
-            {arc.summaryText}
-          </p>
-
-          {arc.earlierVerses.length > 0 && (
-            <div>
-              <button
-                type="button"
-                onClick={() =>
-                  setShowEarlierChapterTrace((prev) => ({
-                    ...prev,
-                    [verse.id]: !prev[verse.id],
-                  }))
-                }
-                className="text-xs font-medium text-[#1E3A8A] dark:text-[#7BA4FF] hover:underline"
-              >
-                {traceExpanded
-                  ? 'Hide earlier verses in this chapter'
-                  : `Trace earlier verses in Section ${arc.chapter} (1–${arc.position - 1})`}
-              </button>
-
-              {traceExpanded && (
-                <ol className="mt-2.5 space-y-1.5 text-xs text-[#57534E] dark:text-[#B8B3AA] border-t border-[#E6E1D6]/80 dark:border-white/[0.06] pt-2.5">
-                  {arc.earlierVerses.map((ev) => (
-                    <li key={ev.id} className="leading-relaxed">
-                      <span className="font-medium text-[#1C1917] dark:text-[#F2EFE9] tabular-nums mr-1.5">
-                        {ev.shortRef || ev.ref}:
-                      </span>
-                      <span className="font-reading">
-                        {ev.philologicalNote || ev.anvayartha || ev.translation}
-                      </span>
-                    </li>
-                  ))}
-                </ol>
-              )}
+        {/* 7a. Summary of the Chapter So Far — strictly for continuous texts (Upaniṣads, Advaita, Bhagavad Gītā) */}
+        {hasChapterContinuity && arc && (
+          <div className="pt-3.5 border-t border-[#E6E1D6] dark:border-white/[0.08] space-y-2 min-w-0">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">
+                Summary of the Chapter So Far
+              </h2>
+              <span className="text-[11px] text-[#78716C] dark:text-[#8C877E] tabular-nums">
+                Section {arc.chapter} · {arc.position} of {arc.totalInChapter}
+              </span>
             </div>
-          )}
-        </div>
+            <p className="font-reading text-[15px] leading-[1.75] text-[#44403C] dark:text-[#C9C4BA]">
+              {arc.summaryText}
+            </p>
 
-        {/* 8. Commentaries & Kāraka Syntax options below Chapter Summary */}
+            {arc.earlierVerses.length > 0 && (
+              <div>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setShowEarlierChapterTrace((prev) => ({
+                      ...prev,
+                      [verse.id]: !prev[verse.id],
+                    }))
+                  }
+                  className="text-xs font-medium text-[#1E3A8A] dark:text-[#7BA4FF] hover:underline"
+                >
+                  {traceExpanded
+                    ? 'Hide earlier verses in this chapter'
+                    : `Trace earlier verses in Section ${arc.chapter} (1–${arc.position - 1})`}
+                </button>
+
+                {traceExpanded && (
+                  <ol className="mt-2.5 space-y-1.5 text-xs text-[#57534E] dark:text-[#B8B3AA] border-t border-[#E6E1D6]/80 dark:border-white/[0.06] pt-2.5">
+                    {arc.earlierVerses.map((ev) => (
+                      <li key={ev.id} className="leading-relaxed">
+                        <span className="font-medium text-[#1C1917] dark:text-[#F2EFE9] tabular-nums mr-1.5">
+                          {ev.shortRef || ev.ref}:
+                        </span>
+                        <span className="font-reading">
+                          {ev.philologicalNote || ev.anvayartha || ev.translation}
+                        </span>
+                      </li>
+                    ))}
+                  </ol>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* 7b. Mantra Meaning & Explanation — for Ṣoḍaśopacāra and Vedic mantras */}
+        {isVedicMantraText && mantraExplanationParts.length > 0 && (
+          <div className="pt-3.5 border-t border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5 min-w-0">
+            <h2 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">
+              Mantra Meaning &amp; Explanation
+            </h2>
+            {mantraExplanationParts.map((part, idx) => (
+              <p
+                key={`${verse.id}-mexp-${idx}`}
+                className="font-reading text-[15px] leading-[1.75] text-[#44403C] dark:text-[#C9C4BA]"
+              >
+                {part}
+              </p>
+            ))}
+          </div>
+        )}
+
+        {/* 7c. Quiet Context & Grammar Note — only if a non-continuous, non-Vedic text supplies a philologicalNote */}
+        {!hasChapterContinuity && !isVedicMantraText && verse.philologicalNote?.trim() && (
+          <div className="pt-3.5 border-t border-[#E6E1D6] dark:border-white/[0.08] space-y-1.5 min-w-0">
+            <h2 className="text-xs font-semibold text-[#78716C] dark:text-[#A4A097]">
+              Context &amp; Grammar Note
+            </h2>
+            <p className="font-reading text-[15px] leading-[1.75] text-[#44403C] dark:text-[#C9C4BA]">
+              {verse.philologicalNote}
+            </p>
+          </div>
+        )}
+
+        {/* 8. Commentaries & Kāraka Syntax options */}
         {renderCommentariesAndKaraka(verse)}
       </>
     );

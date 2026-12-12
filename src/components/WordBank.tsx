@@ -110,6 +110,30 @@ export default function WordBank({
     return bundle.packs.find((p) => p.id === selectedPackId) ?? bundle.packs[0];
   }, [bundle, selectedPackId]);
 
+  const activePackIndex = useMemo(() => {
+    if (!bundle || !activePack) return -1;
+    return bundle.packs.findIndex((p) => p.id === activePack.id);
+  }, [bundle, activePack]);
+
+  const prevPack =
+    bundle && activePackIndex > 0 ? bundle.packs[activePackIndex - 1] : null;
+  const nextPack =
+    bundle && activePackIndex >= 0 && activePackIndex < bundle.packs.length - 1
+      ? bundle.packs[activePackIndex + 1]
+      : null;
+
+  const handleSelectPack = (nextId: string, scrollToTop = false) => {
+    setSelectedPackId(nextId);
+    setSearchQuery('');
+    setPage(1);
+    setPackAddedBanner(null);
+    const targetPack = bundle?.packs.find((p) => p.id === nextId);
+    if (targetPack?.words[0]) setSelectedWord(targetPack.words[0]);
+    if (scrollToTop && typeof window !== 'undefined') {
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+  };
+
   const matchingWords = useMemo(() => {
     if (!bundle) return [];
     const q = searchQuery.trim().toLowerCase();
@@ -248,14 +272,7 @@ export default function WordBank({
             label="Theme Pack"
             countHint={activePack ? `${activePack.words.length} words` : undefined}
             value={activePack?.id ?? selectedPackId}
-            onChange={(nextId) => {
-              setSelectedPackId(nextId);
-              setSearchQuery('');
-              setPage(1);
-              setPackAddedBanner(null);
-              const nextPack = bundle.packs.find((p) => p.id === nextId);
-              if (nextPack?.words[0]) setSelectedWord(nextPack.words[0]);
-            }}
+            onChange={(nextId) => handleSelectPack(nextId)}
             className="md:col-span-6 lg:col-span-5"
           >
             {everydayPacks.length > 0 && (
@@ -329,19 +346,51 @@ export default function WordBank({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div className="lg:col-span-7 xl:col-span-8 space-y-4 min-w-0">
           {!isSearching && activePack && (
-            <div className="flex flex-wrap items-baseline justify-between gap-2 px-1">
-              <div>
-                <h2 className="font-display text-lg font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-                  {activePack.title}{' '}
-                  <span className="font-devanagari font-normal text-base text-[#78716C] dark:text-[#A4A097]">
-                    · {activePack.sanskritTitle}
-                  </span>
-                </h2>
-                <p className="text-xs text-[#57534E] dark:text-[#B8B3AA]">{activePack.description}</p>
+            <div className="space-y-2.5 px-1">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <h2 className="font-display text-lg font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                    {activePack.title}{' '}
+                    <span className="font-devanagari font-normal text-base text-[#78716C] dark:text-[#A4A097]">
+                      · {activePack.sanskritTitle}
+                    </span>
+                  </h2>
+                  <p className="text-xs text-[#57534E] dark:text-[#B8B3AA]">
+                    {activePack.description}
+                  </p>
+                </div>
+                <span className="text-xs font-medium text-[#78716C] dark:text-[#8C877E] tabular-nums">
+                  Pack {activePackIndex + 1} of {bundle.packs.length} · {activePack.words.length}{' '}
+                  words
+                </span>
               </div>
-              <span className="text-xs font-medium text-[#78716C] dark:text-[#8C877E] tabular-nums">
-                {activePack.words.length} words
-              </span>
+
+              <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                <button
+                  type="button"
+                  disabled={!prevPack}
+                  onClick={() => prevPack && handleSelectPack(prevPack.id)}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-xl border border-[#E6E1D6] dark:border-white/12 bg-white dark:bg-[#16181D] text-[#1C1917] dark:text-[#F2EFE9] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026] disabled:opacity-35 transition-colors max-w-[48%] min-w-0"
+                  title={prevPack ? `Previous Pack: ${prevPack.title}` : 'At first pack'}
+                >
+                  <ChevronLeft className="w-3.5 h-3.5 shrink-0" />
+                  <span className="truncate">
+                    {prevPack ? `Prev: ${prevPack.title}` : 'Previous Pack'}
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  disabled={!nextPack}
+                  onClick={() => nextPack && handleSelectPack(nextPack.id)}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-xl border border-[#E6E1D6] dark:border-white/12 bg-white dark:bg-[#16181D] text-[#1C1917] dark:text-[#F2EFE9] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026] disabled:opacity-35 transition-colors max-w-[48%] min-w-0"
+                  title={nextPack ? `Next Pack: ${nextPack.title}` : 'At last pack'}
+                >
+                  <span className="truncate">
+                    {nextPack ? `Next: ${nextPack.title}` : 'Next Pack'}
+                  </span>
+                  <ChevronRight className="w-3.5 h-3.5 shrink-0" />
+                </button>
+              </div>
             </div>
           )}
 
@@ -459,6 +508,35 @@ export default function WordBank({
                   <ChevronRight className="w-3.5 h-3.5" />
                 </button>
               </div>
+            </div>
+          )}
+
+          {/* End-of-Pack Navigation */}
+          {!isSearching && activePack && (
+            <div className="pt-3 border-t border-[#E6E1D6] dark:border-white/[0.08] flex flex-wrap items-center justify-between gap-2.5">
+              <button
+                type="button"
+                disabled={!prevPack}
+                onClick={() => prevPack && handleSelectPack(prevPack.id, true)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium rounded-xl border border-[#E6E1D6] dark:border-white/12 bg-white dark:bg-[#16181D] text-[#1C1917] dark:text-[#F2EFE9] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026] disabled:opacity-35 transition-colors max-w-[48%] min-w-0"
+              >
+                <ChevronLeft className="w-4 h-4 shrink-0" />
+                <span className="truncate">
+                  {prevPack ? `Previous Pack: ${prevPack.title}` : 'First Pack'}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                disabled={!nextPack}
+                onClick={() => nextPack && handleSelectPack(nextPack.id, true)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium rounded-xl bg-[#1E3A8A] hover:bg-[#172D6B] dark:bg-[#2D4D9A] dark:hover:bg-[#3B6FD9] text-white disabled:opacity-35 transition-colors max-w-[48%] min-w-0"
+              >
+                <span className="truncate">
+                  {nextPack ? `Next Pack: ${nextPack.title}` : 'Last Pack'}
+                </span>
+                <ChevronRight className="w-4 h-4 shrink-0" />
+              </button>
             </div>
           )}
         </div>
