@@ -29,7 +29,8 @@
     "Padaccheda and Sanskrit Anvaya have not been supplied or reconstructed in this conversion. The English Anvayārtha is a close prose-order sense, not a Sanskrit grammatical parsing.",
     "Some Vedic compounds and ritual expressions admit more than one interpretation. Verse-level notes identify especially uncertain readings rather than concealing them.",
     "Grammar review pass (2026-12-12): corrected Padapāṭha divisions in RV 6.61.3 and 10.17.9; corrected RV 6.61.6 पदच्छेद अव; refined morphology and contextual meanings for common Vedic cases/verbs/participles; retained uncertain readings in RV 7.95.6 and other difficult Vedic forms as flagged.",
-    "Second Sarasvatī review pass (2026-12-12): RV 6.61.6 अव is analysed as the imperative of √अव्; पदपाठ रद is recorded separately from संहितापाठ रदा; RV 6.61.3 अविन्दः has been marked provisional; RV 6.61.9 अन्याः is corrected to accusative feminine plural."
+    "Second Sarasvatī review pass (2026-12-12): RV 6.61.6 अव is analysed as the imperative of √अव्; पदपाठ रद is recorded separately from संहितापाठ रदा; RV 6.61.3 अविन्दः has been marked provisional; RV 6.61.9 अन्याः is corrected to accusative feminine plural.",
+    "Word-level meaning fields are in English; Sanskrit forms, grammatical tags and morphology are retained in their original languages."
   ],
   "verses": [
     {
@@ -53,7 +54,7 @@
           "iast": "pāvakā",
           "rootOrStem": "पावक",
           "grammarTag": "विशेषण",
-          "meaning": "शुद्ध करने वाली / पवित्र",
+          "meaning": "purifying; the purifier",
           "morphology": "स्त्रीलिङ्ग प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -62,7 +63,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -71,7 +72,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -80,7 +81,7 @@
           "iast": "vājebhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with strength; with rewards or nourishment",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -89,7 +90,7 @@
           "iast": "vājinīvatī",
           "rootOrStem": "वाजिनीवत्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "बल/सम्पदा से युक्त",
+          "meaning": "rich in strength and resources",
           "morphology": "प्रथमा/सम्बोधन एकवचन स्त्री",
           "analysisConfidence": "reviewed"
         },
@@ -98,7 +99,7 @@
           "iast": "yajñam",
           "rootOrStem": "यज्ञ",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "यज्ञ",
+          "meaning": "the sacrifice; the worship",
           "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -107,7 +108,7 @@
           "iast": "vaṣṭu",
           "rootOrStem": "वश्",
           "grammarTag": "क्रिया · लोट्",
-          "meaning": "इच्छा करे / अनुकूल हो",
+          "meaning": "may she favour; may she choose",
           "morphology": "लोट्, परस्मैपद, प्र.पु.एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -116,7 +117,7 @@
           "iast": "dhiyā-avasuḥ",
           "rootOrStem": "धियाः + वसु",
           "grammarTag": "बहुव्रीहि-विशेषण",
-          "meaning": "प्रार्थना/बुद्धि को अपना धन मानने वाला; यहाँ सरस्वती का विशेषण",
+          "meaning": "rich in inspired thought; possessing wisdom as wealth (epithet of Sarasvatī)",
           "morphology": "पुंलिङ्ग प्रथमा एकवचन; धिया (तृतीया एकवचन) + वसु",
           "analysisConfidence": "provisional"
         }
@@ -147,7 +148,7 @@
           "iast": "codayitrī",
           "rootOrStem": "चोदयितृ",
           "grammarTag": "स्त्रीलिङ्ग कृदन्त",
-          "meaning": "प्रेरित करने वाली",
+          "meaning": "the inspirer; she who impels",
           "morphology": "णिच् + तृच्, प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -156,7 +157,7 @@
           "iast": "sūnṛtānām",
           "rootOrStem": "सूनृता",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "सत्य/मधुर वाणी",
+          "meaning": "of truthful and gracious utterances",
           "morphology": "षष्ठी बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -165,7 +166,7 @@
           "iast": "cetantī",
           "rootOrStem": "चित्/चेत्",
           "grammarTag": "वर्तमान कृदन्त/क्रिया",
-          "meaning": "जाग्रत करने वाली / जाग्रत करती है",
+          "meaning": "awakening; making aware",
           "morphology": "स्त्रीलिङ्ग प्रथमा एकवचन कृदन्त / लट् प्र.पु.एक.",
           "analysisConfidence": "reviewed"
         },
@@ -174,7 +175,7 @@
           "iast": "sumatīnām",
           "rootOrStem": "सुमति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "श्रेष्ठ विचारों",
+          "meaning": "of good thoughts; of gracious intentions",
           "morphology": "षष्ठी बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -183,7 +184,7 @@
           "iast": "yajñam",
           "rootOrStem": "यज्ञ",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "यज्ञ",
+          "meaning": "the sacrifice; the worship",
           "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -192,7 +193,7 @@
           "iast": "dadhe",
           "rootOrStem": "धा",
           "grammarTag": "क्रिया · आत्मनेपद",
-          "meaning": "स्थापित करती है",
+          "meaning": "has placed; has established",
           "morphology": "लिट्, आत्मनेपद, प्र.पु.एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -201,7 +202,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -230,7 +231,7 @@
           "iast": "mahaḥ",
           "rootOrStem": "महिमन्/महस्",
           "grammarTag": "नपुंसक/पुंलिङ्ग संज्ञा",
-          "meaning": "महिमा / महानता",
+          "meaning": "greatness; splendour",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -239,7 +240,7 @@
           "iast": "arṇaḥ",
           "rootOrStem": "अर्णस्",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "प्रवाह, बाढ़, महान जलराशि",
+          "meaning": "flood; rushing stream; great body of water",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -248,7 +249,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -257,7 +258,7 @@
           "iast": "pra",
           "rootOrStem": "प्र",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "आगे / बाहर / प्रमुखता से; क्रिया का उपसर्ग",
+          "meaning": "forth; forward; an intensifying verbal prefix",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -266,7 +267,7 @@
           "iast": "cetayati",
           "rootOrStem": "चित्",
           "grammarTag": "क्रिया",
-          "meaning": "प्रकाशित करता / चेतना देता है",
+          "meaning": "makes aware; awakens; illumines",
           "morphology": "लट्, प्र.पु.एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -275,7 +276,7 @@
           "iast": "ketunā",
           "rootOrStem": "केतु",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "केतु, प्रकाशमान संकेत, प्रेरक चिन्ह या बोध के द्वारा",
+          "meaning": "by insight; by a radiant sign or signal",
           "morphology": "तृतीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -284,7 +285,7 @@
           "iast": "dhiyaḥ",
           "rootOrStem": "नपुंसक प्रातिपदिक",
           "grammarTag": "नपुंसकलिङ्ग",
-          "meaning": "वस्तुएँ / रूप / फल",
+          "meaning": "thoughts; prayers; inspired perceptions",
           "morphology": "वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -293,7 +294,7 @@
           "iast": "viśvāḥ",
           "rootOrStem": "विश्व",
           "grammarTag": "विशेषण/संज्ञा",
-          "meaning": "समस्त / सब ओर",
+          "meaning": "all; every",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -302,7 +303,7 @@
           "iast": "vi",
           "rootOrStem": "वि",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "अलग / विशेष रूप से / विस्तार से; क्रिया का उपसर्ग",
+          "meaning": "apart; distinctly; widely (verbal prefix)",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -311,7 +312,7 @@
           "iast": "rājati",
           "rootOrStem": "राज्",
           "grammarTag": "क्रिया",
-          "meaning": "प्रकाशित होता है / शासन करता है",
+          "meaning": "shines; rules",
           "morphology": "लट्, प्र.पु.एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -342,7 +343,7 @@
           "iast": "iyam",
           "rootOrStem": "इदम्/एतद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "यह / इस / यहाँ",
+          "meaning": "this (feminine)",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -351,7 +352,7 @@
           "iast": "adadāt",
           "rootOrStem": "दा",
           "grammarTag": "क्रिया",
-          "meaning": "दिया",
+          "meaning": "gave; bestowed",
           "morphology": "लङ्, परस्मैपद, प्र.पु.एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -360,7 +361,7 @@
           "iast": "rabhasam",
           "rootOrStem": "रभस् / रभस",
           "grammarTag": "विशेषण",
-          "meaning": "प्रबल, वेगवान, उत्साही",
+          "meaning": "vigorous; impetuous; forceful",
           "morphology": "पुंलिङ्ग द्वितीया एकवचन; दिवोदासम् का विशेषण",
           "analysisConfidence": "reviewed"
         },
@@ -369,7 +370,7 @@
           "iast": "ṛṇa-cyutam",
           "rootOrStem": "ऋण + च्युत",
           "grammarTag": "समस्त विशेषण",
-          "meaning": "ऋण से मुक्त करने वाला / ऋण हटाने वाला",
+          "meaning": "freeing from debt; removing indebtedness",
           "morphology": "पुंलिङ्ग द्वितीया एकवचन; दिवोदासम् से सम्बद्ध",
           "analysisConfidence": "provisional"
         },
@@ -378,7 +379,7 @@
           "iast": "divaḥ-dāsam",
           "rootOrStem": "दिवः + दास",
           "grammarTag": "व्यक्तिनाम / समस्त संज्ञा",
-          "meaning": "दिवोदास नामक राजा; पदपाठ में दिवः-दासम्",
+          "meaning": "Divodāsa (proper name; Padapāṭha division retained)",
           "morphology": "पुंलिङ्ग द्वितीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -387,7 +388,7 @@
           "iast": "vadhri-aśvāya",
           "rootOrStem": "वध्रि + अश्व",
           "grammarTag": "व्यक्तिनाम / समस्त संज्ञा",
-          "meaning": "वध्र्यश्व नामक यजमान/राजा के लिए",
+          "meaning": "for Vadhryaśva (the patron/king)",
           "morphology": "पुंलिङ्ग चतुर्थी एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -396,7 +397,7 @@
           "iast": "dāśuṣe",
           "rootOrStem": "दाशुष्/मघवत् आदि",
           "grammarTag": "चतुर्थी/पञ्चमी बहुवचन",
-          "meaning": "दाता को / सम्पन्न जनों को / से",
+          "meaning": "to the generous worshipper; to the giver",
           "morphology": "विभक्ति-रूप",
           "analysisConfidence": "reviewed"
         },
@@ -405,7 +406,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -414,7 +415,7 @@
           "iast": "śaśvantam",
           "rootOrStem": "शश्वन्त्",
           "grammarTag": "विशेषण",
-          "meaning": "दीर्घकाल से विद्यमान, निरन्तर, बारम्बार",
+          "meaning": "ever-present; enduring; continual",
           "morphology": "पुंलिङ्ग द्वितीया एकवचन; पणिम् का विशेषण",
           "analysisConfidence": "reviewed"
         },
@@ -423,7 +424,7 @@
           "iast": "ā-cakhāda",
           "rootOrStem": "आ + खाद्",
           "grammarTag": "क्रिया",
-          "meaning": "उसने खा लिया / पूरी तरह निगल लिया",
+          "meaning": "devoured; consumed completely",
           "morphology": "लिट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -432,7 +433,7 @@
           "iast": "avasam",
           "rootOrStem": "अवस् / अवस्-विशेषण",
           "grammarTag": "विशेषण",
-          "meaning": "अल्प/दुष्ट/कंजूस पणि का विशेषण; सन्दर्भगत अर्थ",
+          "meaning": "miserly; niggardly (contextual epithet of the Paṇi; precise force uncertain)",
           "morphology": "पुंलिङ्ग द्वितीया एकवचन; पणिम् का विशेषण",
           "analysisConfidence": "provisional"
         },
@@ -441,7 +442,7 @@
           "iast": "paṇim",
           "rootOrStem": "पणि",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "पणि; वैदिक काव्य में धन रोकने वाला/कंजूस विरोधी",
+          "meaning": "the Paṇi; a withholding or obstructive adversary in Vedic poetry",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -450,7 +451,7 @@
           "iast": "tā",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वे / वे ही; पाठ और वाक्य-सामञ्जस्य की पुनःजाँच अपेक्षित",
+          "meaning": "those; they (feminine plural; the construction is textually unusual)",
           "morphology": "स्त्रीलिङ्ग प्रथमा बहुवचन रूप; परन्तु यहाँ दात्राणि के साथ वैदिक वाक्य-विन्यास असामान्य",
           "analysisConfidence": "needs_review"
         },
@@ -459,7 +460,7 @@
           "iast": "te",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह / उस / उससे",
+          "meaning": "to him; for him; his (interpretation depends on syntax)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -468,7 +469,7 @@
           "iast": "dātrāṇi",
           "rootOrStem": "नपुंसक प्रातिपदिक",
           "grammarTag": "नपुंसकलिङ्ग",
-          "meaning": "वस्तुएँ / रूप / फल",
+          "meaning": "gifts; things bestowed",
           "morphology": "वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -477,7 +478,7 @@
           "iast": "taviṣā",
           "rootOrStem": "तविष्",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "बल, शक्ति, प्रचण्डता के साथ",
+          "meaning": "with might; with force",
           "morphology": "तृतीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -486,7 +487,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -518,7 +519,7 @@
           "iast": "iyam",
           "rootOrStem": "इदम्/एतद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "यह / इस / यहाँ",
+          "meaning": "this (feminine)",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -527,7 +528,7 @@
           "iast": "śuṣmebhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with powers; with energies",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -536,7 +537,7 @@
           "iast": "bisakhā",
           "rootOrStem": "बिसख",
           "grammarTag": "वैदिक संज्ञा/विशेषण",
-          "meaning": "कमल-तन्तु/बिस खोदने वाली के समान; रूप-व्युत्पत्ति अनिश्चित",
+          "meaning": "like one who digs up lotus fibres; exact Vedic derivation uncertain",
           "morphology": "पदपाठ: बिसखाः-इव; रूप की सूक्ष्म व्युत्पत्ति विवादित",
           "analysisConfidence": "needs_review"
         },
@@ -545,7 +546,7 @@
           "iast": "iva",
           "rootOrStem": "इव",
           "grammarTag": "उपमावाचक अव्यय",
-          "meaning": "जैसे / के समान",
+          "meaning": "like; as",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -554,7 +555,7 @@
           "iast": "arujat",
           "rootOrStem": "रुज्",
           "grammarTag": "क्रिया",
-          "meaning": "तोड़ा / भेदा",
+          "meaning": "broke; split; pierced",
           "morphology": "लङ्, परस्मैपद, प्र.पु.एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -563,7 +564,7 @@
           "iast": "sānu",
           "rootOrStem": "सानु",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "पर्वत-शिखर, ढाल, ऊपरी सतह",
+          "meaning": "mountain ridge; summit; slope",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -572,7 +573,7 @@
           "iast": "girīṇām",
           "rootOrStem": "षष्ठी-सम्बन्ध",
           "grammarTag": "षष्ठी बहुवचन/सप्तमी बहुवचन",
-          "meaning": "का / के / में",
+          "meaning": "of the mountains",
           "morphology": "संज्ञा-सम्बन्ध",
           "analysisConfidence": "reviewed"
         },
@@ -581,7 +582,7 @@
           "iast": "taviṣebhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with mighty forces; with powers",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -590,7 +591,7 @@
           "iast": "ūrmibhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with waves; with surges",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -599,7 +600,7 @@
           "iast": "pārāvata-ghnīm",
           "rootOrStem": "पारावत + घ्नी",
           "grammarTag": "स्त्रीलिङ्ग समस्त विशेषण",
-          "meaning": "पारावतों/पारावत नामक शत्रुओं का संहार करने वाली",
+          "meaning": "the slayer of Pārāvata/the adversarial Pārāvatas (identity debated)",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -608,7 +609,7 @@
           "iast": "avase",
           "rootOrStem": "अवस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "सहायता के लिए, संरक्षण के लिए",
+          "meaning": "for help; for protection",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -617,7 +618,7 @@
           "iast": "suvṛktibhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with well-formed hymns; with excellent praises",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -626,7 +627,7 @@
           "iast": "sarasvatīm",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī (accusative)",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -635,7 +636,7 @@
           "iast": "ā",
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "meaning": "towards; hither; a verbal prefix",
           "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
           "analysisConfidence": "reviewed"
         },
@@ -644,7 +645,7 @@
           "iast": "vivāsema",
           "rootOrStem": "वि-वस् / वि-वास्",
           "grammarTag": "क्रिया",
-          "meaning": "हम सेवा करें / आमन्त्रण करें / समीप जाएँ; वैदिक क्रियारूप की पुनःजाँच अपेक्षित",
+          "meaning": "may we approach; may we attend or serve (Vedic form; nuance uncertain)",
           "morphology": "वैदिक प्रथमपुरुष बहुवचन रूप; विधिलिङ्/लिङ्-प्रयोग का पाठानुसार निर्णय अपेक्षित",
           "analysisConfidence": "needs_review"
         },
@@ -653,7 +654,7 @@
           "iast": "dhītibhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with prayers; with inspired thoughts",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         }
@@ -685,7 +686,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -694,7 +695,7 @@
           "iast": "deva-nidaḥ",
           "rootOrStem": "देव + निद्",
           "grammarTag": "पुंलिङ्ग समस्त संज्ञा",
-          "meaning": "देवताओं की निन्दा/अवज्ञा करने वाले",
+          "meaning": "those who revile or oppose the gods",
           "morphology": "द्वितीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -703,7 +704,7 @@
           "iast": "ni",
           "rootOrStem": "नि",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "नीचे / भीतर / निश्चित रूप से; क्रिया का उपसर्ग",
+          "meaning": "down; away; inward (verbal prefix)",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -712,7 +713,7 @@
           "iast": "barhaya",
           "rootOrStem": "बर्ह् / बर्हय्",
           "grammarTag": "क्रिया",
-          "meaning": "दूर हटाओ, विनष्ट करो, दबा दो",
+          "meaning": "drive away; crush; remove",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -721,7 +722,7 @@
           "iast": "prajām",
           "rootOrStem": "प्रजा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "सन्तान, वंश, समुदाय",
+          "meaning": "offspring; progeny; descendants",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -730,7 +731,7 @@
           "iast": "viśvasya",
           "rootOrStem": "विश्व",
           "grammarTag": "विशेषण/सर्वनाम",
-          "meaning": "समस्त के / सम्पूर्ण के",
+          "meaning": "of the whole; of everything",
           "morphology": "षष्ठी एकवचन नपुंसक/पुंलिङ्ग",
           "analysisConfidence": "reviewed"
         },
@@ -739,7 +740,7 @@
           "iast": "bṛsayasya",
           "rootOrStem": "बृसय",
           "grammarTag": "व्यक्तिनाम/विशेषण",
-          "meaning": "बृसय नामक वैदिक व्यक्ति/असुर का; सन्दर्भगत पहचान अनिश्चित",
+          "meaning": "of Bṛsaya (Vedic proper name; identification uncertain)",
           "morphology": "षष्ठी एकवचन",
           "analysisConfidence": "needs_review"
         },
@@ -748,7 +749,7 @@
           "iast": "māyinaḥ",
           "rootOrStem": "मायिन्",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "मायावी, छल करने वाले का",
+          "meaning": "of the deceiver; of the one employing illusion or guile",
           "morphology": "षष्ठी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -757,7 +758,7 @@
           "iast": "uta",
           "rootOrStem": "उत",
           "grammarTag": "निपात",
-          "meaning": "और / भी / अथवा",
+          "meaning": "and; also; moreover",
           "morphology": "अविकारी; वैदिक प्रयोगानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -766,7 +767,7 @@
           "iast": "kṣitibhyaḥ",
           "rootOrStem": "दाशुष्/मघवत् आदि",
           "grammarTag": "चतुर्थी/पञ्चमी बहुवचन",
-          "meaning": "दाता को / सम्पन्न जनों को / से",
+          "meaning": "from the people; for the inhabitants (case reading is context-sensitive)",
           "morphology": "विभक्ति-रूप",
           "analysisConfidence": "reviewed"
         },
@@ -775,7 +776,7 @@
           "iast": "avanīḥ",
           "rootOrStem": "नपुंसक प्रातिपदिक",
           "grammarTag": "नपुंसकलिङ्ग",
-          "meaning": "वस्तुएँ / रूप / फल",
+          "meaning": "waters; streams (contextual reading)",
           "morphology": "वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -784,7 +785,7 @@
           "iast": "avindaḥ",
           "rootOrStem": "विद्",
           "grammarTag": "क्रिया · √विद्",
-          "meaning": "तुमने पाया / खोजा",
+          "meaning": "you found; you discovered",
           "morphology": "वैदिक अतीत-रूप (लङ्/लुङ्-प्रकार; सूक्ष्म काल-निर्णय अनिश्चित), परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -793,7 +794,7 @@
           "iast": "viṣam",
           "rootOrStem": "विष",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "विष, हानिकर पदार्थ",
+          "meaning": "poison; harmful substance",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -802,7 +803,7 @@
           "iast": "ebhyaḥ",
           "rootOrStem": "इदम्",
           "grammarTag": "सर्वनाम",
-          "meaning": "इनसे / इनके लिए",
+          "meaning": "from these; for these",
           "morphology": "चतुर्थी/पञ्चमी बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -811,7 +812,7 @@
           "iast": "asravaḥ",
           "rootOrStem": "स्रु",
           "grammarTag": "क्रिया",
-          "meaning": "तुमने बहाया / प्रवाहित किया; रूप की वैदिक व्याख्या provisional",
+          "meaning": "you caused to flow; you poured forth (Vedic form; interpretation provisional)",
           "morphology": "वैदिक द्वितीयपुरुष एकवचन रूप; काल/प्रयोग विवादित",
           "analysisConfidence": "needs_review"
         },
@@ -820,7 +821,7 @@
           "iast": "vājinīvati",
           "rootOrStem": "वाजिनीवत्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "बल/सम्पदा से युक्त",
+          "meaning": "O resourceful one; O bearer of strength and nourishment",
           "morphology": "प्रथमा/सम्बोधन एकवचन स्त्री",
           "analysisConfidence": "reviewed"
         }
@@ -853,7 +854,7 @@
           "iast": "pra",
           "rootOrStem": "प्र",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "आगे / बाहर / प्रमुखता से; क्रिया का उपसर्ग",
+          "meaning": "forth; forward; an intensifying verbal prefix",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -862,7 +863,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -871,7 +872,7 @@
           "iast": "devī",
           "rootOrStem": "देव",
           "grammarTag": "स्त्री/पुंलिङ्ग संज्ञा",
-          "meaning": "देवी / देव",
+          "meaning": "goddess; divine one",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -880,7 +881,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -889,7 +890,7 @@
           "iast": "vājebhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with strength; with rewards or nourishment",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -898,7 +899,7 @@
           "iast": "vājinīvatī",
           "rootOrStem": "वाजिनीवत्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "बल/सम्पदा से युक्त",
+          "meaning": "rich in strength and resources",
           "morphology": "प्रथमा/सम्बोधन एकवचन स्त्री",
           "analysisConfidence": "reviewed"
         },
@@ -907,7 +908,7 @@
           "iast": "dhīnām",
           "rootOrStem": "धी",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "बुद्धि / प्रार्थना / विचार",
+          "meaning": "of thoughts; of prayers; of inspired insight",
           "morphology": "विभक्ति रूपानुसार; संयुक्त पद में समास",
           "analysisConfidence": "reviewed"
         },
@@ -916,7 +917,7 @@
           "iast": "avitrī",
           "rootOrStem": "अवितृ",
           "grammarTag": "स्त्रीलिङ्ग कर्तृवाचक कृदन्त",
-          "meaning": "रक्षिका, सहायिका",
+          "meaning": "protectress; helper",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -925,7 +926,7 @@
           "iast": "avatu",
           "rootOrStem": "भू",
           "grammarTag": "क्रिया",
-          "meaning": "हो / रक्षा करे / हुआ",
+          "meaning": "may she protect; may she favour",
           "morphology": "लोट्/लङ्/लिट् रूप सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         }
@@ -956,7 +957,7 @@
           "iast": "yaḥ",
           "rootOrStem": "यद्",
           "grammarTag": "सर्वनाम/सम्बन्धबोधक",
-          "meaning": "जो / जहाँ / जिससे",
+          "meaning": "who; the one who",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -965,7 +966,7 @@
           "iast": "tvā",
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "तुम / तुम्हें / तुम्हारा",
+          "meaning": "you; thee",
           "morphology": "सर्वनाम के विभक्तिरूप",
           "analysisConfidence": "reviewed"
         },
@@ -974,7 +975,7 @@
           "iast": "devi",
           "rootOrStem": "देव",
           "grammarTag": "स्त्री/पुंलिङ्ग संज्ञा",
-          "meaning": "देवी / देव",
+          "meaning": "O goddess",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -983,7 +984,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -992,7 +993,7 @@
           "iast": "upa-brūte",
           "rootOrStem": "उप + ब्रू",
           "grammarTag": "क्रिया",
-          "meaning": "सम्बोधित करता है, प्रार्थना करता है, समीप जाकर कहता है",
+          "meaning": "addresses; invokes; speaks in supplication",
           "morphology": "लट्, आत्मनेपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1001,7 +1002,7 @@
           "iast": "dhane",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "in wealth; in the matter of riches (exact syntactic relation uncertain)",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1010,7 +1011,7 @@
           "iast": "hite",
           "rootOrStem": "हित",
           "grammarTag": "नपुंसकलिङ्ग कृदन्त/विशेषण",
-          "meaning": "स्थापित/निहित/सुरक्षित धन में",
+          "meaning": "placed; set; secured",
           "morphology": "सप्तमी एकवचन; धने के साथ",
           "analysisConfidence": "provisional"
         },
@@ -1019,7 +1020,7 @@
           "iast": "indram",
           "rootOrStem": "इन्द्र",
           "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
-          "meaning": "इन्द्र",
+          "meaning": "Indra",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1028,7 +1029,7 @@
           "iast": "na",
           "rootOrStem": "न",
           "grammarTag": "निषेध-अव्यय",
-          "meaning": "न / नहीं",
+          "meaning": "not; no",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -1037,7 +1038,7 @@
           "iast": "vṛtra-tūrye",
           "rootOrStem": "वृत्र + तूर्य",
           "grammarTag": "नपुंसकलिङ्ग समस्त संज्ञा",
-          "meaning": "वृत्र-वध के संघर्ष/युद्ध में",
+          "meaning": "in the struggle against Vṛtra; in the Vṛtra-conflict",
           "morphology": "सप्तमी एकवचन",
           "analysisConfidence": "provisional"
         }
@@ -1068,7 +1069,7 @@
           "iast": "tvam",
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "तुम / तुम्हें / तुम्हारा",
+          "meaning": "you",
           "morphology": "सर्वनाम के विभक्तिरूप",
           "analysisConfidence": "reviewed"
         },
@@ -1077,7 +1078,7 @@
           "iast": "devi",
           "rootOrStem": "देव",
           "grammarTag": "स्त्री/पुंलिङ्ग संज्ञा",
-          "meaning": "देवी / देव",
+          "meaning": "O goddess",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1086,7 +1087,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1095,7 +1096,7 @@
           "iast": "ava",
           "rootOrStem": "अव्",
           "grammarTag": "क्रिया · √अव्",
-          "meaning": "रक्षा करो, संरक्षण दो",
+          "meaning": "protect; aid; favour",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन; वैदिक रूप",
           "analysisConfidence": "reviewed"
         },
@@ -1104,7 +1105,7 @@
           "iast": "vājeṣu",
           "rootOrStem": "वाज",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "बल / पुरस्कार / पोषण",
+          "meaning": "in contests for strength or prizes; among rewards",
           "morphology": "तृतीया बहुवचन, सप्तमी बहुवचन, द्वितीया बहुवचन आदि",
           "analysisConfidence": "reviewed"
         },
@@ -1113,7 +1114,7 @@
           "iast": "vājini",
           "rootOrStem": "वाजिनीवत्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "बल/सम्पदा से युक्त",
+          "meaning": "O resourceful one; O possessor of strength",
           "morphology": "प्रथमा/सम्बोधन एकवचन स्त्री",
           "analysisConfidence": "reviewed"
         },
@@ -1122,7 +1123,7 @@
           "iast": "rada",
           "rootOrStem": "रद्",
           "grammarTag": "क्रिया · √रद्",
-          "meaning": "मूलतः काटकर/अंकित करके निकालो; सन्दर्भ में हमें लाभ/धन प्रदान करो",
+          "meaning": "cut out; carve; grant (the contextual sense “grant us a prize” is probable)",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन; पदपाठ रूप (संहितापाठ: रदा)",
           "analysisConfidence": "provisional"
         },
@@ -1131,7 +1132,7 @@
           "iast": "pūṣā",
           "rootOrStem": "पूषन्",
           "grammarTag": "पुंलिङ्ग देवतानाम",
-          "meaning": "पूषन् देव, मार्गदर्शक पोषक",
+          "meaning": "Pūṣan, the nourishing guide and protector of roads",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1140,7 +1141,7 @@
           "iast": "iva",
           "rootOrStem": "इव",
           "grammarTag": "उपमावाचक अव्यय",
-          "meaning": "जैसे / के समान",
+          "meaning": "like; as",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -1149,7 +1150,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1158,7 +1159,7 @@
           "iast": "sanim",
           "rootOrStem": "सनि",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "लाभ, प्राप्ति, पुरस्कार",
+          "meaning": "gain; prize; acquisition",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -1190,7 +1191,7 @@
           "iast": "uta",
           "rootOrStem": "उत",
           "grammarTag": "निपात",
-          "meaning": "और / भी / अथवा",
+          "meaning": "and; also; moreover",
           "morphology": "अविकारी; वैदिक प्रयोगानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1199,7 +1200,7 @@
           "iast": "syā",
           "rootOrStem": "सद्/तद् (सा का वैदिक रूप)",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह (स्त्री); सा का वैदिक रूप",
+          "meaning": "she; that one (Vedic form of sā)",
           "morphology": "स्त्रीलिङ्ग प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1208,7 +1209,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1217,7 +1218,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1226,7 +1227,7 @@
           "iast": "ghorā",
           "rootOrStem": "घोर",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "भयङ्कर, प्रचण्ड",
+          "meaning": "terrible; formidable; mighty",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1235,7 +1236,7 @@
           "iast": "hiraṇya-vartanī",
           "rootOrStem": "हिरण्य + वर्तनी",
           "grammarTag": "स्त्रीलिङ्ग समस्त विशेषण",
-          "meaning": "स्वर्णिम मार्ग वाली / स्वर्णिम पथ पर चलने वाली",
+          "meaning": "she whose path is golden; she who moves on a golden way",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -1244,7 +1245,7 @@
           "iast": "vṛtra-ghnī",
           "rootOrStem": "वृत्र + घ्नी",
           "grammarTag": "स्त्रीलिङ्ग समस्त विशेषण",
-          "meaning": "वृत्र का वध करने वाली",
+          "meaning": "slayer of Vṛtra",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -1253,7 +1254,7 @@
           "iast": "vaṣṭi",
           "rootOrStem": "वश्",
           "grammarTag": "क्रिया",
-          "meaning": "चाहती है, अभिलाषा करती है, अनुकूल होती है",
+          "meaning": "wills; desires; favours",
           "morphology": "लट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1262,7 +1263,7 @@
           "iast": "su-stutim",
           "rootOrStem": "सु + स्तुति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा/विशेषण",
-          "meaning": "सुन्दर स्तुति, उत्तम प्रशंसा",
+          "meaning": "excellent praise; a well-formed hymn",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -1293,7 +1294,7 @@
           "iast": "yasyāḥ",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "of whom; whose",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1302,7 +1303,7 @@
           "iast": "anantaḥ",
           "rootOrStem": "अनन्त",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "असीम, अन्तहीन",
+          "meaning": "boundless; endless",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1311,7 +1312,7 @@
           "iast": "ahṛtaḥ",
           "rootOrStem": "अह्रुत",
           "grammarTag": "वैदिक विशेषण",
-          "meaning": "स्रोत-पाठ का रूप; मानक पदपाठ में अहुतः भी मिलता है",
+          "meaning": "uninjured; unbroken (source reading retained; variant readings occur)",
           "morphology": "पुंलिङ्ग प्रथमा एकवचन; पाठ-व्युत्पत्ति अनिश्चित",
           "analysisConfidence": "needs_review"
         },
@@ -1320,7 +1321,7 @@
           "iast": "tveṣaḥ",
           "rootOrStem": "त्वेष",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "तेजस्वी, प्रचण्ड, चमकता हुआ",
+          "meaning": "brilliant; fierce; radiant",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1329,7 +1330,7 @@
           "iast": "cariṣṇuḥ",
           "rootOrStem": "चरिष्णु",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "गतिशील, विचरण करने वाला",
+          "meaning": "moving; roaming; active",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1338,7 +1339,7 @@
           "iast": "arṇavaḥ",
           "rootOrStem": "अर्णव",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "प्रवाहमान जलराशि, समुद्र",
+          "meaning": "flood; ocean; flowing expanse",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1347,7 +1348,7 @@
           "iast": "amaḥ",
           "rootOrStem": "अमस्",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "बल/वेग/आवेग; इस पद का सूक्ष्म अर्थ अनिश्चित",
+          "meaning": "force; impetus; vigour (precise nuance uncertain)",
           "morphology": "प्रथमा एकवचन; वैदिक अर्थ अस्पष्ट",
           "analysisConfidence": "needs_review"
         },
@@ -1356,7 +1357,7 @@
           "iast": "carati",
           "rootOrStem": "चर्",
           "grammarTag": "क्रिया",
-          "meaning": "विचरण करता है / प्रवाहित होता है",
+          "meaning": "moves; roams; flows",
           "morphology": "लट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1365,7 +1366,7 @@
           "iast": "roruvat",
           "rootOrStem": "रु / रोरु",
           "grammarTag": "क्रियाविशेषण/कृदन्त",
-          "meaning": "गर्जना/रोदन करते हुए, गम्भीर ध्वनि के साथ",
+          "meaning": "roaring; sounding loudly",
           "morphology": "वैदिक रूप; ध्वन्यर्थक प्रयोग",
           "analysisConfidence": "provisional"
         }
@@ -1397,7 +1398,7 @@
           "iast": "sā",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह / उस / उससे",
+          "meaning": "she; that (feminine)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1406,7 +1407,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1415,7 +1416,7 @@
           "iast": "viśvāḥ",
           "rootOrStem": "विश्व",
           "grammarTag": "विशेषण/संज्ञा",
-          "meaning": "समस्त / सब ओर",
+          "meaning": "all; every",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1424,7 +1425,7 @@
           "iast": "ati",
           "rootOrStem": "अति",
           "grammarTag": "अव्यय/उपसर्ग",
-          "meaning": "पार, आगे, अतिक्रमण करके",
+          "meaning": "across; beyond; exceeding",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -1433,7 +1434,7 @@
           "iast": "dviṣaḥ",
           "rootOrStem": "द्विष्",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "शत्रुओं को, द्वेष करने वालों को",
+          "meaning": "the hostile ones; those who hate",
           "morphology": "द्वितीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1442,7 +1443,7 @@
           "iast": "svasṝḥ",
           "rootOrStem": "स्वसृ",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "बहनों को; अन्य नदियों को (रूपक)",
+          "meaning": "sisters; (figuratively) the other rivers",
           "morphology": "द्वितीया बहुवचन (वैदिक रूप)",
           "analysisConfidence": "provisional"
         },
@@ -1451,7 +1452,7 @@
           "iast": "anyāḥ",
           "rootOrStem": "अन्य",
           "grammarTag": "स्त्रीलिङ्ग विशेषण/सर्वनाम",
-          "meaning": "अन्य (बहनों/नदी-रूपों) को",
+          "meaning": "the others; other (feminine plural)",
           "morphology": "द्वितीया बहुवचन; स्वसॄः के साथ",
           "analysisConfidence": "reviewed"
         },
@@ -1460,7 +1461,7 @@
           "iast": "ṛta-avarī",
           "rootOrStem": "ऋत + अवरी",
           "grammarTag": "स्त्रीलिङ्ग समस्त विशेषण",
-          "meaning": "ऋत/सत्य को धारण करने वाली",
+          "meaning": "upholding ṛta; maintaining cosmic order and truth",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -1469,7 +1470,7 @@
           "iast": "atan",
           "rootOrStem": "तन्",
           "grammarTag": "क्रिया",
-          "meaning": "फैलाया / विस्तृत किया; पद का कर्ता और आशय सन्दर्भाधीन",
+          "meaning": "spread out; extended (the agent and precise sense depend on the passage)",
           "morphology": "लङ्, परस्मैपद, प्रथमपुरुष एकवचन (वैदिक रूप)",
           "analysisConfidence": "needs_review"
         },
@@ -1478,7 +1479,7 @@
           "iast": "ahā",
           "rootOrStem": "अहन्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा · वैदिक रूप",
-          "meaning": "दिनों / दिवसों (इव के साथ उपमा)",
+          "meaning": "days; by day (in the comparison with iva)",
           "morphology": "बहुवचन वैदिक रूप; विभक्ति/व्युत्पत्ति सन्दर्भानुसार, provisional",
           "analysisConfidence": "provisional"
         },
@@ -1487,7 +1488,7 @@
           "iast": "iva",
           "rootOrStem": "इव",
           "grammarTag": "अव्यय",
-          "meaning": "के समान",
+          "meaning": "like; as",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -1496,7 +1497,7 @@
           "iast": "sūryaḥ",
           "rootOrStem": "सूर्य",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "सूर्य",
+          "meaning": "the Sun",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -1528,7 +1529,7 @@
           "iast": "uta",
           "rootOrStem": "उत",
           "grammarTag": "निपात",
-          "meaning": "और / भी / अथवा",
+          "meaning": "and; also; moreover",
           "morphology": "अविकारी; वैदिक प्रयोगानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1537,7 +1538,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1546,7 +1547,7 @@
           "iast": "priyā",
           "rootOrStem": "प्रिय",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "प्रिय, प्रियतम",
+          "meaning": "dear; beloved",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1555,7 +1556,7 @@
           "iast": "priyāsu",
           "rootOrStem": "प्रिया",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "प्रियाओं/प्रिय वस्तुओं में",
+          "meaning": "among the dear ones; among those beloved",
           "morphology": "सप्तमी बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1564,7 +1565,7 @@
           "iast": "sapta-svasā",
           "rootOrStem": "सप्त + स्वसृ",
           "grammarTag": "स्त्रीलिङ्ग समस्त विशेषण",
-          "meaning": "सात बहनों वाली",
+          "meaning": "having seven sisters",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -1573,7 +1574,7 @@
           "iast": "su-juṣṭā",
           "rootOrStem": "सु + जुष्ट",
           "grammarTag": "स्त्रीलिङ्ग कृदन्त विशेषण",
-          "meaning": "स्नेहपूर्वक स्वीकृत, प्रिय, अनुकूल",
+          "meaning": "well-pleased; favourably disposed; gladly received",
           "morphology": "प्रथमा एकवचन, भूतकर्मवाच्य कृदन्त",
           "analysisConfidence": "provisional"
         },
@@ -1582,7 +1583,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1591,7 +1592,7 @@
           "iast": "stomyā",
           "rootOrStem": "स्तोम्य",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "स्तुति के योग्य, प्रशंसनीय",
+          "meaning": "worthy of praise",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1600,7 +1601,7 @@
           "iast": "bhūt",
           "rootOrStem": "भू",
           "grammarTag": "क्रिया",
-          "meaning": "हो / रक्षा करे / हुआ",
+          "meaning": "became; came to be; may it be (Vedic form)",
           "morphology": "लोट्/लङ्/लिट् रूप सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         }
@@ -1631,7 +1632,7 @@
           "iast": "ā-papruṣī",
           "rootOrStem": "आ + प्रुष्/पृ",
           "grammarTag": "स्त्रीलिङ्ग कृदन्त",
-          "meaning": "पूरा भर देने वाली, व्याप्त करने वाली",
+          "meaning": "filling; pervading; completely spreading through",
           "morphology": "प्रथमा एकवचन; वैदिक perfect participial form",
           "analysisConfidence": "provisional"
         },
@@ -1640,7 +1641,7 @@
           "iast": "pārthivāni",
           "rootOrStem": "नपुंसक प्रातिपदिक",
           "grammarTag": "नपुंसकलिङ्ग",
-          "meaning": "वस्तुएँ / रूप / फल",
+          "meaning": "earthly things; things belonging to the earth",
           "morphology": "वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1649,7 +1650,7 @@
           "iast": "uru",
           "rootOrStem": "उरु",
           "grammarTag": "विशेषण/अव्यय",
-          "meaning": "विशाल, विस्तृत",
+          "meaning": "wide; broad; spacious",
           "morphology": "नपुंसकलिङ्ग द्वितीया एकवचन (रजः के साथ) अथवा क्रियाविशेषण",
           "analysisConfidence": "reviewed"
         },
@@ -1658,7 +1659,7 @@
           "iast": "rajaḥ",
           "rootOrStem": "रजस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "आकाशीय विस्तार/मध्यलोक",
+          "meaning": "the expanse; the atmospheric region",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1667,7 +1668,7 @@
           "iast": "antarikṣam",
           "rootOrStem": "अङ्ग/लोक-संज्ञा",
           "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
-          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "meaning": "the mid-space; the atmosphere",
           "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1676,7 +1677,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1685,7 +1686,7 @@
           "iast": "nidaḥ",
           "rootOrStem": "निद्",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "निन्दक/हानिकारक व्यक्ति; पाठपद की विभक्ति provisional",
+          "meaning": "reviler; harmful opponent (case/number require context)",
           "morphology": "द्वितीया/षष्ठी बहुवचन का वैदिक रूप; अर्थ-सन्दर्भानुसार",
           "analysisConfidence": "provisional"
         },
@@ -1694,7 +1695,7 @@
           "iast": "pātu",
           "rootOrStem": "पा",
           "grammarTag": "क्रिया",
-          "meaning": "रक्षा करे",
+          "meaning": "may she protect",
           "morphology": "लोट्, प्र.पु.एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -1725,7 +1726,7 @@
           "iast": "tri-sadhasthā",
           "rootOrStem": "त्रि + सधस्थ",
           "grammarTag": "स्त्रीलिङ्ग समस्त विशेषण",
-          "meaning": "तीन स्थानों/आधारों में स्थित",
+          "meaning": "having three stations or abodes",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -1734,7 +1735,7 @@
           "iast": "sapta-dhātuḥ",
           "rootOrStem": "सप्त + धातु",
           "grammarTag": "स्त्रीलिङ्ग समस्त विशेषण",
-          "meaning": "सात आधारों/तत्त्वों वाली",
+          "meaning": "having seven supports or constituents",
           "morphology": "प्रथमा एकवचन (सप्तधातु)",
           "analysisConfidence": "provisional"
         },
@@ -1743,7 +1744,7 @@
           "iast": "pañca",
           "rootOrStem": "पञ्चन्",
           "grammarTag": "संख्यावाचक अव्यय",
-          "meaning": "पाँच",
+          "meaning": "five",
           "morphology": "अविकारी; जाता/स्थानों की संख्या सूचित करता है",
           "analysisConfidence": "reviewed"
         },
@@ -1752,7 +1753,7 @@
           "iast": "jātā",
           "rootOrStem": "जन्",
           "grammarTag": "स्त्रीलिङ्ग भूतकर्मवाच्य कृदन्त",
-          "meaning": "जन्मी हुई / उत्पन्न",
+          "meaning": "born; arisen",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1761,7 +1762,7 @@
           "iast": "vardhayantī",
           "rootOrStem": "वर्धय् (वृध्, णिच्)",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "वृद्धि करती हुई, पोषण करती हुई",
+          "meaning": "causing to grow; nourishing",
           "morphology": "प्रथमा एकवचन, शतृ-प्रत्यय",
           "analysisConfidence": "reviewed"
         },
@@ -1770,7 +1771,7 @@
           "iast": "vāje-vāje",
           "rootOrStem": "वाज + वाज",
           "grammarTag": "पुनरुक्ति/वितरणात्मक प्रयोग",
-          "meaning": "हर प्रतियोगिता/पुरस्कार-संग्राम में",
+          "meaning": "in every contest; in every quest for strength or prize",
           "morphology": "सप्तमी एकवचन की पुनरावृत्ति; प्रत्येक अवसर/प्रतिस्पर्धा में",
           "analysisConfidence": "provisional"
         },
@@ -1779,7 +1780,7 @@
           "iast": "havyā",
           "rootOrStem": "हव्य",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "आह्वान/यज्ञ में आमन्त्रित की जाने योग्य",
+          "meaning": "worthy of invocation; to be called upon in the rite",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1788,7 +1789,7 @@
           "iast": "bhūt",
           "rootOrStem": "भू",
           "grammarTag": "क्रिया",
-          "meaning": "हुई / अस्तित्व में आई",
+          "meaning": "became; came to be; may it be (Vedic form)",
           "morphology": "लुङ्/आशीर्लिङ् वैदिक रूप, प्रथमपुरुष एकवचन",
           "analysisConfidence": "provisional"
         }
@@ -1819,7 +1820,7 @@
           "iast": "pra",
           "rootOrStem": "प्र",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "आगे / बाहर / प्रमुखता से; क्रिया का उपसर्ग",
+          "meaning": "forth; forward; an intensifying verbal prefix",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -1828,7 +1829,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1837,7 +1838,7 @@
           "iast": "mahimnā",
           "rootOrStem": "महिमन्/महस्",
           "grammarTag": "नपुंसक/पुंलिङ्ग संज्ञा",
-          "meaning": "महिमा / महानता",
+          "meaning": "by greatness; through majesty",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -1846,7 +1847,7 @@
           "iast": "mahinā",
           "rootOrStem": "महिमन्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "महिमा/महानता से",
+          "meaning": "by greatness; through power",
           "morphology": "तृतीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1855,7 +1856,7 @@
           "iast": "asu",
           "rootOrStem": "अस्/असु",
           "grammarTag": "वैदिक पद; रूप-सन्दिग्ध",
-          "meaning": "स्रोत-पदपाठ के अनुसार रखा; अर्थ/सन्धि पुनःजाँच अपेक्षित",
+          "meaning": "source form retained; segmentation and meaning require review",
           "morphology": "महिना-असु पदच्छेद के अनुसार वैदिक रूप",
           "analysisConfidence": "needs_review"
         },
@@ -1864,7 +1865,7 @@
           "iast": "ciket",
           "rootOrStem": "चित्/केत्",
           "grammarTag": "क्रिया",
-          "meaning": "जानती है / प्रसिद्ध हुई / प्रकाशित हुई",
+          "meaning": "has known; has become known; has shone forth (Vedic form)",
           "morphology": "लिट्, आत्मनेपद/परस्मैपद प्रयोग; 3sg",
           "analysisConfidence": "provisional"
         },
@@ -1873,7 +1874,7 @@
           "iast": "dyumnebhiḥ",
           "rootOrStem": "द्युम्न",
           "grammarTag": "नपुंसक/पुंलिङ्ग संज्ञा",
-          "meaning": "तेज, यश, वैभवों के द्वारा",
+          "meaning": "with splendours; with glories and riches",
           "morphology": "तृतीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1882,7 +1883,7 @@
           "iast": "anyā",
           "rootOrStem": "अन्य",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "अन्य (नदियों/शक्तियों से श्रेष्ठ)",
+          "meaning": "another; the other",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1891,7 +1892,7 @@
           "iast": "apasām",
           "rootOrStem": "अपस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "कर्मों/कार्यों/गतिविधियों में से",
+          "meaning": "among works; among activities",
           "morphology": "षष्ठी बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -1900,7 +1901,7 @@
           "iast": "apastamā",
           "rootOrStem": "अपस् + तमप्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "कार्यों/गतियों में सबसे श्रेष्ठ / सर्वाधिक सक्रिय",
+          "meaning": "foremost in activity; most effective in her work",
           "morphology": "प्रथमा एकवचन, अतिशयार्थक",
           "analysisConfidence": "provisional"
         },
@@ -1909,7 +1910,7 @@
           "iast": "rathaḥ",
           "rootOrStem": "रथ",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "रथ के समान",
+          "meaning": "like a chariot; a chariot",
           "morphology": "प्रथमा एकवचन; इव के साथ उपमा",
           "analysisConfidence": "reviewed"
         },
@@ -1918,7 +1919,7 @@
           "iast": "iva",
           "rootOrStem": "इव",
           "grammarTag": "उपमावाचक अव्यय",
-          "meaning": "जैसे / के समान",
+          "meaning": "like; as",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -1927,7 +1928,7 @@
           "iast": "bṛhatī",
           "rootOrStem": "बृहत्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "विशाल, महान",
+          "meaning": "great; vast; lofty",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1936,7 +1937,7 @@
           "iast": "vibhvane",
           "rootOrStem": "विभ्वन्",
           "grammarTag": "पुंलिङ्ग संज्ञा/कृदन्त",
-          "meaning": "विस्तार/व्याप्ति के लिए; वैदिक प्रयोग",
+          "meaning": "for expansion; for pervasion (Vedic dative)",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -1945,7 +1946,7 @@
           "iast": "kṛtā",
           "rootOrStem": "कृ",
           "grammarTag": "स्त्रीलिङ्ग भूतकर्मवाच्य कृदन्त",
-          "meaning": "की गई, रची गई",
+          "meaning": "made; fashioned; performed",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -1954,7 +1955,7 @@
           "iast": "upa-stutyā",
           "rootOrStem": "उप + स्तुति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "स्तुति/प्रशंसा के द्वारा",
+          "meaning": "by praise; through an accompanying hymn",
           "morphology": "तृतीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -1963,7 +1964,7 @@
           "iast": "cikituṣā",
           "rootOrStem": "चित्",
           "grammarTag": "कृदन्त/विशेषण",
-          "meaning": "जानने वाली/सचेत बुद्धि के साथ",
+          "meaning": "with understanding; with discerning awareness",
           "morphology": "तृतीया एकवचन; वैदिक perfect participle",
           "analysisConfidence": "provisional"
         },
@@ -1972,7 +1973,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -2004,7 +2005,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2013,7 +2014,7 @@
           "iast": "abhi",
           "rootOrStem": "अभि",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "की ओर / सामने / अभिमुख; क्रिया का उपसर्ग",
+          "meaning": "towards; facing; over (verbal prefix)",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -2022,7 +2023,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2031,7 +2032,7 @@
           "iast": "neṣi",
           "rootOrStem": "नी",
           "grammarTag": "क्रिया",
-          "meaning": "तुम हमें ले चलती हो / मार्गदर्शन करती हो",
+          "meaning": "you lead; you guide",
           "morphology": "लट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2040,7 +2041,7 @@
           "iast": "vasyaḥ",
           "rootOrStem": "वस्यस्",
           "grammarTag": "तुलनात्मक विशेषण",
-          "meaning": "श्रेष्ठतर धन/कल्याण; वसु का comparative",
+          "meaning": "better wealth; greater good; something more desirable",
           "morphology": "नपुंसकलिङ्ग द्वितीया एकवचन/वैदिक अव्ययीभाव",
           "analysisConfidence": "provisional"
         },
@@ -2049,7 +2050,7 @@
           "iast": "mā",
           "rootOrStem": "मा",
           "grammarTag": "निषेध-अव्यय",
-          "meaning": "मत / ऐसा न हो कि",
+          "meaning": "do not; may not",
           "morphology": "अविकारी; निषेधार्थक",
           "analysisConfidence": "reviewed"
         },
@@ -2058,7 +2059,7 @@
           "iast": "apa-spharīḥ",
           "rootOrStem": "अप + स्फर्",
           "grammarTag": "क्रिया",
-          "meaning": "हमें दूर न धकेलो / हमसे दूर न फैलो; अर्थ provisional",
+          "meaning": "do not drive us away; do not withdraw from us (uncertain Vedic form)",
           "morphology": "मा के साथ वैदिक निषेधात्मक 2sg रूप",
           "analysisConfidence": "needs_review"
         },
@@ -2067,7 +2068,7 @@
           "iast": "payasā",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "with milk; with nourishing fluid",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2076,7 +2077,7 @@
           "iast": "mā",
           "rootOrStem": "मा",
           "grammarTag": "निषेध-अव्यय",
-          "meaning": "मत / ऐसा न हो कि",
+          "meaning": "do not; may not",
           "morphology": "अविकारी; निषेधार्थक",
           "analysisConfidence": "reviewed"
         },
@@ -2085,7 +2086,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2094,7 +2095,7 @@
           "iast": "ā",
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "meaning": "towards; hither; a verbal prefix",
           "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
           "analysisConfidence": "reviewed"
         },
@@ -2103,7 +2104,7 @@
           "iast": "dhak",
           "rootOrStem": "दह्/धक्ष्?",
           "grammarTag": "क्रिया-रूप",
-          "meaning": "हमें न जलाओ/हानि न पहुँचाओ; रूप का निर्धारण अपेक्षित",
+          "meaning": "burn us; harm us (form and interpretation uncertain)",
           "morphology": "वैदिक रूप, मा के साथ निषेध; पद-व्युत्पत्ति विवादित",
           "analysisConfidence": "needs_review"
         },
@@ -2112,7 +2113,7 @@
           "iast": "juṣasva",
           "rootOrStem": "जुष्",
           "grammarTag": "क्रिया/कृदन्त",
-          "meaning": "स्वीकार करे / प्रसन्न होकर",
+          "meaning": "accept; be pleased with",
           "morphology": "लोट् म.पु.एक.; विधिलोट्; वर्तमान कृदन्त",
           "analysisConfidence": "reviewed"
         },
@@ -2121,7 +2122,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2130,7 +2131,7 @@
           "iast": "sakhyā",
           "rootOrStem": "सख्य",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "मैत्री से, मित्रता के साथ",
+          "meaning": "in friendship; with companionship",
           "morphology": "तृतीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2139,7 +2140,7 @@
           "iast": "veśyā",
           "rootOrStem": "वेश्या/वेश्य",
           "grammarTag": "वैदिक पाठ-सन्दिग्ध",
-          "meaning": "स्रोत-पाठ यथावत्; अर्थ/रूप की पुष्टि अपेक्षित",
+          "meaning": "source form retained; grammatical form and meaning require confirmation",
           "morphology": "तृतीया एकवचन का संभावित रूप",
           "analysisConfidence": "needs_review"
         },
@@ -2148,7 +2149,7 @@
           "iast": "ca",
           "rootOrStem": "च",
           "grammarTag": "समुच्चय-अव्यय",
-          "meaning": "और / तथा",
+          "meaning": "and",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -2157,7 +2158,7 @@
           "iast": "mā",
           "rootOrStem": "मा",
           "grammarTag": "निषेध-अव्यय",
-          "meaning": "मत / ऐसा न हो कि",
+          "meaning": "do not; may not",
           "morphology": "अविकारी; निषेधार्थक",
           "analysisConfidence": "reviewed"
         },
@@ -2166,7 +2167,7 @@
           "iast": "tvat-kṣetrāṇi",
           "rootOrStem": "त्वत् + क्षेत्र",
           "grammarTag": "नपुंसकलिङ्ग समस्त पद",
-          "meaning": "तुमसे दूर के/तुम्हारे क्षेत्र से बाहर के प्रदेश",
+          "meaning": "regions beyond your domain; lands away from you",
           "morphology": "द्वितीया बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -2175,7 +2176,7 @@
           "iast": "araṇāni",
           "rootOrStem": "अरण",
           "grammarTag": "नपुंसकलिङ्ग विशेषण",
-          "meaning": "निर्जन/अनुपजाऊ/अपरिचित प्रदेश",
+          "meaning": "wildernesses; uncultivated or unfamiliar regions",
           "morphology": "द्वितीया बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -2184,7 +2185,7 @@
           "iast": "gama",
           "rootOrStem": "गम्",
           "grammarTag": "क्रिया",
-          "meaning": "जाना",
+          "meaning": "go; come",
           "morphology": "तुमुन्/विधिलिङ्/लुङ् रूप",
           "analysisConfidence": "reviewed"
         }
@@ -2216,7 +2217,7 @@
           "iast": "pra",
           "rootOrStem": "प्र",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "आगे / बाहर / प्रमुखता से; क्रिया का उपसर्ग",
+          "meaning": "forth; forward; an intensifying verbal prefix",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -2225,7 +2226,7 @@
           "iast": "kṣodasā",
           "rootOrStem": "क्षोदस्",
           "grammarTag": "नपुंसक/पुंलिङ्ग संज्ञा",
-          "meaning": "प्रवाह/वेग/प्रचण्ड धारा के द्वारा",
+          "meaning": "with a rushing current; by the force of the stream",
           "morphology": "तृतीया एकवचन; वैदिक प्रयोग",
           "analysisConfidence": "provisional"
         },
@@ -2234,7 +2235,7 @@
           "iast": "dhāyasā",
           "rootOrStem": "धायस्",
           "grammarTag": "वैदिक संज्ञा",
-          "meaning": "पोषक प्रवाह/धारणा-शक्ति के साथ; अर्थ provisional",
+          "meaning": "with sustaining nourishment; by a nourishing flow (interpretation provisional)",
           "morphology": "तृतीया एकवचन; सूक्ष्म अर्थ विवादित",
           "analysisConfidence": "needs_review"
         },
@@ -2243,7 +2244,7 @@
           "iast": "sasre",
           "rootOrStem": "सृ",
           "grammarTag": "क्रिया",
-          "meaning": "बह निकली, प्रवाहित हुई",
+          "meaning": "flowed; streamed forth",
           "morphology": "लिट्, आत्मनेपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2252,7 +2253,7 @@
           "iast": "eṣā",
           "rootOrStem": "एतद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "यह (सरस्वती)",
+          "meaning": "this (feminine); she here",
           "morphology": "स्त्रीलिङ्ग प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2261,7 +2262,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2270,7 +2271,7 @@
           "iast": "dharuṇam",
           "rootOrStem": "धरुण",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "आधार, धारण करने वाला आधार",
+          "meaning": "support; foundation; that which sustains",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -2279,7 +2280,7 @@
           "iast": "āyasī",
           "rootOrStem": "अयस",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "लोहे की बनी हुई, लौह-सदृश",
+          "meaning": "iron-made; iron-like",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2288,7 +2289,7 @@
           "iast": "pūḥ",
           "rootOrStem": "पुर्",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "नगर, दुर्ग, किला",
+          "meaning": "fortified city; stronghold",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2297,7 +2298,7 @@
           "iast": "pra-bābadhānā",
           "rootOrStem": "प्र + बाध्",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "बलपूर्वक आगे बढ़ती हुई / मार्ग खोलती हुई",
+          "meaning": "pressing forward forcefully; pushing obstacles aside",
           "morphology": "प्रथमा एकवचन, आत्मनेपद शानच्",
           "analysisConfidence": "provisional"
         },
@@ -2306,7 +2307,7 @@
           "iast": "rathyā-iva",
           "rootOrStem": "रथ्य + इव",
           "grammarTag": "उपमा-समूह",
-          "meaning": "रथ/रथमार्ग की भाँति",
+          "meaning": "like a chariot-road; like a chariot in motion",
           "morphology": "रथ्या (स्त्रीलिङ्ग प्रथमा एकवचन) + इव",
           "analysisConfidence": "provisional"
         },
@@ -2315,7 +2316,7 @@
           "iast": "yāti",
           "rootOrStem": "या",
           "grammarTag": "क्रिया",
-          "meaning": "जाती है, आगे बढ़ती है",
+          "meaning": "goes; proceeds; travels",
           "morphology": "लट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2324,7 +2325,7 @@
           "iast": "viśvāḥ",
           "rootOrStem": "विश्व",
           "grammarTag": "विशेषण/संज्ञा",
-          "meaning": "समस्त / सब ओर",
+          "meaning": "all; every",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2333,7 +2334,7 @@
           "iast": "apaḥ",
           "rootOrStem": "अप्",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "जलधाराओं/जलराशियों को",
+          "meaning": "works; actions; productive activities (in the sewing metaphor)",
           "morphology": "द्वितीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2342,7 +2343,7 @@
           "iast": "mahinā",
           "rootOrStem": "महिमन्/महस्",
           "grammarTag": "नपुंसक/पुंलिङ्ग संज्ञा",
-          "meaning": "महिमा / महानता",
+          "meaning": "by greatness; through power",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2351,7 +2352,7 @@
           "iast": "sindhuḥ",
           "rootOrStem": "सिन्धु",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "महान नदी, प्रवाह",
+          "meaning": "river; mighty stream",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2360,7 +2361,7 @@
           "iast": "anyāḥ",
           "rootOrStem": "अन्य",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "अन्य (जलधाराओं को)",
+          "meaning": "the others; other (feminine plural)",
           "morphology": "द्वितीया बहुवचन (अपः के साथ)",
           "analysisConfidence": "reviewed"
         }
@@ -2392,7 +2393,7 @@
           "iast": "ekā",
           "rootOrStem": "एक",
           "grammarTag": "स्त्रीलिङ्ग संख्यावाचक विशेषण",
-          "meaning": "एकमात्र, अकेली",
+          "meaning": "one; alone; single",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2401,7 +2402,7 @@
           "iast": "acetat",
           "rootOrStem": "चित्/चेत्",
           "grammarTag": "क्रिया",
-          "meaning": "चेतना में आई / जानती थी / प्रकाशित हुई",
+          "meaning": "became aware; perceived; knew (Vedic form)",
           "morphology": "लङ्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -2410,7 +2411,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2419,7 +2420,7 @@
           "iast": "nadīnām",
           "rootOrStem": "षष्ठी-सम्बन्ध",
           "grammarTag": "षष्ठी बहुवचन/सप्तमी बहुवचन",
-          "meaning": "का / के / में",
+          "meaning": "of the rivers",
           "morphology": "संज्ञा-सम्बन्ध",
           "analysisConfidence": "reviewed"
         },
@@ -2428,7 +2429,7 @@
           "iast": "śuciḥ",
           "rootOrStem": "शुचि",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "शुद्ध, निर्मल, उज्ज्वल",
+          "meaning": "pure; bright; clear",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2437,7 +2438,7 @@
           "iast": "yatī",
           "rootOrStem": "या",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "जाती हुई, प्रवाहित होती हुई",
+          "meaning": "going; moving; flowing",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -2446,7 +2447,7 @@
           "iast": "giribhyaḥ",
           "rootOrStem": "दाशुष्/मघवत् आदि",
           "grammarTag": "चतुर्थी/पञ्चमी बहुवचन",
-          "meaning": "दाता को / सम्पन्न जनों को / से",
+          "meaning": "from the mountains",
           "morphology": "विभक्ति-रूप",
           "analysisConfidence": "reviewed"
         },
@@ -2455,7 +2456,7 @@
           "iast": "ā",
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "meaning": "towards; hither; a verbal prefix",
           "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
           "analysisConfidence": "reviewed"
         },
@@ -2464,7 +2465,7 @@
           "iast": "samudrāt",
           "rootOrStem": "समुद्र",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "समुद्र से",
+          "meaning": "from the ocean; from the confluence",
           "morphology": "पञ्चमी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2473,7 +2474,7 @@
           "iast": "rāyaḥ",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "wealth; prosperity",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2482,7 +2483,7 @@
           "iast": "cetantī",
           "rootOrStem": "चित्/चेत्",
           "grammarTag": "वर्तमान कृदन्त/क्रिया",
-          "meaning": "जाग्रत करने वाली / जाग्रत करती है",
+          "meaning": "awakening; making aware",
           "morphology": "स्त्रीलिङ्ग प्रथमा एकवचन कृदन्त / लट् प्र.पु.एक.",
           "analysisConfidence": "reviewed"
         },
@@ -2491,7 +2492,7 @@
           "iast": "bhuvanasya",
           "rootOrStem": "भुवन",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "जगत्/लोक का",
+          "meaning": "of the world; of existence",
           "morphology": "षष्ठी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2500,7 +2501,7 @@
           "iast": "bhureḥ",
           "rootOrStem": "भूरि",
           "grammarTag": "विशेषण/संज्ञा",
-          "meaning": "विशाल/बहुल जगत् का; वैदिक रूप provisional",
+          "meaning": "of the abundant one; of the vast or plentiful (Vedic form uncertain)",
           "morphology": "षष्ठी एकवचन वैदिक रूप",
           "analysisConfidence": "provisional"
         },
@@ -2509,7 +2510,7 @@
           "iast": "ghṛtam",
           "rootOrStem": "घृत",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "घृत, स्पष्ट/पवित्र पोषक रस",
+          "meaning": "ghee; clarified butter; rich nourishing fluid",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2518,7 +2519,7 @@
           "iast": "payaḥ",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "milk; nourishing water; sustenance",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2527,7 +2528,7 @@
           "iast": "duduhe",
           "rootOrStem": "दुह्",
           "grammarTag": "क्रिया",
-          "meaning": "दुहा / प्रदान किया",
+          "meaning": "milked; yielded; bestowed",
           "morphology": "लिट्, आत्मनेपद, प्र.पु.एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2536,7 +2537,7 @@
           "iast": "nāhuṣāya",
           "rootOrStem": "नाहुष",
           "grammarTag": "पुंलिङ्ग विशेषण/व्यक्तिनाम",
-          "meaning": "नहुष के वंशज/नाहुष नामक यजमान के लिए",
+          "meaning": "for Nāhuṣa; for a descendant of Nahuṣa",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "provisional"
         }
@@ -2567,7 +2568,7 @@
           "iast": "saḥ",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम · पुंलिङ्ग प्रथमा एकवचन",
-          "meaning": "वह",
+          "meaning": "he; that one",
           "morphology": "प्रथमा एकवचन पुंलिङ्ग",
           "analysisConfidence": "reviewed"
         },
@@ -2576,7 +2577,7 @@
           "iast": "vavṛdhe",
           "rootOrStem": "वृध्",
           "grammarTag": "क्रिया",
-          "meaning": "वृद्धि को प्राप्त हुई/हुआ",
+          "meaning": "grew; increased; flourished",
           "morphology": "लिट्, आत्मनेपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2585,7 +2586,7 @@
           "iast": "naryaḥ",
           "rootOrStem": "नर्य",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "पुरुषोचित, मानवों में श्रेष्ठ",
+          "meaning": "manly; excellent among men",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2594,7 +2595,7 @@
           "iast": "yoṣaṇāsu",
           "rootOrStem": "योषणा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "स्त्रियों/युवतियों के बीच",
+          "meaning": "among women; among maidens",
           "morphology": "सप्तमी बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2603,7 +2604,7 @@
           "iast": "vṛṣā",
           "rootOrStem": "वृषन्",
           "grammarTag": "पुंलिङ्ग संज्ञा/विशेषण",
-          "meaning": "वृषभ, वीर/बलवान पुरुष",
+          "meaning": "bull; vigorous or virile one",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2612,7 +2613,7 @@
           "iast": "śiśuḥ",
           "rootOrStem": "शिशु",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "बालक, नवयुवक",
+          "meaning": "child; young one",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2621,7 +2622,7 @@
           "iast": "vṛṣabhaḥ",
           "rootOrStem": "वृषभ",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "वृषभ, शक्तिशाली/श्रेष्ठ पुरुष",
+          "meaning": "bull; powerful or excellent male",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2630,7 +2631,7 @@
           "iast": "yajñiyāsu",
           "rootOrStem": "यज्ञिया",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "यज्ञ के योग्य स्त्रियों/यज्ञीय समारोहों में",
+          "meaning": "among women worthy of the rite; among ritual occasions (contextual)",
           "morphology": "सप्तमी बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -2639,7 +2640,7 @@
           "iast": "saḥ",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम · पुंलिङ्ग प्रथमा एकवचन",
-          "meaning": "वह",
+          "meaning": "he; that one",
           "morphology": "प्रथमा एकवचन पुंलिङ्ग",
           "analysisConfidence": "reviewed"
         },
@@ -2648,7 +2649,7 @@
           "iast": "vājinam",
           "rootOrStem": "वाज",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "बल / पुरस्कार / पोषण",
+          "meaning": "strength; prize; nourishment",
           "morphology": "तृतीया बहुवचन, सप्तमी बहुवचन, द्वितीया बहुवचन आदि",
           "analysisConfidence": "reviewed"
         },
@@ -2657,7 +2658,7 @@
           "iast": "maghavadbhyaḥ",
           "rootOrStem": "दाशुष्/मघवत् आदि",
           "grammarTag": "चतुर्थी/पञ्चमी बहुवचन",
-          "meaning": "दाता को / सम्पन्न जनों को / से",
+          "meaning": "to the generous ones; to the patrons",
           "morphology": "विभक्ति-रूप",
           "analysisConfidence": "reviewed"
         },
@@ -2666,7 +2667,7 @@
           "iast": "dadhāti",
           "rootOrStem": "धा",
           "grammarTag": "क्रिया",
-          "meaning": "स्थापित करता है / प्रदान करता है",
+          "meaning": "places; bestows; establishes",
           "morphology": "लट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2675,7 +2676,7 @@
           "iast": "vi",
           "rootOrStem": "वि",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "अलग करके / विशेष रूप से; मामृजीत का उपसर्ग",
+          "meaning": "apart; distinctly; widely (verbal prefix)",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -2684,7 +2685,7 @@
           "iast": "sātaye",
           "rootOrStem": "साति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "प्राप्ति, विजय, लाभ के लिए",
+          "meaning": "for acquisition; for winning; for gain",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2693,7 +2694,7 @@
           "iast": "tanvam",
           "rootOrStem": "तनु",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "शरीर, स्वयं का रूप",
+          "meaning": "the body; one’s own person",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2702,7 +2703,7 @@
           "iast": "māmṛjīta",
           "rootOrStem": "मृज्",
           "grammarTag": "क्रिया",
-          "meaning": "स्वयं को शुद्ध/परिष्कृत करे",
+          "meaning": "may one cleanse or purify oneself",
           "morphology": "विधिलिङ्, आत्मनेपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -2733,7 +2734,7 @@
           "iast": "uta",
           "rootOrStem": "उत",
           "grammarTag": "निपात",
-          "meaning": "और / भी / अथवा",
+          "meaning": "and; also; moreover",
           "morphology": "अविकारी; वैदिक प्रयोगानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2742,7 +2743,7 @@
           "iast": "syā",
           "rootOrStem": "सद्/तद् (सा का वैदिक रूप)",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह (स्त्री); सा का वैदिक रूप",
+          "meaning": "she; that one (Vedic form of sā)",
           "morphology": "स्त्रीलिङ्ग प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2751,7 +2752,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2760,7 +2761,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2769,7 +2770,7 @@
           "iast": "juṣāṇā",
           "rootOrStem": "जुष्",
           "grammarTag": "क्रिया/कृदन्त",
-          "meaning": "स्वीकार करे / प्रसन्न होकर",
+          "meaning": "being pleased; gladly accepting",
           "morphology": "लोट् म.पु.एक.; विधिलोट्; वर्तमान कृदन्त",
           "analysisConfidence": "reviewed"
         },
@@ -2778,7 +2779,7 @@
           "iast": "upa",
           "rootOrStem": "उप",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "निकट / समीप; क्रिया का उपसर्ग",
+          "meaning": "near; towards; as a verbal prefix",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -2787,7 +2788,7 @@
           "iast": "śravat",
           "rootOrStem": "श्रु",
           "grammarTag": "क्रिया",
-          "meaning": "सुने / सुनती है; यहाँ आशीर्वचनात्मक वैदिक रूप",
+          "meaning": "may she hear; may she listen (Vedic optative/benedictive form)",
           "morphology": "लुङ्/आशीर्लिङ् वैदिक रूप, प्रथमपुरुष एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -2796,7 +2797,7 @@
           "iast": "subhagā",
           "rootOrStem": "सु + भग",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "सौभाग्यशालिनी, अनुग्रहशील",
+          "meaning": "fortunate; gracious; richly blessed",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2805,7 +2806,7 @@
           "iast": "yajñe",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "in the sacrifice; at the ritual",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2814,7 +2815,7 @@
           "iast": "asmin",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "in this; in this one",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2823,7 +2824,7 @@
           "iast": "mitajñubhiḥ",
           "rootOrStem": "मितज्ञु",
           "grammarTag": "विशेषण/कृदन्त",
-          "meaning": "संयमित/मापा हुआ बोलने वाले या सजग उपासकों के साथ",
+          "meaning": "with measured speakers; with disciplined or mindful worshippers",
           "morphology": "तृतीया बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -2832,7 +2833,7 @@
           "iast": "namasyaiḥ",
           "rootOrStem": "नमस्य",
           "grammarTag": "विशेषण/कृदन्त",
-          "meaning": "नमस्कार करने वाले/वन्दनीय जनों के साथ",
+          "meaning": "with those who offer reverence; with worshippers",
           "morphology": "तृतीया बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -2841,7 +2842,7 @@
           "iast": "iyānā",
           "rootOrStem": "इ",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "जाती हुई, आगे बढ़ती हुई",
+          "meaning": "going; advancing; proceeding",
           "morphology": "प्रथमा एकवचन, आत्मनेपद शानच्",
           "analysisConfidence": "provisional"
         },
@@ -2850,7 +2851,7 @@
           "iast": "rāyā",
           "rootOrStem": "रायि",
           "grammarTag": "स्त्रीलिङ्ग/पुंलिङ्ग संज्ञा",
-          "meaning": "धन/सम्पदा के साथ",
+          "meaning": "with wealth; with prosperity",
           "morphology": "तृतीया एकवचन वैदिक रूप",
           "analysisConfidence": "provisional"
         },
@@ -2859,7 +2860,7 @@
           "iast": "yujā",
           "rootOrStem": "युज्",
           "grammarTag": "पुंलिङ्ग संज्ञा/कृदन्त",
-          "meaning": "सहचर/युग्म/सहयोगी के साथ",
+          "meaning": "with a companion; yoked together",
           "morphology": "तृतीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -2868,7 +2869,7 @@
           "iast": "cit",
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
-          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "meaning": "indeed; even; an emphatic particle",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -2877,7 +2878,7 @@
           "iast": "uttarā",
           "rootOrStem": "उत्तर",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "श्रेष्ठतर, आगे रहने वाली",
+          "meaning": "higher; superior; further on",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2886,7 +2887,7 @@
           "iast": "sakhibhyaḥ",
           "rootOrStem": "दाशुष्/मघवत् आदि",
           "grammarTag": "चतुर्थी/पञ्चमी बहुवचन",
-          "meaning": "दाता को / सम्पन्न जनों को / से",
+          "meaning": "to friends; from companions (case depends on context)",
           "morphology": "विभक्ति-रूप",
           "analysisConfidence": "reviewed"
         }
@@ -2917,7 +2918,7 @@
           "iast": "imāḥ",
           "rootOrStem": "इदम्/एतद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "यह / इस / यहाँ",
+          "meaning": "these (feminine plural)",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -2926,7 +2927,7 @@
           "iast": "juhvānāḥ",
           "rootOrStem": "हु",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "आहुति/प्रार्थना अर्पित करती हुई",
+          "meaning": "offering; making oblations",
           "morphology": "प्रथमा बहुवचन, आत्मनेपद शानच्",
           "analysisConfidence": "reviewed"
         },
@@ -2935,7 +2936,7 @@
           "iast": "yuṣmat",
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "तुमसे / तुम्हारी ओर से",
+          "meaning": "from you; away from you",
           "morphology": "पञ्चमी एकवचन; पदपाठ में आ से पृथक्",
           "analysisConfidence": "provisional"
         },
@@ -2944,7 +2945,7 @@
           "iast": "ā",
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "meaning": "towards; hither; a verbal prefix",
           "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
           "analysisConfidence": "reviewed"
         },
@@ -2953,7 +2954,7 @@
           "iast": "namobhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with salutations; with reverent homage",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -2962,7 +2963,7 @@
           "iast": "prati",
           "rootOrStem": "प्रति",
           "grammarTag": "अव्यय",
-          "meaning": "की ओर / प्रत्युत्तर में",
+          "meaning": "towards; in response to",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -2971,7 +2972,7 @@
           "iast": "stomam",
           "rootOrStem": "स्तोम",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "स्तुति, स्तोत्र",
+          "meaning": "hymn of praise; laudation",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2980,7 +2981,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -2989,7 +2990,7 @@
           "iast": "juṣasva",
           "rootOrStem": "जुष्",
           "grammarTag": "क्रिया/कृदन्त",
-          "meaning": "स्वीकार करे / प्रसन्न होकर",
+          "meaning": "accept; be pleased with",
           "morphology": "लोट् म.पु.एक.; विधिलोट्; वर्तमान कृदन्त",
           "analysisConfidence": "reviewed"
         },
@@ -2998,7 +2999,7 @@
           "iast": "tava",
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "तुम / तुम्हें / तुम्हारा",
+          "meaning": "your; of you",
           "morphology": "सर्वनाम के विभक्तिरूप",
           "analysisConfidence": "reviewed"
         },
@@ -3007,7 +3008,7 @@
           "iast": "śarman",
           "rootOrStem": "शर्मन्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "आश्रय, सुरक्षा, कल्याण",
+          "meaning": "shelter; protection; well-being",
           "morphology": "सप्तमी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3016,7 +3017,7 @@
           "iast": "priya-tame",
           "rootOrStem": "प्रियतम",
           "grammarTag": "विशेषण",
-          "meaning": "अत्यन्त प्रिय आश्रय में",
+          "meaning": "in the dearest refuge; in the most beloved shelter",
           "morphology": "सप्तमी एकवचन नपुंसकलिङ्ग; शर्मन् का विशेषण",
           "analysisConfidence": "reviewed"
         },
@@ -3025,7 +3026,7 @@
           "iast": "dadhānā",
           "rootOrStem": "धा",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "धारण करती हुई",
+          "meaning": "holding; bearing; placing",
           "morphology": "प्रथमा एकवचन, आत्मनेपद शानच्",
           "analysisConfidence": "reviewed"
         },
@@ -3034,7 +3035,7 @@
           "iast": "upa",
           "rootOrStem": "उप",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "निकट / समीप; क्रिया का उपसर्ग",
+          "meaning": "near; towards; as a verbal prefix",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -3043,7 +3044,7 @@
           "iast": "stheyāma",
           "rootOrStem": "स्था",
           "grammarTag": "क्रिया",
-          "meaning": "हम स्थित हों / ठहर सकें",
+          "meaning": "may we remain; may we stand firm",
           "morphology": "विधिलिङ्, आत्मनेपद/परस्मैपद, उत्तमपुरुष बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3052,7 +3053,7 @@
           "iast": "śaraṇam",
           "rootOrStem": "शरण",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "आश्रय, शरण",
+          "meaning": "refuge; protection",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3061,7 +3062,7 @@
           "iast": "na",
           "rootOrStem": "न",
           "grammarTag": "निषेध-अव्यय",
-          "meaning": "न / नहीं",
+          "meaning": "not; no",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -3070,7 +3071,7 @@
           "iast": "vṛkṣam",
           "rootOrStem": "वृक्ष",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "वृक्ष को; वृक्ष के समान आश्रय",
+          "meaning": "tree; (figuratively) sheltering tree",
           "morphology": "द्वितीया एकवचन; न इव के साथ उपमा",
           "analysisConfidence": "reviewed"
         }
@@ -3101,7 +3102,7 @@
           "iast": "apamu",
           "rootOrStem": "अपमु",
           "grammarTag": "स्रोत-पाठ का सन्दिग्ध पद",
-          "meaning": "स्रोत-पाठ यथावत्; प्रचलित RV 7.95.6 पाठ में अयम् उ ते है",
+          "meaning": "source reading retained; the corresponding standard RV reading is often printed differently",
           "morphology": "एक पद के रूप में रूप-विश्लेषण सम्भव नहीं",
           "analysisConfidence": "needs_review"
         },
@@ -3110,7 +3111,7 @@
           "iast": "te",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह / उस / उससे",
+          "meaning": "to him; for him; his (interpretation depends on syntax)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3119,7 +3120,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3128,7 +3129,7 @@
           "iast": "vasiṣṭhaḥ",
           "rootOrStem": "वसिष्ठ",
           "grammarTag": "पुंलिङ्ग व्यक्तिनाम",
-          "meaning": "वसिष्ठ ऋषि",
+          "meaning": "Vasiṣṭha (the seer)",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3137,7 +3138,7 @@
           "iast": "dvārau",
           "rootOrStem": "द्वार",
           "grammarTag": "नपुंसकलिङ्ग द्विवचन",
-          "meaning": "द्वार; इस पाठ-रूप की पुष्टि अपेक्षित",
+          "meaning": "two doors; the source form needs recension-specific confirmation",
           "morphology": "द्वितीया द्विवचन का संभावित रूप; प्रचलित पाठ में द्वारा (द्वाराः/द्वारा) पाया जाता है",
           "analysisConfidence": "needs_review"
         },
@@ -3146,7 +3147,7 @@
           "iast": "ṛtasya",
           "rootOrStem": "ऋत",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "ऋत/सत्य/ब्रह्माण्डीय व्यवस्था का",
+          "meaning": "of ṛta; of truth and cosmic order",
           "morphology": "षष्ठी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3155,7 +3156,7 @@
           "iast": "su-bhage",
           "rootOrStem": "सु + भग",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "हे सौभाग्यशालिनी",
+          "meaning": "O fortunate one",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3164,7 +3165,7 @@
           "iast": "vi",
           "rootOrStem": "वि",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "अलग / विशेष रूप से / विस्तार से; क्रिया का उपसर्ग",
+          "meaning": "apart; distinctly; widely (verbal prefix)",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -3173,7 +3174,7 @@
           "iast": "ā-vaḥ",
           "rootOrStem": "आ + वस्/वृ",
           "grammarTag": "क्रिया-रूप",
-          "meaning": "स्रोत-पाठ यथावत्; वैदिक क्रिया का रूप निश्चित नहीं",
+          "meaning": "source form retained; Vedic verbal parsing uncertain",
           "morphology": "पदपाठ/सन्धि के आधार पर विभाजन अपेक्षित",
           "analysisConfidence": "needs_review"
         },
@@ -3182,7 +3183,7 @@
           "iast": "vardha",
           "rootOrStem": "वृध्",
           "grammarTag": "क्रिया",
-          "meaning": "वृद्धि करो, समृद्ध करो",
+          "meaning": "increase; make prosper; strengthen",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3191,7 +3192,7 @@
           "iast": "śubhre",
           "rootOrStem": "शुभ्र",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "हे उज्ज्वले",
+          "meaning": "O bright one; O radiant one",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3200,7 +3201,7 @@
           "iast": "stuvate",
           "rootOrStem": "स्तु",
           "grammarTag": "क्रिया",
-          "meaning": "स्तुति करने वाले के लिए/जो स्तुति करता है; रूप-विश्लेषण provisional",
+          "meaning": "for the one who praises; to the worshipper who chants",
           "morphology": "लट्, आत्मनेपद, चतुर्थी/सप्तमी नहीं; मध्यम? रूप 3sg आत्मनेपद",
           "analysisConfidence": "provisional"
         },
@@ -3209,7 +3210,7 @@
           "iast": "rāsi",
           "rootOrStem": "रा",
           "grammarTag": "क्रिया",
-          "meaning": "दो, प्रदान करो",
+          "meaning": "give; bestow",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3218,7 +3219,7 @@
           "iast": "vājān",
           "rootOrStem": "वाज",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "बल / पुरस्कार / पोषण",
+          "meaning": "strengths; prizes; nourishment",
           "morphology": "तृतीया बहुवचन, सप्तमी बहुवचन, द्वितीया बहुवचन आदि",
           "analysisConfidence": "reviewed"
         },
@@ -3227,7 +3228,7 @@
           "iast": "yūyam",
           "rootOrStem": "युष्मद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "तुम सब",
+          "meaning": "you all",
           "morphology": "प्रथमा बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3236,7 +3237,7 @@
           "iast": "pāta",
           "rootOrStem": "पा",
           "grammarTag": "क्रिया",
-          "meaning": "तुम सब रक्षा करो",
+          "meaning": "protect (second-person plural imperative)",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3245,7 +3246,7 @@
           "iast": "svastibhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with blessings; with well-being",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -3254,7 +3255,7 @@
           "iast": "sadā",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "always; at all times",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3263,7 +3264,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · द्वितीया/चतुर्थी बहुवचन",
-          "meaning": "हमें / हमारे लिए",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic रूप",
           "analysisConfidence": "reviewed"
         }
@@ -3297,7 +3298,7 @@
           "iast": "bṛhat",
           "rootOrStem": "बृहत्",
           "grammarTag": "नपुंसकलिङ्ग विशेषण",
-          "meaning": "महान, विशाल",
+          "meaning": "great; vast",
           "morphology": "द्वितीया एकवचन; वचः का विशेषण",
           "analysisConfidence": "reviewed"
         },
@@ -3306,7 +3307,7 @@
           "iast": "u",
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
-          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "meaning": "indeed; also; an emphatic particle",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -3315,7 +3316,7 @@
           "iast": "gāyiṣe",
           "rootOrStem": "गै",
           "grammarTag": "क्रिया",
-          "meaning": "तुम गाते हो / गान करते हो",
+          "meaning": "you sing; you are sung (Vedic form; construction requires context)",
           "morphology": "लट्, आत्मनेपद, मध्यमपुरुष एकवचन (वैदिक)",
           "analysisConfidence": "reviewed"
         },
@@ -3324,7 +3325,7 @@
           "iast": "vacaḥ",
           "rootOrStem": "वचस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "वाणी, स्तोत्र, वचन",
+          "meaning": "speech; utterance; hymn",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3333,7 +3334,7 @@
           "iast": "asuryā",
           "rootOrStem": "असुर्य",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "दैवी/असुर-शक्ति से युक्त नदियों का; व्याकरणिक रूप provisional",
+          "meaning": "belonging to the Asuras or to divine power (form and sense uncertain)",
           "morphology": "वैदिक रूप; षष्ठी/प्रथमा बहुवचन का पाठानुसार निर्णय अपेक्षित",
           "analysisConfidence": "needs_review"
         },
@@ -3342,7 +3343,7 @@
           "iast": "nadīnām",
           "rootOrStem": "षष्ठी-सम्बन्ध",
           "grammarTag": "षष्ठी बहुवचन/सप्तमी बहुवचन",
-          "meaning": "का / के / में",
+          "meaning": "of the rivers",
           "morphology": "संज्ञा-सम्बन्ध",
           "analysisConfidence": "reviewed"
         },
@@ -3351,7 +3352,7 @@
           "iast": "sarasvatīm",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī (accusative)",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3360,7 +3361,7 @@
           "iast": "it",
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
-          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "meaning": "indeed; just; an emphatic particle",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -3369,7 +3370,7 @@
           "iast": "mahaya",
           "rootOrStem": "मह्/महय्",
           "grammarTag": "क्रिया",
-          "meaning": "महिमा करो, स्तुति से महिमामण्डित करो",
+          "meaning": "magnify; honour; glorify",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3378,7 +3379,7 @@
           "iast": "suvṛktibhiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with well-formed hymns; with excellent praises",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -3387,7 +3388,7 @@
           "iast": "stomaiḥ",
           "rootOrStem": "तृतीयान्त",
           "grammarTag": "तृतीया बहुवचन",
-          "meaning": "के द्वारा / सहित",
+          "meaning": "with hymns of praise",
           "morphology": "तृतीया बहुवचन; संज्ञा-विशेष का रूप",
           "analysisConfidence": "reviewed"
         },
@@ -3396,7 +3397,7 @@
           "iast": "vasiṣṭha",
           "rootOrStem": "वसिष्ठ",
           "grammarTag": "पुंलिङ्ग व्यक्तिनाम",
-          "meaning": "हे वसिष्ठ",
+          "meaning": "O Vasiṣṭha",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3405,7 +3406,7 @@
           "iast": "rodasī",
           "rootOrStem": "रोदसी",
           "grammarTag": "स्त्रीलिङ्ग द्विवचन संज्ञा",
-          "meaning": "द्यावा-पृथिवी, स्वर्ग और पृथ्वी",
+          "meaning": "Heaven and Earth; the two cosmic realms",
           "morphology": "प्रथमा/द्वितीया द्विवचन",
           "analysisConfidence": "provisional"
         }
@@ -3437,7 +3438,7 @@
           "iast": "ubhe",
           "rootOrStem": "उभ",
           "grammarTag": "सर्वनाम/विशेषण",
-          "meaning": "दोनों",
+          "meaning": "both (feminine dual)",
           "morphology": "नपुंसकलिङ्ग प्रथमा/द्वितीया द्विवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3446,7 +3447,7 @@
           "iast": "yat",
           "rootOrStem": "यद्",
           "grammarTag": "सर्वनाम/सम्बन्धबोधक",
-          "meaning": "जो / जहाँ / जिससे",
+          "meaning": "which; when; that which",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3455,7 +3456,7 @@
           "iast": "te",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह / उस / उससे",
+          "meaning": "to him; for him; his (interpretation depends on syntax)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3464,7 +3465,7 @@
           "iast": "mahinā",
           "rootOrStem": "महिमन्/महस्",
           "grammarTag": "नपुंसक/पुंलिङ्ग संज्ञा",
-          "meaning": "महिमा / महानता",
+          "meaning": "by greatness; through power",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3473,7 +3474,7 @@
           "iast": "śubhre",
           "rootOrStem": "शुभ्र",
           "grammarTag": "विशेषण",
-          "meaning": "दो उज्ज्वल (तट/लोक)",
+          "meaning": "O bright one; O radiant one",
           "morphology": "स्त्रीलिङ्ग प्रथमा/द्वितीया द्विवचन",
           "analysisConfidence": "provisional"
         },
@@ -3482,7 +3483,7 @@
           "iast": "andhasī",
           "rootOrStem": "अन्धस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "दो जल/हरित तट/विशाल प्रदेश; वैदिक अर्थ विवादित",
+          "meaning": "two nourishing or flowing regions; precise Vedic sense disputed",
           "morphology": "प्रथमा/द्वितीया द्विवचन",
           "analysisConfidence": "needs_review"
         },
@@ -3491,7 +3492,7 @@
           "iast": "adhi-kṣiyanti",
           "rootOrStem": "अधि + क्षि",
           "grammarTag": "क्रिया",
-          "meaning": "अधिवास करते हैं, निवास करते हैं",
+          "meaning": "dwell upon; inhabit; reside over",
           "morphology": "लट्, परस्मैपद, प्रथमपुरुष बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3500,7 +3501,7 @@
           "iast": "pūravaḥ",
           "rootOrStem": "पूरु",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "पूरु जन/वंश के लोग",
+          "meaning": "the Pūru people; the Pūru clan",
           "morphology": "प्रथमा बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3509,7 +3510,7 @@
           "iast": "sā",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह / उस / उससे",
+          "meaning": "she; that (feminine)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3518,7 +3519,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3527,7 +3528,7 @@
           "iast": "bodhi",
           "rootOrStem": "बुध्",
           "grammarTag": "क्रिया",
-          "meaning": "जानो, ध्यान दो, कृपा करो",
+          "meaning": "be aware; take notice; awaken",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3536,7 +3537,7 @@
           "iast": "avitrī",
           "rootOrStem": "अवितृ",
           "grammarTag": "स्त्रीलिङ्ग कर्तृवाचक कृदन्त",
-          "meaning": "रक्षिका",
+          "meaning": "protectress; helper",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3545,7 +3546,7 @@
           "iast": "marut-sakhā",
           "rootOrStem": "मरुत् + सखा",
           "grammarTag": "स्त्रीलिङ्ग समस्त विशेषण",
-          "meaning": "मरुतों की सखी",
+          "meaning": "friend of the Maruts",
           "morphology": "प्रथमा एकवचन; सरस्वती का विशेषण",
           "analysisConfidence": "provisional"
         },
@@ -3554,7 +3555,7 @@
           "iast": "codaya",
           "rootOrStem": "चुद्",
           "grammarTag": "क्रिया",
-          "meaning": "प्रेरित करो, प्रवर्तित करो",
+          "meaning": "impel; inspire; set in motion",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3563,7 +3564,7 @@
           "iast": "rādhaḥ",
           "rootOrStem": "राधस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "सम्पदा, अनुग्रह, दान",
+          "meaning": "wealth; bounty; favour",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3572,7 +3573,7 @@
           "iast": "maghonām",
           "rootOrStem": "षष्ठी-सम्बन्ध",
           "grammarTag": "षष्ठी बहुवचन/सप्तमी बहुवचन",
-          "meaning": "का / के / में",
+          "meaning": "of the generous patrons; of the munificent ones",
           "morphology": "संज्ञा-सम्बन्ध",
           "analysisConfidence": "reviewed"
         }
@@ -3604,7 +3605,7 @@
           "iast": "bhadram",
           "rootOrStem": "भद्र",
           "grammarTag": "नपुंसकलिङ्ग विशेषण/संज्ञा",
-          "meaning": "कल्याण, शुभता",
+          "meaning": "good; auspiciousness; blessing",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3613,7 +3614,7 @@
           "iast": "it",
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
-          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "meaning": "indeed; just; an emphatic particle",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -3622,7 +3623,7 @@
           "iast": "bhadrā",
           "rootOrStem": "भद्र",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "कल्याणकारी, शुभ",
+          "meaning": "auspicious; gracious",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3631,7 +3632,7 @@
           "iast": "kṛṇavat",
           "rootOrStem": "कृ",
           "grammarTag": "क्रिया",
-          "meaning": "करे / उत्पन्न करे",
+          "meaning": "may it make; may it bring about",
           "morphology": "वैदिक लेट्/लिङ्-सदृश subjunctive, प्रथमपुरुष एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -3640,7 +3641,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3649,7 +3650,7 @@
           "iast": "a-kavārī",
           "rootOrStem": "अ + कवार/कव",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "अकवारी; सटीक व्युत्पत्ति और अर्थ अनिश्चित",
+          "meaning": "akavarī (Vedic epithet; precise derivation and meaning uncertain)",
           "morphology": "प्रथमा एकवचन; प्रचलित पाठ अकवारी",
           "analysisConfidence": "needs_review"
         },
@@ -3658,7 +3659,7 @@
           "iast": "cetati",
           "rootOrStem": "चित्",
           "grammarTag": "क्रिया",
-          "meaning": "जागृत होती है, जानती है, सचेत रहती है",
+          "meaning": "is aware; perceives; awakens",
           "morphology": "लट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3667,7 +3668,7 @@
           "iast": "vājinīvatī",
           "rootOrStem": "वाजिनीवत्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "बल/सम्पदा से युक्त",
+          "meaning": "rich in strength and resources",
           "morphology": "प्रथमा/सम्बोधन एकवचन स्त्री",
           "analysisConfidence": "reviewed"
         },
@@ -3676,7 +3677,7 @@
           "iast": "gṛṇānā",
           "rootOrStem": "गृ",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "स्तुति करती हुई",
+          "meaning": "praising; singing a hymn",
           "morphology": "प्रथमा एकवचन, आत्मनेपद शानच्",
           "analysisConfidence": "reviewed"
         },
@@ -3685,7 +3686,7 @@
           "iast": "jamadagni-vat",
           "rootOrStem": "जमदग्नि + वत्",
           "grammarTag": "अव्ययीभाव-सदृश तुलनार्थक",
-          "meaning": "जमदग्नि के समान",
+          "meaning": "like Jamadagni",
           "morphology": "अव्यय",
           "analysisConfidence": "reviewed"
         },
@@ -3694,7 +3695,7 @@
           "iast": "stuvānā",
           "rootOrStem": "स्तु",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "स्तुति करती हुई",
+          "meaning": "praising; offering praise",
           "morphology": "प्रथमा एकवचन, आत्मनेपद शानच्",
           "analysisConfidence": "reviewed"
         },
@@ -3703,7 +3704,7 @@
           "iast": "ca",
           "rootOrStem": "च",
           "grammarTag": "समुच्चय-अव्यय",
-          "meaning": "और / तथा",
+          "meaning": "and",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -3712,7 +3713,7 @@
           "iast": "vasiṣṭha-vat",
           "rootOrStem": "वसिष्ठ + वत्",
           "grammarTag": "तुलनार्थक अव्यय",
-          "meaning": "वसिष्ठ के समान",
+          "meaning": "like Vasiṣṭha",
           "morphology": "अव्यय",
           "analysisConfidence": "reviewed"
         }
@@ -3744,7 +3745,7 @@
           "iast": "janīyantaḥ",
           "rootOrStem": "जनी (जनि) + यङ्",
           "grammarTag": "पुंलिङ्ग वर्तमान कृदन्त",
-          "meaning": "पत्नी/स्त्री की इच्छा करने वाले",
+          "meaning": "desiring wives; seeking a spouse",
           "morphology": "प्रथमा बहुवचन; इच्छार्थक यङन्त",
           "analysisConfidence": "reviewed"
         },
@@ -3753,7 +3754,7 @@
           "iast": "nu",
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
-          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "meaning": "now; indeed; an emphatic particle",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -3762,7 +3763,7 @@
           "iast": "agravaḥ",
           "rootOrStem": "अग्रवस्?",
           "grammarTag": "वैदिक विशेषण/संज्ञा",
-          "meaning": "अग्रवः; अर्थ की पुष्टि अपेक्षित",
+          "meaning": "agravaḥ (Vedic form; meaning requires textual confirmation)",
           "morphology": "प्रथमा बहुवचन; पाठ-व्युत्पत्ति अस्पष्ट",
           "analysisConfidence": "needs_review"
         },
@@ -3771,7 +3772,7 @@
           "iast": "putrīyantaḥ",
           "rootOrStem": "पुत्र + यङ्",
           "grammarTag": "पुंलिङ्ग वर्तमान कृदन्त",
-          "meaning": "पुत्रों की इच्छा करने वाले",
+          "meaning": "desiring sons; wishing for offspring",
           "morphology": "प्रथमा बहुवचन; इच्छार्थक यङन्त",
           "analysisConfidence": "reviewed"
         },
@@ -3780,7 +3781,7 @@
           "iast": "su-dānavaḥ",
           "rootOrStem": "सु + दानु/दानव",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "उदार दाता, उत्तम दान देने वाले",
+          "meaning": "excellent givers; generous benefactors",
           "morphology": "प्रथमा बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3789,7 +3790,7 @@
           "iast": "sarasvantam",
           "rootOrStem": "सरस्वन्त्",
           "grammarTag": "पुंलिङ्ग विशेषण/देवतानाम",
-          "meaning": "सरस्वान्/जल-सम्पन्न देवता को; इस ऋक् में masculine form",
+          "meaning": "the Sarasvant; the masculine deity associated with waters or abundance",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -3798,7 +3799,7 @@
           "iast": "havāmahe",
           "rootOrStem": "हू",
           "grammarTag": "क्रिया · लट्",
-          "meaning": "हम आह्वान करते हैं",
+          "meaning": "we invoke; we call upon",
           "morphology": "लट्, आत्मनेपद, उत्तमपुरुष बहुवचन",
           "analysisConfidence": "reviewed"
         }
@@ -3830,7 +3831,7 @@
           "iast": "ye",
           "rootOrStem": "यद्",
           "grammarTag": "सर्वनाम/सम्बन्धबोधक",
-          "meaning": "जो / जहाँ / जिससे",
+          "meaning": "those who; who",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3839,7 +3840,7 @@
           "iast": "te",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह / उस / उससे",
+          "meaning": "to him; for him; his (interpretation depends on syntax)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3848,7 +3849,7 @@
           "iast": "sarasvaḥ",
           "rootOrStem": "सरस्वत्",
           "grammarTag": "पुंलिङ्ग देवतानाम",
-          "meaning": "हे सरस्वन्/सरस्वत्; पुल्लिङ्ग रूप में सम्बोधन",
+          "meaning": "O Sarasvat (masculine form; distinct from the goddess-name in this passage)",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -3857,7 +3858,7 @@
           "iast": "ūrmayaḥ",
           "rootOrStem": "नपुंसक प्रातिपदिक",
           "grammarTag": "नपुंसकलिङ्ग",
-          "meaning": "वस्तुएँ / रूप / फल",
+          "meaning": "waves; surges",
           "morphology": "वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3866,7 +3867,7 @@
           "iast": "madhu-mantaḥ",
           "rootOrStem": "मधु + मतुप्",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "मधुर रस से युक्त",
+          "meaning": "containing sweetness; rich in honey-like nourishment",
           "morphology": "प्रथमा बहुवचन; ऊर्मयः का विशेषण",
           "analysisConfidence": "reviewed"
         },
@@ -3875,7 +3876,7 @@
           "iast": "ghṛta-ścutaḥ",
           "rootOrStem": "घृत + श्चुत्",
           "grammarTag": "पुंलिङ्ग विशेषण/समस्त",
-          "meaning": "घृत/पोषक रस टपकाने वाली/वाले",
+          "meaning": "dripping with ghee; flowing with nourishing richness",
           "morphology": "प्रथमा बहुवचन; ऊर्मयः का विशेषण",
           "analysisConfidence": "provisional"
         },
@@ -3884,7 +3885,7 @@
           "iast": "tebhiḥ",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "उनसे / उन धाराओं द्वारा",
+          "meaning": "with them; by those (streams)",
           "morphology": "तृतीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3893,7 +3894,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3902,7 +3903,7 @@
           "iast": "avitā",
           "rootOrStem": "अवितृ",
           "grammarTag": "पुंलिङ्ग कर्तृवाचक कृदन्त",
-          "meaning": "रक्षक, सहायक",
+          "meaning": "protector; helper",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3911,7 +3912,7 @@
           "iast": "bhava",
           "rootOrStem": "भू",
           "grammarTag": "क्रिया",
-          "meaning": "हो / रक्षा करे / हुआ",
+          "meaning": "be; become",
           "morphology": "लोट्/लङ्/लिट् रूप सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         }
@@ -3942,7 +3943,7 @@
           "iast": "pīpivāṃsam",
           "rootOrStem": "पिव्",
           "grammarTag": "पुंलिङ्ग perfect active participle",
-          "meaning": "पोषित/पुष्ट/रस से परिपूर्ण; व्युत्पत्ति पाठानुसार",
+          "meaning": "well-nourished; flourishing; full of sap (Vedic form)",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -3951,7 +3952,7 @@
           "iast": "sarasvataḥ",
           "rootOrStem": "सरस्वत्",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "सरस्वत् देव/जलसम्पन्न सत्ता का",
+          "meaning": "of Sarasvat (masculine form)",
           "morphology": "षष्ठी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3960,7 +3961,7 @@
           "iast": "stanam",
           "rootOrStem": "स्तन",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "स्तन, पोषण का स्रोत",
+          "meaning": "breast; source of nourishment",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -3969,7 +3970,7 @@
           "iast": "yaḥ",
           "rootOrStem": "यद्",
           "grammarTag": "सर्वनाम/सम्बन्धबोधक",
-          "meaning": "जो / जहाँ / जिससे",
+          "meaning": "who; the one who",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -3978,7 +3979,7 @@
           "iast": "viśva-darśataḥ",
           "rootOrStem": "विश्व + दृश्",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "सबको दिखाई देने वाला / सबको देखने वाला",
+          "meaning": "visible to all; seen by everyone",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -3987,7 +3988,7 @@
           "iast": "bhakṣīmahi",
           "rootOrStem": "भक्ष्",
           "grammarTag": "क्रिया",
-          "meaning": "हम ग्रहण करें / सेवन करें",
+          "meaning": "may we partake; may we enjoy",
           "morphology": "वैदिक विधिलिङ्/optative, आत्मनेपद, उत्तमपुरुष बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -3996,7 +3997,7 @@
           "iast": "prajām",
           "rootOrStem": "प्रजा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "सन्तान, वंश",
+          "meaning": "offspring; progeny; descendants",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4005,7 +4006,7 @@
           "iast": "iṣam",
           "rootOrStem": "इष्/इषा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "पोषण, अन्न, जीवन-ऊर्जा",
+          "meaning": "nourishment; food; vital sustenance",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -4036,7 +4037,7 @@
           "iast": "ambitame",
           "rootOrStem": "अम्बितमा",
           "grammarTag": "स्त्रीलिङ्ग superlative विशेषण",
-          "meaning": "हे श्रेष्ठतम माता",
+          "meaning": "O best of mothers; O most motherly one",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4045,7 +4046,7 @@
           "iast": "nadītame",
           "rootOrStem": "नदीतमा",
           "grammarTag": "स्त्रीलिङ्ग superlative विशेषण",
-          "meaning": "हे श्रेष्ठतम नदी",
+          "meaning": "O best of rivers",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4054,7 +4055,7 @@
           "iast": "devitame",
           "rootOrStem": "देवितमा",
           "grammarTag": "स्त्रीलिङ्ग superlative विशेषण",
-          "meaning": "हे श्रेष्ठतम देवी",
+          "meaning": "O best of goddesses",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4063,7 +4064,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4072,7 +4073,7 @@
           "iast": "apraśastāḥ",
           "rootOrStem": "अ + प्रशस्त",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "अप्रशंसित, अप्रसिद्ध, मान्यता न पाए हुए",
+          "meaning": "unpraised; not renowned; not honoured",
           "morphology": "प्रथमा बहुवचन; स्मसि के साथ",
           "analysisConfidence": "reviewed"
         },
@@ -4081,7 +4082,7 @@
           "iast": "iva",
           "rootOrStem": "इव",
           "grammarTag": "उपमावाचक अव्यय",
-          "meaning": "जैसे / के समान",
+          "meaning": "like; as",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -4090,7 +4091,7 @@
           "iast": "smasi",
           "rootOrStem": "अस्",
           "grammarTag": "क्रिया",
-          "meaning": "हम हैं",
+          "meaning": "we are",
           "morphology": "लट्, परस्मैपद, उत्तमपुरुष बहुवचन (वैदिक)",
           "analysisConfidence": "reviewed"
         },
@@ -4099,7 +4100,7 @@
           "iast": "praśastim",
           "rootOrStem": "प्रशस्ति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "प्रशंसा, प्रतिष्ठा, वाक्-शक्ति",
+          "meaning": "praise; renown; commendation",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4108,7 +4109,7 @@
           "iast": "amba",
           "rootOrStem": "अम्बा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "हे माता",
+          "meaning": "O Mother",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4117,7 +4118,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4126,7 +4127,7 @@
           "iast": "kṛdhi",
           "rootOrStem": "कृ",
           "grammarTag": "क्रिया",
-          "meaning": "करो / उत्पन्न करो",
+          "meaning": "make; do; bring about",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -4157,7 +4158,7 @@
           "iast": "tve",
           "rootOrStem": "त्वद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "तुममें / आपमें",
+          "meaning": "in you; in thee",
           "morphology": "सप्तमी एकवचन वैदिक रूप",
           "analysisConfidence": "reviewed"
         },
@@ -4166,7 +4167,7 @@
           "iast": "viśvā",
           "rootOrStem": "विश्व",
           "grammarTag": "विशेषण/संज्ञा",
-          "meaning": "समस्त / सब ओर",
+          "meaning": "all; every",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4175,7 +4176,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4184,7 +4185,7 @@
           "iast": "cit",
           "rootOrStem": "अव्यय",
           "grammarTag": "अव्यय",
-          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "meaning": "indeed; even; an emphatic particle",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -4193,7 +4194,7 @@
           "iast": "āyūṃṣi",
           "rootOrStem": "आयुस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "जीवन-काल, प्राण, जीवन-शक्तियाँ",
+          "meaning": "life-spans; vital energies; years of life",
           "morphology": "प्रथमा/द्वितीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4202,7 +4203,7 @@
           "iast": "devi",
           "rootOrStem": "देव",
           "grammarTag": "स्त्री/पुंलिङ्ग संज्ञा",
-          "meaning": "देवी / देव",
+          "meaning": "O goddess",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4211,7 +4212,7 @@
           "iast": "śuna-hotreṣu",
           "rootOrStem": "शुनहोत्र",
           "grammarTag": "पुंलिङ्ग व्यक्तिनाम/कुलनाम",
-          "meaning": "शुनहोत्रों/शुनहोत्र नामक ऋषि-समूह में",
+          "meaning": "among the Śunhotra priests or descendants (proper-name group; exact referent uncertain)",
           "morphology": "सप्तमी बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -4220,7 +4221,7 @@
           "iast": "matsva",
           "rootOrStem": "मद्",
           "grammarTag": "क्रिया",
-          "meaning": "आनन्दित होओ, प्रसन्न होओ",
+          "meaning": "rejoice; take delight",
           "morphology": "लोट्, आत्मनेपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4229,7 +4230,7 @@
           "iast": "prajām",
           "rootOrStem": "प्रजा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "सन्तान, वंश",
+          "meaning": "offspring; progeny; descendants",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4238,7 +4239,7 @@
           "iast": "devi",
           "rootOrStem": "देव",
           "grammarTag": "स्त्री/पुंलिङ्ग संज्ञा",
-          "meaning": "देवी / देव",
+          "meaning": "O goddess",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4247,7 +4248,7 @@
           "iast": "didiḍḍhi",
           "rootOrStem": "दा/दिध् (वैदिक)",
           "grammarTag": "क्रिया-रूप",
-          "meaning": "हमें प्रदान करो / वृद्धि दो",
+          "meaning": "grant us; bestow; increase (Vedic imperative; form uncertain)",
           "morphology": "वैदिक लोट्, मध्यमपुरुष एकवचन; सटीक धातु-निर्णय अपेक्षित",
           "analysisConfidence": "needs_review"
         },
@@ -4256,7 +4257,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         }
@@ -4288,7 +4289,7 @@
           "iast": "imā",
           "rootOrStem": "इदम्/एतद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "यह / इस / यहाँ",
+          "meaning": "these (feminine)",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4297,7 +4298,7 @@
           "iast": "brahma",
           "rootOrStem": "ब्रह्मन्/ब्रह्मणस्पति",
           "grammarTag": "पुं/नपुंसक संज्ञा",
-          "meaning": "ब्रह्मणस्पति / स्तोत्र / प्रार्थना",
+          "meaning": "prayer; sacred utterance; Brahmanaspati (contextual)",
           "morphology": "सम्बोधन/षष्ठी/द्वितीया आदि",
           "analysisConfidence": "reviewed"
         },
@@ -4306,7 +4307,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4315,7 +4316,7 @@
           "iast": "juṣasva",
           "rootOrStem": "जुष्",
           "grammarTag": "क्रिया/कृदन्त",
-          "meaning": "स्वीकार करे / प्रसन्न होकर",
+          "meaning": "accept; be pleased with",
           "morphology": "लोट् म.पु.एक.; विधिलोट्; वर्तमान कृदन्त",
           "analysisConfidence": "reviewed"
         },
@@ -4324,7 +4325,7 @@
           "iast": "vājinīvati",
           "rootOrStem": "वाजिनीवत्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "बल/सम्पदा से युक्त",
+          "meaning": "O resourceful one; O bearer of strength and nourishment",
           "morphology": "प्रथमा/सम्बोधन एकवचन स्त्री",
           "analysisConfidence": "reviewed"
         },
@@ -4333,7 +4334,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4342,7 +4343,7 @@
           "iast": "te",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह / उस / उससे",
+          "meaning": "to him; for him; his (interpretation depends on syntax)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4351,7 +4352,7 @@
           "iast": "manma",
           "rootOrStem": "मन्मन्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "विचार, प्रार्थना, स्तुतिपूर्ण अभिव्यक्ति",
+          "meaning": "thought; inspired utterance; prayer",
           "morphology": "द्वितीया एकवचन/वैदिक रूप",
           "analysisConfidence": "needs_review"
         },
@@ -4360,7 +4361,7 @@
           "iast": "gṛtsamadāḥ",
           "rootOrStem": "गृत्समद",
           "grammarTag": "पुंलिङ्ग व्यक्तिनाम",
-          "meaning": "गृत्समद ऋषि; यहाँ पद-रूप का पुनर्विचार आवश्यक",
+          "meaning": "Gṛtsamada (the seer; form retained from source)",
           "morphology": "प्रथमा एकवचन वैदिक नाम-रूप; वाक्य-सम्बन्ध में अनिश्चित",
           "analysisConfidence": "needs_review"
         },
@@ -4369,7 +4370,7 @@
           "iast": "ṛtāvarī",
           "rootOrStem": "ऋत + अवरी",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "हे ऋत/सत्य धारण करने वाली",
+          "meaning": "O upholder of ṛta; O bearer of cosmic order",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -4378,7 +4379,7 @@
           "iast": "priyā",
           "rootOrStem": "प्रिय",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "प्रिय, आदरणीय",
+          "meaning": "dear; beloved",
           "morphology": "प्रथमा/द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4387,7 +4388,7 @@
           "iast": "deveṣu",
           "rootOrStem": "देव",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "देवता",
+          "meaning": "among the gods",
           "morphology": "प्रथमा/तृतीया/सप्तमी/चतुर्थी/षष्ठी बहु.",
           "analysisConfidence": "reviewed"
         },
@@ -4396,7 +4397,7 @@
           "iast": "juhvati",
           "rootOrStem": "हु",
           "grammarTag": "क्रिया",
-          "meaning": "वे अर्पित करते हैं / आहुति देते हैं",
+          "meaning": "they offer; they make oblations",
           "morphology": "लट्, परस्मैपद, प्रथमपुरुष बहुवचन",
           "analysisConfidence": "provisional"
         }
@@ -4428,7 +4429,7 @@
           "iast": "sarasvatīm",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī (accusative)",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4437,7 +4438,7 @@
           "iast": "daivyantaḥ",
           "rootOrStem": "देव/दैव्य",
           "grammarTag": "पुंलिङ्ग वर्तमान कृदन्त",
-          "meaning": "देवों की उपासना करने वाले / देवाभिलाषी",
+          "meaning": "seeking the gods; devoted to the divine",
           "morphology": "प्रथमा बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4446,7 +4447,7 @@
           "iast": "havante",
           "rootOrStem": "ह्वे/हू",
           "grammarTag": "क्रिया",
-          "meaning": "आह्वान करता हूँ / करते हैं",
+          "meaning": "they invoke; they call upon",
           "morphology": "लट्/लिट्; आत्मनेपद/परस्मैपद",
           "analysisConfidence": "reviewed"
         },
@@ -4455,7 +4456,7 @@
           "iast": "sarasvatīm",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī (accusative)",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4464,7 +4465,7 @@
           "iast": "adhvare",
           "rootOrStem": "अध्वर",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "यज्ञ में",
+          "meaning": "in the sacrifice; in the ritual",
           "morphology": "सप्तमी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4473,7 +4474,7 @@
           "iast": "tāyamāne",
           "rootOrStem": "ताय्",
           "grammarTag": "पुंलिङ्ग वर्तमान आत्मनेपद कृदन्त",
-          "meaning": "चल रहे/विस्तारित किए जा रहे (यज्ञ) में",
+          "meaning": "being extended; being carried on (the rite)",
           "morphology": "सप्तमी एकवचन; अध्वरे के साथ",
           "analysisConfidence": "provisional"
         },
@@ -4482,7 +4483,7 @@
           "iast": "sarasvatīm",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī (accusative)",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4491,7 +4492,7 @@
           "iast": "su-kṛtaḥ",
           "rootOrStem": "सु + कृ",
           "grammarTag": "पुंलिङ्ग कृदन्त",
-          "meaning": "सत्कर्म करने वाले, पुण्यकर्मी",
+          "meaning": "well-doers; those who perform good deeds",
           "morphology": "प्रथमा बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4500,7 +4501,7 @@
           "iast": "ahvayanta",
           "rootOrStem": "ह्वा",
           "grammarTag": "क्रिया",
-          "meaning": "उन्होंने आह्वान किया / पुकारा",
+          "meaning": "they called; they invoked",
           "morphology": "लङ्, आत्मनेपद, प्रथमपुरुष बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4509,7 +4510,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4518,7 +4519,7 @@
           "iast": "dāśuṣe",
           "rootOrStem": "दाशुष्/मघवत् आदि",
           "grammarTag": "चतुर्थी/पञ्चमी बहुवचन",
-          "meaning": "दाता को / सम्पन्न जनों को / से",
+          "meaning": "to the generous worshipper; to the giver",
           "morphology": "विभक्ति-रूप",
           "analysisConfidence": "reviewed"
         },
@@ -4527,7 +4528,7 @@
           "iast": "vāryam",
           "rootOrStem": "वार्य",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा/विशेषण",
-          "meaning": "वरणीय वस्तु, इच्छित सम्पदा/वर",
+          "meaning": "desirable wealth; a worthy boon",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4536,7 +4537,7 @@
           "iast": "dāt",
           "rootOrStem": "दा",
           "grammarTag": "क्रिया",
-          "meaning": "दे / प्रदान करे; वैदिक रूप का काल-विन्यास provisional",
+          "meaning": "may give; may bestow (Vedic form)",
           "morphology": "वैदिक लुङ्/आशीर्लिङ्-सदृश प्रथमपुरुष एकवचन",
           "analysisConfidence": "provisional"
         }
@@ -4567,7 +4568,7 @@
           "iast": "sarasvati",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "O Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4576,7 +4577,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4585,7 +4586,7 @@
           "iast": "sa-ratham",
           "rootOrStem": "स + रथ",
           "grammarTag": "समास/क्रियाविशेषण",
-          "meaning": "रथ सहित, एक ही रथ पर",
+          "meaning": "together in one chariot; accompanied by the chariot",
           "morphology": "नपुंसकलिङ्ग द्वितीया एकवचन; साथ में रथ लेकर",
           "analysisConfidence": "provisional"
         },
@@ -4594,7 +4595,7 @@
           "iast": "yayātha",
           "rootOrStem": "या",
           "grammarTag": "क्रिया",
-          "meaning": "तुम गई/आयी हो, तुमने यात्रा की",
+          "meaning": "you came; you travelled",
           "morphology": "लिट्, आत्मनेपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4603,7 +4604,7 @@
           "iast": "svadhābhiḥ",
           "rootOrStem": "स्वधा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "स्वधा-अर्पणों/पितृ-आहुति के साथ",
+          "meaning": "with svadhā offerings; with ancestral oblations",
           "morphology": "तृतीया बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -4612,7 +4613,7 @@
           "iast": "devi",
           "rootOrStem": "देव",
           "grammarTag": "स्त्री/पुंलिङ्ग संज्ञा",
-          "meaning": "देवी / देव",
+          "meaning": "O goddess",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4621,7 +4622,7 @@
           "iast": "pitṛbhiḥ",
           "rootOrStem": "पितृ",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "पितरों के साथ",
+          "meaning": "with the Fathers; with the ancestors",
           "morphology": "तृतीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4630,7 +4631,7 @@
           "iast": "madantī",
           "rootOrStem": "मद्",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "आनन्दित होती हुई",
+          "meaning": "rejoicing; delighting",
           "morphology": "प्रथमा एकवचन, शतृ-प्रत्यय",
           "analysisConfidence": "reviewed"
         },
@@ -4639,7 +4640,7 @@
           "iast": "ā-sadya",
           "rootOrStem": "आ + सद्",
           "grammarTag": "अव्यय कृदन्त",
-          "meaning": "आकर बैठकर, समीप आकर",
+          "meaning": "having approached; having come and sat down",
           "morphology": "ल्यप्/क्त्वार्थक अव्यय",
           "analysisConfidence": "reviewed"
         },
@@ -4648,7 +4649,7 @@
           "iast": "asmin",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "in this; in this one",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4657,7 +4658,7 @@
           "iast": "barhiṣi",
           "rootOrStem": "बर्हिस्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "यज्ञ-कुश/बर्हि पर",
+          "meaning": "on the sacred sacrificial grass",
           "morphology": "सप्तमी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4666,7 +4667,7 @@
           "iast": "mādayasva",
           "rootOrStem": "मद्",
           "grammarTag": "क्रिया",
-          "meaning": "आनन्दित होओ, प्रसन्न होओ",
+          "meaning": "rejoice; take delight",
           "morphology": "लोट्, आत्मनेपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4675,7 +4676,7 @@
           "iast": "anamīvāḥ",
           "rootOrStem": "अनमीव",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "रोगरहित, कल्याणकारी",
+          "meaning": "free from illness; unharmed",
           "morphology": "द्वितीया बहुवचन; इषः का विशेषण",
           "analysisConfidence": "reviewed"
         },
@@ -4684,7 +4685,7 @@
           "iast": "iṣaḥ",
           "rootOrStem": "इष्/इषा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "पोषक आहार/ऊर्जा/समृद्धियाँ",
+          "meaning": "nourishments; foods; vital provisions",
           "morphology": "द्वितीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4693,7 +4694,7 @@
           "iast": "ā",
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "meaning": "towards; hither; a verbal prefix",
           "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
           "analysisConfidence": "reviewed"
         },
@@ -4702,7 +4703,7 @@
           "iast": "dhehi",
           "rootOrStem": "धा",
           "grammarTag": "क्रिया",
-          "meaning": "स्थापित करो, प्रदान करो",
+          "meaning": "place; grant; bestow",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4711,7 +4712,7 @@
           "iast": "asme",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "हमारे लिए",
+          "meaning": "for us; among us",
           "morphology": "चतुर्थी बहुवचन वैदिक रूप",
           "analysisConfidence": "reviewed"
         }
@@ -4742,7 +4743,7 @@
           "iast": "sarasvatīm",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī (accusative)",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4751,7 +4752,7 @@
           "iast": "yām",
           "rootOrStem": "यद्",
           "grammarTag": "सर्वनाम/सम्बन्धबोधक",
-          "meaning": "जो / जहाँ / जिससे",
+          "meaning": "whom; which (feminine)",
           "morphology": "सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -4760,7 +4761,7 @@
           "iast": "pitaraḥ",
           "rootOrStem": "पितृ",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "पितर, पूर्वज",
+          "meaning": "the Fathers; ancestors",
           "morphology": "प्रथमा बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4769,7 +4770,7 @@
           "iast": "havante",
           "rootOrStem": "ह्वे/हू",
           "grammarTag": "क्रिया",
-          "meaning": "आह्वान करता हूँ / करते हैं",
+          "meaning": "they invoke; they call upon",
           "morphology": "लट्/लिट्; आत्मनेपद/परस्मैपद",
           "analysisConfidence": "reviewed"
         },
@@ -4778,7 +4779,7 @@
           "iast": "dakṣiṇā",
           "rootOrStem": "दक्षिणा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा/विशेषण",
-          "meaning": "दक्षिणा/दक्षिण दिशा/दक्षिणी; पद-सम्बन्ध की पुष्टि अपेक्षित",
+          "meaning": "the southern one; the sacrificial fee (contextual relation uncertain)",
           "morphology": "प्रथमा एकवचन सम्भावित; वाक्य-संबंध विवादित",
           "analysisConfidence": "needs_review"
         },
@@ -4787,7 +4788,7 @@
           "iast": "yajñam",
           "rootOrStem": "यज्ञ",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "यज्ञ",
+          "meaning": "the sacrifice; the worship",
           "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4796,7 +4797,7 @@
           "iast": "abhi-nakṣamāṇāḥ",
           "rootOrStem": "अभि + नश्",
           "grammarTag": "पुंलिङ्ग वर्तमान कृदन्त",
-          "meaning": "अनुसरण/प्राप्त करने वाले, यज्ञ तक पहुँचते हुए",
+          "meaning": "approaching; reaching; drawing near",
           "morphology": "प्रथमा बहुवचन, आत्मनेपद शानच्",
           "analysisConfidence": "provisional"
         },
@@ -4805,7 +4806,7 @@
           "iast": "sahasra-argham",
           "rootOrStem": "सहस्र + अर्घ",
           "grammarTag": "समस्त विशेषण",
-          "meaning": "हजार के मूल्य का / सहस्र-मूल्यवान",
+          "meaning": "worth a thousand; of a thousandfold value",
           "morphology": "द्वितीया एकवचन नपुंसक/पुंलिङ्ग",
           "analysisConfidence": "provisional"
         },
@@ -4814,7 +4815,7 @@
           "iast": "iḷaḥ",
           "rootOrStem": "इळा",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "इळा देवी का; पदरूप का परम्परागत पाठानुसार विश्लेषण",
+          "meaning": "of Iḷā (the goddess); exact inflection follows the recensional reading",
           "morphology": "षष्ठी एकवचन वैदिक रूप",
           "analysisConfidence": "provisional"
         },
@@ -4823,7 +4824,7 @@
           "iast": "atra",
           "rootOrStem": "अत्र",
           "grammarTag": "अव्यय",
-          "meaning": "यहाँ",
+          "meaning": "here",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -4832,7 +4833,7 @@
           "iast": "bhāgam",
           "rootOrStem": "भाग",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "भाग, अंश",
+          "meaning": "share; portion",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4841,7 +4842,7 @@
           "iast": "rāyaḥ",
           "rootOrStem": "रायि",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "सम्पदा का",
+          "meaning": "wealth; prosperity",
           "morphology": "षष्ठी एकवचन वैदिक रूप",
           "analysisConfidence": "reviewed"
         },
@@ -4850,7 +4851,7 @@
           "iast": "poṣam",
           "rootOrStem": "पोष",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "पोषण, वृद्धि",
+          "meaning": "nourishment; growth; prosperity",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4859,7 +4860,7 @@
           "iast": "yajamāneṣu",
           "rootOrStem": "यजमान",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "यजमानों में",
+          "meaning": "among the patrons of the sacrifice; among the sacrificers",
           "morphology": "सप्तमी बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4868,7 +4869,7 @@
           "iast": "dhehi",
           "rootOrStem": "धा",
           "grammarTag": "क्रिया",
-          "meaning": "स्थापित करो, प्रदान करो",
+          "meaning": "place; grant; bestow",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -4901,7 +4902,7 @@
           "iast": "ā",
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "meaning": "towards; hither; a verbal prefix",
           "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
           "analysisConfidence": "reviewed"
         },
@@ -4910,7 +4911,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4919,7 +4920,7 @@
           "iast": "divaḥ",
           "rootOrStem": "दिव्",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "स्वर्ग/द्युलोक का",
+          "meaning": "of heaven; of the sky",
           "morphology": "षष्ठी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4928,7 +4929,7 @@
           "iast": "bṛhataḥ",
           "rootOrStem": "बृहत्",
           "grammarTag": "विशेषण",
-          "meaning": "महान/विस्तृत (द्युलोक) का",
+          "meaning": "of the great or vast (heaven)",
           "morphology": "षष्ठी एकवचन पुंलिङ्ग",
           "analysisConfidence": "reviewed"
         },
@@ -4937,7 +4938,7 @@
           "iast": "parvatāt",
           "rootOrStem": "पर्वत",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "पर्वत से",
+          "meaning": "from the mountain",
           "morphology": "पञ्चमी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4946,7 +4947,7 @@
           "iast": "ā",
           "rootOrStem": "आ",
           "grammarTag": "उपसर्ग/अव्यय",
-          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "meaning": "towards; hither; a verbal prefix",
           "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
           "analysisConfidence": "reviewed"
         },
@@ -4955,7 +4956,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4964,7 +4965,7 @@
           "iast": "yajatā",
           "rootOrStem": "यजत्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "पूजनीय, यज्ञयोग्य, वन्दनीय",
+          "meaning": "worthy of worship; worthy of sacrifice",
           "morphology": "प्रथमा एकवचन; सरस्वती के साथ",
           "analysisConfidence": "provisional"
         },
@@ -4973,7 +4974,7 @@
           "iast": "gantu",
           "rootOrStem": "गम्",
           "grammarTag": "क्रिया",
-          "meaning": "आए / पधारे",
+          "meaning": "may she come; to come (Vedic infinitive/verb form; parsing provisional)",
           "morphology": "लोट्, परस्मैपद, प्रथमपुरुष एकवचन वैदिक रूप",
           "analysisConfidence": "reviewed"
         },
@@ -4982,7 +4983,7 @@
           "iast": "yajñam",
           "rootOrStem": "यज्ञ",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "यज्ञ",
+          "meaning": "the sacrifice; the worship",
           "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -4991,7 +4992,7 @@
           "iast": "havam",
           "rootOrStem": "हव",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "आह्वान, पुकार, स्तुति",
+          "meaning": "invocation; call; hymn",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5000,7 +5001,7 @@
           "iast": "devī",
           "rootOrStem": "देव",
           "grammarTag": "स्त्री/पुंलिङ्ग संज्ञा",
-          "meaning": "देवी / देव",
+          "meaning": "goddess; divine one",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5009,7 +5010,7 @@
           "iast": "jujuṣāṇā",
           "rootOrStem": "जुष्",
           "grammarTag": "स्त्रीलिङ्ग perfect middle participle",
-          "meaning": "आनन्दपूर्वक स्वीकार करती हुई",
+          "meaning": "gladly accepting; taking pleasure in",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5018,7 +5019,7 @@
           "iast": "ghṛtācī",
           "rootOrStem": "घृत + अञ्च्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण/समस्त",
-          "meaning": "घृतमय/तेजस्वी प्रवाह वाली; पारम्परिक अर्थ विविध",
+          "meaning": "flowing with ghee-like richness; radiant (traditional interpretations vary)",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5027,7 +5028,7 @@
           "iast": "śagmām",
           "rootOrStem": "शग्म",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "कल्याणकारी, मंगलमयी",
+          "meaning": "auspicious; beneficial; bringing well-being",
           "morphology": "द्वितीया एकवचन; वाचम् का विशेषण",
           "analysisConfidence": "reviewed"
         },
@@ -5036,7 +5037,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5045,7 +5046,7 @@
           "iast": "vācam",
           "rootOrStem": "संज्ञा/अव्यय",
           "grammarTag": "विभक्त्यन्त",
-          "meaning": "सम्बन्धित अर्थ सन्दर्भानुसार",
+          "meaning": "speech; utterance",
           "morphology": "पद-विशेष के अनुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5054,7 +5055,7 @@
           "iast": "uśatī",
           "rootOrStem": "वश्/उश्",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कृदन्त",
-          "meaning": "इच्छा करती हुई, अभिलाषिणी",
+          "meaning": "desiring; wishing; eager",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5063,7 +5064,7 @@
           "iast": "śṛṇotu",
           "rootOrStem": "श्रु",
           "grammarTag": "क्रिया",
-          "meaning": "सुने",
+          "meaning": "may she hear; let her listen",
           "morphology": "लोट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -5094,7 +5095,7 @@
           "iast": "rākām",
           "rootOrStem": "राका",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "राका देवी (पूर्णिमा की अधिष्ठात्री) को",
+          "meaning": "Rākā, the goddess associated with the full moon",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5103,7 +5104,7 @@
           "iast": "aham",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "मैं / हम",
+          "meaning": "I",
           "morphology": "प्रथमपुरुष सर्वनाम",
           "analysisConfidence": "reviewed"
         },
@@ -5112,7 +5113,7 @@
           "iast": "su-havīm",
           "rootOrStem": "सु + ह्वे",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "सुन्दर/सुगमता से आह्वान की जा सकने वाली",
+          "meaning": "easy to invoke; readily callable",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5121,7 +5122,7 @@
           "iast": "su-stutī",
           "rootOrStem": "सु + स्तुति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा/क्रियाविशेषण",
-          "meaning": "उत्तम स्तुति के साथ",
+          "meaning": "with excellent praise; well praised",
           "morphology": "तृतीया एकवचन वैदिक रूप सम्भावित",
           "analysisConfidence": "provisional"
         },
@@ -5130,7 +5131,7 @@
           "iast": "huve",
           "rootOrStem": "ह्वे/हू",
           "grammarTag": "क्रिया",
-          "meaning": "आह्वान करता हूँ / करते हैं",
+          "meaning": "I invoke; I call upon",
           "morphology": "लट्/लिट्; आत्मनेपद/परस्मैपद",
           "analysisConfidence": "reviewed"
         },
@@ -5139,7 +5140,7 @@
           "iast": "śṛṇotu",
           "rootOrStem": "श्रु",
           "grammarTag": "क्रिया",
-          "meaning": "सुने",
+          "meaning": "may she hear; let her listen",
           "morphology": "लोट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5148,7 +5149,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5157,7 +5158,7 @@
           "iast": "su-bhagā",
           "rootOrStem": "सुभग",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "सौभाग्यशालिनी",
+          "meaning": "fortunate; richly blessed",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5166,7 +5167,7 @@
           "iast": "bodhatu",
           "rootOrStem": "बुध्",
           "grammarTag": "क्रिया",
-          "meaning": "समझे, ध्यान दे, जागरूक हो",
+          "meaning": "may she understand; may she take notice",
           "morphology": "लोट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5175,7 +5176,7 @@
           "iast": "tmanā",
           "rootOrStem": "त्मन्/आत्मन्",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "अपने मन से / स्वयं अपने आप",
+          "meaning": "by herself; with her own self/heart",
           "morphology": "तृतीया एकवचन वैदिक रूप",
           "analysisConfidence": "provisional"
         },
@@ -5184,7 +5185,7 @@
           "iast": "sīvyatu",
           "rootOrStem": "सिव्",
           "grammarTag": "क्रिया",
-          "meaning": "सीए, जोड़ दे",
+          "meaning": "may she sew; may she join together",
           "morphology": "लोट्, परस्मैपद, प्रथमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5193,7 +5194,7 @@
           "iast": "apaḥ",
           "rootOrStem": "अपस्",
           "grammarTag": "स्त्रीलिङ्ग/नपुंसकलिङ्ग वैदिक संज्ञा",
-          "meaning": "कार्य/कर्म/सृजनशील क्रियाएँ; यहाँ वस्त्र-सीवन रूपक का अर्थ",
+          "meaning": "works; actions; productive activities (in the sewing metaphor)",
           "morphology": "द्वितीया बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -5202,7 +5203,7 @@
           "iast": "sūcyā",
           "rootOrStem": "सूची",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "सुई से",
+          "meaning": "with a needle",
           "morphology": "तृतीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5211,7 +5212,7 @@
           "iast": "acchidyamānayā",
           "rootOrStem": "छिद्",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान कर्मवाच्य कृदन्त",
-          "meaning": "बिना टूटे/टूटने न वाली (सुई) से",
+          "meaning": "with one that does not break; unbroken",
           "morphology": "तृतीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5220,7 +5221,7 @@
           "iast": "dadātu",
           "rootOrStem": "दा/भज्/वृ/पद्",
           "grammarTag": "क्रिया",
-          "meaning": "दे / स्वीकारो / चुनता हूँ / शरण लेता हूँ",
+          "meaning": "may she give; let her bestow",
           "morphology": "लोट्/लट्/लिट्; रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5229,7 +5230,7 @@
           "iast": "vīram",
           "rootOrStem": "वीर",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "वीर पुत्र/सन्तान",
+          "meaning": "a hero; a vigorous son or child",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5238,7 +5239,7 @@
           "iast": "śata-dāyam",
           "rootOrStem": "शत + दाय",
           "grammarTag": "पुंलिङ्ग समस्त विशेषण",
-          "meaning": "सौगुना देने वाला / सौ का भाग देने वाला",
+          "meaning": "granting a hundredfold; bestowing a hundred shares",
           "morphology": "द्वितीया एकवचन; वीरम् का विशेषण",
           "analysisConfidence": "provisional"
         },
@@ -5247,7 +5248,7 @@
           "iast": "yam",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जिसे / जो",
+          "meaning": "whom; which",
           "morphology": "पुंलिङ्ग द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5256,7 +5257,7 @@
           "iast": "ukthyam",
           "rootOrStem": "उक्थ्य",
           "grammarTag": "पुंलिङ्ग विशेषण",
-          "meaning": "स्तुति के योग्य, प्रशंसनीय",
+          "meaning": "worthy of praise; fit for a hymn",
           "morphology": "द्वितीया एकवचन; वीरम् का विशेषण",
           "analysisConfidence": "reviewed"
         }
@@ -5287,7 +5288,7 @@
           "iast": "yāḥ",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "those who; which (feminine plural)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5296,7 +5297,7 @@
           "iast": "te",
           "rootOrStem": "तद्",
           "grammarTag": "सर्वनाम",
-          "meaning": "वह / उस / उससे",
+          "meaning": "to him; for him; his (interpretation depends on syntax)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5305,7 +5306,7 @@
           "iast": "rāke",
           "rootOrStem": "राका",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "हे राका देवी",
+          "meaning": "O Rākā",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5314,7 +5315,7 @@
           "iast": "su-matayaḥ",
           "rootOrStem": "सु + मति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "शुभ विचार/अनुग्रहपूर्ण मति",
+          "meaning": "good intentions; gracious thoughts",
           "morphology": "प्रथमा बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5323,7 +5324,7 @@
           "iast": "su-peśasaḥ",
           "rootOrStem": "सु + पेशस्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "सुन्दर रूप/स्वरूप वाली",
+          "meaning": "beautifully formed; fair in appearance",
           "morphology": "प्रथमा बहुवचन",
           "analysisConfidence": "provisional"
         },
@@ -5332,7 +5333,7 @@
           "iast": "yābhiḥ",
           "rootOrStem": "यद्",
           "grammarTag": "स्त्रीलिङ्ग सर्वनाम",
-          "meaning": "जिनके द्वारा",
+          "meaning": "by whom; by which",
           "morphology": "तृतीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5341,7 +5342,7 @@
           "iast": "dadāsi",
           "rootOrStem": "दा",
           "grammarTag": "क्रिया",
-          "meaning": "तुम देती हो",
+          "meaning": "you give; you bestow",
           "morphology": "लट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5350,7 +5351,7 @@
           "iast": "dāśuṣe",
           "rootOrStem": "दाशुष्/मघवत् आदि",
           "grammarTag": "चतुर्थी/पञ्चमी बहुवचन",
-          "meaning": "दाता को / सम्पन्न जनों को / से",
+          "meaning": "to the generous worshipper; to the giver",
           "morphology": "विभक्ति-रूप",
           "analysisConfidence": "reviewed"
         },
@@ -5359,7 +5360,7 @@
           "iast": "vasūni",
           "rootOrStem": "नपुंसक प्रातिपदिक",
           "grammarTag": "नपुंसकलिङ्ग",
-          "meaning": "वस्तुएँ / रूप / फल",
+          "meaning": "goods; riches; valuable things",
           "morphology": "वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5368,7 +5369,7 @@
           "iast": "tābhiḥ",
           "rootOrStem": "तद्",
           "grammarTag": "स्त्रीलिङ्ग सर्वनाम",
-          "meaning": "उनके द्वारा",
+          "meaning": "with them; by those",
           "morphology": "तृतीया बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5377,7 +5378,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5386,7 +5387,7 @@
           "iast": "adya",
           "rootOrStem": "अद्य",
           "grammarTag": "अव्यय",
-          "meaning": "आज",
+          "meaning": "today; now",
           "morphology": "अविकारी",
           "analysisConfidence": "reviewed"
         },
@@ -5395,7 +5396,7 @@
           "iast": "su-manāḥ",
           "rootOrStem": "सु + मनस्",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "हे शुभमनस्का / हे प्रसन्नचित्ते",
+          "meaning": "O gracious-minded one; O kindly disposed goddess",
           "morphology": "सम्बोधन एकवचन (राके के साथ)",
           "analysisConfidence": "reviewed"
         },
@@ -5404,7 +5405,7 @@
           "iast": "upa-ā-gahi",
           "rootOrStem": "उप + आ + गम्",
           "grammarTag": "क्रिया",
-          "meaning": "हमारे पास आओ / समीप पधारो",
+          "meaning": "come hither; approach us",
           "morphology": "लुङ्/आगमयुक्त वैदिक imperative 2sg",
           "analysisConfidence": "provisional"
         },
@@ -5413,7 +5414,7 @@
           "iast": "sahasra-poṣam",
           "rootOrStem": "सहस्र + पोष",
           "grammarTag": "पुंलिङ्ग/नपुंसकलिङ्ग समस्त संज्ञा",
-          "meaning": "हजारगुना पोषण/समृद्धि",
+          "meaning": "thousandfold nourishment; abundant prosperity",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5422,7 +5423,7 @@
           "iast": "su-bhage",
           "rootOrStem": "सु + भग",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "हे सौभाग्यशालिनि",
+          "meaning": "O fortunate one",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5431,7 +5432,7 @@
           "iast": "rarāṇā",
           "rootOrStem": "रम्",
           "grammarTag": "स्त्रीलिङ्ग वर्तमान आत्मनेपद कृदन्त",
-          "meaning": "आनन्दित होती हुई, प्रसन्न होती हुई",
+          "meaning": "rejoicing; delighting",
           "morphology": "प्रथमा एकवचन वैदिक रूप",
           "analysisConfidence": "provisional"
         }
@@ -5462,7 +5463,7 @@
           "iast": "sinīvāli",
           "rootOrStem": "सिनीवाली",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "हे सिनीवाली देवी",
+          "meaning": "O Sinīvālī (the lunar goddess)",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5471,7 +5472,7 @@
           "iast": "pṛthu-stuke",
           "rootOrStem": "पृथु + स्तुका",
           "grammarTag": "स्त्रीलिङ्ग विशेषण/देवतानाम",
-          "meaning": "हे विशाल चोटी/केश-गुच्छ वाली; वैदिक विशेषण",
+          "meaning": "broad-crested; having a full or ample topknot (Vedic epithet; interpretation uncertain)",
           "morphology": "सम्बोधन एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5480,7 +5481,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5489,7 +5490,7 @@
           "iast": "devānām",
           "rootOrStem": "देव",
           "grammarTag": "पुंलिङ्ग संज्ञा",
-          "meaning": "देवता",
+          "meaning": "of the gods",
           "morphology": "प्रथमा/तृतीया/सप्तमी/चतुर्थी/षष्ठी बहु.",
           "analysisConfidence": "reviewed"
         },
@@ -5498,7 +5499,7 @@
           "iast": "asi",
           "rootOrStem": "अस्",
           "grammarTag": "क्रिया",
-          "meaning": "हो",
+          "meaning": "you are",
           "morphology": "लट्, परस्मैपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5507,7 +5508,7 @@
           "iast": "svasā",
           "rootOrStem": "स्वसृ",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "बहन",
+          "meaning": "sister",
           "morphology": "प्रथमा एकवचन वैदिक रूप",
           "analysisConfidence": "reviewed"
         },
@@ -5516,7 +5517,7 @@
           "iast": "juṣasva",
           "rootOrStem": "जुष्",
           "grammarTag": "क्रिया",
-          "meaning": "स्वीकार करो / प्रसन्न होओ",
+          "meaning": "accept; be pleased with",
           "morphology": "लोट्, आत्मनेपद, मध्यमपुरुष एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5525,7 +5526,7 @@
           "iast": "havyam",
           "rootOrStem": "हव्य",
           "grammarTag": "नपुंसकलिङ्ग संज्ञा",
-          "meaning": "आहुति, अर्पण",
+          "meaning": "offering; oblation",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5534,7 +5535,7 @@
           "iast": "ā-hutam",
           "rootOrStem": "आ + हु",
           "grammarTag": "नपुंसकलिङ्ग भूतकर्मवाच्य कृदन्त",
-          "meaning": "अर्पित/आहुत किया हुआ",
+          "meaning": "offered; poured into the fire",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5543,7 +5544,7 @@
           "iast": "prajām",
           "rootOrStem": "प्रजा",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "सन्तान, वंश",
+          "meaning": "offspring; progeny; descendants",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5552,7 +5553,7 @@
           "iast": "devi",
           "rootOrStem": "देव",
           "grammarTag": "स्त्री/पुंलिङ्ग संज्ञा",
-          "meaning": "देवी / देव",
+          "meaning": "O goddess",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5561,7 +5562,7 @@
           "iast": "didiḍḍhi",
           "rootOrStem": "दा/दिध् (वैदिक)",
           "grammarTag": "क्रिया-रूप",
-          "meaning": "हमें प्रदान करो / वृद्धि दो",
+          "meaning": "grant us; bestow; increase (Vedic imperative; form uncertain)",
           "morphology": "वैदिक लोट्, मध्यमपुरुष एकवचन; धातु-निर्णय अपेक्षित",
           "analysisConfidence": "needs_review"
         },
@@ -5570,7 +5571,7 @@
           "iast": "naḥ",
           "rootOrStem": "अस्मद्",
           "grammarTag": "सर्वनाम · चतुर्थी बहुवचन",
-          "meaning": "हमारे लिए / हमें",
+          "meaning": "for us; to us",
           "morphology": "वैदिक enclitic दत्तिव बहुवचन",
           "analysisConfidence": "reviewed"
         }
@@ -5602,7 +5603,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5611,7 +5612,7 @@
           "iast": "su-bāhuḥ",
           "rootOrStem": "सु + बाहु",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "सुन्दर/बलिष्ठ भुजाओं वाली",
+          "meaning": "beautiful-armed; strong-armed",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5620,7 +5621,7 @@
           "iast": "su-aṅguriḥ",
           "rootOrStem": "सु + अङ्गुलि",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "सुन्दर अंगुलियों वाली",
+          "meaning": "having beautiful fingers",
           "morphology": "प्रथमा एकवचन; वैदिक रूप",
           "analysisConfidence": "provisional"
         },
@@ -5629,7 +5630,7 @@
           "iast": "su-sūmā",
           "rootOrStem": "सु + सू",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "सुखपूर्वक/अच्छी तरह जन्म देने वाली; व्युत्पत्ति provisional",
+          "meaning": "giving good or easy birth; precise derivation uncertain",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5638,7 +5639,7 @@
           "iast": "bahu-sūvarī",
           "rootOrStem": "बहु + सू",
           "grammarTag": "स्त्रीलिङ्ग विशेषण",
-          "meaning": "बहुत सन्तान उत्पन्न करने वाली",
+          "meaning": "bearing many children; richly fertile (Vedic epithet)",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5647,7 +5648,7 @@
           "iast": "tasyai",
           "rootOrStem": "तद्",
           "grammarTag": "स्त्रीलिङ्ग सर्वनाम",
-          "meaning": "उसके लिए / उस देवी को",
+          "meaning": "to her; for that goddess",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5656,7 +5657,7 @@
           "iast": "viś-patnyai",
           "rootOrStem": "विश् + पत्नी",
           "grammarTag": "स्त्रीलिङ्ग समस्त संज्ञा",
-          "meaning": "जनसमुदाय/कुल की स्वामिनी के लिए",
+          "meaning": "to the lady or mistress of the people/clan",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5665,7 +5666,7 @@
           "iast": "haviḥ",
           "rootOrStem": "ऋतु/यज्ञ-संज्ञा",
           "grammarTag": "पुं/नपुंसक संज्ञा",
-          "meaning": "वसन्त / ग्रीष्म / शरद् / घृत / ईंधन / हवि",
+          "meaning": "oblation; offering; sacrificial food",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5674,7 +5675,7 @@
           "iast": "sinīvālyai",
           "rootOrStem": "सिनीवाली",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "सिनीवाली देवी के लिए",
+          "meaning": "to Sinīvālī",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5683,7 +5684,7 @@
           "iast": "juhotana",
           "rootOrStem": "हु",
           "grammarTag": "क्रिया",
-          "meaning": "तुम सब आहुति दो / अर्पित करो",
+          "meaning": "offer; pour as an oblation (second-person plural imperative)",
           "morphology": "लोट्, परस्मैपद, मध्यमपुरुष बहुवचन",
           "analysisConfidence": "reviewed"
         }
@@ -5714,7 +5715,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5723,7 +5724,7 @@
           "iast": "guṅgūḥ",
           "rootOrStem": "गुङ्गू",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "गुङ्गू देवी/वैदिक देवतारूप; व्युत्पत्ति अस्पष्ट",
+          "meaning": "Guṅgū (Vedic goddess-name; derivation and identity uncertain)",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5732,7 +5733,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5741,7 +5742,7 @@
           "iast": "sinīvālī",
           "rootOrStem": "सिनीवाली",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "सिनीवाली देवी",
+          "meaning": "Sinīvālī, the lunar goddess",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5750,7 +5751,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5759,7 +5760,7 @@
           "iast": "rākā",
           "rootOrStem": "राका",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "राका, पूर्णिमा की देवी",
+          "meaning": "Rākā, the full-moon goddess",
           "morphology": "प्रथमा एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5768,7 +5769,7 @@
           "iast": "yā",
           "rootOrStem": "यद्",
           "grammarTag": "सम्बन्धवाचक सर्वनाम",
-          "meaning": "जो / जिसका / जिसमें",
+          "meaning": "who; which (feminine relative pronoun)",
           "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5777,7 +5778,7 @@
           "iast": "sarasvatī",
           "rootOrStem": "सरस्वती",
           "grammarTag": "स्त्रीलिङ्ग · प्रथमा/सम्बोधन/द्वितीया एकवचन",
-          "meaning": "सरस्वती",
+          "meaning": "Sarasvatī",
           "morphology": "प्रथमा/द्वितीया/सम्बोधन एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5786,7 +5787,7 @@
           "iast": "indrāṇīm",
           "rootOrStem": "इन्द्र",
           "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
-          "meaning": "इन्द्र",
+          "meaning": "Indrāṇī, the consort of Indra",
           "morphology": "विभक्ति रूपानुसार",
           "analysisConfidence": "reviewed"
         },
@@ -5795,7 +5796,7 @@
           "iast": "ahve",
           "rootOrStem": "ह्वा",
           "grammarTag": "क्रिया",
-          "meaning": "मैं आह्वान करता हूँ / पुकारता हूँ",
+          "meaning": "I invoke; I call upon",
           "morphology": "लट्/लुङ् वैदिक आत्मनेपद, उत्तमपुरुष एकवचन",
           "analysisConfidence": "provisional"
         },
@@ -5804,7 +5805,7 @@
           "iast": "ūtaye",
           "rootOrStem": "ऊति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "सहायता, संरक्षण के लिए",
+          "meaning": "for help; for protection",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5813,7 +5814,7 @@
           "iast": "varuṇānīm",
           "rootOrStem": "वरुणानी",
           "grammarTag": "स्त्रीलिङ्ग देवतानाम",
-          "meaning": "वरुणानी देवी को",
+          "meaning": "Varuṇānī, the consort of Varuṇa",
           "morphology": "द्वितीया एकवचन",
           "analysisConfidence": "reviewed"
         },
@@ -5822,7 +5823,7 @@
           "iast": "svastaye",
           "rootOrStem": "स्वस्ति",
           "grammarTag": "स्त्रीलिङ्ग संज्ञा",
-          "meaning": "कल्याण/मंगल के लिए",
+          "meaning": "for well-being; for blessing and good fortune",
           "morphology": "चतुर्थी एकवचन",
           "analysisConfidence": "reviewed"
         }
@@ -5854,5 +5855,6 @@
       "needsReviewEntries": 25
     },
     "notation": "`padaccheda` records lexical separation for study. Where a published Padapāṭha represents vowel sandhi with an internal marker (for example पूषाऽइव), the JSON may display the underlying lexical units separately. Word objects carry stem, category, morphology, contextual meaning and confidence. `reviewed` means the initial lexical/morphological identification is reasonably secure, not that the item has undergone specialist critical review. Supplied source readings, including अपमु (RV 7.95.6), remain unchanged."
-  }
+  },
+  "wordMeaningLanguage": "English"
 }
