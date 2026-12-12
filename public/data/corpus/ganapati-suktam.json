@@ -5,7 +5,7 @@
   "category": "Vedic Hymn Compilation",
   "vedaTradition": "Ṛgveda",
   "subTitle": "12 mantras across three source units",
-  "description": "A recitation compilation combining Ṛgveda 8.81 (Indra), 2.23.1 (Brahmaṇaspati) and 10.112.9–10 (Indra). The supplied file repeats the mantras in an unaccented recitation block; that duplicate is not counted as a second set of verses.",
+  "description": "A recitation compilation combining Ṛgveda 8.81 (Indra), 2.23.1 (Brahmaṇaspati) and 10.112.9–10 (Indra). The supplied file repeats the mantras in an unaccented recitation block; that duplicate is not counted as a second set of verses. Sanskrit Padaccheda, prose-order Anvaya and word-level grammar notes have been added; uncertain Vedic and source-variant forms are flagged.",
   "hasVedicAccents": true,
   "shanti": "श्रीगुरुभ्यो नमः । हरिः ॐ ।\nॐ स॒ह ना॑ववतु । स॒ह नौ॑ भुनक्तु । स॒ह वी॒र्यं॑ करवावहै ।\nते॒ज॒स्विना॒वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ॥\n\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
   "openingPrayer": "श्रीगुरुभ्यो नमः । हरिः ॐ ।\nॐ स॒ह ना॑ववतु । स॒ह नौ॑ भुनक्तु । स॒ह वी॒र्यं॑ करवावहै ।\nते॒ज॒स्विना॒वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ॥\n\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
@@ -82,15 +82,119 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "आ तू न॑ इन्द्र क्षु॒मन्तं᳚ चि॒त्रं ग्रा॒भं सं गृ॑भाय ।\nम॒हा॒ह॒स्ती दक्षि॑णेन ॥ ८.०८१.०१",
       "iast": "ā tū na indra kṣumantaṃ citraṃ grābhaṃ saṃ gṛbhāya | mahāhastī dakṣiṇena",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "आ । तु । नः । इन्द्र । क्षुमन्तम् । चित्रम् । ग्राभम् । सम् । गृभाय । महाहस्ती । दक्षिणेन ॥",
+      "anvaya": "हे इन्द्र, आ तु नः क्षुमन्तम् चित्रम् ग्राभम् दक्षिणेन महाहस्ती सम् गृभाय।",
       "anvayartha": "O Indra, mighty-handed, seize for us with your right hand the bright, abundant prize, rich in sustenance.",
       "translation": "O mighty-handed Indra, take up for us with your right hand a splendid and nourishing bounty.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The words kṣumantam and grābham have a compact Vedic sense; the translation retains the ideas of nourishment, wealth and a prize or gain without narrowing them to a single object.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "आ तू न इन्द्र क्षुमन्तं चित्रं ग्राभं सं गृभाय ।\nमहाहस्ती दक्षिणेन ॥ ८.०८१.०१"
+      "words": [
+        {
+          "word": "आ",
+          "iast": "ā",
+          "rootOrStem": "आ",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तु",
+          "iast": "tu",
+          "rootOrStem": "तु",
+          "grammarTag": "निपात",
+          "meaning": "तो / अब / निश्चय ही; बल देने वाला निपात",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम · चतुर्थी/षष्ठी बहुवचन",
+          "meaning": "हमें / हमारा",
+          "morphology": "enclitic genitive or dative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "इन्द्र",
+          "iast": "indra",
+          "rootOrStem": "इन्द्र",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
+          "meaning": "इन्द्र",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "क्षुमन्तम्",
+          "iast": "kṣumantam",
+          "rootOrStem": "क्षुमत्",
+          "grammarTag": "विशेषण · पुंलिङ्ग द्वितीया एकवचन",
+          "meaning": "क्षुम् से युक्त; सायण के अनुसार शब्दयुक्त / स्तुत्य; अर्थ विवादित",
+          "morphology": "मतुप्-प्रत्ययान्त विशेषण, द्वितीया एकवचन",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "चित्रम्",
+          "iast": "citram",
+          "rootOrStem": "चित्र",
+          "grammarTag": "विशेषण · द्वितीया एकवचन",
+          "meaning": "विविध / अद्भुत",
+          "morphology": "नपुंसक/पुं द्वितीया एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ग्राभम्",
+          "iast": "grābham",
+          "rootOrStem": "ग्राभ",
+          "grammarTag": "पुंलिङ्ग संज्ञा · द्वितीया एकवचन",
+          "meaning": "ग्रहण योग्य वस्तु; सायण इसे वज्र से सम्बद्ध करते हैं",
+          "morphology": "द्वितीया एकवचन; वैदिक शब्दार्थ परम्परा-सापेक्ष",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सम्",
+          "iast": "sam",
+          "rootOrStem": "सम्",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "साथ / एकत्र / पूर्ण रूप से; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "गृभाय",
+          "iast": "gṛbhāya",
+          "rootOrStem": "ग्रभ्/ग्रह्",
+          "grammarTag": "क्रिया · लोट् वैदिक",
+          "meaning": "पकड़ो / ग्रहण करो",
+          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "महाहस्ती",
+          "iast": "mahāhastī",
+          "rootOrStem": "महाहस्तिन्",
+          "grammarTag": "पुंलिङ्ग विशेषण/संज्ञा · प्रथमा एकवचन",
+          "meaning": "महान् हाथ वाला / महाबली-हस्तयुक्त; यहाँ इन्द्र का विशेषण",
+          "morphology": "प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "दक्षिणेन",
+          "iast": "dakṣiṇena",
+          "rootOrStem": "दक्षिण",
+          "grammarTag": "विशेषण · तृतीया एकवचन",
+          "meaning": "दाहिने हाथ से / दाहिने पक्ष से",
+          "morphology": "पुंलिङ्ग तृतीया एकवचन; सन्दर्भ में दाहिना हाथ",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "plainRecitation": "आ तू न इन्द्र क्षुमन्तं चित्रं ग्राभं सं गृभाय ।\nमहाहस्ती दक्षिणेन ॥ ८.०८१.०१",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv8-81-2",
@@ -100,15 +204,92 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "वि॒द्मा हि त्वा᳚ तुविकू॒र्मिं तु॒विदे᳚ष्णं तु॒वीम॑घम् ।\nतु॒वि॒मा॒त्रमवो᳚भिः ॥ ८.०८१.०२",
       "iast": "vidmā hi tvā tuvikūrmiṃ tuvideṣṇaṃ tuvīmagham | tuvimātramavobhiḥ",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "विद्मा । हि । त्वा । तुवि-कूर्मिम् । तुवि-देष्णम् । तुवी-मघम् । तुवि-मात्रम् । अवोभिः ॥",
+      "anvaya": "हि विद्म त्वा तुविकूर्मिम् तुविदेष्णम् तुवीमघम् तुविमात्रम् अवोभिः।",
       "anvayartha": "We indeed know you as mighty in action, mighty in giving, rich in gifts and abundant in protective aid.",
       "translation": "We know your power, Indra: you act mightily, give generously, possess great riches and offer help on a grand scale.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The repeated tuvi- compounds intensify greatness and abundance; their exact nuances overlap.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "विद्मा हि त्वा तुविकूर्मिं तुविदेष्णं तुवीमघम् ।\nतुविमात्रमवोभिः ॥ ८.०८१.०२"
+      "words": [
+        {
+          "word": "विद्मा",
+          "iast": "vidmā",
+          "rootOrStem": "विद्",
+          "grammarTag": "क्रिया · लट् वैदिक रूप",
+          "meaning": "हम जानते हैं",
+          "morphology": "लट्, उत्तमपुरुष बहुवचन; वैदिक रूप",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "हि",
+          "iast": "hi",
+          "rootOrStem": "हि",
+          "grammarTag": "निपात",
+          "meaning": "निश्चय ही / क्योंकि / वास्तव में",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "त्वा",
+          "iast": "tvā",
+          "rootOrStem": "युष्मद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "तुम / तुम्हें / तुम्हारा",
+          "morphology": "सर्वनाम के विभक्तिरूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तुवि-कूर्मिम्",
+          "iast": "tuvi-kūrmim",
+          "rootOrStem": "समास: तुवि + कूर्मिम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तुवि-देष्णम्",
+          "iast": "tuvi-deṣṇam",
+          "rootOrStem": "समास: तुवि + देष्णम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तुवी-मघम्",
+          "iast": "tuvī-magham",
+          "rootOrStem": "समास: तुवी + मघम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तुवि-मात्रम्",
+          "iast": "tuvi-mātram",
+          "rootOrStem": "समास: तुवि + मात्रम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अवोभिः",
+          "iast": "avobhiḥ",
+          "rootOrStem": "अवस्",
+          "grammarTag": "नपुंसकलिङ्ग संज्ञा · तृतीया बहुवचन",
+          "meaning": "सहायताओं / रक्षाओं से",
+          "morphology": "वैदिक तृतीया बहुवचन",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "plainRecitation": "विद्मा हि त्वा तुविकूर्मिं तुविदेष्णं तुवीमघम् ।\nतुविमात्रमवोभिः ॥ ८.०८१.०२",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv8-81-3",
@@ -118,15 +299,128 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "न॒हि त्वा᳚ शूर दे॒वा न मर्ता᳚सो॒ दित्स᳚न्तम् ।\nभी॒मं न गां वा॒रय᳚न्ते ॥ ८.०८१.०३",
       "iast": "nahi tvā śūra devā na martāso ditsantam | bhīmaṃ na gāṃ vārayante",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "न । हि । त्वा । शूर । देवाः । न । मर्तासः । दित्सन्तम् । भीमम् । न । गाम् । वारयन्ते ॥",
+      "anvaya": "हे शूर, त्वा दित्सन्तम् देवाः न, मर्तासः न, भीमम् गाम् इव वारयन्ते।",
       "anvayartha": "Hero, when you wish to give, neither the gods nor mortals restrain you, any more than they can hold back a formidable bull.",
       "translation": "No god or mortal, O hero, can prevent your generosity when you are ready to give; you are as irresistible as a fearsome bull.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। Ditsantam means “wishing or being ready to give”; the bull comparison conveys force that cannot be checked.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "नहि त्वा शूर देवा न मर्तासो दित्सन्तम् ।\nभीमं न गां वारयन्ते ॥ ८.०८१.०३"
+      "words": [
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "न",
+          "grammarTag": "निषेध-अव्यय",
+          "meaning": "न / नहीं",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "हि",
+          "iast": "hi",
+          "rootOrStem": "हि",
+          "grammarTag": "निपात",
+          "meaning": "निश्चय ही / क्योंकि / वास्तव में",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "त्वा",
+          "iast": "tvā",
+          "rootOrStem": "युष्मद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "तुम / तुम्हें / तुम्हारा",
+          "morphology": "सर्वनाम के विभक्तिरूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "शूर",
+          "iast": "śūra",
+          "rootOrStem": "शूर",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
+          "meaning": "हे वीर",
+          "morphology": "सम्बोधन एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "देवता",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "न",
+          "grammarTag": "निषेध-अव्यय",
+          "meaning": "न / नहीं",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मर्तासः",
+          "iast": "martāsaḥ",
+          "rootOrStem": "मर्त",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "मनुष्य / मर्त्य लोग",
+          "morphology": "वैदिक प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "दित्सन्तम्",
+          "iast": "ditsantam",
+          "rootOrStem": "दा (दित्स्, desiderative)",
+          "grammarTag": "शतृ कृदन्त · द्वितीया एकवचन",
+          "meaning": "देना चाहने वाले को",
+          "morphology": "पुंलिङ्ग द्वितीया एकवचन, desiderative participle",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भीमम्",
+          "iast": "bhīmam",
+          "rootOrStem": "भीम",
+          "grammarTag": "विशेषण · पुंलिङ्ग द्वितीया एकवचन",
+          "meaning": "भयङ्कर / प्रचण्ड",
+          "morphology": "द्वितीया एकवचन; यहाँ इन्द्र का विशेषण/संज्ञा-सापेक्ष",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "न",
+          "grammarTag": "निषेध-अव्यय",
+          "meaning": "न / नहीं",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "गाम्",
+          "iast": "gām",
+          "rootOrStem": "गो",
+          "grammarTag": "स्त्रीलिङ्ग संज्ञा · द्वितीया एकवचन",
+          "meaning": "गाय",
+          "morphology": "द्वितीया एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वारयन्ते",
+          "iast": "vārayante",
+          "rootOrStem": "वृ (णिच्)",
+          "grammarTag": "क्रिया · लट्",
+          "meaning": "रोकते हैं",
+          "morphology": "लट्, आत्मनेपद, प्र.पु.बहुवचन",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "plainRecitation": "नहि त्वा शूर देवा न मर्तासो दित्सन्तम् ।\nभीमं न गां वारयन्ते ॥ ८.०८१.०३",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv8-81-4",
@@ -136,15 +430,119 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "एतो॒ न्विन्द्रं॒ स्तवा॒मेशा᳚नं॒ वस्वः॑ स्व॒राज᳚म् ।\nन राध॑सा मर्धिषन्नः ॥ ८.०८१.०४",
       "iast": "eto nvindraṃ stavāmeśānaṃ vasvaḥ svarājam | na rādhasā mardhiṣannaḥ",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "एतः । नु । इन्द्रम् । स्तवाम । ईशानम् । वस्वः । स्व-राजम् । न । राधसा । मर्धिषत् । नः ॥",
+      "anvaya": "एतः नु वयम् ईशानम् वस्वः स्वराजम् इन्द्रम् स्तवाम; राधसा नः न मर्धिषत्।",
       "anvayartha": "Come, let us now praise Indra, the lord of wealth and self-ruling king; may he not diminish or fail us in his bounty.",
       "translation": "Come, let us celebrate Indra, sovereign lord of riches. May his generosity never be withheld from us.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The final pāda is difficult; the translation follows the prayer that Indra should not injure or disappoint the worshippers through withholding bounty.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "एतो न्विन्द्रं स्तवामेशानं वस्वः स्वराजम् ।\nन राधसा मर्धिषन्नः ॥ ८.०८१.०४"
+      "words": [
+        {
+          "word": "एतः",
+          "iast": "etaḥ",
+          "rootOrStem": "इदम्/एतद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "यह / इस / यहाँ",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नु",
+          "iast": "nu",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इन्द्रम्",
+          "iast": "indram",
+          "rootOrStem": "इन्द्र",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
+          "meaning": "इन्द्र",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "स्तवाम",
+          "iast": "stavāma",
+          "rootOrStem": "स्तु",
+          "grammarTag": "क्रिया · वैदिक",
+          "meaning": "हम स्तुति करें / करते हैं",
+          "morphology": "विधिलिङ्/लट् वैदिक प्रयोग",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ईशानम्",
+          "iast": "īśānam",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वस्वः",
+          "iast": "vasvaḥ",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "स्व-राजम्",
+          "iast": "sva-rājam",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "न",
+          "grammarTag": "निषेध-अव्यय",
+          "meaning": "न / नहीं",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "राधसा",
+          "iast": "rādhasā",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मर्धिषत्",
+          "iast": "mardhiṣat",
+          "rootOrStem": "धातु-रूप",
+          "grammarTag": "क्रिया",
+          "meaning": "लाओ / पकड़ो / छुओ / अर्जित करो / करो / जानो / बाँटो / बढ़ो / रोकते हैं",
+          "morphology": "लोट्/लट्/लङ् रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम · चतुर्थी/षष्ठी बहुवचन",
+          "meaning": "हमें / हमारा",
+          "morphology": "enclitic genitive or dative plural",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "plainRecitation": "एतो न्विन्द्रं स्तवामेशानं वस्वः स्वराजम् ।\nन राधसा मर्धिषन्नः ॥ ८.०८१.०४",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv8-81-5",
@@ -154,15 +552,111 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "प्रस्तो᳚ष॒दुप॑ गासिष॒च्छ्रव॒त्साम॑ गी॒यमा᳚नम् ।\nअ॒भि राध॑सा जुगुरत् ॥ ८.०८१.०५",
       "iast": "prastoṣadupa gāsiṣacchravatsāma gīyamānam | abhi rādhasā jugurat",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "प्र । स्तोषत् । उप । गासिषत् । श्रवत् । साम । गीयमानम् । अभि । राधसा । जुगुरत् ॥",
+      "anvaya": "प्रस्तोता उप गासिषत्; गीयमानम् साम श्रवत्; [इन्द्रः] राधसा अभि जुगुरत्।",
       "anvayartha": "Let the prelude be sounded and the following chant be sung; may he hear the Sāman as it is being sung and respond with his bounty.",
       "translation": "Let the opening strains and the succeeding chant rise in song. May Indra hear the Sāman and answer us with abundant gifts.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The stanza refers to the musical and liturgical sequence of a Sāman chant; the precise verbal forms in the first pāda are compressed Vedic constructions.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "प्रस्तोषदुप गासिषच्छ्रवत्साम गीयमानम् ।\nअभि राधसा जुगुरत् ॥ ८.०८१.०५"
+      "words": [
+        {
+          "word": "प्र",
+          "iast": "pra",
+          "rootOrStem": "प्र",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "आगे / बाहर / प्रमुखता से; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "स्तोषत्",
+          "iast": "stoṣat",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "लङ्/लुङ् प्र.पु.एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "past/aorist third singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "उप",
+          "iast": "upa",
+          "rootOrStem": "उप",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "निकट / समीप; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "गासिषत्",
+          "iast": "gāsiṣat",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "लङ्/लुङ् प्र.पु.एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "past/aorist third singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "श्रवत्",
+          "iast": "śravat",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "लङ्/लुङ् प्र.पु.एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "past/aorist third singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "साम",
+          "iast": "sāma",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "गीयमानम्",
+          "iast": "gīyamānam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अभि",
+          "iast": "abhi",
+          "rootOrStem": "अभि",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "की ओर / सामने / अभिमुख; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "राधसा",
+          "iast": "rādhasā",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जुगुरत्",
+          "iast": "jugurat",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "लङ्/लुङ् प्र.पु.एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "past/aorist third singular",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "plainRecitation": "प्रस्तोषदुप गासिषच्छ्रवत्साम गीयमानम् ।\nअभि राधसा जुगुरत् ॥ ८.०८१.०५",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: साम. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv8-81-6",
@@ -172,15 +666,137 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "आ नो᳚ भर॒ दक्षि॑णेना॒भि स॒व्येन॒ प्र मृ॑श ।\nइन्द्र॒ मा नो॒ वसो॒र्निर्भा᳚क् ॥ ८.०८१.०६",
       "iast": "ā no bhara dakṣiṇenābhi savyena pra mṛśa | indra mā no vasornirbhāk",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "आ । नः । भर । दक्षिणेन । अभि । सव्येन । प्र । मृश । इन्द्र । मा । नः । वसोः । निर्-भाक् ॥",
+      "anvaya": "हे इन्द्र, दक्षिणेन नः आ भर, सव्येन अभि प्र मृश; मा नः वसोः निर्भाक् [कृथाः]।",
       "anvayartha": "Bring wealth to us with your right hand; reach out to us with your left. Indra, do not cut us off from our share of riches.",
       "translation": "With your right hand bring us our reward, and with your left touch us with favour. Do not deprive us of our portion, O Indra.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The final compound is interpreted as a prayer not to be excluded from wealth or one’s rightful share.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "आ नो भर दक्षिणेनाभि सव्येन प्र मृश ।\nइन्द्र मा नो वसोर्निर्भाक् ॥ ८.०८१.०६"
+      "words": [
+        {
+          "word": "आ",
+          "iast": "ā",
+          "rootOrStem": "आ",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम · चतुर्थी/षष्ठी बहुवचन",
+          "meaning": "हमें / हमारा",
+          "morphology": "enclitic genitive or dative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "भर",
+          "iast": "bhara",
+          "rootOrStem": "भृ",
+          "grammarTag": "क्रिया · लोट्",
+          "meaning": "ले आओ / प्रदान करो",
+          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "दक्षिणेन",
+          "iast": "dakṣiṇena",
+          "rootOrStem": "दक्षिण",
+          "grammarTag": "विशेषण · तृतीया एकवचन",
+          "meaning": "दाहिने हाथ से / दाहिने पक्ष से",
+          "morphology": "पुंलिङ्ग तृतीया एकवचन; सन्दर्भ में दाहिना हाथ",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अभि",
+          "iast": "abhi",
+          "rootOrStem": "अभि",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "की ओर / सामने / अभिमुख; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सव्येन",
+          "iast": "savyena",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "प्र",
+          "iast": "pra",
+          "rootOrStem": "प्र",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "आगे / बाहर / प्रमुखता से; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मृश",
+          "iast": "mṛśa",
+          "rootOrStem": "मृश्",
+          "grammarTag": "क्रिया · लोट्",
+          "meaning": "स्पर्श करो / ध्यान दो",
+          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इन्द्र",
+          "iast": "indra",
+          "rootOrStem": "इन्द्र",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
+          "meaning": "इन्द्र",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मा",
+          "iast": "mā",
+          "rootOrStem": "मा",
+          "grammarTag": "निषेध-अव्यय",
+          "meaning": "मत / नहीं; कुछ वैदिक/काव्य सन्दर्भों में सर्वनाम का रूप भी हो सकता है",
+          "morphology": "अविकारी; सन्दर्भानुसार भेद आवश्यक",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम · चतुर्थी/षष्ठी बहुवचन",
+          "meaning": "हमें / हमारा",
+          "morphology": "enclitic genitive or dative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "वसोः",
+          "iast": "vasoḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "निर्-भाक्",
+          "iast": "nir-bhāk",
+          "rootOrStem": "समास: निर् + भाक्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "plainRecitation": "आ नो भर दक्षिणेनाभि सव्येन प्र मृश ।\nइन्द्र मा नो वसोर्निर्भाक् ॥ ८.०८१.०६",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv8-81-7",
@@ -190,15 +806,102 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "उप॑ क्रम॒स्वा भ॑र धृष॒ता धृ॑ष्णो॒ जना᳚नाम् ।\nअदा᳚शूष्टरस्य॒ वेदः॑ ॥ ८.०८१.०७",
       "iast": "upa kramasvā bhara dhṛṣatā dhṛṣṇo janānām | adāśūṣṭarasya vedaḥ",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "उप । क्रमस्व । आ । भर । धृषता । धृष्णो । जनानाम् । अ-दाशूः-तरस्य । वेदः ॥",
+      "anvaya": "हे धृष्णो, धृषता उप क्रमस्व; जनानाम् अदाशूः-तरस्य वेदः आ भर।",
       "anvayartha": "Approach and bring boldly, O bold one, the wealth of the person who gives least among the people.",
       "translation": "Come forward fearlessly, Indra, and bring us the riches of the most ungenerous among men.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। Adāśūṣṭara is a rare comparative expression for one who is especially unwilling to give; vedaḥ here is understood as property or wealth.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "उप क्रमस्वा भर धृषता धृष्णो जनानाम् ।\nअदाशूष्टरस्य वेदः ॥ ८.०८१.०७"
+      "words": [
+        {
+          "word": "उप",
+          "iast": "upa",
+          "rootOrStem": "उप",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "निकट / समीप; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "क्रमस्व",
+          "iast": "kramasva",
+          "rootOrStem": "क्रम्",
+          "grammarTag": "क्रिया · लोट्",
+          "meaning": "आगे बढ़ो",
+          "morphology": "लोट्, आत्मनेपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आ",
+          "iast": "ā",
+          "rootOrStem": "आ",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भर",
+          "iast": "bhara",
+          "rootOrStem": "भृ",
+          "grammarTag": "क्रिया · लोट्",
+          "meaning": "ले आओ / प्रदान करो",
+          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "धृषता",
+          "iast": "dhṛṣatā",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "धृष्णो",
+          "iast": "dhṛṣṇo",
+          "rootOrStem": "धृष्णु",
+          "grammarTag": "विशेषण · सम्बोधन एकवचन",
+          "meaning": "हे निर्भीक / साहसी",
+          "morphology": "सम्बोधन एकवचन",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "जनानाम्",
+          "iast": "janānām",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "षष्ठी बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "genitive plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अ-दाशूः-तरस्य",
+          "iast": "a-dāśūḥ-tarasya",
+          "rootOrStem": "समास: अ + दाशूः + तरस्य",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "वेदः",
+          "iast": "vedaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "plainRecitation": "उप क्रमस्वा भर धृषता धृष्णो जनानाम् ।\nअदाशूष्टरस्य वेदः ॥ ८.०८१.०७",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: धृषता. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv8-81-8",
@@ -208,15 +911,137 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "इन्द्र॒ य उ॒ नु ते॒ अस्ति॒ वाजो॒ विप्रे᳚भिः॒ सनि॑त्वः ।\nअ॒स्माभिः॒ सु तं स॑नुहि ॥ ८.०८१.०८",
       "iast": "indra ya u nu te asti vājo viprebhiḥ sanitvaḥ | asmābhiḥ su taṃ sanuhi",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "इन्द्र । यः । उ । नु । ते । अस्ति । वाजः । विप्रेभिः । सनित्वः । अस्माभिः । सु । तम् । सनुहि ॥",
+      "anvaya": "हे इन्द्र, यः ते विप्रेभिः सनित्वः वाजः अस्ति, तम् अस्माभिः सु सनुहि।",
       "anvayartha": "Indra, whatever prize or strength you have that is to be won with the inspired singers, win that for us as well.",
       "translation": "Indra, whatever victory or valuable gain is yours to bestow upon the inspired poets, secure it for us too.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। Vāja can denote strength, prize, wealth or the reward of a contest; sanitvaḥ conveys winning or acquisition.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "इन्द्र य उ नु ते अस्ति वाजो विप्रेभिः सनित्वः ।\nअस्माभिः सु तं सनुहि ॥ ८.०८१.०८"
+      "words": [
+        {
+          "word": "इन्द्र",
+          "iast": "indra",
+          "rootOrStem": "इन्द्र",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
+          "meaning": "इन्द्र",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "उ",
+          "iast": "u",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नु",
+          "iast": "nu",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्ति",
+          "iast": "asti",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वाजः",
+          "iast": "vājaḥ",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विप्रेभिः",
+          "iast": "viprebhiḥ",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सनित्वः",
+          "iast": "sanitvaḥ",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्माभिः",
+          "iast": "asmābhiḥ",
+          "rootOrStem": "इन्द्र-विशेषण/संज्ञा",
+          "grammarTag": "विभक्त्यन्त",
+          "meaning": "स्वामी / स्वाधीन राजा / धन / उदारता / सम्पन्न / पुरस्कार / ऋत्विजों के साथ",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सु",
+          "iast": "su",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तम्",
+          "iast": "tam",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सनुहि",
+          "iast": "sanuhi",
+          "rootOrStem": "सन्/सन् (√सन्)",
+          "grammarTag": "क्रिया · लोट्",
+          "meaning": "जीतो / प्राप्त करो",
+          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "plainRecitation": "इन्द्र य उ नु ते अस्ति वाजो विप्रेभिः सनित्वः ।\nअस्माभिः सु तं सनुहि ॥ ८.०८१.०८",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv8-81-9",
@@ -226,15 +1051,102 @@
       "sectionTitle": "ऋग्वेद ८.८१ · इन्द्रः",
       "devanagari": "स॒द्यो॒जुव॑स्ते॒ वाजा᳚ अ॒स्मभ्यं᳚ वि॒श्वश्च᳚न्द्राः ।\nवशै᳚श्च म॒क्षू ज॑रन्ते ॥ ८.०८१.०९",
       "iast": "sadyojuvaste vājā asmabhyaṃ viśvaścandrāḥ | vaśaiśca makṣū jarante",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "सद्यः-जुवः । ते । वाजाः । अस्मभ्यम् । विश्व-चन्द्राः । वशैः । च । मक्षु । जरन्ते ॥",
+      "anvaya": "ते सद्योजुवः विश्वचन्द्राः वाजाः अस्मभ्यम्; वशैः च मक्षु जरन्ते।",
       "anvayartha": "Your prizes, swift to come, are for us and bring delight to all; they move quickly with your powers or teams.",
       "translation": "May your swiftly arriving gifts come to us, bringing joy to all and hastening to fulfil our hopes.",
       "philologicalNote": "ऋषिः: कुसीदी काण्वः। देवता: इन्द्रः। The final words are lexically difficult; the translation preserves the sense of swift arrival and the joyful, desirable character of Indra’s gifts without forcing a precise reconstruction.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "सद्योजुवस्ते वाजा अस्मभ्यं विश्वश्चन्द्राः ।\nवशैश्च मक्षू जरन्ते ॥ ८.०८१.०९"
+      "words": [
+        {
+          "word": "सद्यः-जुवः",
+          "iast": "sadyaḥ-juvaḥ",
+          "rootOrStem": "समास: सद्यः + जुवः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वाजाः",
+          "iast": "vājāḥ",
+          "rootOrStem": "वाज",
+          "grammarTag": "पुंलिङ्ग · प्रथमा बहुवचन",
+          "meaning": "पुरस्कार / धन / युद्ध-लाभ",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्मभ्यम्",
+          "iast": "asmabhyam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "विश्व-चन्द्राः",
+          "iast": "viśva-candrāḥ",
+          "rootOrStem": "समास: विश्व + चन्द्राः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "वशैः",
+          "iast": "vaśaiḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "तृतीया बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "instrumental plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मक्षु",
+          "iast": "makṣu",
+          "rootOrStem": "मक्षु",
+          "grammarTag": "अव्यय",
+          "meaning": "शीघ्र",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जरन्ते",
+          "iast": "jarante",
+          "rootOrStem": "जृ/गॄ",
+          "grammarTag": "क्रिया · वैदिक",
+          "meaning": "प्रसन्न होते/गाते हैं (अर्थ संदिग्ध)",
+          "morphology": "लट् आत्मनेपद प्र.पु.बहुवचन",
+          "analysisConfidence": "needs_review"
+        }
+      ],
+      "plainRecitation": "सद्योजुवस्ते वाजा अस्मभ्यं विश्वश्चन्द्राः ।\nवशैश्च मक्षू जरन्ते ॥ ८.०८१.०९",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: जरन्ते. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv2-23-1",
@@ -244,15 +1156,173 @@
       "sectionTitle": "ऋग्वेद २.२३ · ब्रह्मणस्पतिः",
       "devanagari": "ग॒णानां᳚ त्वा ग॒णप॑तिं हवामहे क॒विं क॑वी॒नामु॑प॒मश्र॑वस्तमम् ।\nज्ये॒ष्ठ॒राजं॒ ब्रह्म॑णां ब्रह्मणस्पत॒ आ नः॑ श‍ृ॒ण्वन्नू॒तिभिः॑ सीद॒ साद॑नम् ॥ २.०२३.०१",
       "iast": "gaṇānāṃ tvā gaṇapatiṃ havāmahe kaviṃ kavīnāmupamaśravastamam | jyeṣṭharājaṃ brahmaṇāṃ brahmaṇaspata ā naḥ śṛṇvannūtibhiḥ sīda sādanam",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "गणानाम् । त्वा । गण-पतिम् । हवामहे । कविम् । कवीनाम् । उपम-श्रवस्-तमम् । ज्येष्ठ-राजम् । ब्रह्मणाम् । ब्रह्मणः । पते । आ । नः । शृण्वन् । ऊतिभिः । सीद । सादनम् ॥",
+      "anvaya": "हे ब्रह्मणस्पते, गणानाम् त्वा गणपतिम्, कविम् कवीनाम् उपमश्रवस्तमम्, ज्येष्ठराजम् ब्रह्मणाम् हवामहे; नः शृण्वन् ऊतिभिः सादनम् आ सीद।",
       "anvayartha": "We invoke you, the leader of the hosts, the seer among seers, the most renowned; the foremost king of sacred utterances, O Brahmaṇaspati. Hear us, come with your protections and take your seat.",
       "translation": "O Brahmaṇaspati, lord and leader of the hosts, wisest among the wise and famed above all, supreme ruler of sacred prayer: hear our call, come with your aid and be seated here.",
       "philologicalNote": "ऋषिः: गृत्समदः शौनकः। देवता: ब्रह्मणस्पतिः। छन्दः: जगती। The epithet gaṇapati here belongs to Brahmaṇaspati in the Vedic hymn. It should not be silently treated as proof that this mantra was originally addressed to the later Purāṇic form of Gaṇeśa.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "गणानां त्वा गणपतिं हवामहे कविं कवीनामुपमश्रवस्तमम् ।\nज्येष्ठराजं ब्रह्मणां ब्रह्मणस्पत आ नः श‍ृण्वन्नूतिभिः सीद सादनम् ॥ २.०२३.०१"
+      "words": [
+        {
+          "word": "गणानाम्",
+          "iast": "gaṇānām",
+          "rootOrStem": "गणपति",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "गणों के अधिपति",
+          "morphology": "षष्ठी बहुवचन/द्वितीया एकवचन/सम्बोधन/सप्तमी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "त्वा",
+          "iast": "tvā",
+          "rootOrStem": "युष्मद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "तुम / तुम्हें / तुम्हारा",
+          "morphology": "सर्वनाम के विभक्तिरूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "गण-पतिम्",
+          "iast": "gaṇa-patim",
+          "rootOrStem": "गणपति",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "गणों के अधिपति",
+          "morphology": "षष्ठी बहुवचन/द्वितीया एकवचन/सम्बोधन/सप्तमी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "हवामहे",
+          "iast": "havāmahe",
+          "rootOrStem": "हू",
+          "grammarTag": "क्रिया · लट्",
+          "meaning": "हम आह्वान करते हैं",
+          "morphology": "लट्, आत्मनेपद, उत्तमपुरुष बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "कविम्",
+          "iast": "kavim",
+          "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
+          "grammarTag": "विशेषण/संज्ञा",
+          "meaning": "कवि / अत्यन्त मेधावी / श्रेष्ठ कीर्ति वाला / ज्येष्ठ राजा",
+          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "कवीनाम्",
+          "iast": "kavīnām",
+          "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
+          "grammarTag": "विशेषण/संज्ञा",
+          "meaning": "कवि / अत्यन्त मेधावी / श्रेष्ठ कीर्ति वाला / ज्येष्ठ राजा",
+          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "उपम-श्रवस्-तमम्",
+          "iast": "upama-śravas-tamam",
+          "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
+          "grammarTag": "विशेषण/संज्ञा",
+          "meaning": "कवि / अत्यन्त मेधावी / श्रेष्ठ कीर्ति वाला / ज्येष्ठ राजा",
+          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ज्येष्ठ-राजम्",
+          "iast": "jyeṣṭha-rājam",
+          "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
+          "grammarTag": "विशेषण/संज्ञा",
+          "meaning": "कवि / अत्यन्त मेधावी / श्रेष्ठ कीर्ति वाला / ज्येष्ठ राजा",
+          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ब्रह्मणाम्",
+          "iast": "brahmaṇām",
+          "rootOrStem": "ब्रह्मन्/ब्रह्मणस्पति",
+          "grammarTag": "पुं/नपुंसक संज्ञा",
+          "meaning": "ब्रह्मणस्पति / स्तोत्र / प्रार्थना",
+          "morphology": "सम्बोधन/षष्ठी/द्वितीया आदि",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ब्रह्मणः",
+          "iast": "brahmaṇaḥ",
+          "rootOrStem": "ब्रह्मन्",
+          "grammarTag": "नपुंसक/पुंलिङ्ग · षष्ठी एकवचन",
+          "meaning": "ब्रह्मन् / प्रार्थना का",
+          "morphology": "षष्ठी एकवचन",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पते",
+          "iast": "pate",
+          "rootOrStem": "पति",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
+          "meaning": "हे स्वामी",
+          "morphology": "सम्बोधन एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आ",
+          "iast": "ā",
+          "rootOrStem": "आ",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम · चतुर्थी/षष्ठी बहुवचन",
+          "meaning": "हमें / हमारा",
+          "morphology": "enclitic genitive or dative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "शृण्वन्",
+          "iast": "śṛṇvan",
+          "rootOrStem": "श्रु",
+          "grammarTag": "शतृ कृदन्त",
+          "meaning": "सुनता हुआ",
+          "morphology": "प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ऊतिभिः",
+          "iast": "ūtibhiḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "तृतीया बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "instrumental plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सीद",
+          "iast": "sīda",
+          "rootOrStem": "हू/श्रु/सद्/आह्/कृ/ऋच्",
+          "grammarTag": "क्रिया/कृदन्त/संज्ञा",
+          "meaning": "आह्वान करते हैं / सुनता हुआ / बैठो / आसन / कहते हैं / किया जाता है / स्तुति करो",
+          "morphology": "लट् आत्मनेपद उ.पु.बहु.; शतृ; लोट्; लट् कर्मवाच्य; लोट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सादनम्",
+          "iast": "sādanam",
+          "rootOrStem": "हू/श्रु/सद्/आह्/कृ/ऋच्",
+          "grammarTag": "क्रिया/कृदन्त/संज्ञा",
+          "meaning": "आह्वान करते हैं / सुनता हुआ / बैठो / आसन / कहते हैं / किया जाता है / स्तुति करो",
+          "morphology": "लट् आत्मनेपद उ.पु.बहु.; शतृ; लोट्; लट् कर्मवाच्य; लोट्",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "plainRecitation": "गणानां त्वा गणपतिं हवामहे कविं कवीनामुपमश्रवस्तमम् ।\nज्येष्ठराजं ब्रह्मणां ब्रह्मणस्पत आ नः श‍ृण्वन्नूतिभिः सीद सादनम् ॥ २.०२३.०१",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv10-112-9",
@@ -262,15 +1332,209 @@
       "sectionTitle": "ऋग्वेद १०.११२ · इन्द्रः",
       "devanagari": "निषुसी᳚द गणपते ग॒णेषु॒ त्वामा᳚हु॒र्विप्र॑तमं कवी॒नाम् ।\nन ऋ॒ते त्वत्क्रि॑यते॒ किं च॒नारे म॒हाम॒र्कं म॑घवञ्चि॒त्रम॑र्च ॥ १०.११२.०९",
       "iast": "niṣusīda gaṇapate gaṇeṣu tvāmāhurvipratamaṃ kavīnām | na ṛte tvatkriyate kiṃ canāre mahāmarkaṃ maghavañcitramarca",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "नि । सु । सीद । गण-पते । गणेषु । त्वाम् । आहुः । विप्र-तमम् । कवीनाम् । न । ऋते । त्वत् । क्रियते । किम् । चन । आरे । महाम् । अर्कम् । मघवन् । चित्रम् । अर्च ॥",
+      "anvaya": "हे गणपते, गणेषु सु नि सीद; कवीनाम् त्वाम् विप्रतमम् आहुः; त्वत् ऋते आरे किम् चन न क्रियते; हे मघवन्, महाम् चित्रम् अर्कम् अर्च।",
       "anvayartha": "Sit down among the hosts, O lord of the hosts; they call you the most inspired among the seers. Nothing whatever is accomplished apart from you; O Maghavan, celebrate the great and wondrous hymn.",
       "translation": "Take your seat among the companies, O leader of the hosts. You are acclaimed as the foremost of inspired poets; nothing is achieved without you. O generous Indra, honour the great and marvellous song.",
       "philologicalNote": "ऋषिः: नभः प्रभेदनो वैरूपः। देवता: इन्द्रः। छन्दः: निचृत् त्रिष्टुप्। Although gaṇapati is used as an address or epithet, the verse belongs to RV 10.112, a hymn to Indra. The source itself identifies Indra as the deity; this context is retained.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "निषुसीद गणपते गणेषु त्वामाहुर्विप्रतमं कवीनाम् ।\nन ऋते त्वत्क्रियते किं चनारे महामर्कं मघवञ्चित्रमर्च ॥ १०.११२.०९"
+      "words": [
+        {
+          "word": "नि",
+          "iast": "ni",
+          "rootOrStem": "नि",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "नीचे / भीतर / निश्चित रूप से; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सु",
+          "iast": "su",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सीद",
+          "iast": "sīda",
+          "rootOrStem": "हू/श्रु/सद्/आह्/कृ/ऋच्",
+          "grammarTag": "क्रिया/कृदन्त/संज्ञा",
+          "meaning": "आह्वान करते हैं / सुनता हुआ / बैठो / आसन / कहते हैं / किया जाता है / स्तुति करो",
+          "morphology": "लट् आत्मनेपद उ.पु.बहु.; शतृ; लोट्; लट् कर्मवाच्य; लोट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "गण-पते",
+          "iast": "gaṇa-pate",
+          "rootOrStem": "समास: गण + पते",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "गणेषु",
+          "iast": "gaṇeṣu",
+          "rootOrStem": "गण",
+          "grammarTag": "पुंलिङ्ग · सप्तमी बहुवचन",
+          "meaning": "गणों में",
+          "morphology": "सप्तमी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "त्वाम्",
+          "iast": "tvām",
+          "rootOrStem": "युष्मद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "तुम / तुम्हें / तुम्हारा",
+          "morphology": "सर्वनाम के विभक्तिरूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आहुः",
+          "iast": "āhuḥ",
+          "rootOrStem": "धातु-रूप",
+          "grammarTag": "क्रिया",
+          "meaning": "लाओ / पकड़ो / छुओ / अर्जित करो / करो / जानो / बाँटो / बढ़ो / रोकते हैं",
+          "morphology": "लोट्/लट्/लङ् रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विप्र-तमम्",
+          "iast": "vipra-tamam",
+          "rootOrStem": "समास: विप्र + तमम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "कवीनाम्",
+          "iast": "kavīnām",
+          "rootOrStem": "कवि/विप्र/ज्येष्ठराज",
+          "grammarTag": "विशेषण/संज्ञा",
+          "meaning": "कवि / अत्यन्त मेधावी / श्रेष्ठ कीर्ति वाला / ज्येष्ठ राजा",
+          "morphology": "द्वितीया एकवचन एवं षष्ठी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "न",
+          "grammarTag": "निषेध-अव्यय",
+          "meaning": "न / नहीं",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ऋते",
+          "iast": "ṛte",
+          "rootOrStem": "ऋते",
+          "grammarTag": "अव्यय/योगरूढ़",
+          "meaning": "के बिना",
+          "morphology": "पञ्चमी के साथ प्रयुक्त अव्यय",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "त्वत्",
+          "iast": "tvat",
+          "rootOrStem": "त्वद्",
+          "grammarTag": "सर्वनाम · पञ्चमी एकवचन",
+          "meaning": "तुमसे / तुम्हारे बिना",
+          "morphology": "पञ्चमी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "क्रियते",
+          "iast": "kriyate",
+          "rootOrStem": "हू/श्रु/सद्/आह्/कृ/ऋच्",
+          "grammarTag": "क्रिया/कृदन्त/संज्ञा",
+          "meaning": "आह्वान करते हैं / सुनता हुआ / बैठो / आसन / कहते हैं / किया जाता है / स्तुति करो",
+          "morphology": "लट् आत्मनेपद उ.पु.बहु.; शतृ; लोट्; लट् कर्मवाच्य; लोट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "किम्",
+          "iast": "kim",
+          "rootOrStem": "किम्",
+          "grammarTag": "प्रश्नवाचक सर्वनाम",
+          "meaning": "क्या",
+          "morphology": "नपुंसक प्रथमा/द्वितीया एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "चन",
+          "iast": "cana",
+          "rootOrStem": "चन",
+          "grammarTag": "निपात",
+          "meaning": "भी / कोई भी",
+          "morphology": "अव्यय",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आरे",
+          "iast": "āre",
+          "rootOrStem": "आरे",
+          "grammarTag": "अव्यय",
+          "meaning": "दूर / परे",
+          "morphology": "अव्यय",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "महाम्",
+          "iast": "mahām",
+          "rootOrStem": "महत्",
+          "grammarTag": "विशेषण · द्वितीया एकवचन",
+          "meaning": "महान्",
+          "morphology": "पुंलिङ्ग द्वितीया एकवचन वैदिक रूप",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अर्कम्",
+          "iast": "arkam",
+          "rootOrStem": "अर्क",
+          "grammarTag": "पुंलिङ्ग · द्वितीया एकवचन",
+          "meaning": "स्तोत्र / स्तुति",
+          "morphology": "द्वितीया एकवचन",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "मघवन्",
+          "iast": "maghavan",
+          "rootOrStem": "मघवन्",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
+          "meaning": "हे उदार/सम्पन्न इन्द्र",
+          "morphology": "सम्बोधन एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "चित्रम्",
+          "iast": "citram",
+          "rootOrStem": "चित्र",
+          "grammarTag": "विशेषण · द्वितीया एकवचन",
+          "meaning": "विविध / अद्भुत",
+          "morphology": "नपुंसक/पुं द्वितीया एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अर्च",
+          "iast": "arca",
+          "rootOrStem": "ऋच्/अर्च्",
+          "grammarTag": "क्रिया · लोट्",
+          "meaning": "स्तुति करो / पूजित करो",
+          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "plainRecitation": "निषुसीद गणपते गणेषु त्वामाहुर्विप्रतमं कवीनाम् ।\nन ऋते त्वत्क्रियते किं चनारे महामर्कं मघवञ्चित्रमर्च ॥ १०.११२.०९",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "rv10-112-10",
@@ -280,15 +1544,198 @@
       "sectionTitle": "ऋग्वेद १०.११२ · इन्द्रः",
       "devanagari": "अ॒भि॒ख्या नो᳚ मघव॒न्नाध॑माना॒न्सखे᳚ बो॒धि व॑सुपते॒ सखी᳚नाम् ।\nरणं᳚ कृधि रणकृत्सत्यशु॒ष्माभ॑क्ते चि॒दा भ॑जा रा॒ये अ॒स्मान् ॥ १०.११२.१०",
       "iast": "abhikhyā no maghavannādhamānānsakhe bodhi vasupate sakhīnām | raṇaṃ kṛdhi raṇakṛtsatyaśuṣmābhakte cidā bhajā rāye asmān",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "अभि-ख्या । नः । मघवन् । नाधमानान् । सखे । बोधि । वसु-पते । सखीनाम् । रणम् । कृधि । रण-कृत् । सत्य-शुष्म । अभक्ते । चित् । आ । भज । राये । अस्मान् ॥",
+      "anvaya": "हे मघवन् वसुपते सखे, नाधमानान् सखीनाम् अभिख्या [कुरु], नः बोधि; रणकृत् सत्यशुष्म, रणम् कृधि; अभक्ते चित् राये अस्मान् आ भज।",
       "anvayartha": "Look favourably upon us who are in need, O Maghavan; be mindful of us, friend of your friends, lord of wealth. Make the battle, O maker of battle, strong in true might; even among those who do not share, allot us wealth.",
       "translation": "Give us your attention, generous Indra. Be our friend and guardian, lord of treasures. Enter the struggle as the true and powerful warrior, and grant us our share of riches even where they are withheld from others.",
       "philologicalNote": "ऋषिः: नभः प्रभेदनो वैरूपः। देवता: इन्द्रः। छन्दः: निचृत् त्रिष्टुप्। The verse continues the Indra hymn; “share” and “riches” render the prayer for a portion of prosperity.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "plainRecitation": "अभिख्या नो मघवन्नाधमानान्सखे बोधि वसुपते सखीनाम् ।\nरणं कृधि रणकृत्सत्यशुष्माभक्ते चिदा भजा राये अस्मान् ॥ १०.११२.१०"
+      "words": [
+        {
+          "word": "अभि-ख्या",
+          "iast": "abhi-khyā",
+          "rootOrStem": "समास: अभि + ख्या",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "नः",
+          "iast": "naḥ",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम · चतुर्थी/षष्ठी बहुवचन",
+          "meaning": "हमें / हमारा",
+          "morphology": "enclitic genitive or dative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "मघवन्",
+          "iast": "maghavan",
+          "rootOrStem": "मघवन्",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
+          "meaning": "हे उदार/सम्पन्न इन्द्र",
+          "morphology": "सम्बोधन एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नाधमानान्",
+          "iast": "nādhamānān",
+          "rootOrStem": "नाथ्",
+          "grammarTag": "शानच् कृदन्त · द्वितीया बहुवचन",
+          "meaning": "शरण/सहायता माँगने वालों को",
+          "morphology": "आत्मनेपदी वर्तमान कृदन्त, पुं. द्वितीया बहु.",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सखे",
+          "iast": "sakhe",
+          "rootOrStem": "सखि",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन एकवचन",
+          "meaning": "हे मित्र",
+          "morphology": "सम्बोधन एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "बोधि",
+          "iast": "bodhi",
+          "rootOrStem": "बुध्",
+          "grammarTag": "क्रिया · लोट् वैदिक",
+          "meaning": "जागृत हो / जानो",
+          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "वसु-पते",
+          "iast": "vasu-pate",
+          "rootOrStem": "समास: वसु + पते",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सखीनाम्",
+          "iast": "sakhīnām",
+          "rootOrStem": "सखि",
+          "grammarTag": "पुंलिङ्ग · षष्ठी बहुवचन",
+          "meaning": "मित्रों का",
+          "morphology": "षष्ठी बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "रणम्",
+          "iast": "raṇam",
+          "rootOrStem": "इन्द्र-सम्बन्धी",
+          "grammarTag": "पुंलिङ्ग सम्बोधन/विभक्त्यन्त",
+          "meaning": "हे उदार इन्द्र / धन के स्वामी / मित्र / मित्रों का / याचना करने वालों को / कीर्ति / युद्ध / युद्ध करने वाला / सत्यबलवान् / धन के लिए",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "कृधि",
+          "iast": "kṛdhi",
+          "rootOrStem": "कृ",
+          "grammarTag": "क्रिया · लोट् वैदिक",
+          "meaning": "करो",
+          "morphology": "लोट्, परस्मैपद, मध्यमपुरुष एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "रण-कृत्",
+          "iast": "raṇa-kṛt",
+          "rootOrStem": "समास: रण + कृत्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सत्य-शुष्म",
+          "iast": "satya-śuṣma",
+          "rootOrStem": "समास: सत्य + शुष्म",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अभक्ते",
+          "iast": "abhakte",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "चित्",
+          "iast": "cit",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आ",
+          "iast": "ā",
+          "rootOrStem": "आ",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "की ओर / यहाँ / निकट; क्रिया के साथ प्रयुक्त होने पर उपसर्ग",
+          "morphology": "अविकारी; अर्थ क्रिया और वाक्य-सन्दर्भ से निर्धारित",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भज",
+          "iast": "bhaja",
+          "rootOrStem": "धातु-रूप",
+          "grammarTag": "क्रिया",
+          "meaning": "लाओ / पकड़ो / छुओ / अर्जित करो / करो / जानो / बाँटो / बढ़ो / रोकते हैं",
+          "morphology": "लोट्/लट्/लङ् रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "राये",
+          "iast": "rāye",
+          "rootOrStem": "रायि",
+          "grammarTag": "पुंलिङ्ग · चतुर्थी/सप्तमी एकवचन",
+          "meaning": "धन/सम्पदा के लिए",
+          "morphology": "चतुर्थी वैदिक रूप",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अस्मान्",
+          "iast": "asmān",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम · द्वितीया बहुवचन",
+          "meaning": "हमें",
+          "morphology": "द्वितीया बहुवचन",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "plainRecitation": "अभिख्या नो मघवन्नाधमानान्सखे बोधि वसुपते सखीनाम् ।\nरणं कृधि रणकृत्सत्यशुष्माभक्ते चिदा भजा राये अस्मान् ॥ १०.११२.१०",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     }
-  ]
+  ],
+  "grammarAnalysis": {
+    "padacchedaMethod": "RV 8.81 padapāṭha is checked against the manuscript-based transcription; RV 2.23.1 and RV 10.112.9–10 are split following published Vedic Padapāṭha. The hymn remains a three-source compilation: RV 8.81 and RV 10.112 address Indra; RV 2.23.1 addresses Brahmaṇaspati.",
+    "analysisReferences": [
+      "https://theosislibrary.com/library/verified-rigveda-8-81",
+      "https://www.vedicsamhita.in/vedas/rigveda/2/23",
+      "https://rigveda.sanatana.in/describe/rikMandala/10.112.9",
+      "https://sanskritdocuments.org/doc_veda/gaNapatisUkta.html"
+    ],
+    "wordAnalysisCoverage": {
+      "verseSegments": 12,
+      "wordOccurrences": 152,
+      "reviewedEntries": 99,
+      "provisionalOrNeedsReviewEntries": 53
+    },
+    "notation": "`padaccheda` is separated into word units. In `words`, morphology is labelled as reviewed, provisional or needing review. Hyphenated compounds indicate teaching-oriented constituent analysis, not necessarily a diplomatic Padapāṭha."
+  }
 }

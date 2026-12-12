@@ -6,7 +6,7 @@
   "category": "Vedic Hymn",
   "vedaTradition": "Yajurvedic recitation form associated with the Taittirīya Āraṇyaka tradition; the supplied file does not identify a specific śākhā.",
   "subTitle": "18 main mantras and 6 Uttarānārāyaṇa mantras",
-  "description": "Puruṣa Sūktam as supplied: an 18-mantra Yajurvedic recitation arrangement followed by six Uttarānārāyaṇa mantras, with opening and closing Tac Cham Yor and Śānti invocations. The source wording and sequence are preserved.",
+  "description": "Puruṣa Sūktam as supplied: an 18-mantra Yajurvedic recitation arrangement followed by six Uttarānārāyaṇa mantras, with opening and closing Tac Cham Yor and Śānti invocations. The source wording and sequence are preserved. Sanskrit Padaccheda, prose-order Anvaya and word-level grammar notes have been added; uncertain Vedic and source-variant forms are flagged.",
   "hasVedicAccents": true,
   "shanti": "ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ।",
   "opening": "ॐ तच्छं॒ योरावृ॑णीमहे । गा॒तुं य॒ज्ञाय॑ । गा॒तुं य॒ज्ञप॑तये । दैवी᳚ स्व॒स्तिर॑स्तु नः ।\nस्व॒स्तिर्मानु॑षेभ्यः । ऊ॒र्ध्वं जि॑गातु भेष॒जम् । शन्नो॑ अस्तु द्वि॒पदे᳚ । शं चतु॑ष्पदे ।\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ।",
@@ -65,15 +65,119 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "ॐ स॒हस्र॑शीर्षा॒ पुरु॑षः । स॒ह॒स्रा॒क्षः स॒हस्र॑पात् ।\nस भूमिं॑ वि॒श्वतो॑ वृ॒त्वा । अत्य॑तिष्ठद्दशाङ्गु॒लम् । १",
       "iast": "oṃ sahasraśīrṣā puruṣaḥ | sahasrākṣaḥ sahasrapāt | \nsa bhūmiṃ viśvato vṛtvā | atyatiṣṭhaddaśāṅgulam | 1",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "ॐ । सहस्र-शीर्षा । पुरुषः । सहस्र-अक्षः । सहस्र-पात् । सः । भूमिम् । विश्वतः । वृत्त्वा । अति-अतिष्ठत् । दश-अङ्गुलम् ॥",
+      "anvaya": "सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्; सः विश्वतः भूमिम् वृत्त्वा दशाङ्गुलम् अति-अतिष्ठत्।",
       "anvayartha": "The Puruṣa has a thousand heads, a thousand eyes and a thousand feet. Having encompassed the earth on every side, he extended beyond it by ten fingers.",
       "translation": "The Puruṣa is thousand-headed, thousand-eyed and thousand-footed. He surrounds the earth in every direction and yet extends beyond it by ten fingers.",
       "philologicalNote": "Sahasra, ‘a thousand’, is a poetic expression of all-comprehensiveness, not a literal count. Daśāṅgulam, ‘ten fingers’ or ‘ten finger-breadths’, is an enigmatic measure of transcendence; the translation leaves the image intact.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "ॐ",
+          "iast": "oṃ",
+          "rootOrStem": "ओम् / प्रणव",
+          "grammarTag": "अव्यय · प्रणव",
+          "meaning": "प्रणव; पवित्र उच्चारणाक्षर",
+          "morphology": "अविकारी; मन्त्रारम्भिक प्रणव",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सहस्र-शीर्षा",
+          "iast": "sahasra-śīrṣā",
+          "rootOrStem": "सहस्र + शीर्षन्",
+          "grammarTag": "बहुव्रीहि विशेषण · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "हज़ार सिरों वाला",
+          "morphology": "समास; प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरुषः",
+          "iast": "puruṣaḥ",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा एकवचन",
+          "meaning": "पुरुष / विराट् पुरुष",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सहस्र-अक्षः",
+          "iast": "sahasra-akṣaḥ",
+          "rootOrStem": "सहस्र + अक्षि",
+          "grammarTag": "बहुव्रीहि विशेषण · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "हज़ार आँखों वाला",
+          "morphology": "समास; प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सहस्र-पात्",
+          "iast": "sahasra-pāt",
+          "rootOrStem": "सहस्र + पाद्",
+          "grammarTag": "बहुव्रीहि विशेषण · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "हज़ार पैरों वाला",
+          "morphology": "वैदिक दीर्घ/संयुक्त रूप; प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सः",
+          "iast": "saḥ",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "वह",
+          "morphology": "प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भूमिम्",
+          "iast": "bhūmim",
+          "rootOrStem": "भूमि",
+          "grammarTag": "स्त्रीलिङ्ग संज्ञा · द्वितीया एकवचन",
+          "meaning": "पृथ्वी को",
+          "morphology": "द्वितीया एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विश्वतः",
+          "iast": "viśvataḥ",
+          "rootOrStem": "विश्वतस्",
+          "grammarTag": "अव्यय",
+          "meaning": "चारों ओर से / सर्वतः",
+          "morphology": "अव्यय, दिशावाचक प्रयोग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वृत्त्वा",
+          "iast": "vṛttvā",
+          "rootOrStem": "वृत्",
+          "grammarTag": "क्त्वान्त अव्यय",
+          "meaning": "घेरकर / व्याप्त करके",
+          "morphology": "क्त्वा-प्रत्ययान्त पूर्वकालिक क्रियाविशेषण",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अति-अतिष्ठत्",
+          "iast": "ati-atiṣṭhat",
+          "rootOrStem": "अति + स्था",
+          "grammarTag": "क्रिया · लङ् परस्मैपद प्रथ.पुरुष एकवचन",
+          "meaning": "अतिक्रम कर स्थित हुआ / परे ठहरा",
+          "morphology": "उपसर्ग + लङ्, परस्मैपद, प्र.पु.एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "दश-अङ्गुलम्",
+          "iast": "daśa-aṅgulam",
+          "rootOrStem": "दश + अङ्गुल",
+          "grammarTag": "समास · नपुंसकलिङ्ग द्वितीया एकवचन",
+          "meaning": "दस अङ्गुल की माप / दस अँगुल तक",
+          "morphology": "समास; नपुंसक द्वितीया एकवचन",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-2",
@@ -83,15 +187,155 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "पुरु॑ष ए॒वेदꣳ सर्वम्᳚ । यद्भू॒तं यच्च॒ भव्यम्᳚ ।\nउ॒तामृ॑त॒त्वस्येशा॑नः । यदन्ने॑नाति॒रोह॑ति । २",
       "iast": "puruṣa evedaṃ sarvam | yadbhūtaṃ yacca bhavyam | \nutāmṛtatvasyeśānaḥ | yadannenātirohati | 2",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "पुरुषः । एव । इदम् । सर्वम् । यत् । भूतम् । यत् । च । भव्यम् । उत । अमृतत्वस्य । ईशानः । यत् । अन्नेन । अति-रोहति ॥",
+      "anvaya": "पुरुषः एव इदम् सर्वम्, यत् भूतम् यत् च भव्यम्; उत अमृतत्वस्य ईशानः, यत् अन्नेन अति-रोहति।",
       "anvayartha": "The Puruṣa alone is all this: whatever has come to be and whatever is yet to come. He is also the lord of immortality, and (he) extends beyond that which grows through food.",
       "translation": "All that has been and all that is yet to be is the Puruṣa. He is lord of immortality, and he also transcends the realm sustained by food.",
       "philologicalNote": "The final pāda, yad annenātirohati, is syntactically and interpretively difficult. ‘That which grows by food’ is kept close to the compound wording; ‘the realm sustained by food’ is a smoother rendering, not a claim that the Sanskrit explicitly says ‘realm’.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "पुरुषः",
+          "iast": "puruṣaḥ",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा एकवचन",
+          "meaning": "पुरुष / विराट् पुरुष",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "एव",
+          "iast": "eva",
+          "rootOrStem": "एव",
+          "grammarTag": "निपात",
+          "meaning": "ही / मात्र / निश्चय ही",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इदम्",
+          "iast": "idam",
+          "rootOrStem": "इदम्/एतद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "यह / इस / यहाँ",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सर्वम्",
+          "iast": "sarvam",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भूतम्",
+          "iast": "bhūtam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भव्यम्",
+          "iast": "bhavyam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "उत",
+          "iast": "uta",
+          "rootOrStem": "उत",
+          "grammarTag": "निपात",
+          "meaning": "और / भी / अथवा",
+          "morphology": "अविकारी; वैदिक प्रयोगानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अमृतत्वस्य",
+          "iast": "amṛtatvasya",
+          "rootOrStem": "अमृतत्व",
+          "grammarTag": "नपुंसकलिङ्ग संज्ञा · षष्ठी एकवचन",
+          "meaning": "अमरत्व का",
+          "morphology": "षष्ठी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ईशानः",
+          "iast": "īśānaḥ",
+          "rootOrStem": "ईशान",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा एकवचन",
+          "meaning": "स्वामी / अधिपति",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अन्नेन",
+          "iast": "annena",
+          "rootOrStem": "अन्न",
+          "grammarTag": "नपुंसकलिङ्ग संज्ञा · तृतीया एकवचन",
+          "meaning": "अन्न से",
+          "morphology": "तृतीया एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अति-रोहति",
+          "iast": "ati-rohati",
+          "rootOrStem": "समास: अति + रोहति",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-3",
@@ -101,15 +345,155 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "ए॒तावा॑नस्य महि॒मा । अतो॒ ज्यायाꣳ॑श्च॒ पूरु॑षः ।\nपादो᳚ऽस्य॒ विश्वा॑ भू॒तानि॑ । त्रि॒पाद॑स्या॒मृतं॑ दि॒वि । ३",
       "iast": "etāvānasya mahimā | ato jyāyāṃśca pūruṣaḥ | \npādo’sya viśvā bhūtāni | tripādasyāmṛtaṃ divi | 3",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "एतावान् । अस्य । महिमा । अतः । ज्यायान् । च । पुरुषः । पादः । अस्य । विश्वा । भूतानि । त्रि-पात् । अस्य । अमृतम् । दिवि ॥",
+      "anvaya": "अस्य एतावान् महिमा; अतः च पुरुषः ज्यायान्; अस्य पादः विश्वा भूतानि; अस्य त्रिपात् अमृतम् दिवि [अस्ति]।",
       "anvayartha": "Such is his greatness; the Puruṣa is greater still than this. All beings are one quarter of him; his three quarters are immortal in heaven.",
       "translation": "This is the measure of his majesty, yet the Puruṣa surpasses it. All beings make up one quarter of him; the other three quarters are immortal in the heavenly realm.",
       "philologicalNote": "Pāda, literally ‘foot’, is the hymn’s fraction-image: the manifest totality is one quarter, while three quarters remain immortal in the transcendent domain.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "एतावान्",
+          "iast": "etāvān",
+          "rootOrStem": "एतावत्",
+          "grammarTag": "विशेषण · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "इतना / इस परिमाण का",
+          "morphology": "प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "महिमा",
+          "iast": "mahimā",
+          "rootOrStem": "महिमन्",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा एकवचन",
+          "meaning": "महिमा / महानता",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अतः",
+          "iast": "ataḥ",
+          "rootOrStem": "अतः",
+          "grammarTag": "अव्यय",
+          "meaning": "इससे / इसके बाद / इसलिए",
+          "morphology": "अव्यय; सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ज्यायान्",
+          "iast": "jyāyān",
+          "rootOrStem": "ज्यायस्",
+          "grammarTag": "विशेषण · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "अधिक महान् / श्रेष्ठतर",
+          "morphology": "तुलनात्मक विशेषण, प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरुषः",
+          "iast": "puruṣaḥ",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा एकवचन",
+          "meaning": "पुरुष / विराट् पुरुष",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पादः",
+          "iast": "pādaḥ",
+          "rootOrStem": "पाद",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पैर / चौथाई भाग",
+          "morphology": "प्रथमा/द्वितीया द्विवचन/बहुवचन आदि",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विश्वा",
+          "iast": "viśvā",
+          "rootOrStem": "विश्व",
+          "grammarTag": "विशेषण/संज्ञा",
+          "meaning": "समस्त / सब ओर",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भूतानि",
+          "iast": "bhūtāni",
+          "rootOrStem": "भूत",
+          "grammarTag": "नपुंसकलिङ्ग संज्ञा/कृदन्त · प्रथमा/द्वितीया बहुवचन",
+          "meaning": "जीव / प्राणी / उत्पन्न वस्तुएँ",
+          "morphology": "नपुंसक बहुवचन; वाक्य में कर्म/विषय के अनुसार",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "त्रि-पात्",
+          "iast": "tri-pāt",
+          "rootOrStem": "त्रिपाद्",
+          "grammarTag": "विशेषण · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "तीन पादों / तीन चौथाइयों वाला",
+          "morphology": "समास; वैदिक रूप, प्रथमा एकवचन",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अमृतम्",
+          "iast": "amṛtam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "दिवि",
+          "iast": "divi",
+          "rootOrStem": "द्यौस्",
+          "grammarTag": "स्त्रीलिङ्ग/दिव् रूप · सप्तमी एकवचन",
+          "meaning": "दिव्य लोक में / स्वर्ग में",
+          "morphology": "सप्तमी एकवचन",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-4",
@@ -119,15 +503,146 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "त्रि॒पादू॒र्ध्व उदै॒त्पुरु॑षः । पादो᳚ऽस्ये॒हाऽऽभ॑वा॒त्पुनः॑ ।\nततो॒ विश्व॒ङ्व्य॑क्रामत् । सा॒श॒ना॒न॒श॒ने अ॒भि । ४",
       "iast": "tripādūrdhva udaitpuruṣaḥ | pādo’syehā’’bhavātpunaḥ | \ntato viśvaṅvyakrāmat | sāśanānaśane abhi | 4",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "त्रि-पात् । ऊर्ध्वः । उत्-ऐत् । पुरुषः । पादः । अस्य । इह । अभवत् । पुनः । ततः । विश्वङ् । वि-अक्रामत् । स-अशन-अन-अशने । अभि ॥",
+      "anvaya": "पुरुषः त्रिपात् ऊर्ध्वः उदैत्; अस्य पादः इह पुनः आ अभवत्; ततः सः साशनानशने विश्वङ् अभि व्यक्रामत्।",
       "anvayartha": "The Puruṣa with three quarters rose upward; one quarter of him came to be here again. From there he spread in every direction, over what eats and what does not eat.",
       "translation": "Three quarters of the Puruṣa rose beyond; one quarter appeared here again. From that portion he expanded in all directions, pervading living beings that eat and those that do not.",
       "philologicalNote": "Sāśanānaśane refers to ‘the eating and the non-eating’, commonly understood as the animate and inanimate domains. The translation makes that sense explicit while retaining the source's paired expression in the Anvayārtha.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "त्रि-पात्",
+          "iast": "tri-pāt",
+          "rootOrStem": "त्रिपाद्",
+          "grammarTag": "विशेषण · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "तीन पादों / तीन चौथाइयों वाला",
+          "morphology": "समास; वैदिक रूप, प्रथमा एकवचन",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ऊर्ध्वः",
+          "iast": "ūrdhvaḥ",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "उत्-ऐत्",
+          "iast": "ut-ait",
+          "rootOrStem": "समास: उत् + ऐत्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पुरुषः",
+          "iast": "puruṣaḥ",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा एकवचन",
+          "meaning": "पुरुष / विराट् पुरुष",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पादः",
+          "iast": "pādaḥ",
+          "rootOrStem": "पाद",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पैर / चौथाई भाग",
+          "morphology": "प्रथमा/द्वितीया द्विवचन/बहुवचन आदि",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इह",
+          "iast": "iha",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अभवत्",
+          "iast": "abhavat",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुनः",
+          "iast": "punaḥ",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ततः",
+          "iast": "tataḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "विश्वङ्",
+          "iast": "viśvaṅ",
+          "rootOrStem": "विश्व",
+          "grammarTag": "विशेषण/संज्ञा",
+          "meaning": "समस्त / सब ओर",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वि-अक्रामत्",
+          "iast": "vi-akrāmat",
+          "rootOrStem": "समास: वि + अक्रामत्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "स-अशन-अन-अशने",
+          "iast": "sa-aśana-ana-aśane",
+          "rootOrStem": "समास: स + अशन + अन + अशने",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अभि",
+          "iast": "abhi",
+          "rootOrStem": "अभि",
+          "grammarTag": "उपसर्ग/अव्यय",
+          "meaning": "की ओर / सामने / अभिमुख; क्रिया का उपसर्ग",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-5",
@@ -137,15 +652,138 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "तस्मा᳚द्वि॒राड॑जायत । वि॒राजो॒ अधि॒ पूरु॑षः ।\nस जा॒तो अत्य॑रिच्यत । प॒श्चाद्भूमि॒मथो॑ पु॒रः । ५",
       "iast": "tasmādvirāḍajāyata | virājo adhi pūruṣaḥ | \nsa jāto atyaricyata | paścādbhūmimatho puraḥ | 5",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "तस्मात् । विराट् । अजायत । विराजः । अधि । पुरुषः । सः । जातः । अति-अरिच्यत । पश्चात् । भूमिम् । अथो । पुरः ॥",
+      "anvaya": "तस्मात् विराट् अजायत; विराजः पुरुषः अधि [अजायत]; सः जातः पश्चात् अथः पुरः भूमिम् अत्यरिच्यत।",
       "anvayartha": "From him Virāj was born; from Virāj, the Puruṣa. Once born, he extended beyond; thereafter (he was) behind the earth and in front.",
       "translation": "From the Puruṣa arose Virāj, and from Virāj the Puruṣa came forth. Once manifested, he expanded beyond, extending before and behind the earth.",
       "philologicalNote": "Virāj is a cosmic principle/personification in the creation sequence. The syntax of paścād bhūmim atho puraḥ is compressed; ‘before and behind the earth’ conveys the directional image without imposing a detailed cosmology.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "तस्मात्",
+          "iast": "tasmāt",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विराट्",
+          "iast": "virāṭ",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "अजायत",
+          "iast": "ajāyata",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विराजः",
+          "iast": "virājaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अधि",
+          "iast": "adhi",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरुषः",
+          "iast": "puruṣaḥ",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा एकवचन",
+          "meaning": "पुरुष / विराट् पुरुष",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सः",
+          "iast": "saḥ",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम · पुंलिङ्ग प्रथमा एकवचन",
+          "meaning": "वह",
+          "morphology": "प्रथमा एकवचन पुंलिङ्ग",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जातः",
+          "iast": "jātaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अति-अरिच्यत",
+          "iast": "ati-aricyata",
+          "rootOrStem": "समास: अति + अरिच्यत",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पश्चात्",
+          "iast": "paścāt",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "लङ्/लुङ् प्र.पु.एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "past/aorist third singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "भूमिम्",
+          "iast": "bhūmim",
+          "rootOrStem": "भूमि",
+          "grammarTag": "स्त्रीलिङ्ग संज्ञा · द्वितीया एकवचन",
+          "meaning": "पृथ्वी को",
+          "morphology": "द्वितीया एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अथो",
+          "iast": "atho",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरः",
+          "iast": "puraḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: विराट्. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-6",
@@ -155,15 +793,146 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "यत्पुरु॑षेण ह॒विषा᳚ । दे॒वा य॒ज्ञमत॑न्वत ।\nव॒स॒न्तो अ॑स्यासी॒दाज्यम्᳚ । ग्री॒ष्म इ॒ध्मः श॒रद्ध॒विः । ६",
       "iast": "yatpuruṣeṇa haviṣā | devā yajñamatanvata | \nvasanto asyāsīdājyam | grīṣma idhmaḥ śaraddhaviḥ | 6",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "यत् । पुरुषेण । हविषा । देवाः । यज्ञम् । अतन्वत । वसन्तः । अस्य । आसीत् । आज्यम् । ग्रीष्मः । इध्मः । शरत् । हविः ॥",
+      "anvaya": "यत् देवाः पुरुषेण हविषा यज्ञम् अतन्वत, वसन्तः अस्य आज्यम् आसीत्, ग्रीष्मः इध्मः, शरत् हविः।",
       "anvayartha": "When the gods extended the sacrifice with the Puruṣa as the oblation, spring was its clarified butter, summer its fuel, and autumn its offering.",
       "translation": "When the gods performed the sacrifice using the Puruṣa as the sacred offering, the seasons themselves became its materials: spring the ghee, summer the fuel, and autumn the oblation.",
       "philologicalNote": "The verse identifies the seasons with components of the cosmic sacrifice. Ājya is clarified butter; idhma is fuel; haviḥ is the sacrificial offering.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरुषेण",
+          "iast": "puruṣeṇa",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पुरुष / विराट् सत्ता",
+          "morphology": "प्रथमा/द्वितीया/तृतीया/षष्ठी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "हविषा",
+          "iast": "haviṣā",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "देवता",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यज्ञम्",
+          "iast": "yajñam",
+          "rootOrStem": "यज्ञ",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "यज्ञ",
+          "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अतन्वत",
+          "iast": "atanvata",
+          "rootOrStem": "तन्",
+          "grammarTag": "क्रिया/कृदन्त",
+          "meaning": "फैलाया / करते हुए",
+          "morphology": "लङ् आत्मनेपद प्र.पु.बहु.; शानच्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वसन्तः",
+          "iast": "vasantaḥ",
+          "rootOrStem": "ऋतु/यज्ञ-संज्ञा",
+          "grammarTag": "पुं/नपुंसक संज्ञा",
+          "meaning": "वसन्त / ग्रीष्म / शरद् / घृत / ईंधन / हवि",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आसीत्",
+          "iast": "āsīt",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आज्यम्",
+          "iast": "ājyam",
+          "rootOrStem": "ऋतु/यज्ञ-संज्ञा",
+          "grammarTag": "पुं/नपुंसक संज्ञा",
+          "meaning": "वसन्त / ग्रीष्म / शरद् / घृत / ईंधन / हवि",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ग्रीष्मः",
+          "iast": "grīṣmaḥ",
+          "rootOrStem": "ऋतु/यज्ञ-संज्ञा",
+          "grammarTag": "पुं/नपुंसक संज्ञा",
+          "meaning": "वसन्त / ग्रीष्म / शरद् / घृत / ईंधन / हवि",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इध्मः",
+          "iast": "idhmaḥ",
+          "rootOrStem": "ऋतु/यज्ञ-संज्ञा",
+          "grammarTag": "पुं/नपुंसक संज्ञा",
+          "meaning": "वसन्त / ग्रीष्म / शरद् / घृत / ईंधन / हवि",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "शरत्",
+          "iast": "śarat",
+          "rootOrStem": "ऋतु/यज्ञ-संज्ञा",
+          "grammarTag": "पुं/नपुंसक संज्ञा",
+          "meaning": "वसन्त / ग्रीष्म / शरद् / घृत / ईंधन / हवि",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "हविः",
+          "iast": "haviḥ",
+          "rootOrStem": "ऋतु/यज्ञ-संज्ञा",
+          "grammarTag": "पुं/नपुंसक संज्ञा",
+          "meaning": "वसन्त / ग्रीष्म / शरद् / घृत / ईंधन / हवि",
+          "morphology": "प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: हविषा. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-7",
@@ -173,15 +942,147 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "स॒प्तास्या॑सन्परि॒धयः॑ । त्रिः स॒प्त स॒मिधः॑ कृ॒ताः ।\nदे॒वा यद्य॒ज्ञं त॑न्वा॒नाः । अब॑ध्न॒न्पु॑रुषं प॒शुम् । ७",
       "iast": "saptāsyāsanparidhayaḥ | triḥ sapta samidhaḥ kṛtāḥ | \ndevā yadyajñaṃ tanvānāḥ | abadhnanpuruṣaṃ paśum | 7",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "सप्त । आसन् । परिधयः । त्रिः । सप्त । समिधः । कृताः । देवाः । यत् । यज्ञम् । तन्वानाः । अबध्नन् । पुरुषम् । पशुम् ॥",
+      "anvaya": "यत् देवाः यज्ञम् तन्वानाः [आसन्], सप्त परिधयः आसन्, त्रिः सप्त समिधः कृताः; ते पुरुषम् पशुम् अबध्नन्।",
       "anvayartha": "Seven were its enclosing sticks; thrice seven fuel-sticks were prepared. As the gods performed the sacrifice, they bound the Puruṣa as the sacrificial victim.",
       "translation": "The rite had seven enclosing logs and twenty-one fuel-sticks. As the gods arranged the sacrifice, they bound the Puruṣa as the victim offered in it.",
       "philologicalNote": "The source places this mantra immediately after the seasonal-sacrifice stanza. The phrase triḥ sapta means ‘three times seven’, or twenty-one. The ritual imagery is retained without supplying an unprovided ritual identification for each stick.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "सप्त",
+          "iast": "sapta",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "आसन्",
+          "iast": "āsan",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "परिधयः",
+          "iast": "paridhayaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "त्रिः",
+          "iast": "triḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सप्त",
+          "iast": "sapta",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "समिधः",
+          "iast": "samidhaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "कृताः",
+          "iast": "kṛtāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "देवता",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यज्ञम्",
+          "iast": "yajñam",
+          "rootOrStem": "यज्ञ",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "यज्ञ",
+          "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तन्वानाः",
+          "iast": "tanvānāḥ",
+          "rootOrStem": "तन्",
+          "grammarTag": "क्रिया/कृदन्त",
+          "meaning": "फैलाया / करते हुए",
+          "morphology": "लङ् आत्मनेपद प्र.पु.बहु.; शानच्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अबध्नन्",
+          "iast": "abadhnan",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "पुरुषम्",
+          "iast": "puruṣam",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पुरुष / विराट् सत्ता",
+          "morphology": "प्रथमा/द्वितीया/तृतीया/षष्ठी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पशुम्",
+          "iast": "paśum",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: सप्त, सप्त, अबध्नन्. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-8",
@@ -191,15 +1092,147 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "तं य॒ज्ञं ब॒र्हिषि॒ प्रौक्षन्॑ । पुरु॑षं जा॒तम॑ग्र॒तः ।\nतेन॑ दे॒वा अय॑जन्त । सा॒ध्या ऋष॑यश्च॒ ये । ८",
       "iast": "taṃ yajñaṃ barhiṣi praukṣan | puruṣaṃ jātamagrataḥ | \ntena devā ayajanta | sādhyā ṛṣayaśca ye | 8",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "तम् । यज्ञम् । बर्हिषि । प्र-औक्षन् । पुरुषम् । जातम् । अग्रतः । तेन । देवाः । अयजन्त । साध्याः । ऋषयः । च । ये ॥",
+      "anvaya": "ते तम् यज्ञम् बर्हिषि प्रौक्षन्, अग्रतः जातम् पुरुषम्; तेन देवाः अयजन्त, ये च साध्याः ऋषयः [अयजन्त]।",
       "anvayartha": "They sprinkled that sacrifice, the Puruṣa who had been born at the beginning, upon the sacrificial grass. With him the gods performed the rite, and so did the Sādhyas and those ṛṣis.",
       "translation": "They consecrated the primordial Puruṣa, the very sacrifice, upon the sacred grass. Through him the gods made their offering, together with the Sādhyas and the seers.",
       "philologicalNote": "Barhis is the grass or sacred seat spread for the sacrifice. Sādhyas are a class of divine beings; the text does not specify their identity further here.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "तम्",
+          "iast": "tam",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यज्ञम्",
+          "iast": "yajñam",
+          "rootOrStem": "यज्ञ",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "यज्ञ",
+          "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "बर्हिषि",
+          "iast": "barhiṣi",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "प्र-औक्षन्",
+          "iast": "pra-aukṣan",
+          "rootOrStem": "समास: प्र + औक्षन्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पुरुषम्",
+          "iast": "puruṣam",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पुरुष / विराट् सत्ता",
+          "morphology": "प्रथमा/द्वितीया/तृतीया/षष्ठी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जातम्",
+          "iast": "jātam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अग्रतः",
+          "iast": "agrataḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तेन",
+          "iast": "tena",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "देवता",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अयजन्त",
+          "iast": "ayajanta",
+          "rootOrStem": "यज्",
+          "grammarTag": "धातु/क्रिया/संज्ञा",
+          "meaning": "यज्ञ करना",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "साध्याः",
+          "iast": "sādhyāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ऋषयः",
+          "iast": "ṛṣayaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: बर्हिषि, तेन. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-9",
@@ -209,15 +1242,137 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "तस्मा᳚द्य॒ज्ञात्स॑र्व॒हुतः॑ । संभृ॑तं पृषदा॒ज्यम् ।\nप॒शूꣳस्ताꣳश्च॑क्रे वाय॒व्यान्॑ । आ॒र॒ण्यान्ग्रा॒म्याश्च॒ ये । ९",
       "iast": "tasmādyajñātsarvahutaḥ | saṃbhṛtaṃ pṛṣadājyam | \npaśūṃstāṃścakre vāyavyān | āraṇyāngrāmyāśca ye | 9",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "तस्मात् । यज्ञात् । सर्व-हुतः । सम्भृतम् । पृषद्-आज्यम् । पशून् । तान् । चक्रे । वायव्यान् । आरण्यान् । ग्राम्याः । च । ये ॥",
+      "anvaya": "तस्मात् सर्वहुतः यज्ञात् पृषदाज्यम् सम्भृतम्; तस्मात् सः वायव्यान्, आरण्यान्, ग्राम्याः च ये पशून् चक्रे।",
       "anvayartha": "From that sacrifice in which all was offered, the curds-and-ghee mixture was gathered. From it he fashioned the animals of the air, those of the forest and those that belong to the village.",
       "translation": "From the all-offering sacrifice came the sacred mixture of curds and ghee, and from it arose the animals: the creatures of the air, the wild beasts of the forest and the domesticated animals of human settlements.",
       "philologicalNote": "Pṛṣadājya is a ritual mixture involving curds and clarified butter. Vāyavyān is interpreted as animals associated with the air/wind, commonly birds; āraṇyān and grāmyān distinguish wild/forest and domestic animals.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "तस्मात्",
+          "iast": "tasmāt",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यज्ञात्",
+          "iast": "yajñāt",
+          "rootOrStem": "यज्ञ",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "यज्ञ",
+          "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सर्व-हुतः",
+          "iast": "sarva-hutaḥ",
+          "rootOrStem": "समास: सर्व + हुतः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सम्भृतम्",
+          "iast": "sambhṛtam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पृषद्-आज्यम्",
+          "iast": "pṛṣad-ājyam",
+          "rootOrStem": "समास: पृषद् + आज्यम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पशून्",
+          "iast": "paśūn",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तान्",
+          "iast": "tān",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "चक्रे",
+          "iast": "cakre",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "वायव्यान्",
+          "iast": "vāyavyān",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया बहुवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative plural masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "आरण्यान्",
+          "iast": "āraṇyān",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया बहुवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative plural masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ग्राम्याः",
+          "iast": "grāmyāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-10",
@@ -227,15 +1382,128 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "तस्मा᳚द्य॒ज्ञात्स॑र्व॒हुतः॑ । ऋचः॒ सामा॑नि जज्ञिरे ।\nछन्दाꣳ॑सि जज्ञिरे॒ तस्मा᳚त् । यजु॒स्तस्मा॑दजायत । १०",
       "iast": "tasmādyajñātsarvahutaḥ | ṛcaḥ sāmāni jajñire | \nchandāṃsi jajñire tasmāt | yajustasmādajāyata | 10",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "तस्मात् । यज्ञात् । सर्व-हुतः । ऋचः । सामानि । जज्ञिरे । छन्दांसि । जज्ञिरे । तस्मात् । यजुः । तस्मात् । अजायत ॥",
+      "anvaya": "तस्मात् सर्वहुतः यज्ञात् ऋचः सामानि जज्ञिरे; छन्दांसि तस्मात् जज्ञिरे; यजुः तस्मात् अजायत।",
       "anvayartha": "From that all-offering sacrifice the Ṛc verses and Sāman chants were born. The metres were born from it; from it the Yajus was born.",
       "translation": "The sacred recitations themselves emerged from that sacrifice: the Ṛg verses, the Sāman chants, the metres, and the Yajus formulas.",
       "philologicalNote": "Ṛc, Sāman and Yajus refer to the principal forms of Vedic liturgical composition; chandas refers to metre. The verse presents sacred speech and ritual knowledge as arising from the cosmic sacrifice.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "तस्मात्",
+          "iast": "tasmāt",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यज्ञात्",
+          "iast": "yajñāt",
+          "rootOrStem": "यज्ञ",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "यज्ञ",
+          "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सर्व-हुतः",
+          "iast": "sarva-hutaḥ",
+          "rootOrStem": "समास: सर्व + हुतः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ऋचः",
+          "iast": "ṛcaḥ",
+          "rootOrStem": "ऋच्",
+          "grammarTag": "स्त्रीलिङ्ग संज्ञा",
+          "meaning": "ऋचा / स्तोत्र-पंक्ति",
+          "morphology": "प्रथमा/द्वितीया/तृतीया",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सामानि",
+          "iast": "sāmāni",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जज्ञिरे",
+          "iast": "jajñire",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "छन्दांसि",
+          "iast": "chandāṃsi",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जज्ञिरे",
+          "iast": "jajñire",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तस्मात्",
+          "iast": "tasmāt",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यजुः",
+          "iast": "yajuḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तस्मात्",
+          "iast": "tasmāt",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अजायत",
+          "iast": "ajāyata",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-11",
@@ -245,15 +1513,147 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "तस्मा॒दश्वा॑ अजायन्त । ये के चो॑भ॒याद॑तः ।\nगावो॑ ह जज्ञिरे॒ तस्मा᳚त् । तस्मा᳚ज्जा॒ता अ॑जा॒वयः॑ । ११",
       "iast": "tasmādaśvā ajāyanta | ye ke cobhayādataḥ | \ngāvo ha jajñire tasmāt | tasmājjātā ajāvayaḥ | 11",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "तस्मात् । अश्वाः । अजायन्त । ये । के । च । उभय-दन्तः । गावः । ह । जज्ञिरे । तस्मात् । तस्मात् । जाताः । अज-अवयः ॥",
+      "anvaya": "तस्मात् अश्वाः अजायन्त, ये के च उभयादतः; गावः ह तस्मात् जज्ञिरे; तस्मात् अजावयः जाताः।",
       "anvayartha": "From it horses were born, and all those with teeth on both sides. Cows were indeed born from it; from it goats and sheep were born.",
       "translation": "Horses and other animals with teeth in both jaws came forth from it; cattle arose from it, as did goats and sheep.",
       "philologicalNote": "Ubhayādataḥ literally describes creatures ‘having teeth on both sides’, generally understood as animals with teeth in both jaws. Ajāvayaḥ refers to goats and sheep.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "तस्मात्",
+          "iast": "tasmāt",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अश्वाः",
+          "iast": "aśvāḥ",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अजायन्त",
+          "iast": "ajāyanta",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ये",
+          "iast": "ye",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "के",
+          "iast": "ke",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "उभय-दन्तः",
+          "iast": "ubhaya-dantaḥ",
+          "rootOrStem": "समास: उभय + दन्तः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "गावः",
+          "iast": "gāvaḥ",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ह",
+          "iast": "ha",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जज्ञिरे",
+          "iast": "jajñire",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तस्मात्",
+          "iast": "tasmāt",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तस्मात्",
+          "iast": "tasmāt",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जाताः",
+          "iast": "jātāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अज-अवयः",
+          "iast": "aja-avayaḥ",
+          "rootOrStem": "समास: अज + अवयः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: के. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-12",
@@ -263,15 +1663,147 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "यत्पुरु॑षं॒ व्य॑दधुः । क॒ति॒धा व्य॑कल्पयन् ।\nमुखं॒ किम॑स्य॒ कौ बा॒हू । कावू॒रू पादा॑वुच्येते । १२",
       "iast": "yatpuruṣaṃ vyadadhuḥ | katidhā vyakalpayan | \nmukhaṃ kimasya kau bāhū | kāvūrū pādāvucyete | 12",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "यत् । पुरुषम् । वि-अदधुः । कति-धा । वि-अकल्पयन् । मुखम् । किम् । अस्य । कौ । बाहू । कौ । ऊरू । पादौ । उच्येते ॥",
+      "anvaya": "यत् पुरुषम् व्यदधुः, कति-धा तम् व्यकल्पयन्? अस्य मुखम् किम्? कौ बाहू? कौ ऊरू? पादौ [कथम्] उच्येते?",
       "anvayartha": "When they divided the Puruṣa, into how many parts did they arrange him? What was his mouth? What were his two arms? What were said to be his two thighs and feet?",
       "translation": "When the Puruṣa was apportioned, how was he divided? What became his mouth and arms, and what were called his thighs and feet?",
       "philologicalNote": "This is a series of ritual-cosmological questions introducing the symbolic correspondence between the cosmic person and the social orders in the next mantra.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरुषम्",
+          "iast": "puruṣam",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पुरुष / विराट् सत्ता",
+          "morphology": "प्रथमा/द्वितीया/तृतीया/षष्ठी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वि-अदधुः",
+          "iast": "vi-adadhuḥ",
+          "rootOrStem": "समास: वि + अदधुः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "कति-धा",
+          "iast": "kati-dhā",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वि-अकल्पयन्",
+          "iast": "vi-akalpayan",
+          "rootOrStem": "समास: वि + अकल्पयन्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "मुखम्",
+          "iast": "mukham",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "किम्",
+          "iast": "kim",
+          "rootOrStem": "किम्",
+          "grammarTag": "प्रश्नवाचक सर्वनाम",
+          "meaning": "क्या",
+          "morphology": "नपुंसक प्रथमा/द्वितीया एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "कौ",
+          "iast": "kau",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "बाहू",
+          "iast": "bāhū",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "कौ",
+          "iast": "kau",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "ऊरू",
+          "iast": "ūrū",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पादौ",
+          "iast": "pādau",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "उच्येते",
+          "iast": "ucyete",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: कौ, कौ. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-13",
@@ -281,15 +1813,155 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "ब्रा॒ह्म॒णो᳚ऽस्य॒ मुख॑मासीत् । बा॒हू रा॑ज॒न्यः॑ कृ॒तः ।\nऊ॒रू तद॑स्य॒ यद्वैश्यः॑ । प॒द्भ्याꣳ शू॒द्रो अ॑जायत । १३",
       "iast": "brāhmaṇo’sya mukhamāsīt | bāhū rājanyaḥ kṛtaḥ | \nūrū tadasya yadvaiśyaḥ | padbhyāṃ śūdro ajāyata | 13",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "ब्राह्मणः । अस्य । मुखम् । आसीत् । बाहू । राजन्यः । कृतः । ऊरू । तत् । अस्य । यत् । वैश्यः । पद्भ्याम् । शूद्रः । अजायत ॥",
+      "anvaya": "अस्य मुखम् ब्राह्मणः आसीत्; बाहू राजन्यः कृतः; यत् अस्य ऊरू [आस्ताम्] तत् वैश्यः; पद्भ्याम् शूद्रः अजायत।",
       "anvayartha": "The Brāhmaṇa was his mouth; the Rājanya was made his arms. The Vaiśya was his thighs; from his feet the Śūdra was born.",
       "translation": "The Brāhmaṇa is represented as the Puruṣa’s mouth, the Rājanya as his arms, the Vaiśya as his thighs, and the Śūdra as born from his feet.",
       "philologicalNote": "The stanza maps the four social categories to parts of the cosmic person. This is a translation of the hymn's imagery, not an added claim about the later legal or social status of these groups.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "ब्राह्मणः",
+          "iast": "brāhmaṇaḥ",
+          "rootOrStem": "वर्णनाम",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "ब्राह्मण / राजन्य / वैश्य / शूद्र",
+          "morphology": "प्रथमा एकवचन; पदानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मुखम्",
+          "iast": "mukham",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आसीत्",
+          "iast": "āsīt",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "बाहू",
+          "iast": "bāhū",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "राजन्यः",
+          "iast": "rājanyaḥ",
+          "rootOrStem": "वर्णनाम",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "ब्राह्मण / राजन्य / वैश्य / शूद्र",
+          "morphology": "प्रथमा एकवचन; पदानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "कृतः",
+          "iast": "kṛtaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ऊरू",
+          "iast": "ūrū",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अस्य",
+          "iast": "asya",
+          "rootOrStem": "इदम्/तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "इसका / उस कारण से",
+          "morphology": "षष्ठी/चतुर्थी/पञ्चमी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वैश्यः",
+          "iast": "vaiśyaḥ",
+          "rootOrStem": "वर्णनाम",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "ब्राह्मण / राजन्य / वैश्य / शूद्र",
+          "morphology": "प्रथमा एकवचन; पदानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पद्भ्याम्",
+          "iast": "padbhyām",
+          "rootOrStem": "पाद",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पैर / चौथाई भाग",
+          "morphology": "प्रथमा/द्वितीया द्विवचन/बहुवचन आदि",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "शूद्रः",
+          "iast": "śūdraḥ",
+          "rootOrStem": "वर्णनाम",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "ब्राह्मण / राजन्य / वैश्य / शूद्र",
+          "morphology": "प्रथमा एकवचन; पदानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अजायत",
+          "iast": "ajāyata",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-14",
@@ -299,15 +1971,146 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "च॒न्द्रमा॒ मन॑सो जा॒तः । चक्षोः॒ सूर्यो॑ अजायत ।\nमुखा॒दिन्द्र॑श्चा॒ग्निश्च॑ । प्रा॒णाद्वा॒युर॑जायत । १४",
       "iast": "candramā manaso jātaḥ | cakṣoḥ sūryo ajāyata | \nmukhādindraścāgniśca | prāṇādvāyurajāyata | 14",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "चन्द्रमाः । मनसः । जातः । चक्षोः । सूर्यः । अजायत । मुखात् । इन्द्रः । च । अग्निः । च । प्राणात् । वायुः । अजायत ॥",
+      "anvaya": "मनसः चन्द्रमाः जातः; चक्षोः सूर्यः अजायत; मुखात् इन्द्रः च अग्निः च; प्राणात् वायुः अजायत।",
       "anvayartha": "The Moon was born from his mind; the Sun was born from his eye. From his mouth came Indra and Agni; from his breath Vāyu was born.",
       "translation": "The Moon arose from his mind and the Sun from his eye; Indra and Agni came from his mouth, while Vāyu arose from his breath.",
       "philologicalNote": "The verse describes the deities and celestial bodies as arising from corresponding faculties or parts of the cosmic person.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "चन्द्रमाः",
+          "iast": "candramāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "मनसः",
+          "iast": "manasaḥ",
+          "rootOrStem": "मनस्",
+          "grammarTag": "नपुंसकलिङ्ग संज्ञा",
+          "meaning": "मन",
+          "morphology": "षष्ठी/तृतीया/प्रथमा- द्वितीया",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जातः",
+          "iast": "jātaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "चक्षोः",
+          "iast": "cakṣoḥ",
+          "rootOrStem": "अङ्गवाचक प्रातिपदिक",
+          "grammarTag": "पञ्चमी/षष्ठी एकवचन",
+          "meaning": "आँख / मुख / नाभि / सिर / प्राण / कान से",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सूर्यः",
+          "iast": "sūryaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अजायत",
+          "iast": "ajāyata",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मुखात्",
+          "iast": "mukhāt",
+          "rootOrStem": "अङ्गवाचक प्रातिपदिक",
+          "grammarTag": "पञ्चमी/षष्ठी एकवचन",
+          "meaning": "आँख / मुख / नाभि / सिर / प्राण / कान से",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इन्द्रः",
+          "iast": "indraḥ",
+          "rootOrStem": "इन्द्र",
+          "grammarTag": "पुंलिङ्ग · सम्बोधन/द्वितीया/प्रथमा",
+          "meaning": "इन्द्र",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अग्निः",
+          "iast": "agniḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "प्राणात्",
+          "iast": "prāṇāt",
+          "rootOrStem": "अङ्गवाचक प्रातिपदिक",
+          "grammarTag": "पञ्चमी/षष्ठी एकवचन",
+          "meaning": "आँख / मुख / नाभि / सिर / प्राण / कान से",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वायुः",
+          "iast": "vāyuḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अजायत",
+          "iast": "ajāyata",
+          "rootOrStem": "जन्",
+          "grammarTag": "क्रिया",
+          "meaning": "उत्पन्न हुआ / हुए",
+          "morphology": "लङ् आत्मनेपद; लिट् आत्मनेपद",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-15",
@@ -317,15 +2120,138 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "नाभ्या॑ आसीद॒न्तरि॑क्षम् । शी॒र्ष्णो द्यौः सम॑वर्तत ।\nप॒द्भ्यां भूमि॒र्दिशः॒ श्रोत्रा᳚त् । तथा॑ लो॒काꣳ अ॑कल्पयन् । १५",
       "iast": "nābhyā āsīdantarikṣam | śīrṣṇo dyauḥ samavartata | \npadbhyāṃ bhūmirdiśaḥ śrotrāt | tathā lokāṃ akalpayan | 15",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "नाभ्याः । आसीत् । अन्तरिक्षम् । शीर्ष्णः । द्यौः । सम्-अवर्तत । पद्भ्याम् । भूमिः । दिशः । श्रोत्रात् । तथा । लोकान् । अ-अकल्पयन् ॥",
+      "anvaya": "नाभ्याः अन्तरिक्षम् आसीत्; शीर्ष्णः द्यौः समवर्तत; पद्भ्याम् भूमिः, श्रोत्रात् दिशः [अभवन्]; तथा लोकान् अकल्पयन्।",
       "anvayartha": "The mid-space was from his navel; heaven came into being from his head. The earth was from his feet, the directions from his ears; thus they fashioned the worlds.",
       "translation": "His navel became the middle realm, his head the heavens, his feet the earth, and his ears the directions. In this way the worlds were formed.",
       "philologicalNote": "Antarikṣa is the intermediate region between earth and heaven. Śrotra means hearing or the ear; the directions are associated with the Puruṣa's ears.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "नाभ्याः",
+          "iast": "nābhyāḥ",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आसीत्",
+          "iast": "āsīt",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अन्तरिक्षम्",
+          "iast": "antarikṣam",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "शीर्ष्णः",
+          "iast": "śīrṣṇaḥ",
+          "rootOrStem": "अङ्गवाचक प्रातिपदिक",
+          "grammarTag": "पञ्चमी/षष्ठी एकवचन",
+          "meaning": "आँख / मुख / नाभि / सिर / प्राण / कान से",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "द्यौः",
+          "iast": "dyauḥ",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सम्-अवर्तत",
+          "iast": "sam-avartata",
+          "rootOrStem": "समास: सम् + अवर्तत",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पद्भ्याम्",
+          "iast": "padbhyām",
+          "rootOrStem": "पाद",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पैर / चौथाई भाग",
+          "morphology": "प्रथमा/द्वितीया द्विवचन/बहुवचन आदि",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भूमिः",
+          "iast": "bhūmiḥ",
+          "rootOrStem": "अङ्ग/लोक-संज्ञा",
+          "grammarTag": "नपुंसक/पुं/स्त्रीलिङ्ग",
+          "meaning": "मुख / भुजाएँ / जाँघें / पाँव / नाभि / अन्तरिक्ष / द्युलोक / पृथ्वी",
+          "morphology": "प्रथमा/द्वितीया/पञ्चमी/सप्तमी सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "दिशः",
+          "iast": "diśaḥ",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "श्रोत्रात्",
+          "iast": "śrotrāt",
+          "rootOrStem": "अङ्गवाचक प्रातिपदिक",
+          "grammarTag": "पञ्चमी/षष्ठी एकवचन",
+          "meaning": "आँख / मुख / नाभि / सिर / प्राण / कान से",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तथा",
+          "iast": "tathā",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "लोकान्",
+          "iast": "lokān",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अ-अकल्पयन्",
+          "iast": "a-akalpayan",
+          "rootOrStem": "समास: अ + अकल्पयन्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: तथा. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-16",
@@ -335,15 +2261,182 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "वेदा॒हमे॒तं पुरु॑षं म॒हान्तम्᳚ । आ॒दि॒त्यव॑र्णं॒ तम॑सस्तु॒ पा॒रे ।\nसर्वा॑णि रू॒पाणि॑ वि॒चित्य॒ धीरः॑ । नामा॑नि कृ॒त्वाऽभि॒वद॒न् यदास्ते᳚ । १६",
       "iast": "vedāhametaṃ puruṣaṃ mahāntam | ādityavarṇaṃ tamasastu pāre | \nsarvāṇi rūpāṇi vicitya dhīraḥ | nāmāni kṛtvā’bhivadan yadāste | 16",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "वेद । अहम् । एतम् । पुरुषम् । महान्तम् । आदित्य-वर्णम् । तमसः । तु । पारे । सर्वाणि । रूपाणि । वि-चित्य । धीरः । नामानि । कृत्वा । अभि-वदन् । यत् । आस्ते ॥",
+      "anvaya": "अहम् एतम् महान्तम् आदित्यवर्णम् पुरुषम् वेद; तमसः पारे [स्थितम्]; धीरः सर्वाणि रूपाणि विचित्य नामानि कृत्वा अभिवदन् यत् आस्ते [तम्]।",
       "anvayartha": "I know this great Puruṣa, whose radiance is like the Sun, beyond darkness. The discerning one, having discerned all forms and made names, remains, declaring them.",
       "translation": "I have known that mighty Puruṣa, radiant as the Sun and beyond all darkness. The wise one, discerning every form and giving things their names, abides as their knower and speaker.",
       "philologicalNote": "This mantra is not part of the sixteen-verse Ṛgveda 10.90 text in the standard Śākala arrangement; it is included in the supplied expanded Yajurvedic recitation sequence. Vicitya may be understood as discerning, distinguishing or arranging forms.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "वेद",
+          "iast": "veda",
+          "rootOrStem": "विद्/इष्/चर्/जन्/ज्ञा/आस्",
+          "grammarTag": "क्रिया",
+          "meaning": "जानता है / जाने / उपलब्ध है / इच्छा करते हैं",
+          "morphology": "लट्/विधिलिङ्; रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अहम्",
+          "iast": "aham",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "मैं / हम",
+          "morphology": "प्रथमपुरुष सर्वनाम",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "एतम्",
+          "iast": "etam",
+          "rootOrStem": "इदम्/एतद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "यह / इस / यहाँ",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरुषम्",
+          "iast": "puruṣam",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पुरुष / विराट् सत्ता",
+          "morphology": "प्रथमा/द्वितीया/तृतीया/षष्ठी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "महान्तम्",
+          "iast": "mahāntam",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आदित्य-वर्णम्",
+          "iast": "āditya-varṇam",
+          "rootOrStem": "समास: आदित्य + वर्णम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तमसः",
+          "iast": "tamasaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तु",
+          "iast": "tu",
+          "rootOrStem": "तु",
+          "grammarTag": "निपात",
+          "meaning": "तो / अब / निश्चय ही; बल देने वाला निपात",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पारे",
+          "iast": "pāre",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सर्वाणि",
+          "iast": "sarvāṇi",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "रूपाणि",
+          "iast": "rūpāṇi",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वि-चित्य",
+          "iast": "vi-citya",
+          "rootOrStem": "समास: वि + चित्य",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "धीरः",
+          "iast": "dhīraḥ",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नामानि",
+          "iast": "nāmāni",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "कृत्वा",
+          "iast": "kṛtvā",
+          "rootOrStem": "वृत्/कृ/चि/वद्/विद्",
+          "grammarTag": "क्त्वान्त/शतृ/कृदन्त",
+          "meaning": "घेरकर / करके / चुनकर / बोलता हुआ / जानने वाला",
+          "morphology": "कृदन्त-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अभि-वदन्",
+          "iast": "abhi-vadan",
+          "rootOrStem": "समास: अभि + वदन्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "यत्",
+          "iast": "yat",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आस्ते",
+          "iast": "āste",
+          "rootOrStem": "आस्/सच्/अस्",
+          "grammarTag": "क्रिया",
+          "meaning": "स्थित है / साथ चलते हैं / हैं",
+          "morphology": "लट्, आत्मनेपद/प्र.पु.बहु.",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-17",
@@ -353,15 +2446,192 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "धा॒ता पु॒रस्ता॒द्यमु॑दाज॒हार॑ । श॒क्रः प्रवि॒द्वान्प्र॒दिश॒श्चत॑स्रः ।\nतमे॒वं वि॒द्वान॒मृत॑ इ॒ह भ॑वति । नान्यः पन्था॒ अय॑नाय विद्यते । १७",
       "iast": "dhātā purastādyamudājahāra | śakraḥ pravidvānpradiśaścatasraḥ | \ntamevaṃ vidvānamṛta iha bhavati | nānyaḥ panthā ayanāya vidyate | 17",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "धाता । पुरस्तात् । यम् । उत्-आ-जहार । शक्रः । प्र-विद्वान् । प्र-दिशः । चतस्रः । तम् । एवम् । विद्वान् । अमृतः । इह । भवति । न । अन्यः । पन्थाः । अयनाय । विद्यते ॥",
+      "anvaya": "धाता यम् पुरस्तात् उदाजहार; शक्रः प्रविद्वान् चतस्रः प्रदिशः [अजानात्]; तम् एवम् विद्वान् इह अमृतः भवति; अयनाय अन्यः पन्थाः न विद्यते।",
       "anvayartha": "Dhātṛ proclaimed him in the beginning; Śakra, the all-knowing, (proclaimed him) in the four directions. Whoever knows him thus becomes immortal here; there is no other path for reaching that goal.",
       "translation": "The creator made him known from the beginning, and Indra, knowing him, declared him throughout the four quarters. Whoever knows him in this way attains immortality here; no other path leads to that end.",
       "philologicalNote": "The syntax of the first two pādas is compressed. Dhātā is the ordainer/creator; Śakra is Indra. The final two pādas state the salvific importance of knowing the Puruṣa.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "धाता",
+          "iast": "dhātā",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "पुरस्तात्",
+          "iast": "purastāt",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "लङ्/लुङ् प्र.पु.एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "past/aorist third singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "यम्",
+          "iast": "yam",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "उत्-आ-जहार",
+          "iast": "ut-ā-jahāra",
+          "rootOrStem": "समास: उत् + आ + जहार",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "शक्रः",
+          "iast": "śakraḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "प्र-विद्वान्",
+          "iast": "pra-vidvān",
+          "rootOrStem": "समास: प्र + विद्वान्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "प्र-दिशः",
+          "iast": "pra-diśaḥ",
+          "rootOrStem": "समास: प्र + दिशः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "चतस्रः",
+          "iast": "catasraḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तम्",
+          "iast": "tam",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "एवम्",
+          "iast": "evam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "विद्वान्",
+          "iast": "vidvān",
+          "rootOrStem": "वृत्/कृ/चि/वद्/विद्",
+          "grammarTag": "क्त्वान्त/शतृ/कृदन्त",
+          "meaning": "घेरकर / करके / चुनकर / बोलता हुआ / जानने वाला",
+          "morphology": "कृदन्त-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अमृतः",
+          "iast": "amṛtaḥ",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इह",
+          "iast": "iha",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भवति",
+          "iast": "bhavati",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "न",
+          "grammarTag": "निषेध-अव्यय",
+          "meaning": "न / नहीं",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अन्यः",
+          "iast": "anyaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पन्थाः",
+          "iast": "panthāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अयनाय",
+          "iast": "ayanāya",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "dative singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "विद्यते",
+          "iast": "vidyate",
+          "rootOrStem": "विद्/इष्/चर्/जन्/ज्ञा/आस्",
+          "grammarTag": "क्रिया",
+          "meaning": "जानता है / जाने / उपलब्ध है / इच्छा करते हैं",
+          "morphology": "लट्/विधिलिङ्; रूपानुसार",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: धाता, यम्. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-main-18",
@@ -371,15 +2641,183 @@
       "sectionTitle": "Puruṣa Sūktam · Main Yajurvedic recitation sequence",
       "devanagari": "य॒ज्ञेन॑ य॒ज्ञम॑यजन्त दे॒वाः । तानि॒ धर्मा॑णि प्रथ॒मान्या॑सन् ।\nते ह॒ नाकं॑ महि॒मानः॑ सचन्ते । यत्र॒ पूर्वे॑ सा॒ध्याः सन्ति॑ दे॒वाः । १८",
       "iast": "yajñena yajñamayajanta devāḥ | tāni dharmāṇi prathamānyāsan | \nte ha nākaṃ mahimānaḥ sacante | yatra pūrve sādhyāḥ santi devāḥ | 18",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "यज्ञेन । यज्ञम् । अयजन्त । देवाः । तानि । धर्माणि । प्रथमाणि । आसन् । ते । ह । नाकम् । महिमानः । सचन्ते । यत्र । पूर्वे । साध्याः । सन्ति । देवाः ॥",
+      "anvaya": "देवाः यज्ञेन यज्ञम् अयजन्त; तानि प्रथमाणि धर्माणि आसन्; ते महिमानः नाकम् सचन्ते, यत्र पूर्वे साध्याः देवाः सन्ति।",
       "anvayartha": "With the sacrifice the gods sacrificed to the Sacrifice. Those were the first sacred ordinances. Those great ones attained the heaven where the ancient Sādhyas and gods dwell.",
       "translation": "The gods worshipped the cosmic Sacrifice through sacrifice; these became the first sacred rites. By their greatness they reached the celestial realm where the ancient Sādhyas and gods abide.",
       "philologicalNote": "The verse closes the cosmic-sacrifice sequence. Yajñena yajñam is deliberately recursive: the sacrifice is both the means and the object of sacrifice. Nākam is a Vedic term for the heavenly realm.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "यज्ञेन",
+          "iast": "yajñena",
+          "rootOrStem": "यज्ञ",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "यज्ञ",
+          "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यज्ञम्",
+          "iast": "yajñam",
+          "rootOrStem": "यज्ञ",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "यज्ञ",
+          "morphology": "द्वितीया/पञ्चमी/तृतीया/प्रथमा एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अयजन्त",
+          "iast": "ayajanta",
+          "rootOrStem": "यज्",
+          "grammarTag": "धातु/क्रिया/संज्ञा",
+          "meaning": "यज्ञ करना",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "देवता",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तानि",
+          "iast": "tāni",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "धर्माणि",
+          "iast": "dharmāṇi",
+          "rootOrStem": "बहुवचन संज्ञा",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "साम / छन्द / रूप / नाम / धर्म / पशु / घोड़े / गायें / दिशाएँ / लोक",
+          "morphology": "रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "प्रथमाणि",
+          "iast": "prathamāṇi",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "आसन्",
+          "iast": "āsan",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ह",
+          "iast": "ha",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नाकम्",
+          "iast": "nākam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "महिमानः",
+          "iast": "mahimānaḥ",
+          "rootOrStem": "महिमन्/महस्",
+          "grammarTag": "नपुंसक/पुंलिङ्ग संज्ञा",
+          "meaning": "महिमा / महानता",
+          "morphology": "विभक्ति रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सचन्ते",
+          "iast": "sacante",
+          "rootOrStem": "आस्/सच्/अस्",
+          "grammarTag": "क्रिया",
+          "meaning": "स्थित है / साथ चलते हैं / हैं",
+          "morphology": "लट्, आत्मनेपद/प्र.पु.बहु.",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "यत्र",
+          "iast": "yatra",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पूर्वे",
+          "iast": "pūrve",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "साध्याः",
+          "iast": "sādhyāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सन्ति",
+          "iast": "santi",
+          "rootOrStem": "आस्/सच्/अस्",
+          "grammarTag": "क्रिया",
+          "meaning": "स्थित है / साथ चलते हैं / हैं",
+          "morphology": "लट्, आत्मनेपद/प्र.पु.बहु.",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "देवता",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: प्रथमाणि. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-uttara-1",
@@ -389,15 +2827,183 @@
       "sectionTitle": "Uttarānārāyaṇam · Supplementary mantras",
       "devanagari": "अ॒द्भ्यः संभू॑तः पृथि॒व्यै रसा᳚च्च । वि॒श्वक॑र्मणः॒ सम॑वर्त॒ताधि॑ ।\nतस्य॒ त्वष्टा॑ वि॒दध॑द्रू॒पमे॑ति । तत्पुरु॑षस्य॒ विश्व॒माजा॑न॒मग्रे᳚ । १",
       "iast": "adbhyaḥ saṃbhūtaḥ pṛthivyai rasācca | viśvakarmaṇaḥ samavartatādhi | \ntasya tvaṣṭā vidadhadrūpameti | tatpuruṣasya viśvamājānamagre | 1",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "अद्भ्यः । सम्-भूतः । पृथिव्यै । रसात् । च । विश्व-कर्मणः । सम्-अवर्तत । अधि । तस्य । त्वष्टा । वि-दधत् । रूपम् । एति । तत् । पुरुषस्य । विश्वम् । आजानम् । अग्रे ॥",
+      "anvaya": "सः पुरुषः अद्भ्यः पृथिव्याः रसात् च सम्भूतः; विश्वकर्मणः अधि समवर्तत; तस्य रूपम् तेन त्वष्टा विदधत्; तत् विश्वम् पुरुषस्य अग्रे आजानम् [अभवत्]।",
       "anvayartha": "He arose from the waters and from the essence of the earth; he came forth from Viśvakarman. Tvaṣṭṛ, fashioning his form, brought it into being. This was the universal birth of the Puruṣa in the beginning.",
       "translation": "From the waters and the earth's essence the Puruṣa came forth, arising from Viśvakarman. Tvaṣṭṛ shaped his form; thus, at the beginning, the Puruṣa's universal manifestation came to be.",
       "philologicalNote": "This is the opening verse of the supplied Uttarānārāyaṇa section. Viśvakarman is the cosmic maker; Tvaṣṭṛ is the divine artisan who fashions forms. The exact compound and syntax of viśvakarmaṇaḥ samavartatādhi admit variant recitational and explanatory readings.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "अद्भ्यः",
+          "iast": "adbhyaḥ",
+          "rootOrStem": "पृथिवी/अप्/विश्वकर्मन्",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "पृथ्वी को/से, जल से, विश्वकर्मा का, उसका",
+          "morphology": "चतुर्थी/पञ्चमी/षष्ठी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "सम्-भूतः",
+          "iast": "sam-bhūtaḥ",
+          "rootOrStem": "समास: सम् + भूतः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पृथिव्यै",
+          "iast": "pṛthivyai",
+          "rootOrStem": "पृथिवी/अप्/विश्वकर्मन्",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "पृथ्वी को/से, जल से, विश्वकर्मा का, उसका",
+          "morphology": "चतुर्थी/पञ्चमी/षष्ठी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "रसात्",
+          "iast": "rasāt",
+          "rootOrStem": "पृथिवी/अप्/विश्वकर्मन्",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "पृथ्वी को/से, जल से, विश्वकर्मा का, उसका",
+          "morphology": "चतुर्थी/पञ्चमी/षष्ठी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विश्व-कर्मणः",
+          "iast": "viśva-karmaṇaḥ",
+          "rootOrStem": "समास: विश्व + कर्मणः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "सम्-अवर्तत",
+          "iast": "sam-avartata",
+          "rootOrStem": "समास: सम् + अवर्तत",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अधि",
+          "iast": "adhi",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तस्य",
+          "iast": "tasya",
+          "rootOrStem": "पृथिवी/अप्/विश्वकर्मन्",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "पृथ्वी को/से, जल से, विश्वकर्मा का, उसका",
+          "morphology": "चतुर्थी/पञ्चमी/षष्ठी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "त्वष्टा",
+          "iast": "tvaṣṭā",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "वि-दधत्",
+          "iast": "vi-dadhat",
+          "rootOrStem": "समास: वि + दधत्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "रूपम्",
+          "iast": "rūpam",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "एति",
+          "iast": "eti",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरुषस्य",
+          "iast": "puruṣasya",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पुरुष / विराट् सत्ता",
+          "morphology": "प्रथमा/द्वितीया/तृतीया/षष्ठी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विश्वम्",
+          "iast": "viśvam",
+          "rootOrStem": "विश्व",
+          "grammarTag": "विशेषण/संज्ञा",
+          "meaning": "समस्त / सब ओर",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आजानम्",
+          "iast": "ājānam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अग्रे",
+          "iast": "agre",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: त्वष्टा, एति. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-uttara-2",
@@ -407,15 +3013,191 @@
       "sectionTitle": "Uttarānārāyaṇam · Supplementary mantras",
       "devanagari": "वेदा॒हमे॒तं पुरु॑षं म॒हान्तम्᳚ । आ॒दि॒त्यव॑र्णं॒ तम॑सः॒ पर॑स्तात् ।\nतमे॒वं वि॒द्वान॒मृत॑ इ॒ह भ॑वति । नान्यः पन्था॑ विद्य॒तेय॑ऽनाय । २",
       "iast": "vedāhametaṃ puruṣaṃ mahāntam | ādityavarṇaṃ tamasaḥ parastāt | \ntamevaṃ vidvānamṛta iha bhavati | nānyaḥ panthā vidyateya’nāya | 2",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "वेद । अहम् । एतम् । पुरुषम् । महान्तम् । आदित्य-वर्णम् । तमसः । परस्तात् । तम् । एवम् । विद्वान् । अमृतः । इह । भवति । न । अन्यः । पन्थाः । विद्‍यते । अयनाय ॥",
+      "anvaya": "अहम् एतम् महान्तम् आदित्यवर्णम् पुरुषम् तमसः परस्तात् वेद; तम् एवम् विद्वान् इह अमृतः भवति; अयनाय अन्यः पन्थाः न विद्यते।",
       "anvayartha": "I know this great Puruṣa, radiant like the Sun and beyond darkness. Whoever knows him in this way becomes immortal here; no other path is known for reaching that goal.",
       "translation": "I know that mighty Puruṣa, shining with the light of the Sun and beyond all darkness. Knowledge of him brings immortality here; there is no other way to that end.",
       "philologicalNote": "This repeats the ‘I know that great Puruṣa’ declaration in a slightly different reading from the preceding main-section mantra 16. Both forms are preserved because they occur separately in the supplied source.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "वेद",
+          "iast": "veda",
+          "rootOrStem": "विद्/इष्/चर्/जन्/ज्ञा/आस्",
+          "grammarTag": "क्रिया",
+          "meaning": "जानता है / जाने / उपलब्ध है / इच्छा करते हैं",
+          "morphology": "लट्/विधिलिङ्; रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अहम्",
+          "iast": "aham",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "मैं / हम",
+          "morphology": "प्रथमपुरुष सर्वनाम",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "एतम्",
+          "iast": "etam",
+          "rootOrStem": "इदम्/एतद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "यह / इस / यहाँ",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरुषम्",
+          "iast": "puruṣam",
+          "rootOrStem": "पुरुष",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "पुरुष / विराट् सत्ता",
+          "morphology": "प्रथमा/द्वितीया/तृतीया/षष्ठी एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "महान्तम्",
+          "iast": "mahāntam",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आदित्य-वर्णम्",
+          "iast": "āditya-varṇam",
+          "rootOrStem": "समास: आदित्य + वर्णम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तमसः",
+          "iast": "tamasaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "परस्तात्",
+          "iast": "parastāt",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "लङ्/लुङ् प्र.पु.एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "past/aorist third singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तम्",
+          "iast": "tam",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "एवम्",
+          "iast": "evam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "विद्वान्",
+          "iast": "vidvān",
+          "rootOrStem": "वृत्/कृ/चि/वद्/विद्",
+          "grammarTag": "क्त्वान्त/शतृ/कृदन्त",
+          "meaning": "घेरकर / करके / चुनकर / बोलता हुआ / जानने वाला",
+          "morphology": "कृदन्त-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अमृतः",
+          "iast": "amṛtaḥ",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इह",
+          "iast": "iha",
+          "rootOrStem": "अव्यय",
+          "grammarTag": "अव्यय",
+          "meaning": "निषेध / निपात / क्रियाविशेषण",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "भवति",
+          "iast": "bhavati",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "न",
+          "iast": "na",
+          "rootOrStem": "न",
+          "grammarTag": "निषेध-अव्यय",
+          "meaning": "न / नहीं",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अन्यः",
+          "iast": "anyaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पन्थाः",
+          "iast": "panthāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "विद्‍यते",
+          "iast": "vid‍yate",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अयनाय",
+          "iast": "ayanāya",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "dative singular",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-uttara-3",
@@ -425,15 +3207,156 @@
       "sectionTitle": "Uttarānārāyaṇam · Supplementary mantras",
       "devanagari": "प्र॒जाप॑तिश्चरति॒ गर्भे॑ अ॒न्तः । अ॒जाय॑मानो बहु॒धा विजा॑यते ।\nतस्य॒ धीराः॒ परि॑जानन्ति॒ योनिम्᳚ । मरी॑चीनां प॒दमि॑च्छन्ति वे॒धसः॑ । ३",
       "iast": "prajāpatiścarati garbhe antaḥ | ajāyamāno bahudhā vijāyate | \ntasya dhīrāḥ parijānanti yonim | marīcīnāṃ padamicchanti vedhasaḥ | 3",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "प्रजापतिः । चरति । गर्भे । अन्तः । अ-जायमानः । बहुधा । वि-जायते । तस्य । धीराः । परि-जानन्ति । योनिम् । मरीचीनाम् । पदम् । इच्छन्ति । वेधसः ॥",
+      "anvaya": "प्रजापतिः गर्भे अन्तः चरति; अ-जायमानः बहुधा विजायते; तस्य योनिम् धीराः परिजानन्ति; वेधसः मरीचीनाम् पदम् इच्छन्ति।",
       "anvayartha": "Prajāpati moves within the womb; though not being born, he is born in many ways. The wise fully know his source; the inspired seers seek the station of the rays.",
       "translation": "Prajāpati dwells within the cosmic womb. Unborn in himself, he comes forth in many forms. The wise discern his origin, and the seers seek the realm from which the rays proceed.",
       "philologicalNote": "Marīcīnām padam can be understood as ‘the station/path of the rays’; marīci also has associations with the sage Marīci. The translation adopts ‘rays’ in view of the surrounding imagery, while recording the ambiguity.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "प्रजापतिः",
+          "iast": "prajāpatiḥ",
+          "rootOrStem": "प्रजापति/गर्भ/योनि/पद/वेधस्",
+          "grammarTag": "संज्ञा",
+          "meaning": "प्रजापति / गर्भ / योनि / पद / स्रष्टा",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "चरति",
+          "iast": "carati",
+          "rootOrStem": "विद्/इष्/चर्/जन्/ज्ञा/आस्",
+          "grammarTag": "क्रिया",
+          "meaning": "जानता है / जाने / उपलब्ध है / इच्छा करते हैं",
+          "morphology": "लट्/विधिलिङ्; रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "गर्भे",
+          "iast": "garbhe",
+          "rootOrStem": "प्रजापति/गर्भ/योनि/पद/वेधस्",
+          "grammarTag": "संज्ञा",
+          "meaning": "प्रजापति / गर्भ / योनि / पद / स्रष्टा",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अन्तः",
+          "iast": "antaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "अ-जायमानः",
+          "iast": "a-jāyamānaḥ",
+          "rootOrStem": "समास: अ + जायमानः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "बहुधा",
+          "iast": "bahudhā",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "वि-जायते",
+          "iast": "vi-jāyate",
+          "rootOrStem": "समास: वि + जायते",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तस्य",
+          "iast": "tasya",
+          "rootOrStem": "पृथिवी/अप्/विश्वकर्मन्",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "पृथ्वी को/से, जल से, विश्वकर्मा का, उसका",
+          "morphology": "चतुर्थी/पञ्चमी/षष्ठी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "धीराः",
+          "iast": "dhīrāḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा बहुवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative plural",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "परि-जानन्ति",
+          "iast": "pari-jānanti",
+          "rootOrStem": "समास: परि + जानन्ति",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "योनिम्",
+          "iast": "yonim",
+          "rootOrStem": "प्रजापति/गर्भ/योनि/पद/वेधस्",
+          "grammarTag": "संज्ञा",
+          "meaning": "प्रजापति / गर्भ / योनि / पद / स्रष्टा",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मरीचीनाम्",
+          "iast": "marīcīnām",
+          "rootOrStem": "प्रजापति/गर्भ/योनि/पद/वेधस्",
+          "grammarTag": "संज्ञा",
+          "meaning": "प्रजापति / गर्भ / योनि / पद / स्रष्टा",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पदम्",
+          "iast": "padam",
+          "rootOrStem": "प्रजापति/गर्भ/योनि/पद/वेधस्",
+          "grammarTag": "संज्ञा",
+          "meaning": "प्रजापति / गर्भ / योनि / पद / स्रष्टा",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "इच्छन्ति",
+          "iast": "icchanti",
+          "rootOrStem": "विद्/इष्/चर्/जन्/ज्ञा/आस्",
+          "grammarTag": "क्रिया",
+          "meaning": "जानता है / जाने / उपलब्ध है / इच्छा करते हैं",
+          "morphology": "लट्/विधिलिङ्; रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वेधसः",
+          "iast": "vedhasaḥ",
+          "rootOrStem": "प्रजापति/गर्भ/योनि/पद/वेधस्",
+          "grammarTag": "संज्ञा",
+          "meaning": "प्रजापति / गर्भ / योनि / पद / स्रष्टा",
+          "morphology": "विभक्ति-रूप",
+          "analysisConfidence": "reviewed"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: बहुधा. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-uttara-4",
@@ -443,15 +3366,137 @@
       "sectionTitle": "Uttarānārāyaṇam · Supplementary mantras",
       "devanagari": "यो दे॒वेभ्य॒ आत॑पति । यो दे॒वानां᳚ पु॒रोहि॑तः ।\nपूर्वो॒ यो दे॒वेभ्यो॑ जा॒तः । नमो॑ रु॒चाय॒ ब्राह्म॑ये । ४",
       "iast": "yo devebhya ātapati | yo devānāṃ purohitaḥ | \npūrvo yo devebhyo jātaḥ | namo rucāya brāhmaye | 4",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "यः । देवेभ्यः । आ-तपति । यः । देवानाम् । पुरः-हितः । पूर्वः । यः । देवेभ्यः । जातः । नमः । रुचाय । ब्राह्मये ॥",
+      "anvaya": "यः देवेभ्यः आतपति, यः देवानाम् पुरोहितः, यः देवेभ्यः पूर्वः जातः, तस्मै ब्राह्मये रुचाय नमः।",
       "anvayartha": "He who shines upon the gods, who is the priest before the gods, who was born before the gods: homage to Rucā, to the sacred Brahman.",
       "translation": "Homage to the sacred radiance and holy Word: to him who shines for the gods, serves as their priest, and existed before the gods themselves.",
       "philologicalNote": "The final expression is transmitted as namo rucāya brāhmaye in the supplied text; related recensions show variants in the final word. Rucā is associated with brightness or sacred utterance. The English rendering preserves this liturgical sense without claiming a single uncontested grammatical derivation.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "देवेभ्यः",
+          "iast": "devebhyaḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "देवता",
+          "morphology": "प्रथमा/तृतीया/सप्तमी/चतुर्थी/षष्ठी बहु.",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आ-तपति",
+          "iast": "ā-tapati",
+          "rootOrStem": "समास: आ + तपति",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "देवानाम्",
+          "iast": "devānām",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "देवता",
+          "morphology": "प्रथमा/तृतीया/सप्तमी/चतुर्थी/षष्ठी बहु.",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पुरः-हितः",
+          "iast": "puraḥ-hitaḥ",
+          "rootOrStem": "समास: पुरः + हितः",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "पूर्वः",
+          "iast": "pūrvaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "देवेभ्यः",
+          "iast": "devebhyaḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "देवता",
+          "morphology": "प्रथमा/तृतीया/सप्तमी/चतुर्थी/षष्ठी बहु.",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "जातः",
+          "iast": "jātaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "नमः",
+          "iast": "namaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "रुचाय",
+          "iast": "rucāya",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "dative singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ब्राह्मये",
+          "iast": "brāhmaye",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-uttara-5",
@@ -461,15 +3506,165 @@
       "sectionTitle": "Uttarānārāyaṇam · Supplementary mantras",
       "devanagari": "रुचं॑ ब्रा॒ह्मम् ज॒नय॑न्तः । दे॒वा अग्रे॒ तद॑ब्रुवन् ।\nयस्त्वै॒वं ब्रा᳚ह्म॒णो वि॒द्यात् । तस्य॑ दे॒वा अस॒न् वशे᳚ । ५",
       "iast": "rucaṃ brāhmam janayantaḥ | devā agre tadabruvan | \nyastvaivaṃ brāhmaṇo vidyāt | tasya devā asan vaśe | 5",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "रुचम् । ब्राह्मम् । जनयन्तः । देवाः । अग्रे । तत् । अब्रुवन् । यः । तु । एवम् । ब्राह्मणः । विद्यात् । तस्य । देवाः । आसन् । वशे ॥",
+      "anvaya": "देवाः अग्रे ब्राह्मम् रुचम् जनयन्तः तत् अब्रुवन्: यः तु एवम् ब्राह्मणः विद्यात्, तस्य देवाः वशे आसन्।",
       "anvayartha": "Generating Ruc and Brahman, the gods spoke of this in the beginning: whoever, being a knower of Brahman, understands it thus—the gods are under his sway.",
       "translation": "As the gods brought forth sacred radiance and Brahman, they declared this at the beginning: the one who knows Brahman in this way gains mastery over the divine powers.",
       "philologicalNote": "Ruc refers to radiance or sacred praise; brahman here is the sacred formulation/power, though the term can carry broader Vedic senses. ‘The gods are under his sway’ translates tasya devā asan vaśe closely.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "रुचम्",
+          "iast": "rucam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ब्राह्मम्",
+          "iast": "brāhmam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "जनयन्तः",
+          "iast": "janayantaḥ",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "प्रथमा एकवचन पुंलिङ्ग",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "nominative singular masculine",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "देवता",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अग्रे",
+          "iast": "agre",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "तत्",
+          "iast": "tat",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अब्रुवन्",
+          "iast": "abruvan",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "यः",
+          "iast": "yaḥ",
+          "rootOrStem": "यद्",
+          "grammarTag": "सर्वनाम/सम्बन्धबोधक",
+          "meaning": "जो / जहाँ / जिससे",
+          "morphology": "सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तु",
+          "iast": "tu",
+          "rootOrStem": "तु",
+          "grammarTag": "निपात",
+          "meaning": "तो / अब / निश्चय ही; बल देने वाला निपात",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "एवम्",
+          "iast": "evam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "ब्राह्मणः",
+          "iast": "brāhmaṇaḥ",
+          "rootOrStem": "वर्णनाम",
+          "grammarTag": "पुंलिङ्ग संज्ञा",
+          "meaning": "ब्राह्मण / राजन्य / वैश्य / शूद्र",
+          "morphology": "प्रथमा एकवचन; पदानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "विद्यात्",
+          "iast": "vidyāt",
+          "rootOrStem": "विद्/इष्/चर्/जन्/ज्ञा/आस्",
+          "grammarTag": "क्रिया",
+          "meaning": "जानता है / जाने / उपलब्ध है / इच्छा करते हैं",
+          "morphology": "लट्/विधिलिङ्; रूपानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "तस्य",
+          "iast": "tasya",
+          "rootOrStem": "पृथिवी/अप्/विश्वकर्मन्",
+          "grammarTag": "विभक्त्यन्त संज्ञा",
+          "meaning": "पृथ्वी को/से, जल से, विश्वकर्मा का, उसका",
+          "morphology": "चतुर्थी/पञ्चमी/षष्ठी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "देवाः",
+          "iast": "devāḥ",
+          "rootOrStem": "देव",
+          "grammarTag": "पुंलिङ्ग संज्ञा · प्रथमा बहुवचन",
+          "meaning": "देवता",
+          "morphology": "प्रथमा बहुवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "आसन्",
+          "iast": "āsan",
+          "rootOrStem": "अस्/भू",
+          "grammarTag": "क्रिया",
+          "meaning": "था / हैं / है / हुआ",
+          "morphology": "लङ्/लट्",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वशे",
+          "iast": "vaśe",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "सप्तमी/चतुर्थी एकवचन",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "locative/dative singular",
+          "analysisConfidence": "provisional"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: अब्रुवन्. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     },
     {
       "id": "purusha-uttara-6",
@@ -479,15 +3674,198 @@
       "sectionTitle": "Uttarānārāyaṇam · Supplementary mantras",
       "devanagari": "ह्रीश्च॑ ते ल॒क्ष्मीश्च॒ पत्न्यौ᳚ । अ॒हो॒रा॒त्रे पा॒र्श्वे ।\nनक्ष॑त्राणि रू॒पम् । अ॒श्विनौ॒ व्यात्तम्᳚ । इ॒ष्टम् म॑निषाण ।\nअ॒मुं म॑निषाण । सर्व॑म् मनिषाण । ६",
       "iast": "hrīśca te lakṣmīśca patnyau | ahorātre pārśve | \nnakṣatrāṇi rūpam | aśvinau vyāttam | iṣṭam maniṣāṇa | \namuṃ maniṣāṇa | sarvam maniṣāṇa | 6",
-      "padaccheda": "",
-      "anvaya": "",
+      "padaccheda": "ह्रीः । च । ते । लक्ष्मीः । च । पत्न्यौ । अहः-रात्रे । पार्श्वे । नक्षत्राणि । रूपम् । अश्विनौ । वि-आत्तम् । इष्टम् । मनीषाण । अमुम् । मनीषाण । सर्वम् । मनीषाण ॥",
+      "anvaya": "ह्रीः च लक्ष्मीः च ते पत्न्यौ; अहोरात्रे पार्श्वे; नक्षत्राणि रूपम्; अश्विनौ व्यात्तम्; इष्टम् मनीषाण, अमुम् मनीषाण, सर्वम् मनीषाण।",
       "anvayartha": "Hrī and Lakṣmī are your two consorts; day and night are your two sides; the stars are your form; the Aśvins are your opened mouth. May I obtain what is desired; may I obtain that; may I obtain all.",
       "translation": "Hrī (sacred modesty) and Lakṣmī (auspicious abundance) are your consorts; day and night are your flanks, the stars your form, and the Aśvin twins your open mouth. May I secure what is wished for, that good, and everything.",
       "philologicalNote": "The closing sequence iṣṭaṃ manīṣāṇa, amuṃ manīṣāṇa, sarvaṃ manīṣāṇa is a compact Vedic prayer. The precise force of manīṣāṇa is debated; it is rendered as a request to obtain or secure the desired good. Aśvinau vyāttam is taken as the Aśvins being the opened mouth.",
       "commentaries": {},
       "wheels": [],
-      "words": [],
-      "segmentType": "mantra"
+      "words": [
+        {
+          "word": "ह्रीः",
+          "iast": "hrīḥ",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "ते",
+          "iast": "te",
+          "rootOrStem": "तद्",
+          "grammarTag": "सर्वनाम",
+          "meaning": "वह / उस / उससे",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "लक्ष्मीः",
+          "iast": "lakṣmīḥ",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "च",
+          "iast": "ca",
+          "rootOrStem": "च",
+          "grammarTag": "समुच्चय-अव्यय",
+          "meaning": "और / तथा",
+          "morphology": "अविकारी",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पत्न्यौ",
+          "iast": "patnyau",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अहः-रात्रे",
+          "iast": "ahaḥ-rātre",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "पार्श्वे",
+          "iast": "pārśve",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "नक्षत्राणि",
+          "iast": "nakṣatrāṇi",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "रूपम्",
+          "iast": "rūpam",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "अश्विनौ",
+          "iast": "aśvinau",
+          "rootOrStem": "संज्ञा",
+          "grammarTag": "स्त्री/नपुंसक/द्विवचन",
+          "meaning": "लज्जा / लक्ष्मी / पत्नियाँ / दिन-रात / पार्श्व / नक्षत्र / रूप / अश्विनौ",
+          "morphology": "प्रथमा द्विवचन/बहुवचन/एकवचन",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "वि-आत्तम्",
+          "iast": "vi-āttam",
+          "rootOrStem": "समास: वि + आत्तम्",
+          "grammarTag": "समस्तपदम् · समास",
+          "meaning": "संयुक्त अर्थ; अवयव-पदार्थ नीचे दिए गए पद-विभाग से समझें।",
+          "morphology": "समास-विग्रह शिक्षणार्थ दिया गया है; पारम्परिक पदपाठ से आवश्यक नहीं कि समान हो।",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "इष्टम्",
+          "iast": "iṣṭam",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "मनीषाण",
+          "iast": "manīṣāṇa",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "अमुम्",
+          "iast": "amum",
+          "rootOrStem": "धातु/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "द्वितीया एकवचन / नपुंसक प्रथमा",
+          "meaning": "सन्दर्भानुसार अर्थ; रूप का पदच्छेद उपलब्ध, शब्दकोशीय मूल की पुष्टि अपेक्षित।",
+          "morphology": "accusative singular or neuter nominative",
+          "analysisConfidence": "provisional"
+        },
+        {
+          "word": "मनीषाण",
+          "iast": "manīṣāṇa",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        },
+        {
+          "word": "सर्वम्",
+          "iast": "sarvam",
+          "rootOrStem": "विशेषण",
+          "grammarTag": "विशेषण",
+          "meaning": "ऊपर / श्रेष्ठ / महान् / धीर / अमर / पूर्व / सब",
+          "morphology": "लिङ्ग-वचन-विभक्ति सन्दर्भानुसार",
+          "analysisConfidence": "reviewed"
+        },
+        {
+          "word": "मनीषाण",
+          "iast": "manīṣāṇa",
+          "rootOrStem": "पदान्त/प्रातिपदिक की पुष्टि अपेक्षित",
+          "grammarTag": "रूपविशेष · समीक्षणीय",
+          "meaning": "इस पाठ-सन्दर्भ में अर्थ अनिश्चित; मूल पाठ यथावत् रखा गया है।",
+          "morphology": "Vedic/variant form: recension-specific parsing required",
+          "analysisConfidence": "needs_review"
+        }
+      ],
+      "segmentType": "mantra",
+      "grammarNotes": [
+        "निम्न पदों का पाठ/रूप इस संकलन के आधार पर निश्चित नहीं किया गया: मनीषाण, मनीषाण, मनीषाण. इन्हें मूल स्रोत से बदले बिना समीक्षणार्थ रखा है।",
+        "कुछ विभक्ति/प्रत्यय-आधारित रूप-विश्लेषण प्रारम्भिक है; Vedic/पाठान्तर रूपों को सम्बन्धित शाखा के पदपाठ से पुनः जाँचना चाहिए।"
+      ],
+      "grammarStatus": "analysed_with_review_flags"
     }
-  ]
+  ],
+  "grammarAnalysis": {
+    "padacchedaMethod": "The supplied 18 + 6 arrangement is retained. Word segmentation is based on the supplied Yajurvedic recitation text, with transparent compounds separated for learning. It is not silently converted into the distinct 16-verse Śākala Ṛgveda 10.90 order. A few difficult Vedic forms are marked provisional.",
+    "analysisReferences": [
+      "https://lrc.la.utexas.edu/books/rigveda/RV10",
+      "https://betaportal.textgrid.d.sub.uni-goettingen.de/browse/49kt8.0",
+      "https://www.sanskritweb.net/yajurveda/ta-find.pdf"
+    ],
+    "wordAnalysisCoverage": {
+      "verseSegments": 24,
+      "wordOccurrences": 359,
+      "reviewedEntries": 236,
+      "provisionalOrNeedsReviewEntries": 123
+    },
+    "notation": "`padaccheda` is separated into word units. In `words`, morphology is labelled as reviewed, provisional or needing review. Hyphenated compounds indicate teaching-oriented constituent analysis, not necessarily a diplomatic Padapāṭha."
+  }
 }
