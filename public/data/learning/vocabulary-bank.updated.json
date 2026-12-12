@@ -3799,8 +3799,8 @@
           "morphology": "पाणि → पाणिः",
           "relatedForms": [],
           "example": {
-            "sa": "समित्पाणिः शिष्यः गुरुम् उपसन्नाः।",
-            "iast": "samitpāṇiḥ śiṣyaḥ gurum upasannāḥ|",
+            "sa": "समित्पाणिः शिष्यः गुरुम् उपसन्नः।",
+            "iast": "samitpāṇiḥ śiṣyaḥ gurum upasannaḥ|",
             "en": "With fuel-sticks in hand the pupil approached the teacher."
           },
           "source": "Classical Corpus · Bṛhadāraṇyaka Upaniṣad"
@@ -4651,7 +4651,7 @@
             "मत्",
             "मम",
             "मयि",
-            "वयम"
+            "वयम्"
           ],
           "example": {
             "sa": "अहं संस्कृतं पठामि।",
@@ -8427,8 +8427,8 @@
             "व्याकरणानि"
           ],
           "example": {
-            "sa": "व्याकरणं रोचकं अस्ति।",
-            "iast": "vyākaraṇaṃ rocakaṃ asti|",
+            "sa": "व्याकरणं रोचकम् अस्ति।",
+            "iast": "vyākaraṇaṃ rocakam asti|",
             "en": "Grammar is interesting."
           },
           "source": "Curated Learning Set · Beginner Sanskrit"

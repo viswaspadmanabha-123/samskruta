@@ -39,12 +39,12 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     checkQuestion: {
       prompt: 'In "वचनं श‍ृणु" (Listen to the words), why does "वचनम्" end with an anusvāra (-ं)?',
       options: [
-        'It is Dvitīyā Vibhakti (direct object of "listen"), and म् turns into anusvāra before a consonant (श)',
-        'It is a plural noun addressing many listeners',
         'It indicates past tense of the verb श‍ृणु',
+        'It is a plural noun addressing many listeners',
+        'It is Dvitīyā Vibhakti (direct object of "listen"), and म् turns into anusvāra before a consonant (श)',
         'It is a feminine vocative ending',
       ],
-      correctIndex: 0,
+      correctIndex: 2,
       explanation:
         'वचनम् is the direct object (karma) of श‍ृणु; by मोऽनुस्वारः (Pāṇini 8.3.23), final म् becomes anusvāra (ं) when followed by a consonant.',
     },
@@ -86,8 +86,8 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     ],
     checkQuestion: {
       prompt: 'Which word in "अस्ति तत्र एकः सिंहः" is an Avyaya (indeclinable) meaning "there"?',
-      options: ['तत्र', 'सिंहः', 'एकः', 'अस्ति'],
-      correctIndex: 0,
+      options: ['सिंहः', 'तत्र', 'एकः', 'अस्ति'],
+      correctIndex: 1,
       explanation:
         'तत्र (tatra) is a locative indeclinable meaning "there". सिंहः and एकः decline in Prathamā, and अस्ति is a finite verb.',
     },
@@ -124,12 +124,12 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     checkQuestion: {
       prompt: 'In "गुरुभ्यः नमः", why does "गुरुभ्यः" take the Caturthī (Dative) plural ending?',
       options: [
-        'Because the indeclinable नमः always governs Caturthī Vibhakti',
         'Because it is the direct object of a transitive verb',
         'Because it means "from the teachers"',
         'Because it is in Sambodhana (Vocative)',
+        'Because the indeclinable नमः always governs Caturthī Vibhakti',
       ],
-      correctIndex: 0,
+      correctIndex: 3,
       explanation:
         'By Upapada Vibhakti (नमःस्वस्तिस्वाहास्वधालंवषड्योगाच्च, Pāṇini 2.3.16), नमः governs the Caturthī (Dative) case.',
     },
@@ -173,8 +173,8 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     ],
     checkQuestion: {
       prompt: 'How does "अधुना + एव" join in Aṣṭāvakra Gītā 1.4?',
-      options: ['अधुनैव (Vṛddhi: आ + ए → ऐ)', 'अधुनेव (Guṇa)', 'अधुनायव (Yaṇ)', 'अधुनोव'],
-      correctIndex: 0,
+      options: ['अधुनेव (Guṇa)', 'अधुनायव (Yaṇ)', 'अधुनैव (Vṛddhi: आ + ए → ऐ)', 'अधुनोव'],
+      correctIndex: 2,
       explanation:
         'आ followed by ए undergoes Vṛddhi Sandhi (आ + ए → ऐ), yielding अधुनैव ("this very instant").',
     },
@@ -216,8 +216,8 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     ],
     checkQuestion: {
       prompt: 'Which suffix is used in "प्राप्य" and "विश्राम्य" to express "having done..."?',
-      options: ['ल्यप् (-य), because the verb has a prefix', 'क्त (-त), passive participle', 'तुमुन् (-तुम्), infinitive', 'शतृ (-अत्), present participle'],
-      correctIndex: 0,
+      options: ['क्त (-त), passive participle', 'ल्यप् (-य), because the verb has a prefix', 'तुमुन् (-तुम्), infinitive', 'शतृ (-अत्), present participle'],
+      correctIndex: 1,
       explanation:
         'Both प्र + आप् and वि + श्रम् carry an upasarga prefix, so the absolutive gerund uses ल्यप् (-य) rather than क्त्वा (-त्वा).',
     },
@@ -260,12 +260,12 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     checkQuestion: {
       prompt: 'In Viṣṇu Sahasranāma Dhyāna 1 ("प्रसन्नवदनं ध्यायेत्"), what mood is "ध्यायेत्"?',
       options: [
-        'Vidhiliṅ (Optative: "one should meditate")',
         'Laṭ (Present indicative: "meditates")',
         'Lṛṭ (Future: "will meditate")',
         'Laṅ (Past imperfect: "meditated")',
+        'Vidhiliṅ (Optative: "one should meditate")',
       ],
-      correctIndex: 0,
+      correctIndex: 3,
       explanation:
         'The ending -एत् (-et) on √ध्यै marks Vidhiliṅ (Optative) 3rd person singular, expressing meditative prescription.',
     },
@@ -310,12 +310,12 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     checkQuestion: {
       prompt: 'How is "भूतकृत्" (Viṣṇu Sahasranāma 1) dissolved as a Vigraha-vākya?',
       options: [
-        'भूतानि करोति इति (Upapada Tatpuruṣa: "Maker of beings")',
         'भूतानि च कृत् च (Dvandva)',
+        'भूतानि करोति इति (Upapada Tatpuruṣa: "Maker of beings")',
         'भूतेभ्यः परम् (Pañcamī Tatpuruṣa)',
         'भूतवत् (Avyayībhāva)',
       ],
-      correctIndex: 0,
+      correctIndex: 1,
       explanation:
         'The verbal noun -कृत् (from √कृ + क्विप्) combines with the object भूत to form an Upapada Tatpuruṣa meaning "creator of all beings".',
     },
@@ -351,8 +351,8 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     ],
     checkQuestion: {
       prompt: 'In the Anvaya of Bhagavad Gītā 2.47 ("कर्मण्येवाधिकारस्ते"), which word is the grammatical subject (Kartā / Prathamā) of the clause?',
-      options: ['अधिकारः', 'कर्मणि', 'ते', 'फलेषु'],
-      correctIndex: 0,
+      options: ['कर्मणि', 'ते', 'अधिकारः', 'फलेषु'],
+      correctIndex: 2,
       explanation:
         'अधिकारः (jurisdiction/right) is in Prathamā Ekavacana; कर्मणि and फलेषु are in Saptamī (Locative), and ते is enclitic Ṣaṣṭhī ("your").',
     },
@@ -389,12 +389,12 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     checkQuestion: {
       prompt: 'In Chamakam 1.1 ("द्युम्नैर्वाजेभिरागतम्"), what classical form corresponds to the Vedic word "वाजेभिः"?',
       options: [
-        'वाजैः (Instrumental Plural, Tṛtīyā Bahuvacana)',
         'वाजानाम् (Genitive Plural)',
         'वाजेभ्यः (Dative Plural)',
         'वाजौ (Locative Singular)',
+        'वाजैः (Instrumental Plural, Tṛtīyā Bahuvacana)',
       ],
-      correctIndex: 0,
+      correctIndex: 3,
       explanation:
         'Vedic Sanskrit frequently uses -एभिः (-ebhiḥ) alongside -ऐः (-aiḥ) for Instrumental Plural of -a stem nouns (वाज → वाजेभिः / वाजैः).',
     },

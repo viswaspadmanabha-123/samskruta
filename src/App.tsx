@@ -172,6 +172,11 @@ export default function App() {
   useEffect(() => {
     const activeCatalogEntry = catalogTexts.find((t) => t.id === selectedTextId);
     if (!activeCatalogEntry) return;
+    if (activeCatalogEntry.isPlaceholder) {
+      setIsLoadingCorpus(false);
+      setCorpusLoadError(null);
+      return;
+    }
     if (activeCatalogEntry.verses.length > 0 || loadedVersesByText[selectedTextId]) return;
 
     let cancelled = false;

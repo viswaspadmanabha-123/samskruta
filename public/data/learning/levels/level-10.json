@@ -2388,12 +2388,12 @@
       "topicTag": "Sustained Reading",
       "question": "What is the main purpose of a reading journal?",
       "options": [
+        "To avoid rereading",
         "To copy every sentence",
-        "To record evidence, decisions and unresolved questions",
         "To replace a dictionary",
-        "To avoid rereading"
+        "To record evidence, decisions and unresolved questions"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "A journal makes the process and evidence behind a reading visible."
     },
     {
@@ -2405,11 +2405,11 @@
       "question": "What should you identify first when reading a connected passage?",
       "options": [
         "Every rare compound",
-        "The source and passage boundaries",
         "A polished English style",
+        "The source and passage boundaries",
         "The metre in all prose"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Knowing the source and boundaries gives the passage a reliable frame."
     },
     {
@@ -2420,12 +2420,12 @@
       "topicTag": "Sustained Reading",
       "question": "Why mark finite verbs across a paragraph?",
       "options": [
-        "They anchor clauses and help reveal sentence structure",
-        "They always occur last",
         "They are the only words that matter",
-        "They determine metre"
+        "They anchor clauses and help reveal sentence structure",
+        "They determine metre",
+        "They always occur last"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Finite verbs help locate predicates and clause boundaries."
     },
     {
@@ -2436,12 +2436,12 @@
       "topicTag": "Sustained Reading",
       "question": "A pronoun's antecedent should be identified using",
       "options": [
-        "English word order alone",
         "Agreement and discourse context",
-        "The nearest word in every case",
-        "A guess based on story"
+        "A guess based on story",
+        "English word order alone",
+        "The nearest word in every case"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Morphological agreement narrows candidates; context resolves the reference."
     },
     {
@@ -2453,11 +2453,11 @@
       "question": "Which pair commonly signals a conditional relation?",
       "options": [
         "यथा…तथा",
-        "यदि…तर्हि",
         "यत्र…तत्र",
-        "न…च"
+        "न…च",
+        "यदि…तर्हि"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "यदि…तर्हि is the if…then pair."
     },
     {
@@ -2468,12 +2468,12 @@
       "topicTag": "Sustained Reading",
       "question": "Which word can signal contrast?",
       "options": [
-        "किन्तु",
-        "अथ",
         "अनन्तरम्",
-        "ततः"
+        "ततः",
+        "किन्तु",
+        "अथ"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "किन्तु commonly means but/however."
     },
     {
@@ -2484,10 +2484,10 @@
       "topicTag": "Sustained Reading",
       "question": "A paragraph map helps you identify",
       "options": [
-        "Only noun genders",
+        "The author’s biography",
         "Opening, development, turning point and conclusion",
-        "Only sandhi rules",
-        "The author’s biography"
+        "Only noun genders",
+        "Only sandhi rules"
       ],
       "answer": 1,
       "explanation": "A paragraph map tracks discourse architecture."
@@ -2500,12 +2500,12 @@
       "topicTag": "Sustained Reading",
       "question": "When analysing a long compound, first identify",
       "options": [
-        "Its English translation",
         "Its external case ending and role in the sentence",
+        "Its English translation",
         "Every possible internal vigraha",
         "Its metre"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Establish the compound's external role before internal expansion."
     },
     {
@@ -2516,12 +2516,12 @@
       "topicTag": "Sustained Reading",
       "question": "Why should a compound's vigraha be tested against context?",
       "options": [
-        "One compound may admit competing analyses",
-        "Vigraha never matters",
         "Context changes the spelling",
-        "All compounds are avyayībhāva"
+        "All compounds are avyayībhāva",
+        "Vigraha never matters",
+        "One compound may admit competing analyses"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "A proposed expansion must fit both form and sentence meaning."
     },
     {
@@ -2532,12 +2532,12 @@
       "topicTag": "Sustained Reading",
       "question": "A participle agreeing with a noun is usually",
       "options": [
+        "A case ending",
         "A finite clause by itself",
         "An adjectival verbal form",
-        "An indeclinable particle",
-        "A case ending"
+        "An indeclinable particle"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Participles can function adjectivally and agree with nouns."
     },
     {
@@ -2548,12 +2548,12 @@
       "topicTag": "Sustained Reading",
       "question": "An absolutive commonly expresses",
       "options": [
-        "A prior action by the same understood agent",
         "A future action by a new speaker",
+        "A prior action by the same understood agent",
         "A noun's gender",
         "A direct quotation"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "This is the common sequencing function of क्त्वा/ल्यप् absolutives."
     },
     {
@@ -2564,12 +2564,12 @@
       "topicTag": "Sustained Reading",
       "question": "Which English phrase often represents an absolutive?",
       "options": [
-        "Because of",
         "Having done",
         "Who will do",
-        "Is doing"
+        "Is doing",
+        "Because of"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "‘Having done’ often conveys the prior action, subject to context."
     },
     {
@@ -2580,12 +2580,12 @@
       "topicTag": "Sustained Reading",
       "question": "A finite verb normally anchors",
       "options": [
-        "The clause's person and number",
+        "The page number",
         "The compound's internal vigraha",
         "The dictionary alphabet",
-        "The page number"
+        "The clause's person and number"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Finite verbal morphology identifies person and number and anchors the predicate."
     },
     {
@@ -2597,11 +2597,11 @@
       "question": "Why make a literal first draft?",
       "options": [
         "To produce awkward English permanently",
-        "To expose grammatical relations before stylistic revision",
         "To avoid morphology",
+        "To expose grammatical relations before stylistic revision",
         "To remove particles"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "A close draft helps preserve syntax and logical relations."
     },
     {
@@ -2612,10 +2612,10 @@
       "topicTag": "Sustained Reading",
       "question": "A polished translation is acceptable only if it",
       "options": [
-        "Sounds elegant regardless of meaning",
-        "Preserves the Sanskrit's relations and claims",
         "Deletes repeated words",
-        "Adds explanations as if they were text"
+        "Preserves the Sanskrit's relations and claims",
+        "Adds explanations as if they were text",
+        "Sounds elegant regardless of meaning"
       ],
       "answer": 1,
       "explanation": "Style may improve, but meaning and grammatical relationships must remain."
@@ -2628,12 +2628,12 @@
       "topicTag": "Sustained Reading",
       "question": "When a word's meaning is uncertain, a dictionary should be used to",
       "options": [
-        "Choose the first listed sense automatically",
         "Compare possible senses with form and context",
-        "Replace the grammar analysis",
-        "Ignore the construction"
+        "Ignore the construction",
+        "Choose the first listed sense automatically",
+        "Replace the grammar analysis"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Dictionary senses must be tested against morphology and usage."
     },
     {
@@ -2644,12 +2644,12 @@
       "topicTag": "Sustained Reading",
       "question": "A commentary should be distinguished from",
       "options": [
-        "The base text itself",
         "All grammar",
         "All Sanskrit manuscripts",
-        "A noun stem"
+        "A noun stem",
+        "The base text itself"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The base text and commentator's explanation are different layers."
     },
     {
@@ -2660,12 +2660,12 @@
       "topicTag": "Sustained Reading",
       "question": "In dialogue analysis, identify",
       "options": [
-        "Only the longest sentence",
-        "Speaker, addressee and prompting event",
         "Only the final word",
-        "The translator's opinion"
+        "The translator's opinion",
+        "Speaker, addressee and prompting event",
+        "Only the longest sentence"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Speaker and addressee are essential to interpreting dialogue."
     },
     {
@@ -2676,12 +2676,12 @@
       "topicTag": "Sustained Reading",
       "question": "A character's motive should not be stated as fact unless",
       "options": [
+        "It is familiar from another story",
         "It is explicit or clearly supported by evidence",
         "It makes the story nicer",
-        "A translation suggests it",
-        "It is familiar from another story"
+        "A translation suggests it"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Separate explicit statements from inference."
     },
     {
@@ -2692,12 +2692,12 @@
       "topicTag": "Sustained Reading",
       "question": "Which is a required part of the independent project?",
       "options": [
-        "Only a fluent translation",
         "Source citation and passage boundaries",
+        "Only a fluent translation",
         "A new Sanskrit text",
         "No grammar notes"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The project begins by identifying its source and exact scope."
     },
     {
@@ -2708,12 +2708,12 @@
       "topicTag": "Sustained Reading",
       "question": "What is an uncertainty log for?",
       "options": [
-        "Hiding difficult readings",
-        "Recording unresolved alternatives and evidence",
         "Listing only known words",
-        "Replacing the final translation"
+        "Replacing the final translation",
+        "Hiding difficult readings",
+        "Recording unresolved alternatives and evidence"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "It preserves scholarly honesty and shows where more work is needed."
     },
     {
@@ -2724,12 +2724,12 @@
       "topicTag": "Sustained Reading",
       "question": "The best measure of reading progress is",
       "options": [
+        "Number of dictionary tabs",
         "Words translated per minute only",
         "Ability to explain and justify an analysis",
-        "Number of pages copied",
-        "Number of dictionary tabs"
+        "Number of pages copied"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Reasoned explanation is a stronger measure than raw speed."
     },
     {
@@ -2756,12 +2756,12 @@
       "topicTag": "Sustained Reading",
       "question": "In the village passage, what does ज्ञातव्यः express?",
       "options": [
-        "A completed action",
         "An obligation or necessity",
         "A future conditional",
-        "A direct question"
+        "A direct question",
+        "A completed action"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The gerundive conveys ‘to be known/must be identified’."
     },
     {
@@ -2772,12 +2772,12 @@
       "topicTag": "Sustained Reading",
       "question": "In the teacher passage, what is the first grammatical clue for identifying the subject?",
       "options": [
+        "The first word",
         "The English translation",
-        "The finite verb's person and number",
         "The longest noun",
-        "The first word"
+        "The finite verb's person and number"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The teacher advises checking the verb before examining case forms."
     },
     {
@@ -2788,12 +2788,12 @@
       "topicTag": "Sustained Reading",
       "question": "In the teacher passage, विग्रह means",
       "options": [
-        "Compound analysis/expansion",
         "A tense",
         "A quotation mark",
+        "Compound analysis/expansion",
         "A metre"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Vigraha expresses the internal relation of a compound."
     },
     {
@@ -2804,10 +2804,10 @@
       "topicTag": "Sustained Reading",
       "question": "In the traveller passage, द्वौ मार्गौ shows",
       "options": [
-        "Singular",
-        "Dual",
         "Plural",
-        "Vocative"
+        "Dual",
+        "Vocative",
+        "Singular"
       ],
       "answer": 1,
       "explanation": "द्वौ and मार्गौ are dual forms: two roads."
@@ -2821,9 +2821,9 @@
       "question": "In the traveller passage, why is the river route recommended?",
       "options": [
         "It is the route to the city and the mountain route is difficult in rainy season",
+        "The river is dry",
         "It is shorter according to a map",
-        "The forest guard lives there",
-        "The river is dry"
+        "The forest guard lives there"
       ],
       "answer": 0,
       "explanation": "The guard recommends the riverbank road and warns about the mountain route."
@@ -2837,11 +2837,11 @@
       "question": "In the manuscript passage, what should be done when a reading is unclear?",
       "options": [
         "Invent a certain reading",
-        "Consult another copy or compare with scholars",
         "Erase the manuscript",
-        "Ignore the letters"
+        "Ignore the letters",
+        "Consult another copy or compare with scholars"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The passage explicitly recommends comparison rather than unsupported certainty."
     },
     {
@@ -2852,12 +2852,12 @@
       "topicTag": "Sustained Reading",
       "question": "यत्र…तत्र expresses",
       "options": [
-        "If…then",
-        "Where…there",
         "Although…yet",
-        "Neither…nor"
+        "Neither…nor",
+        "Where…there",
+        "If…then"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "These are correlative locative adverbs."
     },
     {
@@ -2868,10 +2868,10 @@
       "topicTag": "Sustained Reading",
       "question": "Which phrase means ‘not merely…but rather’?",
       "options": [
-        "यथा…तथा",
+        "यत्र…तत्र",
         "न केवलम्…अपि तु",
-        "यदि…तर्हि",
-        "यत्र…तत्र"
+        "यथा…तथा",
+        "यदि…तर्हि"
       ],
       "answer": 1,
       "explanation": "न केवलम्…अपि तु creates a contrastive correction or expansion."
@@ -2900,12 +2900,12 @@
       "topicTag": "Sustained Reading",
       "question": "A clause map is especially useful when",
       "options": [
-        "A sentence contains several subordinate clauses",
-        "A word has one syllable",
         "A text is written in IAST",
-        "There are no verbs"
+        "There are no verbs",
+        "A word has one syllable",
+        "A sentence contains several subordinate clauses"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Bracketing clauses makes nested syntax manageable."
     },
     {
@@ -2916,12 +2916,12 @@
       "topicTag": "Sustained Reading",
       "question": "What is the best order for a difficult passage?",
       "options": [
+        "Skip unknown forms",
         "Polish, guess, then parse",
         "Read, locate verbs, resolve forms, map syntax, translate",
-        "Translate from English, then change Sanskrit",
-        "Skip unknown forms"
+        "Translate from English, then change Sanskrit"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The sequence moves from observation to grammatical analysis and translation."
     },
     {
@@ -2948,12 +2948,12 @@
       "topicTag": "Sustained Reading",
       "question": "A reliable edition is important because",
       "options": [
-        "It guarantees one interpretation",
         "It establishes the text being analysed",
         "It removes all grammar difficulties",
-        "It provides an English answer"
+        "It provides an English answer",
+        "It guarantees one interpretation"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The reading must be tied to a known textual basis."
     },
     {
@@ -2964,12 +2964,12 @@
       "topicTag": "Sustained Reading",
       "question": "What should a final translation do with supplied words?",
       "options": [
+        "Treat them as Sanskrit text",
         "Insert them silently",
-        "Mark or explain them as understood from context",
         "Delete the sentence",
-        "Treat them as Sanskrit text"
+        "Mark or explain them as understood from context"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "English may need supplied words, but they should not be confused with text actually present."
     },
     {
@@ -2980,12 +2980,12 @@
       "topicTag": "Sustained Reading",
       "question": "Which skill is central to sustained narrative reading?",
       "options": [
-        "Tracking participants and event sequence",
         "Memorising only isolated declensions",
         "Ignoring connectors",
+        "Tracking participants and event sequence",
         "Translating each word without context"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Narrative comprehension depends on reference tracking and sequence."
     },
     {
@@ -2996,10 +2996,10 @@
       "topicTag": "Sustained Reading",
       "question": "After Level 10, a useful next step is",
       "options": [
-        "Stop reading texts",
-        "Choose a genre or author and read regularly with reference tools",
         "Avoid dictionaries",
-        "Only repeat beginner quizzes"
+        "Choose a genre or author and read regularly with reference tools",
+        "Only repeat beginner quizzes",
+        "Stop reading texts"
       ],
       "answer": 1,
       "explanation": "A focused reading path builds depth in a chosen genre or author."
@@ -3012,12 +3012,12 @@
       "topicTag": "Sustained Reading",
       "question": "What distinguishes responsible interpretation?",
       "options": [
-        "It merges text, grammar and commentary",
         "It separates text, grammatical analysis and interpretation",
-        "It ignores uncertainty",
-        "It treats every translation as identical"
+        "It treats every translation as identical",
+        "It merges text, grammar and commentary",
+        "It ignores uncertainty"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The course consistently distinguishes source wording, grammar and interpretation."
     },
     {
@@ -3028,12 +3028,12 @@
       "topicTag": "Sustained Reading",
       "question": "What is the first step in sustained reading?",
       "options": [
-        "Read the text accurately as a whole",
         "Translate every word immediately",
         "Skip variant readings",
-        "Begin with interpretation"
+        "Begin with interpretation",
+        "Read the text accurately as a whole"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "First establish the text and read it accurately."
     },
     {
@@ -3044,12 +3044,12 @@
       "topicTag": "Sustained Reading",
       "question": "Why consult an edition when variants occur?",
       "options": [
-        "To know the textual basis",
-        "To avoid grammar",
         "To change the author’s wording",
-        "To remove context"
+        "To remove context",
+        "To know the textual basis",
+        "To avoid grammar"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The edition provides the basis for the reading adopted."
     },
     {
@@ -3060,12 +3060,12 @@
       "topicTag": "Sustained Reading",
       "question": "What does पुनः पुनः mean?",
       "options": [
+        "Silently",
         "Repeatedly",
         "Immediately",
-        "Rarely",
-        "Silently"
+        "Rarely"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "पुनः पुनः means again and again."
     },
     {
@@ -3092,12 +3092,12 @@
       "topicTag": "Sustained Reading",
       "question": "How should conclusions be presented?",
       "options": [
-        "Supported by textual evidence",
-        "As guesses without evidence",
         "Without noting uncertainty",
-        "By ignoring context"
+        "By ignoring context",
+        "As guesses without evidence",
+        "Supported by textual evidence"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The passage recommends supporting conclusions with evidence."
     },
     {
@@ -3108,12 +3108,12 @@
       "topicTag": "Sustained Reading",
       "question": "In the source-guided Pañcatantra opening, what does the locative phrase जनपदे contribute?",
       "options": [
-        "It marks the setting",
+        "It marks possession",
         "It marks the direct object",
-        "It marks the instrument",
-        "It marks possession"
+        "It marks the setting",
+        "It marks the instrument"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "A locative phrase can establish the geographical setting."
     },
     {
@@ -3140,12 +3140,12 @@
       "topicTag": "Sustained Reading",
       "question": "Why does the course link to the Pañcatantra edition instead of copying its full text?",
       "options": [
-        "The text has no Devanāgarī",
         "The edition notes restrictions on copying and reposting",
         "The text is not Sanskrit",
-        "The source has no edition information"
+        "The source has no edition information",
+        "The text has no Devanāgarī"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The source page requests that its prepared text not be copied or reposted without permission."
     },
     {
@@ -3156,12 +3156,12 @@
       "topicTag": "Sustained Reading",
       "question": "What should a learner do when editions differ?",
       "options": [
+        "Replace it with a modern paraphrase",
         "Silently choose one reading",
         "Ignore the source note",
-        "Record the variant and identify the edition used",
-        "Replace it with a modern paraphrase"
+        "Record the variant and identify the edition used"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Edition awareness is part of responsible textual reading."
     },
     {
@@ -3173,11 +3173,11 @@
       "question": "In a compound, what should be identified before proposing a vigraha?",
       "options": [
         "Only the number of syllables",
-        "The head word and syntactic relation",
         "The English translation",
+        "The head word and syntactic relation",
         "The metre alone"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "A compound analysis must be supported by its syntax and context."
     },
     {
@@ -3188,10 +3188,10 @@
       "topicTag": "Sustained Reading",
       "question": "What is the recommended first translation of a dense prose sentence?",
       "options": [
-        "A polished literary translation",
-        "A literal translation showing grammatical relations",
         "A summary only",
-        "A free retelling"
+        "A literal translation showing grammatical relations",
+        "A free retelling",
+        "A polished literary translation"
       ],
       "answer": 1,
       "explanation": "A literal draft makes grammatical decisions visible before producing fluent English."

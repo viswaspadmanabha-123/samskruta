@@ -1944,9 +1944,9 @@
       "question": "What is a vigraha?",
       "options": [
         "A prose expansion explaining a compound",
-        "A verb tense",
         "A metre",
-        "A pronoun"
+        "A pronoun",
+        "A verb tense"
       ],
       "answer": 0,
       "explanation": "Vigraha states the relationship between the members of a compound."
@@ -1959,12 +1959,12 @@
       "topicTag": "Samāsa",
       "question": "राजपुत्रः is commonly expanded as:",
       "options": [
+        "राजे पुत्रः",
         "राजा पुत्रः",
-        "राज्ञः पुत्रः",
         "राज्ञा पुत्रः",
-        "राजे पुत्रः"
+        "राज्ञः पुत्रः"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "राज्ञः पुत्रः means the son of the king."
     },
     {
@@ -1991,12 +1991,12 @@
       "topicTag": "Samāsa",
       "question": "रामलक्ष्मणौ most naturally expresses:",
       "options": [
-        "Rama and Lakshmana",
-        "Rama’s Lakshmana",
         "A person whose Lakshmana is Rama",
-        "A place"
+        "Rama and Lakshmana",
+        "A place",
+        "Rama’s Lakshmana"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "A dvandva compound coordinates its members."
     },
     {
@@ -2007,12 +2007,12 @@
       "topicTag": "Samāsa",
       "question": "पीताम्बरः can describe:",
       "options": [
-        "A yellow garment only",
         "One whose garment is yellow",
-        "A yellow flower",
-        "A king’s son"
+        "A king’s son",
+        "A yellow garment only",
+        "A yellow flower"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The compound can be bahuvrīhi: one who has a yellow garment."
     },
     {
@@ -2023,12 +2023,12 @@
       "topicTag": "Samāsa",
       "question": "In वनमध्ये, the sense is:",
       "options": [
-        "inside the forest",
         "from the forest",
         "towards the forest",
-        "without the forest"
+        "without the forest",
+        "inside the forest"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "मध्ये with a genitive or compound expresses “in the middle of”."
     },
     {
@@ -2039,12 +2039,12 @@
       "topicTag": "Samāsa",
       "question": "The main verb is important because it:",
       "options": [
-        "always comes first",
-        "anchors the clause and its arguments",
         "is optional in every sentence",
-        "determines the script"
+        "determines the script",
+        "anchors the clause and its arguments",
+        "always comes first"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The finite verb anchors the clause and helps identify its subject and complements."
     },
     {
@@ -2055,12 +2055,12 @@
       "topicTag": "Samāsa",
       "question": "In गुरुणा उक्तं वचनम्, गुरुणा is:",
       "options": [
-        "nominative",
-        "accusative",
+        "locative",
         "instrumental",
-        "locative"
+        "nominative",
+        "accusative"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "The instrumental marks the agent in this passive construction."
     },
     {
@@ -2071,12 +2071,12 @@
       "topicTag": "Samāsa",
       "question": "श्रुत्वा generally means:",
       "options": [
-        "while hearing",
         "having heard",
+        "while hearing",
         "will hear",
         "is heard"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The absolutive expresses an action completed before the main action."
     },
     {
@@ -2087,12 +2087,12 @@
       "topicTag": "Samāsa",
       "question": "गच्छन्तः is a:",
       "options": [
-        "present active participle",
-        "past passive participle",
         "infinitive",
-        "finite past verb"
+        "finite past verb",
+        "past passive participle",
+        "present active participle"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "It is a present active participle, masculine nominative plural in this context."
     },
     {
@@ -2103,12 +2103,12 @@
       "topicTag": "Samāsa",
       "question": "आगतः in युवकः आगतः is:",
       "options": [
+        "indeclinable",
         "present participle",
         "past passive participle used adjectivally",
-        "infinitive",
-        "indeclinable"
+        "infinitive"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "आगतः qualifies युवकः and means “having come/arrived”."
     },
     {
@@ -2119,12 +2119,12 @@
       "topicTag": "Samāsa",
       "question": "प्राप्तुम् most often expresses:",
       "options": [
-        "purpose or intention",
         "completed past action",
+        "purpose or intention",
         "negation",
         "comparison"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The infinitive in -तुम् commonly expresses purpose or intended action."
     },
     {
@@ -2135,12 +2135,12 @@
       "topicTag": "Samāsa",
       "question": "In यदा…तदा, the relationship is:",
       "options": [
-        "cause and denial",
         "when…then",
         "although…nevertheless",
-        "either…or"
+        "either…or",
+        "cause and denial"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "यदा…तदा forms a temporal correlative pair."
     },
     {
@@ -2151,12 +2151,12 @@
       "topicTag": "Samāsa",
       "question": "यदि…तर्हि expresses:",
       "options": [
-        "condition and result",
+        "possession",
         "comparison",
         "reported speech",
-        "possession"
+        "condition and result"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The pair means “if…then”."
     },
     {
@@ -2168,11 +2168,11 @@
       "question": "यतः…ततः commonly expresses:",
       "options": [
         "time",
-        "cause and consequence",
         "coordination",
+        "cause and consequence",
         "location"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The pair links a reason with its consequence."
     },
     {
@@ -2183,12 +2183,12 @@
       "topicTag": "Samāsa",
       "question": "यद्यपि…तथापि means:",
       "options": [
-        "if…then",
         "when…then",
         "although…nevertheless",
-        "as…so"
+        "as…so",
+        "if…then"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "This is a concessive correlative construction."
     },
     {
@@ -2200,9 +2200,9 @@
       "question": "What does इति often mark in reported speech?",
       "options": [
         "The end or boundary of quoted thought/words",
+        "A past tense",
         "A plural noun",
-        "The subject",
-        "A past tense"
+        "The subject"
       ],
       "answer": 0,
       "explanation": "इति marks the quoted or reported expression."
@@ -2216,11 +2216,11 @@
       "question": "In “सः … इति अमन्यत”, अमन्यत means:",
       "options": [
         "he went",
-        "he thought",
         "he gave",
-        "he saw"
+        "he saw",
+        "he thought"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "अमन्यत is a form of मन्यते: he thought/considered."
     },
     {
@@ -2231,12 +2231,12 @@
       "topicTag": "Samāsa",
       "question": "Which is a reporting verb?",
       "options": [
-        "मन्यते",
-        "नीलः",
         "वनम्",
-        "तत्र"
+        "तत्र",
+        "मन्यते",
+        "नीलः"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "मन्यते means thinks or considers."
     },
     {
@@ -2247,10 +2247,10 @@
       "topicTag": "Samāsa",
       "question": "A pronoun antecedent should be identified using:",
       "options": [
-        "proximity alone",
+        "word length",
         "agreement and context",
-        "alphabetical order",
-        "word length"
+        "proximity alone",
+        "alphabetical order"
       ],
       "answer": 1,
       "explanation": "Gender, number, case and discourse meaning all help resolve reference."
@@ -2263,12 +2263,12 @@
       "topicTag": "Samāsa",
       "question": "तस्य most commonly means:",
       "options": [
+        "of him / his",
         "to him",
         "by him",
-        "of him / his",
         "in him"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "तस्य is genitive or dative singular depending on context; commonly “his/of him”."
     },
     {
@@ -2279,12 +2279,12 @@
       "topicTag": "Samāsa",
       "question": "तेन can mean, depending on context:",
       "options": [
-        "by/with that or him",
-        "to those",
         "of these",
-        "from where"
+        "from where",
+        "to those",
+        "by/with that or him"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "तेन is instrumental singular and its referent depends on context."
     },
     {
@@ -2295,12 +2295,12 @@
       "topicTag": "Samāsa",
       "question": "इव signals:",
       "options": [
+        "condition",
         "negation",
         "comparison",
-        "purpose",
-        "condition"
+        "purpose"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "इव means “like/as” and introduces comparison."
     },
     {
@@ -2311,12 +2311,12 @@
       "topicTag": "Samāsa",
       "question": "In चन्द्र इव मुखम्, the comparison is:",
       "options": [
-        "face like the moon",
         "moon in the face",
+        "face like the moon",
         "face from the moon",
         "moon sees the face"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "इव compares the face with the moon."
     },
     {
@@ -2327,12 +2327,12 @@
       "topicTag": "Samāsa",
       "question": "A good anvaya should:",
       "options": [
-        "remove subordinate clauses",
         "make grammatical relations clear",
         "change the tense",
-        "omit repeated words"
+        "omit repeated words",
+        "remove subordinate clauses"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Anvaya rearranges words for clarity without changing relationships or meaning."
     },
     {
@@ -2343,12 +2343,12 @@
       "topicTag": "Samāsa",
       "question": "A natural translation should preserve:",
       "options": [
+        "word order exactly",
         "only the nouns",
-        "agency, tense, negation and clause relations",
         "only the main verb",
-        "word order exactly"
+        "agency, tense, negation and clause relations"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "These grammatical features carry essential meaning."
     },
     {
@@ -2359,12 +2359,12 @@
       "topicTag": "Samāsa",
       "question": "Instrumental with कारणार्थ often indicates:",
       "options": [
-        "cause or means",
         "direct object",
         "possession",
+        "cause or means",
         "destination"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "An instrumental may express cause or means, depending on context."
     },
     {
@@ -2375,12 +2375,12 @@
       "topicTag": "Samāsa",
       "question": "In प्रजाहिते रतः, रतः means:",
       "options": [
-        "devoted/engaged",
-        "destroyed",
         "forgotten",
-        "sent"
+        "devoted/engaged",
+        "sent",
+        "destroyed"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "रतः is a participial adjective meaning engaged or devoted."
     },
     {
@@ -2392,9 +2392,9 @@
       "question": "हस्तलिखितानि ग्रन्थानि: हस्तलिखितानि agrees with ग्रन्थानि in:",
       "options": [
         "gender, number and case",
+        "nothing",
         "person and tense",
-        "voice only",
-        "nothing"
+        "voice only"
       ],
       "answer": 0,
       "explanation": "The adjective-like participle agrees with the neuter nominative/accusative plural noun."
@@ -2408,11 +2408,11 @@
       "question": "अध्ययनार्थम् means:",
       "options": [
         "because of study",
-        "for the purpose of study",
         "after studying",
-        "without study"
+        "without study",
+        "for the purpose of study"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "अर्थम् compounds express purpose: for the sake/purpose of study."
     },
     {
@@ -2423,12 +2423,12 @@
       "topicTag": "Samāsa",
       "question": "छात्रेभ्यः is:",
       "options": [
-        "dative plural",
-        "instrumental singular",
         "genitive plural",
-        "nominative plural"
+        "nominative plural",
+        "dative plural",
+        "instrumental singular"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The ending -ेभ्यः can mark dative or ablative plural; here “to the students”."
     },
     {
@@ -2439,12 +2439,12 @@
       "topicTag": "Samāsa",
       "question": "दृष्ट्वा in a narrative usually signals:",
       "options": [
+        "a comparison",
         "an action prior to the main verb",
         "a future command",
-        "a passive agent",
-        "a comparison"
+        "a passive agent"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The absolutive commonly links a prior action to the main finite verb."
     },
     {
@@ -2471,12 +2471,12 @@
       "topicTag": "Samāsa",
       "question": "What is the best way to handle an unfamiliar compound?",
       "options": [
-        "Guess from the first member",
-        "Identify members and test a vigraha in context",
         "Skip the whole sentence",
-        "Treat it as a verb"
+        "Treat it as a verb",
+        "Guess from the first member",
+        "Identify members and test a vigraha in context"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Analyse its members and relationship, then check the clause context."
     },
     {
@@ -2487,12 +2487,12 @@
       "topicTag": "Samāsa",
       "question": "A narrative reference chain helps track:",
       "options": [
-        "pronouns and their antecedents",
+        "sandhi rules alone",
         "only verb endings",
-        "metre",
-        "sandhi rules alone"
+        "pronouns and their antecedents",
+        "metre"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Reference tracking maintains continuity across sentences."
     },
     {
@@ -2503,12 +2503,12 @@
       "topicTag": "Samāsa",
       "question": "Which pair expresses “as…so”?",
       "options": [
-        "यथा…तथा",
         "यदा…तदा",
+        "यथा…तथा",
         "यतः…ततः",
         "यद्यपि…तथापि"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "यथा…तथा expresses correspondence: as…so."
     },
     {
@@ -2520,9 +2520,9 @@
       "question": "In a passive construction, the agent may appear in:",
       "options": [
         "instrumental",
-        "locative only",
         "vocative",
-        "ablative only"
+        "ablative only",
+        "locative only"
       ],
       "answer": 0,
       "explanation": "The instrumental commonly marks the agent in Sanskrit passive constructions."
@@ -2535,12 +2535,12 @@
       "topicTag": "Samāsa",
       "question": "The best translation workflow is:",
       "options": [
+        "omit compounds",
         "natural English first without parsing",
-        "parse, make anvaya, draft literal meaning, then natural translation",
         "replace every word with a dictionary meaning",
-        "omit compounds"
+        "parse, make anvaya, draft literal meaning, then natural translation"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "A staged workflow protects grammatical accuracy and produces fluent English."
     },
     {
@@ -2552,11 +2552,11 @@
       "question": "When the context does not support a compound analysis, you should:",
       "options": [
         "force the first interpretation",
-        "reconsider the vigraha and clause role",
         "ignore the ending",
+        "reconsider the vigraha and clause role",
         "change the text"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Compound interpretation must fit the syntax and meaning of the passage."
     },
     {
@@ -2567,10 +2567,10 @@
       "topicTag": "Samāsa",
       "question": "In Meghadūta 1.1, which expression gives the main action of the yakṣa?",
       "options": [
-        "कान्ताविरहगुरुणा",
-        "वसतिं चक्रे",
         "शापेन",
-        "रामगिर्याश्रमेषु"
+        "वसतिं चक्रे",
+        "रामगिर्याश्रमेषु",
+        "कान्ताविरहगुरुणा"
       ],
       "answer": 1,
       "explanation": "वसतिं चक्रे ('made a dwelling') is the main verbal expression."
@@ -2583,12 +2583,12 @@
       "topicTag": "Samāsa",
       "question": "In Meghadūta 1.1, रामगिर्याश्रमेषु expresses:",
       "options": [
-        "Instrumental means",
-        "Ablative cause",
         "Locative place",
-        "Accusative object"
+        "Accusative object",
+        "Instrumental means",
+        "Ablative cause"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "The locative plural indicates where the yakṣa made his dwelling."
     },
     {
@@ -2600,11 +2600,11 @@
       "question": "In Abhijñānaśākuntalam 1.11, प्रतिसंहर is:",
       "options": [
         "A past tense, third person",
-        "An imperative, second person singular",
         "An infinitive",
-        "A past passive participle"
+        "A past passive participle",
+        "An imperative, second person singular"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "प्रतिसंहर is a लोट् imperative addressed to Duṣyanta."
     },
     {
@@ -2615,10 +2615,10 @@
       "topicTag": "Samāsa",
       "question": "What is the function of आर्तत्राणाय in Abhijñānaśākuntalam 1.11?",
       "options": [
-        "Locative of place",
         "Genitive possession",
+        "Instrumental agent",
         "Dative of purpose",
-        "Instrumental agent"
+        "Locative of place"
       ],
       "answer": 2,
       "explanation": "The dative expresses the purpose for which the weapon exists: protection of those in distress."
@@ -2631,10 +2631,10 @@
       "topicTag": "Samāsa",
       "question": "Which source form is supplied for the selected Svapnavāsavadattam passage in this reader?",
       "options": [
-        "Devanāgarī only",
+        "A reconstructed Vedic text",
         "IAST transliteration",
-        "A modern Sanskrit paraphrase",
-        "A reconstructed Vedic text"
+        "Devanāgarī only",
+        "A modern Sanskrit paraphrase"
       ],
       "answer": 1,
       "explanation": "The cited GRETIL record supplies this passage in IAST transliteration; the reader explicitly preserves that and does not fabricate a Devanāgarī conversion."
@@ -2663,12 +2663,12 @@
       "topicTag": "Samāsa",
       "question": "नीलोत्पलम् means what?",
       "options": [
-        "Blue lotus",
-        "White horse",
         "King’s son",
-        "Moon-faced"
+        "Moon-faced",
+        "White horse",
+        "Blue lotus"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "नीलोत्पलम् is blue lotus."
     },
     {
@@ -2679,12 +2679,12 @@
       "topicTag": "Samāsa",
       "question": "What is a key clue in poetic word order?",
       "options": [
-        "Agreement endings",
+        "Punctuation only",
         "English word order",
-        "Line length alone",
-        "Punctuation only"
+        "Agreement endings",
+        "Line length alone"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Agreement helps connect separated modifiers and nouns."
     },
     {
@@ -2695,12 +2695,12 @@
       "topicTag": "Samāsa",
       "question": "राजपुत्रः means what?",
       "options": [
-        "King’s son",
         "Blue lotus",
+        "King’s son",
         "Forest path",
         "Cloud messenger"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "राजपुत्रः is king’s son."
     },
     {
@@ -2712,9 +2712,9 @@
       "question": "In the constructed example, what is the finite verb?",
       "options": [
         "अपश्यत्",
-        "सुन्दराणि",
         "वनमध्ये",
-        "बालः"
+        "बालः",
+        "सुन्दराणि"
       ],
       "answer": 0,
       "explanation": "अपश्यत् is the finite past verb."
@@ -2727,12 +2727,12 @@
       "topicTag": "Samāsa",
       "question": "Should compound type be assigned from surface form alone?",
       "options": [
-        "No, context matters",
+        "Only by translation",
         "Yes, always",
         "Only by syllable count",
-        "Only by translation"
+        "No, context matters"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Compound analysis depends on syntax and semantics in context."
     }
   ],

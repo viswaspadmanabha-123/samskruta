@@ -65,6 +65,8 @@ export interface ScriptureText {
   subTitle: string;
   description: string;
   hasVedicAccents?: boolean;
+  isPlaceholder?: boolean;
+  placeholderNote?: string;
   shanti?: string;
   verseCount?: number;
   chapters?: string[];

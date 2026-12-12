@@ -1,22 +1,22 @@
 import {useEffect, useMemo, useState} from 'react';
-import {CheckCircle2, ChevronRight, Loader2, Sparkles, XCircle} from 'lucide-react';
+import {CheckCircle2, ChevronRight, XCircle} from 'lucide-react';
+import ChandasStudio from './ChandasStudio';
 import {
   fetchAllLevelExercises,
   fetchGrammarReferenceBundle,
 } from '../data/learningLoader';
 import type {GrammarReferenceBundle, LearningExercise} from '../types/learning';
 import type {DifficultyLevel, ExerciseTopic, GrammarQuestion} from '../types/sanskrit';
-import HighlightedSelect from './HighlightedSelect';
 
 interface GrammarExercisesProps {
   questions: GrammarQuestion[];
-  onAddGeneratedQuestions: (newQuestions: GrammarQuestion[]) => void;
+  onAddGeneratedQuestions?: (newQuestions: GrammarQuestion[]) => void;
   stats: {attempted: number; correct: number; streak: number};
   onRecordAnswer: (isCorrect: boolean) => void;
   initialFilter?: {topic: 'All' | ExerciseTopic; level: 'All' | DifficultyLevel} | null;
 }
 
-type GrammarMode = 'drills' | 'tables';
+type GrammarMode = 'tables' | 'drills' | 'chandas';
 
 interface UnifiedDrillItem {
   id: string;
@@ -36,18 +36,14 @@ interface UnifiedDrillItem {
 
 export default function GrammarExercises({
   questions,
-  onAddGeneratedQuestions,
   stats,
   onRecordAnswer,
   initialFilter,
 }: GrammarExercisesProps) {
-  const [grammarMode, setGrammarMode] = useState<GrammarMode>('drills');
+  const [grammarMode, setGrammarMode] = useState<GrammarMode>('tables');
 
   const [topicFilter, setTopicFilter] = useState<'All' | ExerciseTopic>(
     initialFilter?.topic ?? 'All',
-  );
-  const [levelFilter, setLevelFilter] = useState<'All' | DifficultyLevel>(
-    initialFilter?.level ?? 'All',
   );
   const [currentIdx, setCurrentIdx] = useState(0);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
@@ -59,12 +55,6 @@ export default function GrammarExercises({
   const [selectedNounId, setSelectedNounId] = useState<string>('rama');
   const [selectedVerbId, setSelectedVerbId] = useState<string>('bhu');
   const [selectedLakara, setSelectedLakara] = useState<string>('');
-
-  // AI Drill Generator state
-  const [genCorpus, setGenCorpus] = useState('Bhagavad Gītā & Mukhyopaniṣads');
-  const [genDifficulty, setGenDifficulty] = useState<DifficultyLevel>('intermediate');
-  const [isGenerating, setIsGenerating] = useState(false);
-  const [genError, setGenError] = useState<string | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -100,7 +90,6 @@ export default function GrammarExercises({
     if (initialFilter) {
       setGrammarMode('drills');
       setTopicFilter(initialFilter.topic);
-      setLevelFilter(initialFilter.level);
       setCurrentIdx(0);
       setSelectedOption(null);
     }
@@ -145,12 +134,8 @@ export default function GrammarExercises({
   };
 
   const filteredQuestions = useMemo(() => {
-    return unifiedDrills.filter((q) => {
-      if (levelFilter !== 'All' && q.level !== levelFilter) return false;
-      if (!matchesTopic(q, topicFilter)) return false;
-      return true;
-    });
-  }, [unifiedDrills, levelFilter, topicFilter]);
+    return unifiedDrills.filter((q) => matchesTopic(q, topicFilter));
+  }, [unifiedDrills, topicFilter]);
 
   const safeIndex = filteredQuestions.length > 0 ? currentIdx % filteredQuestions.length : 0;
   const currentQuestion = filteredQuestions[safeIndex] ?? null;
@@ -191,46 +176,6 @@ export default function GrammarExercises({
     );
   };
 
-  const handleGenerateSet = async () => {
-    setIsGenerating(true);
-    setGenError(null);
-    try {
-      const res = await fetch('/api/generate-exercise', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({
-          topic: topicFilter === 'All' ? 'mixed' : topicFilter.toLowerCase(),
-          corpus: genCorpus,
-          difficulty:
-            genDifficulty === 'beginner'
-              ? 'foundational'
-              : genDifficulty === 'advanced'
-                ? 'scholarly'
-                : 'intermediate',
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok) {
-        throw new Error(data.error || 'Could not generate practice set.');
-      }
-      if (Array.isArray(data.questions) && data.questions.length > 0) {
-        const tagged = data.questions.map((q: GrammarQuestion) => ({
-          ...q,
-          level: genDifficulty,
-        }));
-        onAddGeneratedQuestions(tagged);
-        setTopicFilter('All');
-        setLevelFilter(genDifficulty);
-        setCurrentIdx(0);
-        setSelectedOption(null);
-      }
-    } catch (err) {
-      setGenError(err instanceof Error ? err.message : 'Unable to generate exercises.');
-    } finally {
-      setIsGenerating(false);
-    }
-  };
-
   const accuracyPct = stats.attempted > 0 ? Math.round((stats.correct / stats.attempted) * 100) : 0;
 
   return (
@@ -250,12 +195,23 @@ export default function GrammarExercises({
               Vyākaraṇa Drills &amp; Reference Tables
             </h1>
             <p className="font-reading text-sm text-[#57534E] dark:text-[#B8B3AA]">
-              Master Subanta declensions, Tiṅanta conjugations, Sandhi, and Samāsa with 440+ graded questions and full paradigm tables.
+              Master Subanta declensions, Tiṅanta conjugations, Sandhi, Samāsa, and Chandas prosody with 440+ graded questions, paradigm tables, and a live meter scanner.
             </p>
           </div>
 
-          {/* Primary Grammar Mode Tabs */}
+          {/* Primary Grammar Mode Tabs: Vibhakti & Lakāra Tables first, then Practice Drills, then Chandas */}
           <div className="flex flex-wrap items-center p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl self-start lg:self-auto max-w-full">
+            <button
+              type="button"
+              onClick={() => setGrammarMode('tables')}
+              className={`px-3.5 py-2 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
+                grammarMode === 'tables'
+                  ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
+                  : 'text-[#57534E] dark:text-[#A4A097]'
+              }`}
+            >
+              Vibhakti &amp; Lakāra Tables
+            </button>
             <button
               type="button"
               onClick={() => setGrammarMode('drills')}
@@ -269,21 +225,21 @@ export default function GrammarExercises({
             </button>
             <button
               type="button"
-              onClick={() => setGrammarMode('tables')}
+              onClick={() => setGrammarMode('chandas')}
               className={`px-3.5 py-2 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
-                grammarMode === 'tables'
+                grammarMode === 'chandas'
                   ? 'bg-white dark:bg-[#22252C] text-[#1C1917] dark:text-[#F2EFE9] shadow-xs'
                   : 'text-[#57534E] dark:text-[#A4A097]'
               }`}
             >
-              Vibhakti &amp; Lakāra Tables
+              Chandas (Meter)
             </button>
           </div>
         </div>
 
-        {/* Simplified Single-Row Drill Filter Bar */}
+        {/* Simplified Single-Row Drill Topic Filter Bar */}
         {grammarMode === 'drills' && (
-          <div className="pt-4 border-t border-[#E6E1D6] dark:border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="pt-4 border-t border-[#E6E1D6] dark:border-white/[0.08] flex flex-wrap items-center justify-between gap-3">
             {/* Topic Segmented Control */}
             <div className="flex flex-wrap items-center gap-1 p-1 bg-[#F1EEE6] dark:bg-[#111317] rounded-xl max-w-full">
               {(['All', 'Sandhi', 'Vibhakti', 'Lakāra', 'Samāsa'] as const).map((topic) => (
@@ -292,12 +248,6 @@ export default function GrammarExercises({
                   type="button"
                   onClick={() => {
                     setTopicFilter(topic);
-                    if (
-                      levelFilter !== 'All' &&
-                      !unifiedDrills.some((q) => q.level === levelFilter && matchesTopic(q, topic))
-                    ) {
-                      setLevelFilter('All');
-                    }
                     setCurrentIdx(0);
                     setSelectedOption(null);
                   }}
@@ -311,41 +261,14 @@ export default function GrammarExercises({
                 </button>
               ))}
             </div>
-
-            {/* Single Level Select */}
-            <HighlightedSelect
-              id="grammar-level-filter"
-              ariaLabel="Filter drills by difficulty level"
-              value={levelFilter}
-              onChange={(val) => {
-                const nextLevel = val as 'All' | DifficultyLevel;
-                setLevelFilter(nextLevel);
-                if (
-                  nextLevel !== 'All' &&
-                  !unifiedDrills.some((q) => q.level === nextLevel && matchesTopic(q, topicFilter))
-                ) {
-                  setTopicFilter('All');
-                }
-                setCurrentIdx(0);
-                setSelectedOption(null);
-              }}
-              className="w-full sm:w-44 shrink-0"
-              selectClassName="py-1.5 text-xs"
-            >
-              <option value="All">All Levels</option>
-              <option value="beginner">Beginner</option>
-              <option value="intermediate">Intermediate</option>
-              <option value="advanced">Advanced</option>
-            </HighlightedSelect>
           </div>
         )}
       </section>
 
       {/* MODE A: INTERACTIVE DRILLS */}
       {grammarMode === 'drills' && (
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          {/* Main Interactive Drill Stage */}
-          <div className="lg:col-span-8">
+        <div className="max-w-3xl mx-auto">
+          <div>
             {currentQuestion ? (
               <div className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 sm:p-6 md:p-8 space-y-6">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#78716C] dark:text-[#A4A097] tabular-nums pb-4 border-b border-[#E6E1D6] dark:border-white/[0.08]">
@@ -449,14 +372,11 @@ export default function GrammarExercises({
             ) : (
               <div className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-10 text-center space-y-3">
                 <p className="text-sm text-[#57534E] dark:text-[#B8B3AA]">
-                  No exercises match this Topic + Level combination yet.
+                  No exercises match this Topic filter yet.
                 </p>
                 <button
                   type="button"
-                  onClick={() => {
-                    setTopicFilter('All');
-                    setLevelFilter('All');
-                  }}
+                  onClick={() => setTopicFilter('All')}
                   className="text-xs font-medium text-[#1E3A8A] dark:text-[#7BA4FF] hover:underline"
                 >
                   Show all exercises
@@ -464,69 +384,6 @@ export default function GrammarExercises({
               </div>
             )}
           </div>
-
-          {/* Right Zone: Custom Drill Generator */}
-          <aside className="lg:col-span-4 bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-6 space-y-4">
-            <div className="space-y-1">
-              <h2 className="font-display text-lg font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
-                Generate Daily Drill Set
-              </h2>
-              <p className="font-reading text-xs text-[#78716C] dark:text-[#A4A097] leading-relaxed">
-                Create 5 new grammar questions tailored to a specific scripture and level.
-              </p>
-            </div>
-
-            <div className="space-y-3">
-              <HighlightedSelect
-                id="gen-corpus-select"
-                label="Scripture Focus"
-                countHint="4 corpora"
-                value={genCorpus}
-                onChange={setGenCorpus}
-                selectClassName="text-xs"
-              >
-                <option value="Bhagavad Gītā & Mukhyopaniṣads">
-                  Bhagavad Gītā &amp; Mukhyopaniṣads
-                </option>
-                <option value="Aṣṭāvakra Gītā">Aṣṭāvakra Gītā</option>
-                <option value="Viṣṇu Sahasranāma">Viṣṇu Sahasranāma (Samāsa Focus)</option>
-                <option value="Śrī Rudram & Chamakam">
-                  Śrī Rudram &amp; Chamakam (Caturthī / Vedic)
-                </option>
-              </HighlightedSelect>
-
-              <HighlightedSelect
-                id="gen-level-select"
-                label="Level"
-                countHint="3 levels"
-                value={genDifficulty}
-                onChange={(val) => setGenDifficulty(val as DifficultyLevel)}
-                selectClassName="text-xs"
-              >
-                <option value="beginner">Beginner (Foundational)</option>
-                <option value="intermediate">Intermediate</option>
-                <option value="advanced">Advanced (Pāṇini Sūtra Level)</option>
-              </HighlightedSelect>
-            </div>
-
-            {genError && (
-              <p className="text-xs font-medium text-red-600 dark:text-red-400">{genError}</p>
-            )}
-
-            <button
-              type="button"
-              onClick={handleGenerateSet}
-              disabled={isGenerating}
-              className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-medium rounded-xl bg-[#1E3A8A] hover:bg-[#172D6B] dark:bg-[#2D4D9A] dark:hover:bg-[#3B6FD9] text-white disabled:opacity-50 transition-colors"
-            >
-              {isGenerating ? (
-                <Loader2 className="w-4 h-4 animate-spin" />
-              ) : (
-                <Sparkles className="w-4 h-4" />
-              )}
-              <span>{isGenerating ? 'Generating 5 Drills...' : 'Generate 5 Fresh Drills'}</span>
-            </button>
-          </aside>
         </div>
       )}
 
@@ -928,6 +785,9 @@ export default function GrammarExercises({
           )}
         </div>
       )}
+
+      {/* MODE C: CHANDAS (METER & PROSODY) */}
+      {grammarMode === 'chandas' && <ChandasStudio />}
     </div>
   );
 }

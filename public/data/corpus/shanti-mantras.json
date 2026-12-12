@@ -1,0 +1,375 @@
+{
+  "id": "shanti-mantras",
+  "title": "Śānti Mantrāḥ (Vedic Peace Invocations)",
+  "sanskritTitle": "शान्तिमन्त्राः",
+  "category": "Veda (Yajurveda)",
+  "vedaTradition": "Four Vedas (Śānti Pāṭha)",
+  "subTitle": "7 canonical Vedic peace invocations with Svara accents",
+  "description": "The traditional Śānti Mantras of the four Vedas—invocations chanted before and after Vedic study for harmony between teacher and student, clarity of speech and mind, cosmic fullness, and threefold peace.",
+  "hasVedicAccents": true,
+  "shanti": "ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+  "verseCount": 7,
+  "chapters": ["1"],
+  "verses": [
+    {
+      "id": "shanti-1",
+      "ref": "Śānti Mantra 1 (Kṛṣṇa Yajurveda · Taittirīya 2.1)",
+      "shortRef": "1",
+      "chapter": "1",
+      "sectionTitle": "Saha Nāv Avatu — Harmony of Teacher & Student",
+      "devanagari": "ॐ स॒ह ना॑ववतु । स॒ह नौ॑ भुनक्तु ।\nस॒ह वी॒र्यं॑ करवावहै ।\nते॒ज॒स्वि ना॒वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "oṃ saha nāv avatu | saha nau bhunaktu |\nsaha vīryaṃ karavāvahai |\ntejasvi nāv adhītam astu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "ॐ सह नौ अवतु । सह नौ भुनक्तु । सह वीर्यम् करवावहै । तेजस्वि नौ अधीतम् अस्तु मा विद्विषावहै । ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "anvaya": "(सः परमेश्वरः) नौ सह अवतु, नौ सह भुनक्तु, (आवाम्) सह वीर्यम् करवावहै, नौ अधीतम् तेजस्वि अस्तु, (आवाम्) मा विद्विषावहै ।",
+      "translation": "Om. May He protect us both (teacher and student) together; may He nourish us both together; may we exert energy together; may what we study be illumined and luminous; may we never harbor animosity toward one another. Om Peace, Peace, Peace.",
+      "philologicalNote": "Dual verbs (करवावहै, विद्विषावहै) and enclitic dual pronoun नौ ('us two') unite teacher and student as equal partners in inquiry.",
+      "words": [
+        {
+          "word": "सह",
+          "iast": "saha",
+          "rootOrStem": "सह (avyaya)",
+          "grammarTag": "Avyaya (Indeclinable)",
+          "meaning": "together, jointly"
+        },
+        {
+          "word": "नौ",
+          "iast": "nau",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "Dvitīyā / Ṣaṣṭhī Dvivacana",
+          "meaning": "us two / of us two (teacher and student)"
+        },
+        {
+          "word": "अवतु",
+          "iast": "avatu",
+          "rootOrStem": "अव् (1P)",
+          "grammarTag": "Loṭ Lakāra, 3rd Sg. P.",
+          "meaning": "may (He) protect"
+        },
+        {
+          "word": "भुनक्तु",
+          "iast": "bhunaktu",
+          "rootOrStem": "भुज् (7P)",
+          "grammarTag": "Loṭ Lakāra, 3rd Sg. P.",
+          "meaning": "may (He) nourish / sustain"
+        },
+        {
+          "word": "करवावहै",
+          "iast": "karavāvahai",
+          "rootOrStem": "कृ (8U)",
+          "grammarTag": "Loṭ Lakāra, 1st Du. Ā.",
+          "meaning": "may we two work / accomplish"
+        },
+        {
+          "word": "तेजस्वि",
+          "iast": "tejasvi",
+          "rootOrStem": "तेजस्विन्",
+          "grammarTag": "Prathamā Ekavacana, N.",
+          "meaning": "radiant, luminous, vigorous"
+        },
+        {
+          "word": "अधीतम्",
+          "iast": "adhītam",
+          "rootOrStem": "अधि + इ + क्त",
+          "grammarTag": "Prathamā Ekavacana, N.",
+          "meaning": "that which has been studied"
+        },
+        {
+          "word": "मा विद्विषावहै",
+          "iast": "mā vidviṣāvahai",
+          "rootOrStem": "वि + द्विष् (2U)",
+          "grammarTag": "Prohibitive मा + Loṭ 1st Du. Ā.",
+          "meaning": "may we two never bear ill-will"
+        }
+      ]
+    },
+    {
+      "id": "shanti-2",
+      "ref": "Śānti Mantra 2 (Kṛṣṇa Yajurveda · Taittirīya 1.1)",
+      "shortRef": "2",
+      "chapter": "1",
+      "sectionTitle": "Śaṃ No Mitraḥ — Peace of Body, Mind & Cosmic Order",
+      "devanagari": "ॐ शं नो॑ मि॒त्रः शं वरु॑णः । शं नो॑ भवत्वर्य॒मा ।\nशं न॒ इन्द्रो॒ बृह॒स्पतिः॑ । शं नो॒ विष्णुरुरुक्र॒मः ।\nनमो॒ ब्रह्म॑णे । नम॑स्ते वायो । त्वमे॒व प्र॒त्यक्षं॒ ब्रह्मा॑सि ।\nत्वामे॒व प्र॒त्यक्षं॒ ब्रह्म॑ वदिष्यामि । ऋ॒तं व॑दिष्यामि । स॒त्यं व॑दिष्यामि ।\nतन्माम॑वतु । तद्व॒क्तार॑मवतु । अव॑तु॒ माम् । अव॑तु व॒क्तारम्᳚ ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "oṃ śaṃ no mitraḥ śaṃ varuṇaḥ | śaṃ no bhavatv aryamā |\nśaṃ na indro bṛhaspatiḥ | śaṃ no viṣṇur urukramaḥ |\nnamo brahmaṇe | namas te vāyo | tvam eva pratyakṣaṃ brahmāsi |\ntvām eva pratyakṣaṃ brahma vadiṣyāmi | ṛtaṃ vadiṣyāmi | satyaṃ vadiṣyāmi |\ntan mām avatu | tad vaktāram avatu | avatu mām | avatu vaktāram ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "ॐ शम् नः मित्रः शम् वरुणः । शम् नः भवतु अर्यमा । शम् नः इन्द्रः बृहस्पतिः । शम् नः विष्णुः उरुक्रमः । नमः ब्रह्मणे । नमः ते वायो । त्वम् एव प्रत्यक्षम् ब्रह्म असि । त्वाम् एव प्रत्यक्षम् ब्रह्म वदिष्यामि । ऋतम् वदिष्यामि । सत्यम् वदिष्यामि । तत् माम् अवतु । तत् वक्तारम् अवतु । अवतु माम् । अवतु वक्तारम् ॥",
+      "anvaya": "मित्रः नः शम् (भवतु), वरुणः शम् (भवतु), अर्यमा नः शम् भवतु, इन्द्रः बृहस्पतिः नः शम् (भवताम्), उरुक्रमः विष्णुः नः शम् (भवतु) । ब्रह्मणे नमः, वायो ते नमः । त्वम् एव प्रत्यक्षम् ब्रह्म असि, त्वाम् एव प्रत्यक्षम् ब्रह्म वदिष्यामि, ऋतम् वदिष्यामि, सत्यम् वदिष्यामि । तत् माम् अवतु, तत् वक्तारम् अवतु ॥",
+      "translation": "Om. May Mitra be auspicious to us; may Varuṇa be auspicious to us; may Aryaman be auspicious to us; may Indra and Bṛhaspati be auspicious to us; may wide-striding Viṣṇu be auspicious to us. Salutations to Brahman; salutations to You, O Vāyu. You alone are the manifest Brahman; I shall declare You alone as the manifest Brahman; I shall speak the cosmic truth (ṛtam); I shall speak the spoken truth (satyam). May That protect me; may That protect the speaker.",
+      "words": [
+        {
+          "word": "शम्",
+          "iast": "śam",
+          "rootOrStem": "शम् (avyaya)",
+          "grammarTag": "Avyaya",
+          "meaning": "auspiciousness, peace, well-being"
+        },
+        {
+          "word": "उरुक्रमः",
+          "iast": "urukramaḥ",
+          "rootOrStem": "उरु + क्रम",
+          "grammarTag": "Bahuvrīhi, Prathamā Sg. M.",
+          "meaning": "wide-striding (epithet of Viṣṇu)"
+        },
+        {
+          "word": "प्रत्यक्षम्",
+          "iast": "pratyakṣam",
+          "rootOrStem": "प्रति + अक्ष",
+          "grammarTag": "Avyayībhāva / Adj. N.",
+          "meaning": "perceptible, manifest before the eyes"
+        },
+        {
+          "word": "ऋतम्",
+          "iast": "ṛtam",
+          "rootOrStem": "ऋत",
+          "grammarTag": "Dvitīyā Sg. N.",
+          "meaning": "cosmic order, truth held in the mind"
+        },
+        {
+          "word": "वक्तारम्",
+          "iast": "vaktāram",
+          "rootOrStem": "वक्तृ (वच् + तृच्)",
+          "grammarTag": "Dvitīyā Sg. M.",
+          "meaning": "the speaker / teacher"
+        }
+      ]
+    },
+    {
+      "id": "shanti-3",
+      "ref": "Śānti Mantra 3 (Śukla Yajurveda · Bṛhadāraṇyaka 5.1.1 / Īśā)",
+      "shortRef": "3",
+      "chapter": "1",
+      "sectionTitle": "Pūrṇam Adaḥ — The Infinite Fullness",
+      "devanagari": "ॐ पू॒र्णम॒दः पू॒र्णमि॒दं पू॒र्णात्पू॒र्णमु॒दच्य॑ते ।\nपू॒र्णस्य॑ पू॒र्णमा॒दाय॑ पू॒र्णमे॒वाव॑शिष्यते ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "oṃ pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam udacyate |\npūrṇasya pūrṇam ādāya pūrṇam evāvaśiṣyate ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "ॐ पूर्णम् अदः पूर्णम् इदम् पूर्णात् पूर्णम् उदच्यते । पूर्णस्य पूर्णम् आदाय पूर्णम् एव अवशिष्यते ॥",
+      "anvaya": "अदः पूर्णम् (अस्ति), इदम् पूर्णम् (अस्ति) । पूर्णात् पूर्णम् उदच्यते । पूर्णस्य पूर्णम् आदाय पूर्णम् एव अवशिष्यते ।",
+      "translation": "Om. That (transcendent Absolute) is full; this (manifest cosmos) is full. From fullness, fullness arises. Taking fullness from fullness, fullness alone remains.",
+      "philologicalNote": "Demonstratives अदः ('that yonder') and इदम् ('this here') equate transcendent Brahman and immanent creation without remainder.",
+      "words": [
+        {
+          "word": "पूर्णम्",
+          "iast": "pūrṇam",
+          "rootOrStem": "पॄ + क्त",
+          "grammarTag": "Prathamā / Dvitīyā Sg. N.",
+          "meaning": "full, complete, infinite"
+        },
+        {
+          "word": "अदः",
+          "iast": "adaḥ",
+          "rootOrStem": "अदस्",
+          "grammarTag": "Prathamā Sg. N.",
+          "meaning": "That (distant / transcendent)"
+        },
+        {
+          "word": "इदम्",
+          "iast": "idam",
+          "rootOrStem": "इदम्",
+          "grammarTag": "Prathamā Sg. N.",
+          "meaning": "This (immediate / manifest)"
+        },
+        {
+          "word": "उदच्यते",
+          "iast": "udacyate",
+          "rootOrStem": "उद् + अञ्च्",
+          "grammarTag": "Laṭ Karmaṇi 3rd Sg.",
+          "meaning": "wells up, arises, proceeds forth"
+        },
+        {
+          "word": "आदाय",
+          "iast": "ādāya",
+          "rootOrStem": "आ + दा + ल्यप्",
+          "grammarTag": "Absolutive Gerund",
+          "meaning": "having taken / withdrawn"
+        },
+        {
+          "word": "अवशिष्यते",
+          "iast": "avaśiṣyate",
+          "rootOrStem": "अव + शिष्",
+          "grammarTag": "Laṭ Karmaṇi 3rd Sg.",
+          "meaning": "remains over"
+        }
+      ]
+    },
+    {
+      "id": "shanti-4",
+      "ref": "Śānti Mantra 4 (Atharvaveda & Ṛgveda 1.89.8)",
+      "shortRef": "4",
+      "chapter": "1",
+      "sectionTitle": "Bhadraṃ Karṇebhiḥ — Auspicious Hearing & Vision",
+      "devanagari": "ॐ भ॒द्रं कर्णे॑भिः श‍ृणुयाम देवा भ॒द्रं प॑श्येमा॒क्षभि॑र्यजत्राः ।\nस्थि॒रैरङ्गै᳚स्तुष्टु॒वाग्ं स॑स्त॒नूभि॒र्व्यशे॑म दे॒वहि॑तं॒ यदायुः॑ ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devā bhadraṃ paśyemākṣabhir yajatrāḥ |\nsthirair aṅgais tuṣṭuvāṃsas tanūbhir vyaśema devahitaṃ yad āyuḥ ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "ॐ भद्रम् कर्णेभिः श‍ृणुयाम देवाः भद्रम् पश्येम अक्षभिः यजत्राः । स्थिरैः अङ्गैः तुष्टुवांसः तनूभिः वि अशेम देवहितम् यत् आयुः ॥",
+      "anvaya": "हे देवाः, (वयम्) कर्णेभिः भद्रम् श‍ृणुयाम । हे यजत्राः, (वयम्) अक्षभिः भद्रम् पश्येम । स्थिरैः अङ्गैः तनूभिः तुष्टुवांसः, यत् देवहितम् आयुः (तत्) वि अशेम ।",
+      "translation": "Om. O shining deities, may we hear with our ears what is auspicious; O worthy ones, may we see with our eyes what is auspicious. Praising with firm limbs and sound bodies, may we enjoy the full span of life allotted by the Divine.",
+      "philologicalNote": "Preserves the archaic Vedic instrumental plural -एभिः (कर्णेभिः, Classical: कर्णैः) and optative forms श‍ृणुयाम, पश्येम, व्यशेम.",
+      "words": [
+        {
+          "word": "भद्रम्",
+          "iast": "bhadram",
+          "rootOrStem": "भद्र",
+          "grammarTag": "Dvitīyā Sg. N.",
+          "meaning": "auspicious, good, noble"
+        },
+        {
+          "word": "कर्णेभिः",
+          "iast": "karṇebhiḥ",
+          "rootOrStem": "कर्ण",
+          "grammarTag": "Vedic Tṛtīyā Bahuvacana",
+          "meaning": "with the ears (Classical: कर्णैः)"
+        },
+        {
+          "word": "श‍ृणुयाम",
+          "iast": "śṛṇuyāma",
+          "rootOrStem": "श्रु (5P)",
+          "grammarTag": "Vidhiliṅ 1st Pl. P.",
+          "meaning": "may we hear"
+        },
+        {
+          "word": "पश्येम",
+          "iast": "paśyema",
+          "rootOrStem": "दृश् (1P)",
+          "grammarTag": "Vidhiliṅ 1st Pl. P.",
+          "meaning": "may we see"
+        },
+        {
+          "word": "तुष्टुवांसः",
+          "iast": "tuṣṭuvāṃsaḥ",
+          "rootOrStem": "स्तु + क्वसु",
+          "grammarTag": "Prathamā Pl. M.",
+          "meaning": "having praised / praising"
+        }
+      ]
+    },
+    {
+      "id": "shanti-5",
+      "ref": "Śānti Mantra 5 (Ṛgveda · Aitareya Upaniṣad)",
+      "shortRef": "5",
+      "chapter": "1",
+      "sectionTitle": "Vāṅ Me Manasi — Unity of Speech, Mind & Truth",
+      "devanagari": "ॐ वाङ् मे॒ मन॑सि॒ प्रति॑ष्ठिता॒ मनो॑ मे॒ वाचि॒ प्रति॑ष्ठितम् ।\nआ॒विरा॒वीर्म ए॑धि । वे॒दस्य॑ म आ॒णीस्थः॑ ।\nश्रु॒तं मे॒ मा प्रहा॑सीः । अने॒नाधी॑तेनाहोरा॒त्रान्सन्द॑धामि ।\nऋ॒तं व॑दिष्यामि । स॒त्यं व॑दिष्यामि ।\nतन्माम॑वतु । तद्व॒क्तार॑मवतु । अव॑तु॒ माम॑वतु व॒क्तार॑म् ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "oṃ vāṅ me manasi pratiṣṭhitā mano me vāci pratiṣṭhitam |\nāvir āvīr ma edhi | vedasya ma āṇīsthaḥ |\nśrutaṃ me mā prahāsīḥ | anenādhītenāhorātrān sandadhāmi |\nṛtaṃ vadiṣyāmi | satyaṃ vadiṣyāmi |\ntan mām avatu | tad vaktāram avatu | avatu mām avatu vaktāram ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "ॐ वाक् मे मनसि प्रतिष्ठिता मनः मे वाचि प्रतिष्ठितम् । आविः आविः मे एधि । वेदस्य मे आणी स्थः । श्रुतम् मे मा प्रहासीः । अनेन अधीतेन अहोरात्रान् सन्दधामि ।",
+      "anvaya": "मे वाक् मनसि प्रतिष्ठिता (अस्तु), मे मनः वाचि प्रतिष्ठितम् (अस्तु) । हे ब्रह्मन्, मे आविः आविः एधि । (युवाम् वाङ्मनसी) मे वेदस्य आणी स्थः । (हे बुद्धे) मे श्रुतम् मा प्रहासीः ।",
+      "translation": "Om. May my speech be rooted in my mind, and may my mind be rooted in my speech. O Self-effulgent Truth, shine forth before me! Speech and mind, be the twin linchpins bringing the Veda to me. May what I have heard never depart from me; with this study I unite day and night.",
+      "words": [
+        {
+          "word": "वाक्",
+          "iast": "vāk",
+          "rootOrStem": "वाच् (f.)",
+          "grammarTag": "Prathamā Sg. F.",
+          "meaning": "speech, faculty of expression"
+        },
+        {
+          "word": "मनसि",
+          "iast": "manasi",
+          "rootOrStem": "मनस् (n.)",
+          "grammarTag": "Saptamī Sg. N.",
+          "meaning": "in the mind"
+        },
+        {
+          "word": "एधि",
+          "iast": "edhi",
+          "rootOrStem": "अस् (2P)",
+          "grammarTag": "Loṭ 2nd Sg. P.",
+          "meaning": "be! become!"
+        },
+        {
+          "word": "आणी",
+          "iast": "āṇī",
+          "rootOrStem": "आणि (m.)",
+          "grammarTag": "Prathamā Dvivacana",
+          "meaning": "twin linchpins / carriers of a chariot axle"
+        },
+        {
+          "word": "सन्दधामि",
+          "iast": "sandadhāmi",
+          "rootOrStem": "सम् + धा (3U)",
+          "grammarTag": "Laṭ 1st Sg. P.",
+          "meaning": "I join together, bridge"
+        }
+      ]
+    },
+    {
+      "id": "shanti-6",
+      "ref": "Śānti Mantra 6 (Sāmaveda · Kena & Chāndogya)",
+      "shortRef": "6",
+      "chapter": "1",
+      "sectionTitle": "Āpyāyantu Mamāṅgāni — Nourishment of Senses & Dharma",
+      "devanagari": "ॐ आ॒प्यायन्तु म॒माङ्गानि॒ वाक्प्राणश्चक्षुः॒ श्रोत्रमथो॒ बल॑मिन्द्रि॒याणि च सर्वा॑णि ।\nसर्वं ब्रह्मौपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोत् ।\nअनिराकरणमस्त्वनिराकरणं मेऽस्तु ।\nतदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "oṃ āpyāyantu mamāṅgāni vāk prāṇaś cakṣuḥ śrotram atho balam indriyāṇi ca sarvāṇi |\nsarvaṃ brahmaupaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarot |\nanirākaraṇam astv anirākaraṇaṃ me'stu |\ntad ātmani nirate ya upaniṣatsu dharmās te mayi santu te mayi santu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "ॐ आप्यायन्तु मम अङ्गानि वाक् प्राणः चक्षुः श्रोत्रम् अथो बलम् इन्द्रियाणि च सर्वाणि । सर्वम् ब्रह्म औपनिषदम् मा अहम् ब्रह्म निराकुर्याम् मा मा ब्रह्म निराकरोत् । अनिराकरणम् अस्तु अनिराकरणम् मे अस्तु । तत् आत्मनि निरते ये उपनिषत्सु धर्माः ते मयि सन्तु ॥",
+      "anvaya": "मम अङ्गानि, वाक्, प्राणः, चक्षुः, श्रोत्रम्, बलम्, सर्वाणि इन्द्रियाणि च आप्यायन्तु । सर्वम् औपनिषदम् ब्रह्म (अस्ति) । अहम् ब्रह्म मा निराकुर्याम्, ब्रह्म मा मा निराकरोत् । आत्मनि निरते (मयि), उपनिषत्सु ये धर्माः (उक्ताः), ते मयि सन्तु ।",
+      "translation": "Om. May my limbs, speech, breath, sight, hearing, strength, and all senses grow full and vigorous. All is the Brahman taught in the Upaniṣads. May I never deny Brahman, and may Brahman never cast me aside. May there be no rejection; may all the virtues taught in the Upaniṣads abide in me, who delight in the Self.",
+      "words": [
+        {
+          "word": "आप्यायन्तु",
+          "iast": "āpyāyantu",
+          "rootOrStem": "आ + प्याय्",
+          "grammarTag": "Loṭ 3rd Pl. P.",
+          "meaning": "may they grow strong / nourished"
+        },
+        {
+          "word": "निराकुर्याम्",
+          "iast": "nirākuryām",
+          "rootOrStem": "निर् + आ + कृ (8U)",
+          "grammarTag": "Vidhiliṅ 1st Sg. P.",
+          "meaning": "may I reject / deny"
+        },
+        {
+          "word": "निराकरोत्",
+          "iast": "nirākarot",
+          "rootOrStem": "निर् + आ + कृ",
+          "grammarTag": "Augmentless Past with मा",
+          "meaning": "let it reject"
+        },
+        {
+          "word": "निरते",
+          "iast": "nirate",
+          "rootOrStem": "नि + रम् + क्त",
+          "grammarTag": "Saptamī Sg. M.",
+          "meaning": "in one devoted / delighting in"
+        }
+      ]
+    },
+    {
+      "id": "shanti-7",
+      "ref": "Śānti Mantra 7 (Bṛhadāraṇyaka Upaniṣad 1.3.28)",
+      "shortRef": "7",
+      "chapter": "1",
+      "sectionTitle": "Asato Mā Sad Gamaya — Pavamāna Prayer",
+      "devanagari": "ॐ अ॒स॒तो मा॒ सद्ग॑मय ।\nतम॑सो मा॒ ज्योति॑र्गमय ।\nमृ॒त्योर्मा॒ऽमृतं॑ गमय ॥\nॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥",
+      "iast": "oṃ asato mā sad gamaya |\ntamaso mā jyotir gamaya |\nmṛtyor mā'mṛtaṃ gamaya ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "padaccheda": "ॐ असतः मा सत् गमय । तमसः मा ज्योतिः गमय । मृत्योः मा अमृतम् गमय ॥",
+      "anvaya": "(हे प्रभो) मा असतः सत् गमय, मा तमसः ज्योतिः गमय, मा मृत्योः अमृतम् गमय ।",
+      "translation": "Om. Lead me from the unreal to the Real; lead me from darkness to Light; lead me from mortality to Immortality. Om Peace, Peace, Peace.",
+      "words": [
+        {
+          "word": "असतः",
+          "iast": "asataḥ",
+          "rootOrStem": "असत्",
+          "grammarTag": "Pañcamī Ekavacana, N.",
+          "meaning": "from the unreal / transient"
+        },
+        {
+          "word": "सत्",
+          "iast": "sat",
+          "rootOrStem": "सत्",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "to the Real / Being"
+        },
+        {
+          "word": "मा",
+          "iast": "mā",
+          "rootOrStem": "अस्मद्",
+          "grammarTag": "Enclitic Dvitīyā Sg.",
+          "meaning": "me"
+        },
+        {
+          "word": "गमय",
+          "iast": "gamaya",
+          "rootOrStem": "गम् + णिच्",
+          "grammarTag": "Causative Loṭ 2nd Sg. P.",
+          "meaning": "cause to go, lead!"
+        }
+      ]
+    }
+  ]
+}

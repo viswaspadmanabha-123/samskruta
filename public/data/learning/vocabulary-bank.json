@@ -1,9 +1,9 @@
 {
   "title": "Sanskrit Word Bank",
   "sanskritTitle": "शब्दकोशः",
-  "description": "Thematic vocabulary packs spanning everyday Sanskrit (fruits, vegetables, colors, daily use items, nature, verbs) and classical texts (Bhagavad Gītā, Upaniṣads, Kāvya, Vedas) enriched with Pāṇinian derivations.",
-  "totalEntries": 413,
-  "distinctWords": 413,
+  "description": "Thematic vocabulary packs spanning everyday Sanskrit (fruits, vegetables, colors, daily items, Jyotiṣa & Pañcāṅga timekeeping, nature, verbs) and classical texts (Bhagavad Gītā, Upaniṣads, Kāvya, Vedas) enriched with Pāṇinian derivations.",
+  "totalEntries": 466,
+  "distinctWords": 466,
   "packs": [
     {
       "id": "fruits",
@@ -842,6 +842,50 @@
             "en": "Bees gather honey from flowers."
           },
           "source": "Classical Corpus · Bṛhadāraṇyaka Upaniṣad, Chāndogya Upaniṣad, Māṇḍūkya Kārikā (+1 more)"
+        },
+        {
+          "id": "wb-vegetables-25",
+          "word": "भोजनम्",
+          "iast": "bhojanam",
+          "rootOrStem": "भोजन",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा/द्वितीया · एकवचन · neuter · nominative / accusative · singular",
+          "meaning": "food; meal",
+          "morphology": "√भुज् + ल्युट् → भोजनम्",
+          "relatedForms": [
+            "भोजनम्",
+            "भोजने",
+            "भोजनानि"
+          ],
+          "example": {
+            "sa": "भोजनं सज्जम् अस्ति।",
+            "iast": "bhojanaṃ sajjam asti|",
+            "en": "The meal is ready."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-vegetables-26",
+          "word": "दधि",
+          "iast": "dadhi",
+          "rootOrStem": "दधि",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा/द्वितीया · एकवचन · neuter · nominative / accusative · singular",
+          "meaning": "curd; yoghurt",
+          "morphology": "दधि (इकारान्त नपुंसकलिङ्ग)",
+          "relatedForms": [
+            "दधि",
+            "दधिनी",
+            "दधीनि"
+          ],
+          "example": {
+            "sa": "दधि मधुरम् अस्ति।",
+            "iast": "dadhi madhuram asti|",
+            "en": "The curd is sweet."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
         }
       ]
     },
@@ -3572,6 +3616,648 @@
       ]
     },
     {
+      "id": "jyotisha_panchanga",
+      "title": "Jyotiṣa, Time & Pañcāṅga",
+      "sanskritTitle": "ज्योतिषं पञ्चाङ्गं च",
+      "group": "everyday",
+      "description": "Weekdays (vāsaras), lunar phases (tithi & pakṣa), six seasons (ṛtus), nakṣatras, and classical Indian time units.",
+      "words": [
+        {
+          "id": "wb-jyotisha_panchanga-1",
+          "word": "पञ्चाङ्गम्",
+          "iast": "pañcāṅgam",
+          "rootOrStem": "पञ्चन् + अङ्ग",
+          "padavibhaga": "समासः (द्विगुः)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा · एकवचन · five limbs of traditional timekeeping (Tithi, Vāra, Nakṣatra, Yoga, Karaṇa)",
+          "meaning": "traditional Vedic almanac (five limbs of time)",
+          "morphology": "पञ्चन् + अङ्ग → पञ्चाङ्ग + सु → पञ्चाङ्गम्",
+          "relatedForms": [
+            "पञ्चाङ्गपठनम्",
+            "तिथिः",
+            "नक्षत्रम्"
+          ],
+          "example": {
+            "sa": "प्रातः पञ्चाङ्गश्रवणेन तिथ्यादिज्ञानं भवति।",
+            "iast": "prātaḥ pañcāṅgaśravaṇena tithyādijñānaṃ bhavati|",
+            "en": "By listening to the Pañcāṅga in the morning, one knows the tithi and related divisions of the day."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-2",
+          "word": "तिथिः",
+          "iast": "tithiḥ",
+          "rootOrStem": "तिथि",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "स्त्रीलिङ्गम् / पुंलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · एकवचन · lunar day defined by 12° angular separation of Moon and Sun",
+          "meaning": "lunar day (1/30th of a lunar month)",
+          "morphology": "तिथि + सु → तिथिः",
+          "relatedForms": [
+            "प्रतिपद्",
+            "एकादशी",
+            "पूर्णिमा",
+            "अमावास्या"
+          ],
+          "example": {
+            "sa": "अद्य शुक्लपक्षस्य एकादशी तिथिः वर्तते।",
+            "iast": "adya śuklapakṣasya ekādaśī tithiḥ vartate|",
+            "en": "Today is the eleventh lunar day (Ekādaśī) of the bright fortnight."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-3",
+          "word": "पक्षः",
+          "iast": "pakṣaḥ",
+          "rootOrStem": "पक्ष",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · lunar fortnight (15 tithis); also wing or side",
+          "meaning": "lunar fortnight (half of a lunar month)",
+          "morphology": "पक्ष + सु → पक्षः",
+          "relatedForms": [
+            "शुक्लपक्षः",
+            "कृष्णपक्षः"
+          ],
+          "example": {
+            "sa": "मासे द्वौ पक्षौ भवतः — शुक्लः कृष्णश्च।",
+            "iast": "māse dvau pakṣau bhavataḥ — śuklaḥ kṛṣṇaśca|",
+            "en": "In a month there are two fortnights — the bright and the dark."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-4",
+          "word": "शुक्लपक्षः",
+          "iast": "śuklapakṣaḥ",
+          "rootOrStem": "शुक्ल + पक्ष",
+          "padavibhaga": "समासः (कर्मधारयः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · waxing phase of the moon from Amāvāsyā to Pūrṇimā",
+          "meaning": "bright (waxing) lunar fortnight",
+          "morphology": "शुक्ल + पक्ष → शुक्लपक्षः",
+          "relatedForms": [
+            "पूर्णिमा",
+            "शुक्लाष्टमी"
+          ],
+          "example": {
+            "sa": "शुक्लपक्षे चन्द्रः प्रतिदिनं वर्धते।",
+            "iast": "śuklapakṣe candraḥ pratidinaṃ vardhate|",
+            "en": "During the bright fortnight, the moon waxes day by day."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-5",
+          "word": "कृष्णपक्षः",
+          "iast": "kṛṣṇapakṣaḥ",
+          "rootOrStem": "कृष्ण + पक्ष",
+          "padavibhaga": "समासः (कर्मधारयः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · waning phase of the moon from Pūrṇimā to Amāvāsyā",
+          "meaning": "dark (waning) lunar fortnight",
+          "morphology": "कृष्ण + पक्ष → कृष्णपक्षः",
+          "relatedForms": [
+            "अमावास्या",
+            "कृष्णचतुर्दशी"
+          ],
+          "example": {
+            "sa": "कृष्णपक्षे चन्द्रकलाः क्रमेण क्षीयन्ते।",
+            "iast": "kṛṣṇapakṣe candrakalāḥ krameṇa kṣīyante|",
+            "en": "During the dark fortnight, the digits of the moon gradually wane."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-6",
+          "word": "पूर्णिमा",
+          "iast": "pūrṇimā",
+          "rootOrStem": "पूर्ण",
+          "padavibhaga": "तद्धित",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · एकवचन · 15th tithi of śuklapakṣa when the moon is full",
+          "meaning": "full moon day",
+          "morphology": "पूर्ण + इमन् + टाप् → पूर्णिमा",
+          "relatedForms": [
+            "पौर्णमासी",
+            "शरत्पूर्णिमा"
+          ],
+          "example": {
+            "sa": "पूर्णिमायां पूर्णचन्द्रः गगने शोभते।",
+            "iast": "pūrṇimāyāṃ pūrṇacandraḥ gagane śobhate|",
+            "en": "On the full moon day, the full moon shines in the sky."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-7",
+          "word": "अमावास्या",
+          "iast": "amāvāsyā",
+          "rootOrStem": "अमा + √वस्",
+          "padavibhaga": "समासः + कृदन्त",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · एकवचन · lit. dwelling together (of Sun and Moon); 15th tithi of kṛṣṇapakṣa",
+          "meaning": "new moon day",
+          "morphology": "अमा + वस् + ण्यत् + टाप् → अमावास्या",
+          "relatedForms": [
+            "अमावस्या",
+            "दर्शः"
+          ],
+          "example": {
+            "sa": "अमावास्यायां सूर्येण सह चन्द्रः वसति।",
+            "iast": "amāvāsyāyāṃ sūryeṇa saha candraḥ vasati|",
+            "en": "On the new moon day, the moon dwells together with the sun."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-8",
+          "word": "नक्षत्रम्",
+          "iast": "nakṣatram",
+          "rootOrStem": "नक्षत्र",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा · एकवचन · one of the 27 lunar mansions along the ecliptic (from Aśvinī to Revatī)",
+          "meaning": "lunar mansion / constellation (star)",
+          "morphology": "न क्षरति इति नक्षत्रम्",
+          "relatedForms": [
+            "अश्विनी",
+            "रोहिणी",
+            "पुनर्वसुः",
+            "पुष्यः"
+          ],
+          "example": {
+            "sa": "सप्तविंशतिः नक्षत्राणि ज्योतिषे गणितानि।",
+            "iast": "saptaviṃśatiḥ nakṣatrāṇi jyotiṣe gaṇitāni|",
+            "en": "Twenty-seven lunar mansions are reckoned in Jyotiṣa."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-9",
+          "word": "करणम्",
+          "iast": "karaṇam",
+          "rootOrStem": "√कृ",
+          "padavibhaga": "कृदन्त (ल्युट्)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा · एकवचन · half of a lunar tithi (6° angular separation); fifth limb of Pañcāṅga",
+          "meaning": "half-tithi (astronomical division)",
+          "morphology": "कृ + ल्युट् → करणम्",
+          "relatedForms": [
+            "बवः",
+            "बालवः",
+            "कौलवः"
+          ],
+          "example": {
+            "sa": "प्रत्येकायां तिथौ द्वे करणे भवतः।",
+            "iast": "pratyekāyāṃ tithau dve karaṇe bhavataḥ|",
+            "en": "In each lunar day there are two karaṇas."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-10",
+          "word": "रविवासरः",
+          "iast": "ravivāsaraḥ",
+          "rootOrStem": "रवि + वासर",
+          "padavibhaga": "समासः (तत्पुरुषः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · day presided over by Ravi (the Sun)",
+          "meaning": "Sunday",
+          "morphology": "रवि + वासर → रविवासरः",
+          "relatedForms": [
+            "भानुवासरः",
+            "आदित्यवासरः"
+          ],
+          "example": {
+            "sa": "रविवासरे छात्राः विश्रामं कुर्वन्ति।",
+            "iast": "ravivāsare chātrāḥ viśrāmaṃ kurvanti|",
+            "en": "On Sunday, students take rest."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-11",
+          "word": "सोमवासरः",
+          "iast": "somavāsaraḥ",
+          "rootOrStem": "सोम + वासर",
+          "padavibhaga": "समासः (तत्पुरुषः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · day presided over by Soma (the Moon)",
+          "meaning": "Monday",
+          "morphology": "सोम + वासर → सोमवासरः",
+          "relatedForms": [
+            "इन्दुवासरः"
+          ],
+          "example": {
+            "sa": "सोमवासरे नवः पाठः आरभ्यते।",
+            "iast": "somavāsare navaḥ pāṭhaḥ ārabhyate|",
+            "en": "On Monday, a new lesson begins."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-12",
+          "word": "मङ्गलवासरः",
+          "iast": "maṅgalavāsaraḥ",
+          "rootOrStem": "मङ्गल + वासर",
+          "padavibhaga": "समासः (तत्पुरुषः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · day presided over by Maṅgala (Mars)",
+          "meaning": "Tuesday",
+          "morphology": "मङ्गल + वासर → मङ्गलवासरः",
+          "relatedForms": [
+            "भौमवासरः"
+          ],
+          "example": {
+            "sa": "मङ्गलवासरे वयं व्याकरणम् अभ्यास्यामः।",
+            "iast": "maṅgalavāsare vayaṃ vyākaraṇam abhyāsyāmaḥ|",
+            "en": "On Tuesday we practice grammar."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-13",
+          "word": "बुधवासरः",
+          "iast": "budhavāsaraḥ",
+          "rootOrStem": "बुध + वासर",
+          "padavibhaga": "समासः (तत्पुरुषः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · day presided over by Budha (Mercury)",
+          "meaning": "Wednesday",
+          "morphology": "बुध + वासर → बुधवासरः",
+          "relatedForms": [
+            "सौम्यवासरः"
+          ],
+          "example": {
+            "sa": "बुधवासरे सन्ध्याकाले सभा भविष्यति।",
+            "iast": "budhavāsare sandhyākāle sabhā bhaviṣyati|",
+            "en": "On Wednesday evening there will be a gathering."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-14",
+          "word": "गुरुवासरः",
+          "iast": "guruvāsaraḥ",
+          "rootOrStem": "गुरु + वासर",
+          "padavibhaga": "समासः (तत्पुरुषः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · day presided over by Bṛhaspati / Guru (Jupiter)",
+          "meaning": "Thursday",
+          "morphology": "गुरु + वासर → गुरुवासरः",
+          "relatedForms": [
+            "बृहस्पतिवासरः"
+          ],
+          "example": {
+            "sa": "गुरुवासरे आचार्यान् प्रणामः क्रियते।",
+            "iast": "guruvāsare ācāryān praṇāmaḥ kriyate|",
+            "en": "On Thursday salutations are offered to teachers."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-15",
+          "word": "शुक्रवासरः",
+          "iast": "śukravāsaraḥ",
+          "rootOrStem": "शुक्र + वासर",
+          "padavibhaga": "समासः (तत्पुरुषः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · day presided over by Śukra (Venus)",
+          "meaning": "Friday",
+          "morphology": "शुक्र + वासर → शुक्रवासरः",
+          "relatedForms": [
+            "भृगुवासरः"
+          ],
+          "example": {
+            "sa": "शुक्रवासरे काव्यपठनं मधुरं भवति।",
+            "iast": "śukravāsare kāvyapaṭhanaṃ madhuraṃ bhavati|",
+            "en": "On Friday poetry reading is delightful."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-16",
+          "word": "शनिवासरः",
+          "iast": "śanivāsaraḥ",
+          "rootOrStem": "शनि + वासर",
+          "padavibhaga": "समासः (तत्पुरुषः)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · day presided over by Śani (Saturn)",
+          "meaning": "Saturday",
+          "morphology": "शनि + वासर → शनिवासरः",
+          "relatedForms": [
+            "मन्दवासरः",
+            "स्थिरवासरः"
+          ],
+          "example": {
+            "sa": "शनिवासरे साप्ताहिकी पुनरावृत्तिः क्रियते।",
+            "iast": "śanivāsare sāptāhikī punarāvṛttiḥ kriyate|",
+            "en": "On Saturday the weekly revision is done."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-17",
+          "word": "मासः",
+          "iast": "māsaḥ",
+          "rootOrStem": "मास",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · month (12 lunar/solar months from Caitra to Phālguna)",
+          "meaning": "month",
+          "morphology": "मास् + अ → मास + सु → मासः",
+          "relatedForms": [
+            "चैत्रः",
+            "वैशाखः",
+            "श्रावणः",
+            "कार्तिकः"
+          ],
+          "example": {
+            "sa": "द्वादश मासाः एकं संवत्सरं रचयन्ति।",
+            "iast": "dvādaśa māsāḥ ekaṃ saṃvatsaraṃ racayanti|",
+            "en": "Twelve months compose one year."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-18",
+          "word": "वसन्तः",
+          "iast": "vasantaḥ",
+          "rootOrStem": "वसन्त",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · first of the six Indian seasons (Caitra–Vaiśākha)",
+          "meaning": "spring season",
+          "morphology": "वसन्त + सु → वसन्तः",
+          "relatedForms": [
+            "वासन्तिका",
+            "मधुमासः"
+          ],
+          "example": {
+            "sa": "वसन्ते नवपल्लवाः पुष्पाणि च शोभन्ते।",
+            "iast": "vasante navapallavāḥ puṣpāṇi ca śobhante|",
+            "en": "In spring, tender shoots and blossoms shine forth."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-19",
+          "word": "ग्रीष्मः",
+          "iast": "grīṣmaḥ",
+          "rootOrStem": "ग्रीष्म",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · second season (Jyeṣṭha–Āṣāḍha), hot summer",
+          "meaning": "summer season",
+          "morphology": "ग्रीष्म + सु → ग्रीष्मः",
+          "relatedForms": [
+            "निदाघः",
+            "उष्णकालः"
+          ],
+          "example": {
+            "sa": "ग्रीष्मे प्रखरः सूर्यतापः जायते।",
+            "iast": "grīṣme prakharaḥ sūryatāpaḥ jāyate|",
+            "en": "In summer, fierce solar heat arises."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-20",
+          "word": "वर्षाः",
+          "iast": "varṣāḥ",
+          "rootOrStem": "वर्षा",
+          "padavibhaga": "सुबन्त (नित्यबहुवचनम्)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · बहुवचन · third season (Śrāvaṇa–Bhādrapada), always used in plural for the rainy season",
+          "meaning": "monsoon / rainy season",
+          "morphology": "वर्षा + जस् → वर्षाः",
+          "relatedForms": [
+            "प्रावृट्",
+            "मेघकालः"
+          ],
+          "example": {
+            "sa": "वर्षासु नद्यः पूर्णाः वहन्ति।",
+            "iast": "varṣāsu nadyaḥ pūrṇāḥ vahanti|",
+            "en": "In the monsoon season, rivers flow full."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-21",
+          "word": "शरद्",
+          "iast": "śarad",
+          "rootOrStem": "शरद्",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · एकवचन · fourth season (Āśvina–Kārtika), clear skies after monsoon",
+          "meaning": "autumn season",
+          "morphology": "शरद् + सु → शरद्",
+          "relatedForms": [
+            "शारदीया",
+            "शरत्कालः"
+          ],
+          "example": {
+            "sa": "शरदि आकाशः मेघमुक्तः निर्मलश्च भवति।",
+            "iast": "śaradi ākāśaḥ meghamuktaḥ nirmalaśca bhavati|",
+            "en": "In autumn, the sky becomes cloudless and clear."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-22",
+          "word": "हेमन्तः",
+          "iast": "hemantaḥ",
+          "rootOrStem": "हेमन्त",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · fifth season (Mārgaśīrṣa–Pauṣa), early crisp winter",
+          "meaning": "early winter / pre-winter season",
+          "morphology": "हेमन्त + सु → हेमन्तः",
+          "relatedForms": [
+            "हैमन्तिकः"
+          ],
+          "example": {
+            "sa": "हेमन्ते प्रातः हिमबिन्दवः तृणेषु दृश्यन्ते।",
+            "iast": "hemante prātaḥ himabindavaḥ tṛṇeṣu dṛśyante|",
+            "en": "In early winter, dewdrops are seen on grass in the morning."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-23",
+          "word": "शिशिरः",
+          "iast": "śiśiraḥ",
+          "rootOrStem": "शिशिर",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · sixth season (Māgha–Phālguna), late cool winter",
+          "meaning": "late winter / cool season",
+          "morphology": "शिशिर + सु → शिशिरः",
+          "relatedForms": [
+            "शैशिरः",
+            "हिमकालः"
+          ],
+          "example": {
+            "sa": "शिशिरे शीतलः समीरः वहति।",
+            "iast": "śiśire śītalaḥ samīraḥ vahati|",
+            "en": "In late winter, a cool breeze blows."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-24",
+          "word": "उत्तरायणम्",
+          "iast": "uttarāyaṇam",
+          "rootOrStem": "उत्तर + अयन",
+          "padavibhaga": "समासः (कर्मधारयः)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा · एकवचन · six-month northward apparent course of the Sun from winter to summer solstice",
+          "meaning": "northward course of the Sun",
+          "morphology": "उत्तर + अयन → उत्तरायणम्",
+          "relatedForms": [
+            "मकरसंक्रान्तिः",
+            "उदगयनम्"
+          ],
+          "example": {
+            "sa": "मकरसंक्रान्तौ सूर्यस्य उत्तरायणम् आरभते।",
+            "iast": "makarasaṃkrāntau sūryasya uttarāyaṇam ārabhate|",
+            "en": "At Makara Saṅkrānti, the northward journey of the Sun begins."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-25",
+          "word": "दक्षिणायनम्",
+          "iast": "dakṣiṇāyanam",
+          "rootOrStem": "दक्षिण + अयन",
+          "padavibhaga": "समासः (कर्मधारयः)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा · एकवचन · six-month southward apparent course of the Sun from summer to winter solstice",
+          "meaning": "southward course of the Sun",
+          "morphology": "दक्षिण + अयन → दक्षिणायनम्",
+          "relatedForms": [
+            "कर्कसंक्रान्तिः"
+          ],
+          "example": {
+            "sa": "दक्षिणायने दिवसाः क्रमेण लघवः भवन्ति।",
+            "iast": "dakṣiṇāyane divasāḥ krameṇa laghavaḥ bhavanti|",
+            "en": "During the southward course of the Sun, days gradually grow shorter."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-26",
+          "word": "ग्रहः",
+          "iast": "grahaḥ",
+          "rootOrStem": "√ग्रह्",
+          "padavibhaga": "कृदन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · celestial body / planet in Jyotiṣa (Navagraha)",
+          "meaning": "planet / celestial body",
+          "morphology": "ग्रह् + अच् → ग्रह + सु → ग्रहः",
+          "relatedForms": [
+            "नवग्रहाः",
+            "ग्रहणम्"
+          ],
+          "example": {
+            "sa": "ज्योतिषशास्त्रे नव ग्रहाः वर्णिताः सन्ति।",
+            "iast": "jyotiṣaśāstre nava grahāḥ varṇitāḥ santi|",
+            "en": "In Jyotiṣaśāstra, nine celestial bodies (Navagrahas) are described."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-27",
+          "word": "राशिः",
+          "iast": "rāśiḥ",
+          "rootOrStem": "राशि",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · 30° zodiacal sign (one-twelfth of the ecliptic, from Meṣa to Mīna)",
+          "meaning": "zodiac sign (30° division of the sky)",
+          "morphology": "राशि + सु → राशिः",
+          "relatedForms": [
+            "मेषः",
+            "वृषभः",
+            "संक्रान्तिः"
+          ],
+          "example": {
+            "sa": "सूर्यः प्रतिमासं नवं राशिं प्रविशति।",
+            "iast": "sūryaḥ pratimāsaṃ navaṃ rāśiṃ praviśati|",
+            "en": "The Sun enters a new zodiac sign each month."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-28",
+          "word": "संक्रान्तिः",
+          "iast": "saṅkrāntiḥ",
+          "rootOrStem": "सम् + √क्रम्",
+          "padavibhaga": "कृदन्त (क्तिन्)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · एकवचन · solar ingress marking the Sun’s transition from one rāśi to the next",
+          "meaning": "solar transition between zodiac signs",
+          "morphology": "सम् + क्रम् + क्तिन् → संक्रान्ति + सु → संक्रान्तिः",
+          "relatedForms": [
+            "मकरसंक्रान्तिः",
+            "संक्रमणम्"
+          ],
+          "example": {
+            "sa": "संक्रान्तिदिने दानं पुण्यकरं मन्यते।",
+            "iast": "saṅkrāntidine dānaṃ puṇyakaraṃ manyate|",
+            "en": "Charity on a Saṅkrānti day is regarded as meritorious."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-29",
+          "word": "मुहूर्तः",
+          "iast": "muhūrtaḥ",
+          "rootOrStem": "मुहूर्त",
+          "padavibhaga": "सुबन्त",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · classical time unit of 48 minutes (1/30th of an ahorātra); auspicious juncture",
+          "meaning": "48-minute time unit / auspicious moment",
+          "morphology": "मुहूर्त + सु → मुहूर्तः",
+          "relatedForms": [
+            "ब्राह्ममुहूर्तः",
+            "अभिजित्"
+          ],
+          "example": {
+            "sa": "ब्राह्मे मुहूर्ते उत्थाय स्वाध्यायः करणीयः।",
+            "iast": "brāhme muhūrte utthāya svādhyāyaḥ karaṇīyaḥ|",
+            "en": "Rising in the Brāhma-muhūrta (before dawn), one should engage in self-study."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        },
+        {
+          "id": "wb-jyotisha_panchanga-30",
+          "word": "घटिका",
+          "iast": "ghaṭikā",
+          "rootOrStem": "घट",
+          "padavibhaga": "तद्धित / सुबन्त",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · एकवचन · 24-minute time unit (1/60th of a day), originally measured by a water-clock vessel",
+          "meaning": "24-minute time unit (1/60th of a day)",
+          "morphology": "घट + कन् + टाप् → घटिका",
+          "relatedForms": [
+            "दण्डः",
+            "पलम्",
+            "क्षणः"
+          ],
+          "example": {
+            "sa": "षष्टिः घटिकाः मिलित्वा एकम् अहोरात्रं भवति।",
+            "iast": "ṣaṣṭiḥ ghaṭikāḥ militvā ekam ahorātraṃ bhavati|",
+            "en": "Sixty ghaṭikās together make one full day and night."
+          },
+          "source": "Jyotiṣa & Pañcāṅga"
+        }
+      ]
+    },
+    {
       "id": "body_senses",
       "title": "Body, Breath & Senses",
       "sanskritTitle": "शरीरम् इन्द्रियाणि च",
@@ -3755,8 +4441,8 @@
           "morphology": "पाणि → पाणिः",
           "relatedForms": [],
           "example": {
-            "sa": "समित्पाणिः शिष्यः गुरुम् उपसन्नाः।",
-            "iast": "samitpāṇiḥ śiṣyaḥ gurum upasannāḥ|",
+            "sa": "समित्पाणिः शिष्यः गुरुम् उपसन्नः।",
+            "iast": "samitpāṇiḥ śiṣyaḥ gurum upasannaḥ|",
             "en": "With fuel-sticks in hand the pupil approached the teacher."
           },
           "source": "Classical Corpus · Bṛhadāraṇyaka Upaniṣad"
@@ -4489,6 +5175,96 @@
             "en": "Arise, awake, and learn from the wise! (Kaṭha 1.3.14)"
           },
           "source": "Classical Corpus · Chāndogya Upaniṣad"
+        },
+        {
+          "id": "wb-core_verbs-29",
+          "word": "धावति",
+          "iast": "dhāvati",
+          "rootOrStem": "√धाव्",
+          "padavibhaga": "तिङन्त (Verb)",
+          "genderOrClass": "तिङन्त (भ्वादि · परस्मै.)",
+          "analysis": "लट् · प्रथम पुरुष · एकवचन · परस्मैपद · present · 3rd person · singular · parasmaipada",
+          "meaning": "runs; hastens",
+          "morphology": "√धाव् + शप् + तिप् → धावति",
+          "relatedForms": [],
+          "example": {
+            "sa": "बालकः शीघ्रं धावति।",
+            "iast": "bālakaḥ śīghraṃ dhāvati|",
+            "en": "The boy runs quickly."
+          },
+          "source": "Curated Learning Set · Everyday Sanskrit · Core Verbs & Actions"
+        },
+        {
+          "id": "wb-core_verbs-30",
+          "word": "नृत्यति",
+          "iast": "nṛtyati",
+          "rootOrStem": "√नृत्",
+          "padavibhaga": "तिङन्त (Verb)",
+          "genderOrClass": "तिङन्त (दिवादि · परस्मै.)",
+          "analysis": "लट् · प्रथम पुरुष · एकवचन · परस्मैपद · present · 3rd person · singular · parasmaipada",
+          "meaning": "dances",
+          "morphology": "√नृत् + श्यन् + तिप् → नृत्यति",
+          "relatedForms": [],
+          "example": {
+            "sa": "बालिका उत्सवे नृत्यति।",
+            "iast": "bālikā utsave nṛtyati|",
+            "en": "The girl dances at the festival."
+          },
+          "source": "Curated Learning Set · Everyday Sanskrit · Core Verbs & Actions"
+        },
+        {
+          "id": "wb-core_verbs-31",
+          "word": "गायति",
+          "iast": "gāyati",
+          "rootOrStem": "√गै",
+          "padavibhaga": "तिङन्त (Verb)",
+          "genderOrClass": "तिङन्त (भ्वादि · परस्मै.)",
+          "analysis": "लट् · प्रथम पुरुष · एकवचन · परस्मैपद · present · 3rd person · singular · parasmaipada",
+          "meaning": "sings",
+          "morphology": "√गै + शप् + तिप् → गायति",
+          "relatedForms": [],
+          "example": {
+            "sa": "बालिका मधुरं गीतं गायति।",
+            "iast": "bālikā madhuraṃ gītaṃ gāyati|",
+            "en": "The girl sings a sweet song."
+          },
+          "source": "Curated Learning Set · Everyday Sanskrit · Core Verbs & Actions"
+        },
+        {
+          "id": "wb-core_verbs-32",
+          "word": "पृच्छति",
+          "iast": "pṛcchati",
+          "rootOrStem": "√प्रच्छ्",
+          "padavibhaga": "तिङन्त (Verb)",
+          "genderOrClass": "तिङन्त (तुदादि · परस्मै.)",
+          "analysis": "लट् · प्रथम पुरुष · एकवचन · परस्मैपद · present · 3rd person · singular · parasmaipada",
+          "meaning": "asks; inquires",
+          "morphology": "√प्रच्छ् + शप् + तिप् → पृच्छति (सम्प्रसारण)",
+          "relatedForms": [],
+          "example": {
+            "sa": "छात्रः शिक्षकं प्रश्नं पृच्छति।",
+            "iast": "chātraḥ śikṣakaṃ praśnaṃ pṛcchati|",
+            "en": "The student asks the teacher a question."
+          },
+          "source": "Curated Learning Set · Everyday Sanskrit · Core Verbs & Actions"
+        },
+        {
+          "id": "wb-core_verbs-33",
+          "word": "उपविशति",
+          "iast": "upaviśati",
+          "rootOrStem": "उप + √विश्",
+          "padavibhaga": "तिङन्त (Verb)",
+          "genderOrClass": "तिङन्त (तुदादि · परस्मै.)",
+          "analysis": "लट् · प्रथम पुरुष · एकवचन · परस्मैपद · present · 3rd person · singular · parasmaipada",
+          "meaning": "sits down; takes a seat",
+          "morphology": "उप + √विश् + श + तिप् → उपविशति",
+          "relatedForms": [],
+          "example": {
+            "sa": "शिष्यः आसने उपविशति।",
+            "iast": "śiṣyaḥ āsane upaviśati|",
+            "en": "The student sits on the seat."
+          },
+          "source": "Curated Learning Set · Everyday Sanskrit · Core Verbs & Actions"
         }
       ]
     },
@@ -4517,7 +5293,7 @@
             "मत्",
             "मम",
             "मयि",
-            "वयम"
+            "वयम्"
           ],
           "example": {
             "sa": "अहं संस्कृतं पठामि।",
@@ -6473,6 +7249,28 @@
             "en": "Attaining Me, they do not return to rebirth. (Gītā 8.15)"
           },
           "source": "Classical Corpus · Bhagavad Gītā, Chāndogya Upaniṣad, Kaṭha Upaniṣad (+1 more)"
+        },
+        {
+          "id": "wb-upanishad_vedanta-36",
+          "word": "शक्तिः",
+          "iast": "śaktiḥ",
+          "rootOrStem": "शक्ति",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · एकवचन · feminine · nominative · singular",
+          "meaning": "power; ability; energy",
+          "morphology": "√शक् + क्तिन् → शक्ति + सु → शक्तिः",
+          "relatedForms": [
+            "शक्तिः",
+            "शक्ती",
+            "शक्तयः"
+          ],
+          "example": {
+            "sa": "शक्तिः महती अस्ति।",
+            "iast": "śaktiḥ mahatī asti|",
+            "en": "Strength is great."
+          },
+          "source": "Curated Learning Set · Vedānta & Classical Sanskrit"
         }
       ]
     },
@@ -8069,6 +8867,354 @@
             "en": "A studied lesson remains in the mind."
           },
           "source": "Classical Corpus · Participles & Gerunds (Kṛdantas)"
+        }
+      ]
+    },
+    {
+      "id": "learning_language",
+      "title": "Learning & Language",
+      "sanskritTitle": "अध्ययनं भाषा च",
+      "group": "everyday",
+      "description": "Vocabulary for lessons, questions, answers, sentences, language and grammar study.",
+      "words": [
+        {
+          "id": "wb-learning_language-1",
+          "word": "विद्यालयः",
+          "iast": "vidyālayaḥ",
+          "rootOrStem": "विद्यालय",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "school",
+          "morphology": "विद्या + आलय + सु → विद्यालयः",
+          "relatedForms": [
+            "विद्यालयः",
+            "विद्यालयौ",
+            "विद्यालयाः"
+          ],
+          "example": {
+            "sa": "विद्यालयः ग्रामस्य समीपे अस्ति।",
+            "iast": "vidyālayaḥ grāmasya samīpe asti|",
+            "en": "The school is near the village."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-learning_language-2",
+          "word": "पाठः",
+          "iast": "pāṭhaḥ",
+          "rootOrStem": "पाठ",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "lesson; reading; recitation",
+          "morphology": "पाठ + सु → पाठः",
+          "relatedForms": [
+            "पाठः",
+            "पाठौ",
+            "पाठाः"
+          ],
+          "example": {
+            "sa": "अद्य पाठः सरलः अस्ति।",
+            "iast": "adya pāṭhaḥ saralaḥ asti|",
+            "en": "Today the lesson is simple."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-learning_language-3",
+          "word": "प्रश्नः",
+          "iast": "praśnaḥ",
+          "rootOrStem": "प्रश्न",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "question",
+          "morphology": "प्रश्न + सु → प्रश्नः",
+          "relatedForms": [
+            "प्रश्नः",
+            "प्रश्नौ",
+            "प्रश्नाः"
+          ],
+          "example": {
+            "sa": "प्रश्नः कठिनः अस्ति।",
+            "iast": "praśnaḥ kaṭhinaḥ asti|",
+            "en": "The question is difficult."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-learning_language-4",
+          "word": "उत्तरम्",
+          "iast": "uttaram",
+          "rootOrStem": "उत्तर",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा/द्वितीया · एकवचन · neuter · nominative / accusative · singular",
+          "meaning": "answer; reply",
+          "morphology": "उत्तर + सु/अम् → उत्तरम्",
+          "relatedForms": [
+            "उत्तरम्",
+            "उत्तरे",
+            "उत्तराणि"
+          ],
+          "example": {
+            "sa": "उत्तरं स्पष्टम् अस्ति।",
+            "iast": "uttaraṃ spaṣṭam asti|",
+            "en": "The answer is clear."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-learning_language-5",
+          "word": "वाक्यम्",
+          "iast": "vākyam",
+          "rootOrStem": "वाक्य",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा/द्वितीया · एकवचन · neuter · nominative / accusative · singular",
+          "meaning": "sentence; statement",
+          "morphology": "वाक्य + सु/अम् → वाक्यम्",
+          "relatedForms": [
+            "वाक्यम्",
+            "वाक्ये",
+            "वाक्यानि"
+          ],
+          "example": {
+            "sa": "वाक्यं सरलम् अस्ति।",
+            "iast": "vākyaṃ saralam asti|",
+            "en": "The sentence is simple."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-learning_language-6",
+          "word": "भाषा",
+          "iast": "bhāṣā",
+          "rootOrStem": "भाषा",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्री. · प्रथमा · एकवचन · feminine · nominative · singular",
+          "meaning": "language; speech",
+          "morphology": "भाषा + सु → भाषा",
+          "relatedForms": [
+            "भाषा",
+            "भाषे",
+            "भाषाः"
+          ],
+          "example": {
+            "sa": "संस्कृतभाषा सुन्दरी अस्ति।",
+            "iast": "saṃskṛtabhāṣā sundarī asti|",
+            "en": "The Sanskrit language is beautiful."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-learning_language-7",
+          "word": "अर्थः",
+          "iast": "arthaḥ",
+          "rootOrStem": "अर्थ",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "meaning; sense; purpose",
+          "morphology": "अर्थ + सु → अर्थः",
+          "relatedForms": [
+            "अर्थः",
+            "अर्थौ",
+            "अर्थाः"
+          ],
+          "example": {
+            "sa": "शब्दस्य अर्थः स्पष्टः अस्ति।",
+            "iast": "śabdasya arthaḥ spaṣṭaḥ asti|",
+            "en": "The meaning of the word is clear."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-learning_language-8",
+          "word": "उदाहरणम्",
+          "iast": "udāharaṇam",
+          "rootOrStem": "उदाहरण",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा/द्वितीया · एकवचन · neuter · nominative / accusative · singular",
+          "meaning": "example; illustration",
+          "morphology": "उद् + आ + √हृ + ल्युट् → उदाहरणम्",
+          "relatedForms": [
+            "उदाहरणम्",
+            "उदाहरणे",
+            "उदाहरणानि"
+          ],
+          "example": {
+            "sa": "एतद् उदाहरणं सरलम् अस्ति।",
+            "iast": "etad udāharaṇaṃ saralam asti|",
+            "en": "This example is simple."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-learning_language-9",
+          "word": "व्याकरणम्",
+          "iast": "vyākaraṇam",
+          "rootOrStem": "व्याकरण",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुं. · प्रथमा/द्वितीया · एकवचन · neuter · nominative / accusative · singular",
+          "meaning": "grammar",
+          "morphology": "वि + आ + √कृ + ल्युट् → व्याकरणम्",
+          "relatedForms": [
+            "व्याकरणम्",
+            "व्याकरणे",
+            "व्याकरणानि"
+          ],
+          "example": {
+            "sa": "व्याकरणं रोचकम् अस्ति।",
+            "iast": "vyākaraṇaṃ rocakam asti|",
+            "en": "Grammar is interesting."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        }
+      ]
+    },
+    {
+      "id": "places_community",
+      "title": "Places & Community",
+      "sanskritTitle": "स्थानानि समाजश्च",
+      "group": "everyday",
+      "description": "Common places and community vocabulary for describing where people and things are.",
+      "words": [
+        {
+          "id": "wb-places_community-1",
+          "word": "ग्रामः",
+          "iast": "grāmaḥ",
+          "rootOrStem": "ग्राम",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "village",
+          "morphology": "ग्राम + सु → ग्रामः",
+          "relatedForms": [
+            "ग्रामः",
+            "ग्रामौ",
+            "ग्रामाः"
+          ],
+          "example": {
+            "sa": "ग्रामः नदीतीरे अस्ति।",
+            "iast": "grāmaḥ nadītīre asti|",
+            "en": "The village is on the riverbank."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-places_community-2",
+          "word": "आपणः",
+          "iast": "āpaṇaḥ",
+          "rootOrStem": "आपण",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "market; shop",
+          "morphology": "आपण + सु → आपणः",
+          "relatedForms": [
+            "आपणः",
+            "आपणौ",
+            "आपणाः"
+          ],
+          "example": {
+            "sa": "आपणः ग्रामे अस्ति।",
+            "iast": "āpaṇaḥ grāme asti|",
+            "en": "The shop is in the village."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-places_community-3",
+          "word": "देवालयः",
+          "iast": "devālayaḥ",
+          "rootOrStem": "देवालय",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "temple",
+          "morphology": "देव + आलय + सु → देवालयः",
+          "relatedForms": [
+            "देवालयः",
+            "देवालयौ",
+            "देवालयाः"
+          ],
+          "example": {
+            "sa": "देवालयः ग्रामे अस्ति।",
+            "iast": "devālayaḥ grāme asti|",
+            "en": "The temple is in the village."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-places_community-4",
+          "word": "चिकित्सालयः",
+          "iast": "cikitsālayaḥ",
+          "rootOrStem": "चिकित्सालय",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "hospital; medical centre",
+          "morphology": "चिकित्सा + आलय + सु → चिकित्सालयः",
+          "relatedForms": [
+            "चिकित्सालयः",
+            "चिकित्सालयौ",
+            "चिकित्सालयाः"
+          ],
+          "example": {
+            "sa": "चिकित्सालयः नगरे अस्ति।",
+            "iast": "cikitsālayaḥ nagare asti|",
+            "en": "The hospital is in the city."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-places_community-5",
+          "word": "कूपः",
+          "iast": "kūpaḥ",
+          "rootOrStem": "कूप",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "well",
+          "morphology": "कूप + सु → कूपः",
+          "relatedForms": [
+            "कूपः",
+            "कूपौ",
+            "कूपाः"
+          ],
+          "example": {
+            "sa": "कूपः उद्याने अस्ति।",
+            "iast": "kūpaḥ udyāne asti|",
+            "en": "The well is in the garden."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
+        },
+        {
+          "id": "wb-places_community-6",
+          "word": "सेतुः",
+          "iast": "setuḥ",
+          "rootOrStem": "सेतु",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुल्लिङ्गम्",
+          "analysis": "पुं. · प्रथमा · एकवचन · masculine · nominative · singular",
+          "meaning": "bridge; causeway",
+          "morphology": "√सि + तुन् → सेतु + सु → सेतुः",
+          "relatedForms": [
+            "सेतुः",
+            "सेतू",
+            "सेतवः"
+          ],
+          "example": {
+            "sa": "सेतुः नद्याः उपरि अस्ति।",
+            "iast": "setuḥ nadyāḥ upari asti|",
+            "en": "The bridge is over the river."
+          },
+          "source": "Curated Learning Set · Beginner Sanskrit"
         }
       ]
     }

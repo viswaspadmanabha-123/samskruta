@@ -1297,12 +1297,12 @@
       "topicTag": "Sandhi",
       "question": "What is sandhi-viccheda?",
       "options": [
-        "Joining two roots",
         "Separating a joined form into its parts",
         "Changing a noun's gender",
-        "Conjugating a verb"
+        "Conjugating a verb",
+        "Joining two roots"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Sandhi-viccheda is the separation or analysis of a joined form."
     },
     {
@@ -1313,12 +1313,12 @@
       "topicTag": "Sandhi",
       "question": "Which form is the result of देव + आलयः?",
       "options": [
-        "देवालयः",
+        "देवाः",
         "देवइालयः",
         "देवालयम्",
-        "देवाः"
+        "देवालयः"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "देव + आलयः gives देवालयः through vowel sandhi."
     },
     {
@@ -1330,11 +1330,11 @@
       "question": "What is the result of अ/आ + इ/ई in common guṇa sandhi?",
       "options": [
         "आ",
-        "ए",
         "ओ",
+        "ए",
         "ऐ"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The common guṇa result is ए."
     },
     {
@@ -1345,12 +1345,12 @@
       "topicTag": "Sandhi",
       "question": "What is the result of अ/आ + उ/ऊ in common guṇa sandhi?",
       "options": [
-        "ई",
         "ऐ",
         "ओ",
-        "औ"
+        "औ",
+        "ई"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "The common guṇa result is ओ."
     },
     {
@@ -1362,9 +1362,9 @@
       "question": "Which is a common example of visarga sandhi?",
       "options": [
         "नमः + ते → नमस्ते",
+        "फल + जलम् → फलजलम्",
         "राम + फलम् → रामफलम्",
-        "गम् + ति → गमति",
-        "फल + जलम् → फलजलम्"
+        "गम् + ति → गमति"
       ],
       "answer": 0,
       "explanation": "नमस्ते is a familiar visarga-sandhi form."
@@ -1377,12 +1377,12 @@
       "topicTag": "Sandhi",
       "question": "Which pair illustrates savarṇa-dīrgha?",
       "options": [
-        "अ + अ → आ",
         "अ + इ → ए",
         "अ + उ → ओ",
-        "अ + ए → ऐ"
+        "अ + ए → ऐ",
+        "अ + अ → आ"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Similar vowels combine into a long vowel."
     },
     {
@@ -1393,12 +1393,12 @@
       "topicTag": "Sandhi",
       "question": "Why is sandhi important when reading continuous Sanskrit?",
       "options": [
-        "It marks gender",
-        "It can obscure word boundaries",
         "It changes every noun",
-        "It replaces case endings"
+        "It replaces case endings",
+        "It can obscure word boundaries",
+        "It marks gender"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Sound changes can make adjacent words appear as one form."
     },
     {
@@ -1409,10 +1409,10 @@
       "topicTag": "Sandhi",
       "question": "What does samāsa mean?",
       "options": [
-        "Conjugation",
+        "Pronunciation",
         "Compounding",
-        "Declension",
-        "Pronunciation"
+        "Conjugation",
+        "Declension"
       ],
       "answer": 1,
       "explanation": "Samāsa is the formation of a compound."
@@ -1441,12 +1441,12 @@
       "topicTag": "Sandhi",
       "question": "राजपुत्रः is expanded as:",
       "options": [
-        "राजा पठति",
-        "राज्ञः पुत्रः",
         "पुत्रेण राजा",
-        "राजसु पुत्रः"
+        "राजसु पुत्रः",
+        "राजा पठति",
+        "राज्ञः पुत्रः"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "राज्ञः पुत्रः means the king's son."
     },
     {
@@ -1457,12 +1457,12 @@
       "topicTag": "Sandhi",
       "question": "Which compound type coordinates members with an understood 'and'?",
       "options": [
-        "द्वन्द्व",
+        "कर्मधारय",
         "बहुव्रीहि",
-        "अव्ययीभाव",
-        "कर्मधारय"
+        "द्वन्द्व",
+        "अव्ययीभाव"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Dvन्द्व coordinates its members."
     },
     {
@@ -1490,9 +1490,9 @@
       "question": "नीलकमलम् is a descriptive adjective-noun compound commonly treated as:",
       "options": [
         "कर्मधारय",
-        "द्वन्द्व",
         "बहुव्रीहि",
-        "अव्ययीभाव"
+        "अव्ययीभाव",
+        "द्वन्द्व"
       ],
       "answer": 0,
       "explanation": "Nīla qualifies kamala: a blue lotus."
@@ -1505,12 +1505,12 @@
       "topicTag": "Sandhi",
       "question": "Which type often behaves adverbially and begins with an indeclinable?",
       "options": [
-        "अव्ययीभाव",
+        "कर्मधारय",
         "द्वन्द्व",
         "बहुव्रीहि",
-        "कर्मधारय"
+        "अव्ययीभाव"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Avyayībhāva compounds commonly function adverbially."
     },
     {
@@ -1522,11 +1522,11 @@
       "question": "What is the purpose of identifying a compound's members?",
       "options": [
         "To remove all vowels",
-        "To understand the relationship expressed",
         "To find the verb person",
+        "To understand the relationship expressed",
         "To determine metre only"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The members and their relationship produce the compound meaning."
     },
     {
@@ -1537,12 +1537,12 @@
       "topicTag": "Sandhi",
       "question": "What is a kṛdanta?",
       "options": [
-        "A word derived from a verbal root with a primary suffix",
-        "A compound of two pronouns",
         "A case name",
-        "A punctuation mark"
+        "A word derived from a verbal root with a primary suffix",
+        "A punctuation mark",
+        "A compound of two pronouns"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Kṛdanta forms are derived from dhātus with kṛt suffixes."
     },
     {
@@ -1554,9 +1554,9 @@
       "question": "Which word means 'reader' and is a kṛdanta example?",
       "options": [
         "पाठकः",
+        "नमस्ते",
         "देवालयः",
-        "राजपुत्रः",
-        "नमस्ते"
+        "राजपुत्रः"
       ],
       "answer": 0,
       "explanation": "पाठकः is a derivative related to पठ्."
@@ -1570,11 +1570,11 @@
       "question": "गमनम् commonly means:",
       "options": [
         "reading",
-        "going / movement",
         "king's son",
-        "knowledge"
+        "knowledge",
+        "going / movement"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "गमनम् is a verbal noun meaning going or movement."
     },
     {
@@ -1585,12 +1585,12 @@
       "topicTag": "Sandhi",
       "question": "कृतम् is related to which root?",
       "options": [
-        "गम्",
-        "कृ",
         "पठ्",
-        "भू"
+        "भू",
+        "कृ",
+        "गम्"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "कृतम् is derived from कृ, to do/make."
     },
     {
@@ -1601,10 +1601,10 @@
       "topicTag": "Sandhi",
       "question": "A kṛdanta may function as:",
       "options": [
-        "Only a finite verb",
+        "Only a pronoun",
         "A noun or adjective",
-        "Only an indeclinable",
-        "Only a pronoun"
+        "Only a finite verb",
+        "Only an indeclinable"
       ],
       "answer": 1,
       "explanation": "Kṛdanta forms can function nominally or adjectivally."
@@ -1633,12 +1633,12 @@
       "topicTag": "Sandhi",
       "question": "वैदिकः is related to which base?",
       "options": [
-        "गम्",
-        "वेद",
         "फल",
-        "जल"
+        "जल",
+        "गम्",
+        "वेद"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "वैदिकः is a derivative related to वेद."
     },
     {
@@ -1649,12 +1649,12 @@
       "topicTag": "Sandhi",
       "question": "Which is a common sense of तद्धित derivation?",
       "options": [
-        "Relation or belonging",
+        "Only sentence punctuation",
         "Only past tense",
-        "Only dual number",
-        "Only sentence punctuation"
+        "Relation or belonging",
+        "Only dual number"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Taddhita suffixes can express relation, descent, belonging and other meanings."
     },
     {
@@ -1665,12 +1665,12 @@
       "topicTag": "Sandhi",
       "question": "What is an upasarga?",
       "options": [
-        "A prefix associated especially with verbal roots",
         "A case ending",
+        "A prefix associated especially with verbal roots",
         "A compound's expanded form",
         "A long vowel"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Upasargas are prefixes used with roots and verb forms."
     },
     {
@@ -1682,9 +1682,9 @@
       "question": "What is a pratyaya?",
       "options": [
         "A suffix or affix",
-        "A sentence subject",
         "A type of visarga",
-        "A metre"
+        "A metre",
+        "A sentence subject"
       ],
       "answer": 0,
       "explanation": "Pratyaya means an affix, commonly a suffix in these lessons."
@@ -1697,12 +1697,12 @@
       "topicTag": "Sandhi",
       "question": "Which is an upasarga example?",
       "options": [
-        "प्र-",
+        "-इक",
         "-अक",
         "-अन",
-        "-इक"
+        "प्र-"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "प्र is a prefix."
     },
     {
@@ -1713,12 +1713,12 @@
       "topicTag": "Sandhi",
       "question": "Which suffix is shown in the beginner kṛdanta example पाठकः?",
       "options": [
-        "अक",
         "इक",
         "त्व",
+        "अक",
         "मत्"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The lesson illustrates पठ् + अक with stem/grade change."
     },
     {
@@ -1729,10 +1729,10 @@
       "topicTag": "Sandhi",
       "question": "Which is the best first step when analysing an unfamiliar formed word?",
       "options": [
-        "Guess the translation immediately",
-        "Read the whole written form first",
         "Remove the last letter",
-        "Assume it is a compound"
+        "Read the whole written form first",
+        "Assume it is a compound",
+        "Guess the translation immediately"
       ],
       "answer": 1,
       "explanation": "Start with the attested form, then investigate possible boundaries."
@@ -1745,12 +1745,12 @@
       "topicTag": "Sandhi",
       "question": "Which statement about sandhi splitting is correct?",
       "options": [
-        "Every long word must be split",
         "Context helps confirm a proposed split",
-        "Only vowels can change",
-        "A split is always unique"
+        "A split is always unique",
+        "Every long word must be split",
+        "Only vowels can change"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Context and grammar help choose among possible analyses."
     },
     {
@@ -1761,12 +1761,12 @@
       "topicTag": "Sandhi",
       "question": "Which word is a compound example?",
       "options": [
-        "राजपुत्रः",
         "पठति",
         "गच्छामि",
-        "अहम्"
+        "अहम्",
+        "राजपुत्रः"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "राजपुत्रः combines two nominal members."
     },
     {
@@ -1777,12 +1777,12 @@
       "topicTag": "Sandhi",
       "question": "Which word is an example of vowel sandhi?",
       "options": [
-        "देवेन्द्रः",
-        "पठति",
         "बालकः",
-        "फलम्"
+        "फलम्",
+        "देवेन्द्रः",
+        "पठति"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "देव + इन्द्रः gives देवेन्द्रः."
     },
     {
@@ -1793,12 +1793,12 @@
       "topicTag": "Sandhi",
       "question": "What is the compound analysis of मातापितरौ?",
       "options": [
+        "यथाशक्ति",
         "माता च पिता च",
         "राज्ञः पुत्रः",
-        "नीलं कमलम्",
-        "यथाशक्ति"
+        "नीलं कमलम्"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The dual compound means mother and father."
     },
     {
@@ -1825,12 +1825,12 @@
       "topicTag": "Sandhi",
       "question": "Which is a bahuvrīhi-style vigraha?",
       "options": [
-        "पीतम् अम्बरं यस्य सः",
-        "राज्ञः पुत्रः",
         "माता च पिता च",
-        "नीलं कमलम्"
+        "नीलं कमलम्",
+        "राज्ञः पुत्रः",
+        "पीतम् अम्बरं यस्य सः"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "It means one whose garment is yellow."
     },
     {
@@ -1841,12 +1841,12 @@
       "topicTag": "Sandhi",
       "question": "Which pair is correctly matched?",
       "options": [
-        "कृ — कृतम्",
+        "गम् — पाठकः",
         "पठ् — गमनम्",
-        "वेद — गच्छति",
-        "गम् — पाठकः"
+        "कृ — कृतम्",
+        "वेद — गच्छति"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "कृतम् is derived from कृ."
     },
     {
@@ -1857,12 +1857,12 @@
       "topicTag": "Sandhi",
       "question": "What does नमस्ते come from in the lesson's analysis?",
       "options": [
-        "नमः + ते",
         "नम + अस्ति",
+        "नमः + ते",
         "नमस् + ति",
         "न + मते"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "नमः + ते becomes नमस्ते."
     },
     {
@@ -1873,12 +1873,12 @@
       "topicTag": "Sandhi",
       "question": "Which statement best distinguishes upasarga and pratyaya?",
       "options": [
-        "Both are only case endings",
         "Upasarga is a prefix; pratyaya is an affix/suffix",
         "Upasarga is a noun; pratyaya is a verb",
-        "They mean exactly the same"
+        "They mean exactly the same",
+        "Both are only case endings"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "They occupy different positions and functions in word formation."
     },
     {
@@ -1889,12 +1889,12 @@
       "topicTag": "Sandhi",
       "question": "Why should a proposed word split be checked against sentence grammar?",
       "options": [
+        "Because sandhi removes all case endings",
         "To make the word longer",
-        "Because multiple analyses may be possible and context selects the right one",
         "Because Sanskrit has no word order",
-        "Because sandhi removes all case endings"
+        "Because multiple analyses may be possible and context selects the right one"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Context, case endings and agreement help confirm a reading."
     },
     {
@@ -1906,11 +1906,11 @@
       "question": "Which sequence is a useful integrated analysis routine?",
       "options": [
         "Translate → guess → ignore form",
-        "Read → split sandhi → identify formation → check grammar/context",
         "Count letters → choose a meaning",
+        "Read → split sandhi → identify formation → check grammar/context",
         "Find suffix only"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "A staged analysis uses form, morphology and context."
     },
     {
@@ -1921,12 +1921,12 @@
       "topicTag": "Sandhi",
       "question": "देव + इन्द्रः gives which form?",
       "options": [
-        "देवेन्द्रः",
-        "देविन्द्रः",
         "देवन्द्रः",
-        "देवइन्द्रः"
+        "देवेन्द्रः",
+        "देवइन्द्रः",
+        "देविन्द्रः"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "अ + इ combine as ए."
     },
     {
@@ -1938,9 +1938,9 @@
       "question": "What is sandhi-viccheda?",
       "options": [
         "Separating a joined form",
+        "Translating freely",
         "Changing tense",
-        "Declining a noun",
-        "Translating freely"
+        "Declining a noun"
       ],
       "answer": 0,
       "explanation": "Sandhi-viccheda separates a sandhied form."
@@ -1953,12 +1953,12 @@
       "topicTag": "Sandhi",
       "question": "गमनम् is related to which root?",
       "options": [
-        "गम्",
         "कृ",
         "ज्ञा",
-        "पठ्"
+        "पठ्",
+        "गम्"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "गमनम् is a nominal form associated with गम्, to go."
     },
     {
@@ -1969,12 +1969,12 @@
       "topicTag": "Sandhi",
       "question": "ज्ञानम् belongs to which lexical family here?",
       "options": [
-        "ज्ञा",
-        "गम्",
         "पठ्",
-        "भू"
+        "भू",
+        "ज्ञा",
+        "गम्"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "ज्ञानम् is associated with ज्ञा, to know."
     },
     {
@@ -1985,12 +1985,12 @@
       "topicTag": "Sandhi",
       "question": "Why check context after splitting sandhi?",
       "options": [
+        "Context changes spelling only",
         "More than one analysis may be possible",
         "Sandhi has no rules",
-        "Every split is correct",
-        "Context changes spelling only"
+        "Every split is correct"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Sound rules and meaning together help select an analysis."
     }
   ],

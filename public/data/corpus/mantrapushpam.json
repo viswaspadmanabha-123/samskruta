@@ -1,0 +1,312 @@
+{
+  "id": "mantrapushpam",
+  "title": "Mantrapuṣpam",
+  "sanskritTitle": "मन्त्रपुष्पम्",
+  "category": "Veda (Yajurveda)",
+  "vedaTradition": "Kṛṣṇa Yajurveda (Taittirīya Āraṇyaka 1.22)",
+  "subTitle": "9 mantras · Cosmic cycle of water, fire, air, sun, moon & constellations",
+  "description": "The traditional Vedic floral-offering hymn from the Taittirīya Āraṇyaka (1.22) together with the closing Vaiśravaṇa-Rājādhirāja invocation, celebrated for its meditative contemplations on the mutual support (āyatana) of cosmic elements and its chanting at the conclusion of pūjā.",
+  "hasVedicAccents": true,
+  "shanti": "ॐ यो॑ऽपां पुष्पं॒ वेद॑ । पुष्प॑वान् प्र॒जावा᳚न् पशु॒मान् भ॑वति ॥",
+  "verseCount": 9,
+  "chapters": ["1"],
+  "verses": [
+    {
+      "id": "mp-1",
+      "ref": "Mantrapuṣpam 1 (Taittirīya Āraṇyaka 1.22.1)",
+      "shortRef": "1",
+      "chapter": "1",
+      "sectionTitle": "Flower of the Waters & Moon as Abode",
+      "devanagari": "ॐ यो॑ऽपां पुष्पं॒ वेद॑ । पुष्प॑वान् प्र॒जावा᳚न् पशु॒मान् भ॑वति ।\nच॒न्द्रमा॒ वा अ॒पां पुष्पम्᳚ । पुष्प॑वान् प्र॒जावा᳚न् पशु॒मान् भ॑वति ।\nय ए॒वं वेद॑ । यो॑ऽपामा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ॥",
+      "iast": "oṃ yo'pāṃ puṣpaṃ veda | puṣpavān prajāvān paśumān bhavati |\ncandramā vā apāṃ puṣpam | puṣpavān prajāvān paśumān bhavati |\nya evaṃ veda | yo'pām āyatanaṃ veda | āyatanavān bhavati ||",
+      "padaccheda": "ॐ यः अपाम् पुष्पम् वेद । पुष्पवान् प्रजावान् पशुमान् भवति । चन्द्रमाः वै अपाम् पुष्पम् । यः एवम् वेद । यः अपाम् आयतनम् वेद । आयतनवान् भवति ॥",
+      "anvaya": "यः अपाम् पुष्पम् वेद, सः पुष्पवान् प्रजावान् पशुमान् भवति । चन्द्रमाः वै अपाम् पुष्पम् (अस्ति) । यः अपाम् आयतनम् वेद, सः आयतनवान् भवति ।",
+      "translation": "Om. One who knows the flower of the waters becomes rich in blossoms, progeny, and cattle. The moon indeed is the flower of the waters; he who knows thus becomes endowed with blossoms, progeny, and cattle. One who knows the resting abode (āyatana) of the waters becomes firmly established in a true abode.",
+      "philologicalNote": "Establishes the refrain of the hymn: knowing both the 'flower' (highest expression) and the 'āyatana' (supporting foundation) of each cosmic element brings harmony and stability.",
+      "words": [
+        {
+          "word": "अपाम्",
+          "iast": "apām",
+          "rootOrStem": "अप् (f. pl.)",
+          "grammarTag": "Ṣaṣṭhī Bahuvacana, F.",
+          "meaning": "of the waters"
+        },
+        {
+          "word": "पुष्पम्",
+          "iast": "puṣpam",
+          "rootOrStem": "पुष्प",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "flower, highest efflorescence"
+        },
+        {
+          "word": "वेद",
+          "iast": "veda",
+          "rootOrStem": "विद् (2P)",
+          "grammarTag": "Laṭ (irregular perfective present), 3rd Sg.",
+          "meaning": "knows, realizes"
+        },
+        {
+          "word": "चन्द्रमाः",
+          "iast": "candramāḥ",
+          "rootOrStem": "चन्द्रमस् (m.)",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "the moon"
+        },
+        {
+          "word": "आयतनम्",
+          "iast": "āyatanam",
+          "rootOrStem": "आ + यत् + ल्युट्",
+          "grammarTag": "Dvitīyā Ekavacana, N.",
+          "meaning": "abode, resting support, sanctuary"
+        }
+      ]
+    },
+    {
+      "id": "mp-2",
+      "ref": "Mantrapuṣpam 2",
+      "shortRef": "2",
+      "chapter": "1",
+      "sectionTitle": "Fire & Waters in Mutual Support",
+      "devanagari": "अ॒ग्निर्वै अ॒पामा॒यत॑नम् । आ॒यत॑नवान् भवति ।\nयो᳚ऽग्नेरा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nआपो॒ वै अ॒ग्नेरा॒यत॑नम् । आ॒यत॑नवान् भवति । य ए॒वं वेद॑ ॥",
+      "iast": "agnir vai apām āyatanam | āyatanavān bhavati |\nyo'gner āyatanaṃ veda | āyatanavān bhavati |\nāpo vai agner āyatanam | āyatanavān bhavati | ya evaṃ veda ||",
+      "padaccheda": "अग्निः वै अपाम् आयतनम् । आयतनवान् भवति । यः अग्नेः आयतनम् वेद । आपः वै अग्नेः आयतनम् । यः एवम् वेद ॥",
+      "anvaya": "अग्निः वै अपाम् आयतनम् (अस्ति) । यः अग्नेः आयतनम् वेद सः आयतनवान् भवति । आपः वै अग्नेः आयतनम् (सन्ति) ।",
+      "translation": "Fire indeed is the abode of the waters; he becomes established in a firm abode. One who knows the abode of fire becomes firmly established. The waters indeed are the abode of fire; he who knows thus becomes firmly established.",
+      "words": [
+        {
+          "word": "अग्निः",
+          "iast": "agniḥ",
+          "rootOrStem": "अग्नि",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "fire, cosmic heat"
+        },
+        {
+          "word": "अग्नेः",
+          "iast": "agneḥ",
+          "rootOrStem": "अग्नि",
+          "grammarTag": "Ṣaṣṭhī Ekavacana, M.",
+          "meaning": "of fire"
+        },
+        {
+          "word": "आपः",
+          "iast": "āpaḥ",
+          "rootOrStem": "अप् (f. pl.)",
+          "grammarTag": "Prathamā Bahuvacana, F.",
+          "meaning": "the waters"
+        }
+      ]
+    },
+    {
+      "id": "mp-3",
+      "ref": "Mantrapuṣpam 3",
+      "shortRef": "3",
+      "chapter": "1",
+      "sectionTitle": "Wind & Waters in Mutual Support",
+      "devanagari": "यो॑ऽपामा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nवा॒युर्वै अ॒पामा॒यत॑नम् । आ॒यत॑नवान् भवति ।\nयो वा॒योरा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nआपो॒ वै वा॒योरा॒यत॑नम् । आ॒यत॑नवान् भवति । य ए॒वं वेद॑ ॥",
+      "iast": "yo'pām āyatanaṃ veda | āyatanavān bhavati |\nvāyur vai apām āyatanam | āyatanavān bhavati |\nyo vāyor āyatanaṃ veda | āyatanavān bhavati |\nāpo vai vāyor āyatanam | āyatanavān bhavati | ya evaṃ veda ||",
+      "padaccheda": "यः अपाम् आयतनम् वेद । वायुः वै अपाम् आयतनम् । यः वायोः आयतनम् वेद । आपः वै वायोः आयतनम् ॥",
+      "anvaya": "वायुः वै अपाम् आयतनम् (अस्ति); आपः वै वायोः आयतनम् (सन्ति) ।",
+      "translation": "One who knows the abode of the waters becomes firmly established. Wind (Vāyu) indeed is the abode of the waters; one who knows the abode of wind becomes firmly established; the waters indeed are the abode of wind.",
+      "words": [
+        {
+          "word": "वायुः",
+          "iast": "vāyuḥ",
+          "rootOrStem": "वायु",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "wind, atmospheric air"
+        },
+        {
+          "word": "वायोः",
+          "iast": "vāyoḥ",
+          "rootOrStem": "वायु",
+          "grammarTag": "Ṣaṣṭhī Ekavacana, M.",
+          "meaning": "of wind"
+        }
+      ]
+    },
+    {
+      "id": "mp-4",
+      "ref": "Mantrapuṣpam 4",
+      "shortRef": "4",
+      "chapter": "1",
+      "sectionTitle": "The Scorching Sun & Waters in Mutual Support",
+      "devanagari": "यो॑ऽपामा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nअ॒सौ वै तप॑न्न॒पामा॒यत॑नम् । आ॒यत॑नवान् भवति ।\nयो॑ऽमुष्य॒ तप॑त आ॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nआपो॒ वा अ॒मुष्य॒ तप॑त आ॒यत॑नम् । आ॒यत॑नवान् भवति । य ए॒वं वेद॑ ॥",
+      "iast": "yo'pām āyatanaṃ veda | āyatanavān bhavati |\nasau vai tapann apām āyatanam | āyatanavān bhavati |\nyo'muṣya tapata āyatanaṃ veda | āyatanavān bhavati |\nāpo vā amuṣya tapata āyatanam | āyatanavān bhavati | ya evaṃ veda ||",
+      "padaccheda": "यः अपाम् आयतनम् वेद । असौ वै तपन् अपाम् आयतनम् । यः अमुष्य तपतः आयतनम् वेद । आपः वै अमुष्य तपतः आयतनम् ॥",
+      "anvaya": "असौ तपन् (सूर्यः) वै अपाम् आयतनम्; आपः वै अमुष्य तपतः (सूर्यस्य) आयतनम् ।",
+      "translation": "One who knows the abode of the waters becomes firmly established. Yonder blazing Sun indeed is the abode of the waters; one who knows the abode of yonder blazing Sun becomes firmly established; the waters indeed are the abode of yonder blazing Sun.",
+      "words": [
+        {
+          "word": "असौ",
+          "iast": "asau",
+          "rootOrStem": "अदस्",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "yonder (Sun)"
+        },
+        {
+          "word": "तपन्",
+          "iast": "tapan",
+          "rootOrStem": "तप् + शतृ",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "shining, radiating heat"
+        },
+        {
+          "word": "अमुष्य",
+          "iast": "amuṣya",
+          "rootOrStem": "अदस्",
+          "grammarTag": "Ṣaṣṭhī Ekavacana, M.",
+          "meaning": "of yonder (blazing Sun)"
+        }
+      ]
+    },
+    {
+      "id": "mp-5",
+      "ref": "Mantrapuṣpam 5",
+      "shortRef": "5",
+      "chapter": "1",
+      "sectionTitle": "Moon & Waters in Mutual Support",
+      "devanagari": "यो॑ऽपामा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nच॒न्द्रमा॒ वा अ॒पामा॒यत॑नम् । आ॒यत॑नवान् भवति ।\nयश्च॒न्द्रम॑स आ॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nआपो॒ वै च॒न्द्रम॑स आ॒यत॑नम् । आ॒यत॑नवान् भवति । य ए॒वं वेद॑ ॥",
+      "iast": "yo'pām āyatanaṃ veda | āyatanavān bhavati |\ncandramā vā apām āyatanam | āyatanavān bhavati |\nyaś candramasa āyatanaṃ veda | āyatanavān bhavati |\nāpo vai candramasa āyatanam | āyatanavān bhavati | ya evaṃ veda ||",
+      "padaccheda": "चन्द्रमाः वै अपाम् आयतनम् । यः चन्द्रमसः आयतनम् वेद । आपः वै चन्द्रमसः आयतनम् ॥",
+      "anvaya": "चन्द्रमाः वै अपाम् आयतनम्; आपः वै चन्द्रमसः आयतनम् ।",
+      "translation": "The moon indeed is the abode of the waters; one who knows the abode of the moon becomes firmly established; the waters indeed are the abode of the moon.",
+      "words": [
+        {
+          "word": "चन्द्रमसः",
+          "iast": "candramasaḥ",
+          "rootOrStem": "चन्द्रमस्",
+          "grammarTag": "Ṣaṣṭhī Ekavacana, M.",
+          "meaning": "of the moon"
+        }
+      ]
+    },
+    {
+      "id": "mp-6",
+      "ref": "Mantrapuṣpam 6",
+      "shortRef": "6",
+      "chapter": "1",
+      "sectionTitle": "Constellations & Waters in Mutual Support",
+      "devanagari": "यो॑ऽपामा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nनक्ष॑त्राणि॒ वा अ॒पामा॒यत॑नम् । आ॒यत॑नवान् भवति ।\nयो नक्ष॑त्राणामा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nआपो॒ वै नक्ष॑त्राणामा॒यत॑नम् । आ॒यत॑नवान् भवति । य ए॒वं वेद॑ ॥",
+      "iast": "yo'pām āyatanaṃ veda | āyatanavān bhavati |\nnakṣatrāṇi vā apām āyatanam | āyatanavān bhavati |\nyo nakṣatrāṇām āyatanaṃ veda | āyatanavān bhavati |\nāpo vai nakṣatrāṇām āyatanaṃ | āyatanavān bhavati | ya evaṃ veda ||",
+      "padaccheda": "नक्षत्राणि वै अपाम् आयतनम् । यः नक्षत्राणाम् आयतनम् वेद । आपः वै नक्षत्राणाम् आयतनम् ॥",
+      "anvaya": "नक्षत्राणि वै अपाम् आयतनम्; आपः वै नक्षत्राणाम् आयतनम् ।",
+      "translation": "The constellations (nakṣatras) indeed are the abode of the waters; one who knows the abode of the constellations becomes firmly established; the waters indeed are the abode of the constellations.",
+      "words": [
+        {
+          "word": "नक्षत्राणि",
+          "iast": "nakṣatrāṇi",
+          "rootOrStem": "नक्षत्र",
+          "grammarTag": "Prathamā Bahuvacana, N.",
+          "meaning": "constellations, lunar asterisms"
+        },
+        {
+          "word": "नक्षत्राणाम्",
+          "iast": "nakṣatrāṇām",
+          "rootOrStem": "नक्षत्र",
+          "grammarTag": "Ṣaṣṭhī Bahuvacana, N.",
+          "meaning": "of the constellations"
+        }
+      ]
+    },
+    {
+      "id": "mp-7",
+      "ref": "Mantrapuṣpam 7",
+      "shortRef": "7",
+      "chapter": "1",
+      "sectionTitle": "Rain-Cloud & Waters in Mutual Support",
+      "devanagari": "यो॑ऽपामा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nप॒र्जन्यो॒ वा अ॒पामा॒यत॑नम् । आ॒यत॑नवान् भवति ।\nयः प॒र्जन्य॑स्या॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nआपो॒ वै प॒र्जन्य॑स्या॒यत॑नम् । आ॒यत॑नवान् भवति । य ए॒वं वेद॑ ॥",
+      "iast": "yo'pām āyatanaṃ veda | āyatanavān bhavati |\nparjanyo vā apām āyatanam | āyatanavān bhavati |\nyaḥ parjanyasyāyatanaṃ veda | āyatanavān bhavati |\nāpo vai parjanyasyāyatanam | āyatanavān bhavati | ya evaṃ veda ||",
+      "padaccheda": "पर्जन्यः वै अपाम् आयतनम् । यः पर्जन्यस्य आयतनम् वेद । आपः वै पर्जन्यस्य आयतनम् ॥",
+      "anvaya": "पर्जन्यः वै अपाम् आयतनम्; आपः वै पर्जन्यस्य आयतनम् ।",
+      "translation": "The rain-cloud (Parjanya) indeed is the abode of the waters; one who knows the abode of the rain-cloud becomes firmly established; the waters indeed are the abode of the rain-cloud.",
+      "words": [
+        {
+          "word": "पर्जन्यः",
+          "iast": "parjanyaḥ",
+          "rootOrStem": "पर्जन्य",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "rain-cloud, god of rain"
+        }
+      ]
+    },
+    {
+      "id": "mp-8",
+      "ref": "Mantrapuṣpam 8",
+      "shortRef": "8",
+      "chapter": "1",
+      "sectionTitle": "The Year & Cosmic Waters; The Golden Vessel",
+      "devanagari": "यो॑ऽपामा॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nसं॒व॒थ्स॒रो वा अ॒पामा॒यत॑नम् । आ॒यत॑नवान् भवति ।\nयः सं॑वथ्स॒रस्या॒यत॑नं॒ वेद॑ । आ॒यत॑नवान् भवति ।\nआपो॒ वै सं॑वथ्स॒रस्या॒यत॑नम् । आ॒यत॑नवान् भवति । य ए॒वं वेद॑ ।\nयो॑ऽप्सु नावं॒ प्रति॑ष्ठितां॒ वेद॑ । प्र॒त्येव ति॑ष्ठति ॥",
+      "iast": "yo'pām āyatanaṃ veda | āyatanavān bhavati |\nsaṃvatsaro vā apām āyatanam | āyatanavān bhavati |\nyaḥ saṃvatsarasyāyatanaṃ veda | āyatanavān bhavati |\nāpo vai saṃvatsarasyāyatanam | āyatanavān bhavati | ya evaṃ veda |\nyo'psu nāvaṃ pratiṣṭhitāṃ veda | praty eva tiṣṭhati ||",
+      "padaccheda": "संवत्सरः वै अपाम् आयतनम् । यः संवत्सरस्य आयतनम् वेद । आपः वै संवत्सरस्य आयतनम् । यः अप्सु नावम् प्रतिष्ठिताम् वेद । प्रति एव तिष्ठति ॥",
+      "anvaya": "संवत्सरः वै अपाम् आयतनम्; आपः वै संवत्सरस्य आयतनम् । यः अप्सु प्रतिष्ठिताम् नावम् वेद, सः प्रति एव तिष्ठति ।",
+      "translation": "The revolving Year (Saṃvatsara) indeed is the abode of the waters; the waters indeed are the abode of the Year. One who knows the boat (earth/cosmic ship) firmly poised upon the waters stands unshaken and steadfast.",
+      "philologicalNote": "Traditionally in Taittirīya orthography संवत्सरः is chanted संवथ्सरः; अप्सु is Saptamī plural of अप् ('in/upon the waters').",
+      "words": [
+        {
+          "word": "संवत्सरः",
+          "iast": "saṃvatsaraḥ",
+          "rootOrStem": "संवत्सर",
+          "grammarTag": "Prathamā Ekavacana, M.",
+          "meaning": "the full year, annual cycle of seasons"
+        },
+        {
+          "word": "अप्सु",
+          "iast": "apsu",
+          "rootOrStem": "अप्",
+          "grammarTag": "Saptamī Bahuvacana, F.",
+          "meaning": "in / upon the waters"
+        },
+        {
+          "word": "नावम्",
+          "iast": "nāvam",
+          "rootOrStem": "नौ (f.)",
+          "grammarTag": "Dvitīyā Ekavacana, F.",
+          "meaning": "boat, vessel"
+        }
+      ]
+    },
+    {
+      "id": "mp-9",
+      "ref": "Mantrapuṣpam 9 (Closing Rājādhirāja Mantra)",
+      "shortRef": "9",
+      "chapter": "1",
+      "sectionTitle": "Rājādhirājāya — Closing Floral Offering",
+      "devanagari": "ॐ रा॒जा॒धि॒रा॒जाय॑ प्रसह्यसा॒हिने᳚ । नमो॑ व॒यं वै᳚श्रव॒णाय॑ कुर्महे ।\nस मे॒ कामा॒न् काम॒कामा॑य॒ मह्य᳚म् । का॒मे॒श्व॒रो वै᳚श्रव॒णो द॑दातु ।\nकु॒बे॒राय॑ वैश्रव॒णाय॑ । म॒हा॒रा॒जाय॒ नमः॑ ॥\nॐ स्वस्ति साम्राज्यं भौज्यं स्वाराज्यं वैराज्यं पारमेष्ठ्यं राज्यं माहाराज्यमाधिपत्यमयं समन्तपर्यायी स्यात्सार्वभौमः सार्वायुष आन्तादापरार्धात् ।\nपृथिव्यै समुद्रपर्यन्ताया एकराळिति ॥\nतदप्येष श्लोकोऽभिगीतो मरुतः परिवेष्टारो मरुत्तस्यावसन् गृहे ।\nआविक्षितस्य कामप्रेर्विश्वे देवाः सभासद इति ॥",
+      "iast": "oṃ rājādhirājāya prasahyasāhine | namo vayaṃ vaiśravaṇāya kurmahe |\nsa me kāmān kāmakāmāya mahyam | kāmeśvaro vaiśravaṇo dadātu |\nkuberāya vaiśravaṇāya | mahārājāya namaḥ ||\noṃ svasti sāmrājyaṃ bhojyaṃ svārājyaṃ vairājyaṃ pārameṣṭhyaṃ rājyaṃ māhārājyam ādhipatyam ayaṃ samantaparyāyī syāt sārvabhaumaḥ sārvāyuṣa āntād āparārdhāt |\npṛthivyai samudraparyantāyā ekarāḷ iti ||\ntad apy eṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyāvasan gṛhe |\nāvikṣitasya kāmaprer viśve devāḥ sabhāsada iti ||",
+      "padaccheda": "ॐ राजाधिराजाय प्रसह्यसाहिने । नमः वयम् वैश्रवणाय कुर्महे । सः मे कामान् कामकामाय मह्यम् । कामेश्वरः वैश्रवणः ददातु । कुबेराय वैश्रवणाय महाराजाय नमः ॥",
+      "anvaya": "वयम् प्रसह्यसाहिने राजाधिराजाय वैश्रवणाय नमः कुर्महे । कामेश्वरः सः वैश्रवणः कामकामाय मह्यम् कामान् ददातु । कुबेराय वैश्रवणाय महाराजाय नमः ।",
+      "translation": "Om. We offer salutations to Vaiśravaṇa (Kubera), the King of Kings and conqueror of obstacles. May that Lord of worthy desires grant auspicious aspirations unto me. Salutations to the great King Kubera Vaiśravaṇa. May sovereignty, self-rule, flourishing prosperity, and boundless longevity abide across the earth encircled by the ocean.",
+      "philologicalNote": "Chanted aloud in unison at the end of pūjā while holding flowers (mantra-puṣpa) before offering them at the altar.",
+      "words": [
+        {
+          "word": "राजाधिराजाय",
+          "iast": "rājādhirājāya",
+          "rootOrStem": "राजाधिराज",
+          "grammarTag": "Caturthī Ekavacana, M.",
+          "meaning": "to the King of Kings"
+        },
+        {
+          "word": "कुर्महे",
+          "iast": "kurmahe",
+          "rootOrStem": "कृ (8U)",
+          "grammarTag": "Laṭ 1st Pl. Ā.",
+          "meaning": "we offer / make"
+        },
+        {
+          "word": "वैश्रवणाय",
+          "iast": "vaiśravaṇāya",
+          "rootOrStem": "वैश्रवण",
+          "grammarTag": "Caturthī Ekavacana, M.",
+          "meaning": "to Vaiśravaṇa (son of Viśravas, Kubera)"
+        },
+        {
+          "word": "ददातु",
+          "iast": "dadātu",
+          "rootOrStem": "दा (3U)",
+          "grammarTag": "Loṭ 3rd Sg. P.",
+          "meaning": "may he grant"
+        }
+      ]
+    }
+  ]
+}

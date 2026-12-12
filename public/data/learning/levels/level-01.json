@@ -405,12 +405,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which letter is the short vowel a?",
       "options": [
-        "अ",
-        "आ",
         "इ",
-        "ई"
+        "अ",
+        "ई",
+        "आ"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "अ is short a; आ is long ā."
     },
     {
@@ -421,12 +421,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which letter is long ī?",
       "options": [
-        "इ",
         "ई",
-        "उ",
-        "ऊ"
+        "ऊ",
+        "इ",
+        "उ"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "ई is long ī; इ is short i."
     },
     {
@@ -437,12 +437,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which letter represents ṛ?",
       "options": [
-        "ऋ",
         "ॠ",
         "ए",
-        "ऐ"
+        "ऐ",
+        "ऋ"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "ऋ represents vocalic ṛ."
     },
     {
@@ -453,12 +453,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which is the diphthong ai?",
       "options": [
-        "ए",
-        "ऐ",
         "ओ",
-        "औ"
+        "औ",
+        "ऐ",
+        "ए"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "ऐ is ai."
     },
     {
@@ -469,10 +469,10 @@
       "topicTag": "Script & Foundations",
       "question": "Which consonant is the first in the ka-group?",
       "options": [
-        "च",
+        "त",
         "क",
-        "ट",
-        "त"
+        "च",
+        "ट"
       ],
       "answer": 1,
       "explanation": "क is the first consonant of the guttural/ka group."
@@ -485,12 +485,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which is a dental consonant?",
       "options": [
-        "ट",
         "त",
+        "ट",
         "प",
         "च"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "त is dental; ट is retroflex."
     },
     {
@@ -501,12 +501,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which is a retroflex consonant?",
       "options": [
-        "द",
-        "ड",
         "न",
-        "ब"
+        "ब",
+        "द",
+        "ड"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "ड is retroflex."
     },
     {
@@ -517,12 +517,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which vowel sign gives the sound ā in का?",
       "options": [
+        "ु",
         "ि",
         "ा",
-        "ी",
-        "ु"
+        "ी"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The sign ा gives ā."
     },
     {
@@ -533,12 +533,12 @@
       "topicTag": "Script & Foundations",
       "question": "How is कि read?",
       "options": [
-        "ki",
         "kī",
+        "ki",
         "ka",
         "ku"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "कि is read ki."
     },
     {
@@ -549,12 +549,12 @@
       "topicTag": "Script & Foundations",
       "question": "How is की read?",
       "options": [
-        "ki",
         "kī",
         "ke",
-        "kai"
+        "kai",
+        "ki"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "की is read kī."
     },
     {
@@ -565,12 +565,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “boy”?",
       "options": [
+        "फलम्",
         "बालिका",
-        "बालकः",
         "गुरुः",
-        "फलम्"
+        "बालकः"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "बालकः means boy."
     },
     {
@@ -581,12 +581,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “girl”?",
       "options": [
-        "बालिका",
         "बालकः",
         "शिष्यः",
+        "बालिका",
         "जलम्"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "बालिका means girl."
     },
     {
@@ -597,10 +597,10 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “fruit”?",
       "options": [
-        "पुस्तकम्",
-        "फलम्",
         "जलम्",
-        "गुरुः"
+        "फलम्",
+        "गुरुः",
+        "पुस्तकम्"
       ],
       "answer": 1,
       "explanation": "फलम् means fruit."
@@ -614,9 +614,9 @@
       "question": "Which word means “water”?",
       "options": [
         "जलम्",
+        "सीता",
         "फलम्",
-        "शिष्यः",
-        "सीता"
+        "शिष्यः"
       ],
       "answer": 0,
       "explanation": "जलम् means water."
@@ -630,11 +630,11 @@
       "question": "Which word means “teacher”?",
       "options": [
         "शिष्यः",
-        "गुरुः",
         "बालकः",
-        "रामः"
+        "रामः",
+        "गुरुः"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "गुरुः means teacher."
     },
     {
@@ -645,12 +645,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “reads”?",
       "options": [
-        "लिखति",
-        "पठति",
         "गच्छति",
-        "पिबति"
+        "पिबति",
+        "पठति",
+        "लिखति"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "पठति means reads or studies."
     },
     {
@@ -661,12 +661,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “writes”?",
       "options": [
-        "खादति",
-        "नमति",
+        "अस्ति",
         "लिखति",
-        "अस्ति"
+        "खादति",
+        "नमति"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "लिखति means writes."
     },
     {
@@ -693,12 +693,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “drinks”?",
       "options": [
-        "खादति",
-        "पिबति",
         "नमति",
-        "लिखति"
+        "लिखति",
+        "खादति",
+        "पिबति"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "पिबति means drinks."
     },
     {
@@ -709,12 +709,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which pronoun means “I”?",
       "options": [
+        "सा",
         "त्वम्",
         "अहम्",
-        "एषः",
-        "सा"
+        "एषः"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "अहम् means I."
     },
     {
@@ -726,11 +726,11 @@
       "question": "Which pronoun means “you” (singular)?",
       "options": [
         "अहम्",
-        "सा",
         "त्वम्",
+        "सा",
         "एषः"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "त्वम् means you, singular."
     },
     {
@@ -741,12 +741,12 @@
       "topicTag": "Script & Foundations",
       "question": "In रामः पठति, which word is the subject?",
       "options": [
-        "पठति",
         "रामः",
         "Both are verbs",
-        "Neither"
+        "Neither",
+        "पठति"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "रामः is nominative singular and is the subject."
     },
     {
@@ -757,12 +757,12 @@
       "topicTag": "Script & Foundations",
       "question": "In बालकः फलम् खादति, which is the object?",
       "options": [
+        "None",
         "बालकः",
-        "फलम्",
         "खादति",
-        "None"
+        "फलम्"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "फलम् is the neuter accusative object."
     },
     {
@@ -774,11 +774,11 @@
       "question": "What does रामः पठति mean?",
       "options": [
         "Rāma writes",
-        "Rāma reads",
         "Rāma drinks",
+        "Rāma reads",
         "Rāma goes"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "रामः is Rāma; पठति is reads."
     },
     {
@@ -789,10 +789,10 @@
       "topicTag": "Script & Foundations",
       "question": "What does सीता लिखति mean?",
       "options": [
-        "Sītā reads",
-        "Sītā writes",
         "Sītā comes",
-        "Sītā bows"
+        "Sītā writes",
+        "Sītā bows",
+        "Sītā reads"
       ],
       "answer": 1,
       "explanation": "लिखति means writes."
@@ -805,12 +805,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which form means “I read”?",
       "options": [
-        "पठति",
-        "पठसि",
         "पठामि",
-        "पठन्ति"
+        "पठन्ति",
+        "पठति",
+        "पठसि"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "पठामि is first-person singular present."
     },
     {
@@ -822,11 +822,11 @@
       "question": "Which form means “you write”?",
       "options": [
         "लिखति",
-        "लिखसि",
         "लिखामि",
-        "लिखन्ति"
+        "लिखन्ति",
+        "लिखसि"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "लिखसि is second-person singular present."
     },
     {
@@ -837,12 +837,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “comes”?",
       "options": [
-        "गच्छति",
-        "आगच्छति",
         "नमति",
-        "क्रीडति"
+        "क्रीडति",
+        "आगच्छति",
+        "गच्छति"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "आगच्छति means comes or approaches."
     },
     {
@@ -853,12 +853,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “bows / salutes”?",
       "options": [
+        "पठति",
         "नमति",
         "पिबति",
-        "खादति",
-        "पठति"
+        "खादति"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "नमति means bows or salutes."
     },
     {
@@ -869,12 +869,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which is an indeclinable meaning “and”?",
       "options": [
+        "च",
         "अत्र",
         "इति",
-        "च",
         "अहम्"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "च is an indeclinable conjunction meaning and."
     },
     {
@@ -885,12 +885,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word means “river”?",
       "options": [
-        "नदी",
-        "गजः",
         "गृहम्",
-        "रात्रिः"
+        "रात्रिः",
+        "गजः",
+        "नदी"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "नदी (nadī) means river."
     },
     {
@@ -901,12 +901,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which is the IAST form of पुष्पम्?",
       "options": [
-        "puṣpam",
+        "puṣpe",
         "puṣpaḥ",
-        "puṣpā",
-        "puṣpe"
+        "puṣpam",
+        "puṣpā"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "पुष्पम् is puṣpam."
     },
     {
@@ -917,12 +917,12 @@
       "topicTag": "Script & Foundations",
       "question": "What does नमस्ते commonly express?",
       "options": [
-        "Greeting / salutation",
         "Good night",
+        "Greeting / salutation",
         "A question",
         "A command"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "नमस्ते is a greeting or salutation."
     },
     {
@@ -934,9 +934,9 @@
       "question": "Which mark is the double daṇḍa?",
       "options": [
         "॥",
-        "।",
         "ं",
-        "ः"
+        "ः",
+        "।"
       ],
       "answer": 0,
       "explanation": "॥ is the double daṇḍa."
@@ -949,12 +949,12 @@
       "topicTag": "Script & Foundations",
       "question": "Which word contains a long ā vowel?",
       "options": [
-        "माता",
+        "जलम्",
         "मति",
         "फलम्",
-        "जलम्"
+        "माता"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "माता is mātā, with long ā."
     }
   ],

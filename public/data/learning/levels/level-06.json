@@ -1151,10 +1151,10 @@
       "topicTag": "Anvaya & Syntax",
       "question": "What does kāraka describe?",
       "options": [
-        "A noun's gender",
-        "A participant's relation to the verbal action",
         "A verb tense",
-        "A metre"
+        "A participant's relation to the verbal action",
+        "A metre",
+        "A noun's gender"
       ],
       "answer": 1,
       "explanation": "Kāraka describes the relation of a participant to the action."
@@ -1168,9 +1168,9 @@
       "question": "What does vibhakti refer to?",
       "options": [
         "An inflectional case form",
+        "A conjunction",
         "A compound type",
-        "A verbal root",
-        "A conjunction"
+        "A verbal root"
       ],
       "answer": 0,
       "explanation": "Vibhakti is the case inflection of a nominal form."
@@ -1184,11 +1184,11 @@
       "question": "Are kāraka and vibhakti exactly the same?",
       "options": [
         "Yes, always",
-        "No; one is a role relation and the other an inflectional form",
         "Only in the plural",
-        "Only in poetry"
+        "Only in poetry",
+        "No; one is a role relation and the other an inflectional form"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "They are related but conceptually distinct."
     },
     {
@@ -1199,10 +1199,10 @@
       "topicTag": "Anvaya & Syntax",
       "question": "In रामः फलम् खादति, which word is the finite verb?",
       "options": [
-        "रामः",
         "फलम्",
+        "None",
         "खादति",
-        "None"
+        "रामः"
       ],
       "answer": 2,
       "explanation": "खादति is the finite verb 'eats'."
@@ -1215,10 +1215,10 @@
       "topicTag": "Anvaya & Syntax",
       "question": "In रामः फलम् खादति, फलम् is commonly:",
       "options": [
-        "कर्ता",
+        "अपादान",
         "कर्म",
-        "करण",
-        "अपादान"
+        "कर्ता",
+        "करण"
       ],
       "answer": 1,
       "explanation": "फलम् is what is eaten, the object."
@@ -1231,12 +1231,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which kāraka asks 'by/with what means'?",
       "options": [
-        "सम्प्रदान",
         "करण",
+        "सम्प्रदान",
         "अधिकरण",
         "अपादान"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Karaṇa is the instrument or means."
     },
     {
@@ -1247,12 +1247,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which kāraka asks 'to/for whom'?",
       "options": [
-        "सम्प्रदान",
-        "कर्म",
         "कर्ता",
-        "अधिकरण"
+        "अधिकरण",
+        "कर्म",
+        "सम्प्रदान"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Sampradāna identifies the recipient or beneficiary."
     },
     {
@@ -1263,10 +1263,10 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which kāraka commonly expresses source or separation?",
       "options": [
+        "कर्म",
         "करण",
-        "कर्ता",
         "अपादान",
-        "कर्म"
+        "कर्ता"
       ],
       "answer": 2,
       "explanation": "Apādāna expresses source, separation or point of departure."
@@ -1279,12 +1279,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which kāraka commonly expresses location?",
       "options": [
-        "अधिकरण",
         "कर्म",
+        "अधिकरण",
         "सम्प्रदान",
         "करण"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Adhikaraṇa expresses locus or location."
     },
     {
@@ -1295,12 +1295,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "In गृहे वसति, गृहे commonly indicates:",
       "options": [
-        "Instrument",
         "Location",
         "Recipient",
-        "Agent"
+        "Agent",
+        "Instrument"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "गृहे is locative and indicates where one lives."
     },
     {
@@ -1311,12 +1311,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which case often marks the agent/subject in a simple active sentence?",
       "options": [
-        "प्रथमा",
+        "पञ्चमी",
         "द्वितीया",
         "तृतीया",
-        "पञ्चमी"
+        "प्रथमा"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The nominative commonly marks the subject/agent."
     },
     {
@@ -1328,11 +1328,11 @@
       "question": "Which case commonly marks a direct object?",
       "options": [
         "प्रथमा",
-        "द्वितीया",
         "चतुर्थी",
+        "द्वितीया",
         "सप्तमी"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The accusative commonly marks the object."
     },
     {
@@ -1343,10 +1343,10 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which case commonly marks an instrument?",
       "options": [
-        "द्वितीया",
-        "तृतीया",
         "षष्ठी",
-        "सप्तमी"
+        "तृतीया",
+        "सप्तमी",
+        "द्वितीया"
       ],
       "answer": 1,
       "explanation": "The instrumental often marks the means."
@@ -1360,9 +1360,9 @@
       "question": "Which case commonly marks a recipient?",
       "options": [
         "चतुर्थी",
+        "प्रथमा",
         "पञ्चमी",
-        "षष्ठी",
-        "प्रथमा"
+        "षष्ठी"
       ],
       "answer": 0,
       "explanation": "The dative commonly marks the recipient or beneficiary."
@@ -1377,10 +1377,10 @@
       "options": [
         "प्रथमा",
         "द्वितीया",
-        "पञ्चमी",
-        "सप्तमी"
+        "सप्तमी",
+        "पञ्चमी"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The ablative commonly marks source or separation."
     },
     {
@@ -1391,12 +1391,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which case commonly marks location?",
       "options": [
-        "तृतीया",
         "चतुर्थी",
         "षष्ठी",
-        "सप्तमी"
+        "सप्तमी",
+        "तृतीया"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "The locative commonly marks location."
     },
     {
@@ -1407,12 +1407,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Finite verbs agree with their subject in:",
       "options": [
+        "Accent only",
         "Person and number",
         "Gender only",
-        "Case only",
-        "Accent only"
+        "Case only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Finite verbs agree in person and number."
     },
     {
@@ -1423,12 +1423,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Adjectives commonly agree with nouns in:",
       "options": [
-        "Person only",
         "Gender, number and case",
+        "Person only",
         "Tense and voice",
         "Only number"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Adjectives agree with the nouns they qualify in gender, number and case."
     },
     {
@@ -1439,12 +1439,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "बालकः पठति; बालकौ पठतः; बालकाः पठन्ति illustrates:",
       "options": [
-        "Tense change",
-        "Number agreement",
         "Sandhi",
-        "Compound formation"
+        "Compound formation",
+        "Tense change",
+        "Number agreement"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The verb endings change for singular, dual and plural."
     },
     {
@@ -1455,12 +1455,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "सुन्दरं पुष्पम्: सुन्दरं agrees with:",
       "options": [
+        "रामः",
         "बालकः",
         "पुष्पम्",
-        "पश्यति",
-        "रामः"
+        "पश्यति"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "सुन्दरं is neuter accusative singular, matching पुष्पम्."
     },
     {
@@ -1487,12 +1487,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "In रामः सीतां पश्यति, सीताम् is:",
       "options": [
-        "Nominative",
         "Accusative",
         "Instrumental",
-        "Locative"
+        "Locative",
+        "Nominative"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "सीताम् is accusative and marks the object."
     },
     {
@@ -1503,12 +1503,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "What does anvaya mean in study practice?",
       "options": [
+        "A noun gender",
         "A verb conjugation chart",
-        "Syntactic connection and prose-order arrangement",
         "A sandhi rule",
-        "A noun gender"
+        "Syntactic connection and prose-order arrangement"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Anvaya connects words and often rearranges verse into prose order."
     },
     {
@@ -1520,11 +1520,11 @@
       "question": "What is the best first step in sentence analysis?",
       "options": [
         "Translate each word immediately",
-        "Locate the finite verb",
         "Find the longest noun",
+        "Locate the finite verb",
         "Count syllables"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The finite verb is a useful anchor for the sentence."
     },
     {
@@ -1535,10 +1535,10 @@
       "topicTag": "Anvaya & Syntax",
       "question": "After finding the finite verb, what helps identify its subject?",
       "options": [
-        "Only word order",
-        "Verb agreement and case form",
         "Only the English translation",
-        "The first word"
+        "Verb agreement and case form",
+        "The first word",
+        "Only word order"
       ],
       "answer": 1,
       "explanation": "Person/number agreement and case endings provide clues."
@@ -1552,9 +1552,9 @@
       "question": "Why are modifiers matched to nouns?",
       "options": [
         "To identify which noun they describe",
+        "To identify a conjunction",
         "To find the sentence tense",
-        "To remove case endings",
-        "To identify a conjunction"
+        "To remove case endings"
       ],
       "answer": 0,
       "explanation": "Agreement helps connect a modifier with its noun."
@@ -1567,12 +1567,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "What is a finite verb?",
       "options": [
-        "A form marked for person/number and tense/mood",
         "Any noun ending in -a",
         "A compound",
-        "An indeclinable"
+        "An indeclinable",
+        "A form marked for person/number and tense/mood"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Finite verbs show person and number and are inflected for tense/mood."
     },
     {
@@ -1583,12 +1583,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "A sentence with two finite verbs may contain:",
       "options": [
-        "Two clauses",
-        "No subject",
         "Only one noun",
-        "A single compound only"
+        "A single compound only",
+        "Two clauses",
+        "No subject"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Multiple finite verbs often indicate multiple clauses."
     },
     {
@@ -1599,10 +1599,10 @@
       "topicTag": "Anvaya & Syntax",
       "question": "यदा … तदा commonly means:",
       "options": [
-        "although … because",
+        "neither … nor",
         "when … then",
-        "either … or",
-        "neither … nor"
+        "although … because",
+        "either … or"
       ],
       "answer": 1,
       "explanation": "Yadā-tadā forms a when-then relation."
@@ -1631,12 +1631,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "What is the best way to analyse a multi-clause sentence?",
       "options": [
-        "Translate it as one block without parsing",
-        "Analyse each clause, then the connector",
         "Ignore all verbs except the last",
-        "Remove conjunctions"
+        "Remove conjunctions",
+        "Translate it as one block without parsing",
+        "Analyse each clause, then the connector"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "First analyse clauses separately, then their relationship."
     },
     {
@@ -1647,12 +1647,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "In ग्रामे, the ending commonly indicates:",
       "options": [
-        "Locative singular",
+        "Nominative singular",
         "Accusative plural",
-        "Instrumental dual",
-        "Nominative singular"
+        "Locative singular",
+        "Instrumental dual"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "ग्रामे is a locative singular form."
     },
     {
@@ -1663,12 +1663,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "विद्यालयं गच्छति: विद्यालयम् commonly expresses:",
       "options": [
-        "The destination of motion",
         "The instrument",
+        "The destination of motion",
         "The agent",
         "The source"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The accusative can mark a goal or destination of motion."
     },
     {
@@ -1679,12 +1679,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "तस्य commonly means:",
       "options": [
-        "to him",
-        "from him",
         "his/of him",
-        "by him"
+        "from him",
+        "by him",
+        "to him"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "तस्य is a genitive singular form meaning 'his/of him'."
     },
     {
@@ -1695,12 +1695,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "तानि in तानि वाक्यानि agrees with:",
       "options": [
+        "विद्यालयम्",
         "गुरुः",
-        "वाक्यानि",
         "रामः",
-        "विद्यालयम्"
+        "वाक्यानि"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "तानि is neuter plural and agrees with वाक्यानि."
     },
     {
@@ -1712,11 +1712,11 @@
       "question": "पठित्वा commonly means:",
       "options": [
         "while reading",
-        "having read",
         "will read",
+        "having read",
         "reader"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "पठित्वा is an absolutive/gerund meaning 'having read'."
     },
     {
@@ -1727,12 +1727,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which sequence best describes an anvaya workflow?",
       "options": [
-        "Verb → subject → complements → modifiers → prose order",
-        "Translation → guess → stop",
         "Noun → metre → rhyme → translation",
-        "Adjective → alphabet → tense"
+        "Verb → subject → complements → modifiers → prose order",
+        "Adjective → alphabet → tense",
+        "Translation → guess → stop"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "This sequence builds a reliable syntactic analysis."
     },
     {
@@ -1743,12 +1743,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Which statement is correct about case meanings?",
       "options": [
-        "Each case has exactly one meaning",
         "A case can express several functions depending on context",
-        "Case endings never matter",
-        "All cases are interchangeable"
+        "All cases are interchangeable",
+        "Each case has exactly one meaning",
+        "Case endings never matter"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Case forms have multiple uses; context is essential."
     },
     {
@@ -1760,11 +1760,11 @@
       "question": "What does the sentence बालकः लेखन्या पत्रं लिखति mean?",
       "options": [
         "The letter writes the boy",
-        "The boy writes a letter with a pen",
         "The boy reads a letter",
-        "The pen gives a letter"
+        "The pen gives a letter",
+        "The boy writes a letter with a pen"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "बालकः is agent, पत्रम् object, लेखन्या instrument."
     },
     {
@@ -1775,12 +1775,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "What is a good final check after proposing a sentence analysis?",
       "options": [
-        "Check case, agreement, verb form and context",
-        "Check only the first noun",
         "Ignore number agreement",
-        "Assume English word order"
+        "Assume English word order",
+        "Check case, agreement, verb form and context",
+        "Check only the first noun"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "A valid analysis should fit all the grammatical clues and context."
     },
     {
@@ -1791,12 +1791,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "In हसन् बालकः धावति, हसन् is what?",
       "options": [
+        "Indeclinable noun",
         "Present active participle",
         "Finite past verb",
-        "Infinitive",
-        "Indeclinable noun"
+        "Infinitive"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "हसन् is a present active participle agreeing with बालकः."
     },
     {
@@ -1823,12 +1823,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "What should be located first in a complex sentence?",
       "options": [
-        "Finite verbs",
-        "Only adjectives",
         "Punctuation alone",
-        "English word order"
+        "English word order",
+        "Only adjectives",
+        "Finite verbs"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Finite verbs help establish clause structure."
     },
     {
@@ -1839,12 +1839,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "यदा … तदा expresses what?",
       "options": [
-        "When … then",
+        "Neither … nor",
         "Although … because",
-        "If … unless",
-        "Neither … nor"
+        "When … then",
+        "If … unless"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "यदा and तदा form a temporal pair."
     },
     {
@@ -1855,12 +1855,12 @@
       "topicTag": "Anvaya & Syntax",
       "question": "Why is kāraka not identical to vibhakti?",
       "options": [
-        "One is semantic relation; one is inflectional form",
         "They are identical",
+        "One is semantic relation; one is inflectional form",
         "Both are verb tenses",
         "Both are meters"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Kāraka describes relation to the action; vibhakti is case inflection."
     }
   ],

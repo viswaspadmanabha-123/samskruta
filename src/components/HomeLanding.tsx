@@ -214,9 +214,13 @@ export default function HomeLanding({
                   </div>
 
                   <div className="mt-4 pt-3 border-t border-[#E6E1D6]/60 dark:border-white/5 flex items-center justify-between text-xs text-[#78716C] dark:text-[#8C877E] tabular-nums">
-                    <span>{t.verseCount ?? t.verses.length} sections / verses</span>
+                    <span>
+                      {t.isPlaceholder
+                        ? 'Placeholder · In preparation'
+                        : `${t.verseCount ?? t.verses.length} sections / verses`}
+                    </span>
                     <span className="font-medium text-[#1E3A8A] dark:text-[#6B96FF] group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-1">
-                      Read Text →
+                      {t.isPlaceholder ? 'Preview →' : 'Read Text →'}
                     </span>
                   </div>
                 </button>

@@ -18,7 +18,7 @@ export const ORDERED_CATEGORY_GROUPS: CategoryGroupConfig[] = [
     category: 'Itihāsa / Gītā',
     heading: '02. Itihāsa & Bhagavad Gītā',
     levelHint: 'Beginner–Intermediate · Accessible classical Anuṣṭubh verse',
-    textOrder: ['bhagavad_gita'],
+    textOrder: ['bhagavad_gita', 'ramayana', 'mahabharata'],
   },
   {
     category: 'Stotra',
@@ -29,8 +29,15 @@ export const ORDERED_CATEGORY_GROUPS: CategoryGroupConfig[] = [
   {
     category: 'Kāvya & Drama',
     heading: '04. Classical Kāvya & Drama',
-    levelHint: 'Intermediate–Advanced · Ornate Mandākrāntā & lyrical poetry, nāṭakas',
-    textOrder: ['meghadutam', 'rtusamharam', 'hamsadutam'],
+    levelHint: 'Intermediate–Advanced · Ornate Mandākrāntā, Mahākāvya & classical nāṭakas',
+    textOrder: [
+      'meghadutam',
+      'ritusamharam',
+      'kumarasambhavam',
+      'abhijnana-shakuntalam',
+      'karnabharam',
+      'urubhangam',
+    ],
   },
   {
     category: 'Advaita',
@@ -62,7 +69,16 @@ export const ORDERED_CATEGORY_GROUPS: CategoryGroupConfig[] = [
     category: 'Veda (Yajurveda)',
     heading: '07. Vedic Mantras (Sasvara)',
     levelHint: 'Advanced · Archaic Vedic Sanskrit with traditional Svara accents',
-    textOrder: ['rudram_namakam', 'rudram_chamakam'],
+    textOrder: [
+      'rudram_namakam',
+      'rudram_chamakam',
+      'purusha-suktam',
+      'sri-suktam',
+      'saraswati-suktam',
+      'ganapati-suktam',
+      'shanti-mantras',
+      'mantrapushpam',
+    ],
   },
 ];
 

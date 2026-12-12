@@ -16,7 +16,7 @@ import {
   X,
 } from 'lucide-react';
 import {stripVedicAccents} from '../data/corpus';
-import {sortCorpusTexts} from '../data/corpusOrder';
+import {groupCorpusTexts, sortCorpusTexts} from '../data/corpusOrder';
 import type {
   FlashcardItem,
   ScriptDisplayMode,
@@ -165,6 +165,11 @@ export default function ScriptureReader({
                   );
     return sortCorpusTexts(subset);
   }, [texts, corpusGroup]);
+
+  const groupedCatalogTexts = useMemo(
+    () => groupCorpusTexts(filteredCatalogTexts),
+    [filteredCatalogTexts],
+  );
 
   const availableChapters = useMemo(() => {
     if (activeText.chapters && activeText.chapters.length > 0) {
@@ -931,7 +936,7 @@ export default function ScriptureReader({
         </div>
       </section>
 
-      {/* Collapsible 19-Scripture Library Drawer */}
+      {/* Collapsible Scripture Library Drawer — Grouped & Ordered identically to Home */}
       {showLibraryDrawer && (
         <section className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-4 sm:p-5 space-y-4 min-w-0">
           <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#E6E1D6] dark:border-white/[0.08]">
@@ -975,46 +980,60 @@ export default function ScriptureReader({
             </div>
           </div>
 
-          {filteredCatalogTexts.length === 0 ? (
+          {groupedCatalogTexts.length === 0 ? (
             <p className="py-6 text-center text-xs text-[#78716C] dark:text-[#A4A097]">
               No texts added to this category yet.
             </p>
           ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-              {filteredCatalogTexts.map((text) => {
-                const isSelected = text.id === activeText.id;
-                const count = text.verseCount ?? text.verses.length;
-                return (
-                  <button
-                    key={text.id}
-                    type="button"
-                    onClick={() => {
-                      onSelectText(text.id);
-                      setShowLibraryDrawer(false);
-                    }}
-                    className={`text-left p-3.5 rounded-xl border transition-colors min-w-0 ${
-                      isSelected
-                        ? 'border-[#1E3A8A] dark:border-[#6B96FF] bg-[#EEF2FA]/80 dark:bg-[#1A243B]'
-                        : 'border-[#E6E1D6] dark:border-white/[0.08] hover:bg-[#F6F4EF] dark:hover:bg-[#1D2026]'
-                    }`}
-                  >
-                    <div className="flex items-baseline justify-between gap-2">
-                      <span className="font-display text-base font-semibold text-[#1C1917] dark:text-[#F2EFE9] truncate">
-                        {text.title}
-                      </span>
-                      <span className="text-xs text-[#78716C] dark:text-[#8C877E] tabular-nums shrink-0">
-                        {count}
-                      </span>
-                    </div>
-                    <p className="font-devanagari text-sm text-[#57534E] dark:text-[#B8B3AA] mt-0.5 truncate">
-                      {text.sanskritTitle}
-                    </p>
-                    <p className="text-[11px] text-[#78716C] dark:text-[#8C877E] mt-1 truncate">
-                      {text.vedaTradition || text.category}
-                    </p>
-                  </button>
-                );
-              })}
+            <div className="space-y-5 max-h-[65vh] overflow-y-auto pr-1">
+              {groupedCatalogTexts.map((group) => (
+                <div key={group.category} className="space-y-2.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2 pb-1.5 border-b border-[#E6E1D6]/70 dark:border-white/[0.06]">
+                    <h3 className="font-display text-sm font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+                      {group.heading}
+                    </h3>
+                    <span className="text-[11px] text-[#78716C] dark:text-[#8C877E] tabular-nums">
+                      {group.items.length} {group.items.length === 1 ? 'work' : 'works'}
+                    </span>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                    {group.items.map((text) => {
+                      const isSelected = text.id === activeText.id;
+                      const count = text.verseCount ?? text.verses.length;
+                      return (
+                        <button
+                          key={text.id}
+                          type="button"
+                          onClick={() => {
+                            onSelectText(text.id);
+                            setShowLibraryDrawer(false);
+                          }}
+                          className={`text-left p-3.5 rounded-xl border transition-colors min-w-0 ${
+                            isSelected
+                              ? 'border-[#1E3A8A] dark:border-[#6B96FF] bg-[#EEF2FA]/80 dark:bg-[#1A243B]'
+                              : 'border-[#E6E1D6] dark:border-white/[0.08] hover:bg-[#F6F4EF] dark:hover:bg-[#1D2026]'
+                          }`}
+                        >
+                          <div className="flex items-baseline justify-between gap-2">
+                            <span className="font-display text-base font-semibold text-[#1C1917] dark:text-[#F2EFE9] truncate">
+                              {text.title}
+                            </span>
+                            <span className="text-xs text-[#78716C] dark:text-[#8C877E] tabular-nums shrink-0">
+                              {text.isPlaceholder ? 'Soon' : count}
+                            </span>
+                          </div>
+                          <p className="font-devanagari text-sm text-[#57534E] dark:text-[#B8B3AA] mt-0.5 truncate">
+                            {text.sanskritTitle}
+                          </p>
+                          <p className="text-[11px] text-[#78716C] dark:text-[#8C877E] mt-1 truncate">
+                            {text.vedaTradition || text.category}
+                          </p>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              ))}
             </div>
           )}
         </section>
@@ -1138,6 +1157,30 @@ export default function ScriptureReader({
         ) : loadError && activeText.verses.length === 0 ? (
           <div className="bg-white dark:bg-[#16181D] border border-red-200 dark:border-red-900/50 rounded-2xl p-10 text-center">
             <p className="text-sm font-medium text-red-700 dark:text-red-300">{loadError}</p>
+          </div>
+        ) : activeText.isPlaceholder && activeText.verses.length === 0 ? (
+          <div className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-8 sm:p-10 text-center space-y-3">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#1E3A8A] dark:text-[#7BA4FF]">
+              Text in Preparation · Placeholder
+            </p>
+            <h2 className="font-display text-2xl font-semibold text-[#1C1917] dark:text-[#F2EFE9]">
+              {activeText.title}{' '}
+              <span className="font-devanagari font-normal text-[#57534E] dark:text-[#A4A097]">
+                ({activeText.sanskritTitle})
+              </span>
+            </h2>
+            <p className="font-reading text-sm text-[#57534E] dark:text-[#B8B3AA] max-w-xl mx-auto leading-relaxed">
+              {activeText.placeholderNote || activeText.description}
+            </p>
+            <div className="pt-2">
+              <button
+                type="button"
+                onClick={() => setShowLibraryDrawer(true)}
+                className="px-4 py-2 text-xs font-medium rounded-xl bg-[#1E3A8A] hover:bg-[#172D6B] dark:bg-[#2D4D9A] dark:hover:bg-[#3B6FD9] text-white transition-colors"
+              >
+                Choose Another Text from Library
+              </button>
+            </div>
           </div>
         ) : filteredVerses.length === 0 ? (
           <div className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-10 text-center space-y-2">

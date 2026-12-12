@@ -1173,10 +1173,10 @@
       "topicTag": "Lakāra",
       "question": "What is a dhātu?",
       "options": [
-        "A noun ending",
+        "A prefix",
         "A verbal root",
-        "A case",
-        "A prefix"
+        "A noun ending",
+        "A case"
       ],
       "answer": 1,
       "explanation": "A dhātu is a verbal root."
@@ -1205,12 +1205,12 @@
       "topicTag": "Lakāra",
       "question": "Which is the root for 'read / study'?",
       "options": [
-        "गम्",
         "भू",
-        "पठ्",
-        "लभ्"
+        "लभ्",
+        "गम्",
+        "पठ्"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "पठ् is the root for read/study."
     },
     {
@@ -1221,12 +1221,12 @@
       "topicTag": "Lakāra",
       "question": "Which is the common present stem of गम्?",
       "options": [
+        "गन्त",
         "गम",
         "गच्छ",
-        "गमि",
-        "गन्त"
+        "गमि"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The common present stem is गच्छ-, as in गच्छति."
     },
     {
@@ -1238,11 +1238,11 @@
       "question": "How many traditional gaṇas (verb classes) are there?",
       "options": [
         "Five",
-        "Eight",
         "Ten",
+        "Eight",
         "Twelve"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Traditional Sanskrit grammar groups roots into ten classes."
     },
     {
@@ -1253,12 +1253,12 @@
       "topicTag": "Lakāra",
       "question": "Which person means the speaker: I / we?",
       "options": [
-        "प्रथमपुरुष",
-        "मध्यमपुरुष",
         "उत्तमपुरुष",
-        "None"
+        "मध्यमपुरुष",
+        "None",
+        "प्रथमपुरुष"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "उत्तमपुरुष is first person."
     },
     {
@@ -1269,12 +1269,12 @@
       "topicTag": "Lakāra",
       "question": "Which Sanskrit grammatical person label means third person?",
       "options": [
-        "प्रथमपुरुष",
+        "द्विवचन",
         "मध्यमपुरुष",
         "उत्तमपुरुष",
-        "द्विवचन"
+        "प्रथमपुरुष"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "प्रथमपुरुष is third person."
     },
     {
@@ -1286,11 +1286,11 @@
       "question": "Which number refers to exactly two?",
       "options": [
         "एकवचन",
-        "द्विवचन",
         "बहुवचन",
+        "द्विवचन",
         "लकार"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "दvivacana is dual."
     },
     {
@@ -1301,10 +1301,10 @@
       "topicTag": "Lakāra",
       "question": "Which pada pattern does the model root पठ् use here?",
       "options": [
-        "Ātmanepada",
-        "Parasmaipada",
         "Both equally",
-        "No pada"
+        "Parasmaipada",
+        "No pada",
+        "Ātmanepada"
       ],
       "answer": 1,
       "explanation": "The model conjugation of पठ् shown here is parasmaipada."
@@ -1317,12 +1317,12 @@
       "topicTag": "Lakāra",
       "question": "Which model root is shown in ātmanepada?",
       "options": [
-        "पठ्",
-        "भू",
+        "लभ्",
         "गम्",
-        "लभ्"
+        "पठ्",
+        "भू"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "लभ् is presented as an ātmanepada model."
     },
     {
@@ -1335,10 +1335,10 @@
       "options": [
         "लङ्",
         "लृट्",
-        "लट्",
-        "लोट्"
+        "लोट्",
+        "लट्"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "लट् is the present indicative."
     },
     {
@@ -1349,12 +1349,12 @@
       "topicTag": "Lakāra",
       "question": "What is the imperfect past lakāra?",
       "options": [
-        "लङ्",
-        "लट्",
         "विधिलिङ्",
-        "लोट्"
+        "लोट्",
+        "लङ्",
+        "लट्"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "लङ् is the imperfect."
     },
     {
@@ -1365,10 +1365,10 @@
       "topicTag": "Lakāra",
       "question": "What is the simple future lakāra?",
       "options": [
-        "लट्",
+        "लोट्",
         "लृट्",
-        "लङ्",
-        "लोट्"
+        "लट्",
+        "लङ्"
       ],
       "answer": 1,
       "explanation": "लृट् is the simple future."
@@ -1381,12 +1381,12 @@
       "topicTag": "Lakāra",
       "question": "Which lakāra commonly expresses commands?",
       "options": [
+        "लोट्",
         "विधिलिङ्",
         "लङ्",
-        "लोट्",
         "लृट्"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "लोट् is the imperative."
     },
     {
@@ -1397,12 +1397,12 @@
       "topicTag": "Lakāra",
       "question": "Which lakāra commonly expresses 'should / may'?",
       "options": [
-        "लोट्",
-        "विधिलिङ्",
         "लट्",
-        "लङ्"
+        "लङ्",
+        "लोट्",
+        "विधिलिङ्"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "विधिलिङ् is the optative."
     },
     {
@@ -1413,10 +1413,10 @@
       "topicTag": "Lakāra",
       "question": "Which form means 'he reads'?",
       "options": [
+        "पठन्ति",
         "पठसि",
-        "पठामि",
         "पठति",
-        "पठन्ति"
+        "पठामि"
       ],
       "answer": 2,
       "explanation": "पठति is third-person singular present."
@@ -1445,12 +1445,12 @@
       "topicTag": "Lakāra",
       "question": "Which form means 'I read'?",
       "options": [
-        "पठति",
-        "पठसि",
         "पठामि",
-        "पठन्ति"
+        "पठसि",
+        "पठन्ति",
+        "पठति"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "पठामि is first-person singular."
     },
     {
@@ -1461,12 +1461,12 @@
       "topicTag": "Lakāra",
       "question": "Which form means 'they read'?",
       "options": [
+        "पठामः",
         "पठतः",
-        "पठन्ति",
         "पठथ",
-        "पठामः"
+        "पठन्ति"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "पठन्ति is third-person plural."
     },
     {
@@ -1478,11 +1478,11 @@
       "question": "Which form means 'two read' (third person dual)?",
       "options": [
         "पठति",
-        "पठतः",
         "पठन्ति",
+        "पठतः",
         "पठावः"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "पठतः is third-person dual."
     },
     {
@@ -1493,12 +1493,12 @@
       "topicTag": "Lakāra",
       "question": "What is the third-person singular present of भू?",
       "options": [
-        "भवति",
-        "भवसि",
         "भवामि",
-        "भवन्ति"
+        "भवति",
+        "भवन्ति",
+        "भवसि"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "भवति means he/she/it is or becomes."
     },
     {
@@ -1509,12 +1509,12 @@
       "topicTag": "Lakāra",
       "question": "What is the third-person singular present of गम्?",
       "options": [
-        "गमति",
         "गच्छति",
-        "गम्यति",
-        "गन्ति"
+        "गन्ति",
+        "गमति",
+        "गम्यति"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "गच्छति is the common present form."
     },
     {
@@ -1527,10 +1527,10 @@
       "options": [
         "reads",
         "goes",
-        "obtains / receives",
-        "becomes"
+        "becomes",
+        "obtains / receives"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "लभते is third-person singular present ātmanepada of लभ्."
     },
     {
@@ -1541,12 +1541,12 @@
       "topicTag": "Lakāra",
       "question": "What is the third-person singular imperfect of पठ्?",
       "options": [
-        "पठति",
-        "अपठत्",
         "पठिष्यति",
-        "पठेत्"
+        "पठेत्",
+        "अपठत्",
+        "पठति"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "अपठत् is the imperfect past."
     },
     {
@@ -1557,12 +1557,12 @@
       "topicTag": "Lakāra",
       "question": "What is the third-person singular future of पठ्?",
       "options": [
-        "अपठत्",
-        "पठति",
+        "पठतु",
         "पठिष्यति",
-        "पठतु"
+        "अपठत्",
+        "पठति"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "पठिष्यति is the simple future."
     },
     {
@@ -1589,12 +1589,12 @@
       "topicTag": "Lakāra",
       "question": "Which form is third-person singular optative?",
       "options": [
-        "पठतु",
-        "पठेत्",
         "अपठत्",
-        "पठति"
+        "पठति",
+        "पठतु",
+        "पठेत्"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "पठेत् expresses should/may read."
     },
     {
@@ -1605,12 +1605,12 @@
       "topicTag": "Lakāra",
       "question": "What does उपसर्ग mean?",
       "options": [
+        "Verb tense",
         "Case ending",
         "Prefix",
-        "Root",
-        "Verb tense"
+        "Root"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "An upasarga is a prefix."
     },
     {
@@ -1637,12 +1637,12 @@
       "topicTag": "Lakāra",
       "question": "What does निर्गच्छति commonly mean?",
       "options": [
-        "comes",
-        "writes",
         "goes out",
-        "sleeps"
+        "writes",
+        "sleeps",
+        "comes"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "निर्- with गम् gives निर्गच्छति, goes out."
     },
     {
@@ -1653,12 +1653,12 @@
       "topicTag": "Lakāra",
       "question": "Which analysis is correct for पठति?",
       "options": [
+        "Third-person plural future",
         "First-person plural present",
-        "Third-person singular present parasmaipada",
         "Second-person dual past",
-        "Third-person plural future"
+        "Third-person singular present parasmaipada"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "पठति is third-person singular present parasmaipada."
     },
     {
@@ -1685,12 +1685,12 @@
       "topicTag": "Lakāra",
       "question": "Which form is second-person plural present of पठ्?",
       "options": [
-        "पठथ",
-        "पठथः",
         "पठसि",
-        "पठन्ति"
+        "पठथ",
+        "पठन्ति",
+        "पठथः"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "पठथ is second-person plural."
     },
     {
@@ -1701,12 +1701,12 @@
       "topicTag": "Lakāra",
       "question": "Which form is first-person dual present of पठ्?",
       "options": [
-        "पठामि",
         "पठावः",
-        "पठामः",
-        "पठतः"
+        "पठतः",
+        "पठामि",
+        "पठामः"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "पठावः means we two read."
     },
     {
@@ -1718,11 +1718,11 @@
       "question": "What does a finite verb ending commonly indicate?",
       "options": [
         "Only gender",
-        "Person and number, among other grammatical features",
         "Only noun case",
-        "Only root meaning"
+        "Only root meaning",
+        "Person and number, among other grammatical features"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Verb endings mark person and number as well as belonging to a particular conjugation system."
     },
     {
@@ -1733,12 +1733,12 @@
       "topicTag": "Lakāra",
       "question": "Does parasmaipada always translate as English active voice?",
       "options": [
-        "Yes, without exception",
-        "No, English active/middle labels are only an approximation",
         "It is always passive",
-        "It has no meaning"
+        "It has no meaning",
+        "No, English active/middle labels are only an approximation",
+        "Yes, without exception"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Pada is a Sanskrit grammatical category; simple English voice labels do not explain every use."
     },
     {
@@ -1749,10 +1749,10 @@
       "topicTag": "Lakāra",
       "question": "Which is a verbal root?",
       "options": [
-        "पठति",
+        "पठामि",
         "पठ्",
-        "पठन्ति",
-        "पठामि"
+        "पठति",
+        "पठन्ति"
       ],
       "answer": 1,
       "explanation": "पठ् is the root; the others are finite forms."
@@ -1765,12 +1765,12 @@
       "topicTag": "Lakāra",
       "question": "Which is a past form?",
       "options": [
+        "अगच्छत्",
         "गच्छति",
         "गमिष्यति",
-        "अगच्छत्",
         "गच्छतु"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "अगच्छत् is imperfect past."
     },
     {
@@ -1781,12 +1781,12 @@
       "topicTag": "Lakāra",
       "question": "Which is a future form?",
       "options": [
-        "भवति",
-        "भविष्यति",
         "अभवत्",
-        "भवतु"
+        "भवतु",
+        "भवति",
+        "भविष्यति"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "भविष्यति is simple future."
     },
     {
@@ -1797,12 +1797,12 @@
       "topicTag": "Lakāra",
       "question": "Which question should you ask when analysing a finite verb?",
       "options": [
+        "Only word order",
         "Only its English translation",
         "Root, stem, pada, lakāra, person and number",
-        "Only the noun gender",
-        "Only word order"
+        "Only the noun gender"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "A complete beginner analysis identifies these core grammatical features."
     },
     {
@@ -1813,12 +1813,12 @@
       "topicTag": "Lakāra",
       "question": "भवति is which tense/mood form in this lesson?",
       "options": [
-        "Present active (लट्)",
         "Past passive",
+        "Present active (लट्)",
         "Future passive",
         "Imperative"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "भवति is present active, third-person singular."
     },
     {
@@ -1830,9 +1830,9 @@
       "question": "What does न गच्छति mean?",
       "options": [
         "Does not go",
-        "Will go",
         "Went",
-        "Go!"
+        "Go!",
+        "Will go"
       ],
       "answer": 0,
       "explanation": "न negates गच्छति."
@@ -1845,12 +1845,12 @@
       "topicTag": "Lakāra",
       "question": "पठ is addressed to whom?",
       "options": [
-        "One person",
+        "First person",
         "Two people",
         "Many people",
-        "First person"
+        "One person"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "पठ is a singular imperative."
     },
     {
@@ -1861,12 +1861,12 @@
       "topicTag": "Lakāra",
       "question": "भवन्ति is which number?",
       "options": [
-        "Plural",
         "Singular",
         "Dual",
+        "Plural",
         "Infinitive"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "भवन्ति is third-person plural."
     },
     {
@@ -1877,12 +1877,12 @@
       "topicTag": "Lakāra",
       "question": "Which form means “I become / am”?",
       "options": [
-        "भवामि",
-        "भवसि",
         "भवति",
-        "भवतः"
+        "भवामि",
+        "भवतः",
+        "भवसि"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "भवामि is first-person singular."
     }
   ],

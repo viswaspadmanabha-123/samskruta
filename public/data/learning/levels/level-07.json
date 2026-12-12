@@ -1322,12 +1322,12 @@
       "topicTag": "Prose Reading",
       "question": "What is a participle?",
       "options": [
+        "A conjunction",
         "A verbal form that can function like an adjective or noun",
         "A case ending only",
-        "A punctuation mark",
-        "A conjunction"
+        "A punctuation mark"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "A participle has verbal meaning and can function nominally or adjectivally."
     },
     {
@@ -1338,12 +1338,12 @@
       "topicTag": "Prose Reading",
       "question": "In पठन् बालकः लिखति, what does पठन् do?",
       "options": [
-        "It is the finite verb",
         "It describes बालकः",
+        "It is the finite verb",
         "It is an object",
         "It is an indeclinable"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "पठन् is a participle agreeing with and describing बालकः."
     },
     {
@@ -1354,12 +1354,12 @@
       "topicTag": "Prose Reading",
       "question": "Which form is a feminine nominative singular present participle in the lesson?",
       "options": [
-        "पठन्",
         "पठन्तः",
-        "पठन्ती",
-        "पठत्"
+        "पठत्",
+        "पठन्",
+        "पठन्ती"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "पठन्ती is the feminine singular form shown."
     },
     {
@@ -1370,12 +1370,12 @@
       "topicTag": "Prose Reading",
       "question": "पठन्तः छात्राः is:",
       "options": [
-        "students who are reading",
+        "the teacher reads",
         "a book that was read",
-        "having read the students",
-        "the teacher reads"
+        "students who are reading",
+        "having read the students"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "पठन्तः is a masculine nominative plural participle agreeing with छात्राः."
     },
     {
@@ -1402,12 +1402,12 @@
       "topicTag": "Prose Reading",
       "question": "Which word means 'written' in लिखितं पत्रम्?",
       "options": [
-        "पत्रम्",
         "लिखितम्",
         "लिखति",
-        "लेखनी"
+        "लेखनी",
+        "पत्रम्"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "लिखितम् is the participial form describing the letter."
     },
     {
@@ -1418,12 +1418,12 @@
       "topicTag": "Prose Reading",
       "question": "कृतम् is related to which verbal root?",
       "options": [
+        "दृश्",
         "गम्",
-        "कृ",
         "पठ्",
-        "दृश्"
+        "कृ"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "कृतम् is the past participle related to कृ."
     },
     {
@@ -1434,12 +1434,12 @@
       "topicTag": "Prose Reading",
       "question": "पठितं पुस्तकम् means:",
       "options": [
-        "a book that has been read",
         "a book that reads",
         "reading a book",
+        "a book that has been read",
         "a book will read"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "पठितम् describes a book that has been read."
     },
     {
@@ -1450,10 +1450,10 @@
       "topicTag": "Prose Reading",
       "question": "What does an absolutive commonly express?",
       "options": [
-        "A noun's gender",
-        "An action completed before the main action",
         "A person's name",
-        "A compound type"
+        "An action completed before the main action",
+        "A compound type",
+        "A noun's gender"
       ],
       "answer": 1,
       "explanation": "The absolutive often marks a prior action by the same understood subject."
@@ -1466,12 +1466,12 @@
       "topicTag": "Prose Reading",
       "question": "Which form is the absolutive of गम् used in the lesson?",
       "options": [
-        "गच्छति",
-        "गतः",
         "गत्वा",
-        "गमनम्"
+        "गमनम्",
+        "गच्छति",
+        "गतः"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "गत्वा means having gone."
     },
     {
@@ -1483,11 +1483,11 @@
       "question": "पठित्वा is:",
       "options": [
         "A finite present verb",
-        "An absolutive",
         "A feminine noun",
-        "A relative pronoun"
+        "A relative pronoun",
+        "An absolutive"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "पठित्वा is the absolutive of पठ्."
     },
     {
@@ -1498,12 +1498,12 @@
       "topicTag": "Prose Reading",
       "question": "In रामः पुस्तकं पठित्वा लिखति, which action is prior?",
       "options": [
-        "लिखति",
-        "पठित्वा",
         "रामः",
-        "पुस्तकम्"
+        "पुस्तकम्",
+        "पठित्वा",
+        "लिखति"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Reading is expressed as the prior action."
     },
     {
@@ -1514,12 +1514,12 @@
       "topicTag": "Prose Reading",
       "question": "An absolutive commonly shares its understood subject with:",
       "options": [
+        "A relative pronoun",
         "The main clause",
         "The nearest adjective only",
-        "The object only",
-        "A relative pronoun"
+        "The object only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The subject is normally shared with the main verb."
     },
     {
@@ -1546,12 +1546,12 @@
       "topicTag": "Prose Reading",
       "question": "प्रणम्य illustrates which type of form?",
       "options": [
-        "A -य absolutive",
-        "A locative noun",
         "A dual pronoun",
-        "A future verb"
+        "A future verb",
+        "A locative noun",
+        "A -य absolutive"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "प्रणम्य is an absolutive form ending in -य."
     },
     {
@@ -1562,12 +1562,12 @@
       "topicTag": "Prose Reading",
       "question": "What is the key difference between a participle and an absolutive?",
       "options": [
+        "A participle never comes from a root",
         "Both always decline",
         "A participle agrees with a noun; an absolutive is indeclinable",
-        "An absolutive is always a finite verb",
-        "A participle never comes from a root"
+        "An absolutive is always a finite verb"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Participles agree with nouns; absolutives do not decline."
     },
     {
@@ -1595,9 +1595,9 @@
       "question": "या … सा is used with which referent?",
       "options": [
         "Feminine singular",
-        "Masculine plural only",
         "Neuter singular only",
-        "No gender"
+        "No gender",
+        "Masculine plural only"
       ],
       "answer": 0,
       "explanation": "या and सा are feminine singular forms in the common pair."
@@ -1610,12 +1610,12 @@
       "topicTag": "Prose Reading",
       "question": "यत् … तत् commonly means:",
       "options": [
-        "what/which … that",
+        "when … then",
         "who … he",
         "where … there",
-        "when … then"
+        "what/which … that"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Yat-tat is a neuter relative-correlative pair."
     },
     {
@@ -1627,11 +1627,11 @@
       "question": "In यः परिश्रमं करोति सः सफलः भवति, सः refers to:",
       "options": [
         "परिश्रमम्",
-        "यः छात्रः / the person who works hard",
         "भवति",
+        "यः छात्रः / the person who works hard",
         "सफलः only"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The correlative सः points back to the person introduced by यः."
     },
     {
@@ -1642,12 +1642,12 @@
       "topicTag": "Prose Reading",
       "question": "The relative pronoun takes its case according to:",
       "options": [
-        "Its role in its own clause",
-        "The last word in the paragraph",
         "The English translation only",
-        "The main verb's tense"
+        "Its role in its own clause",
+        "The main verb's tense",
+        "The last word in the paragraph"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Its case is determined by its syntactic role in the relative clause."
     },
     {
@@ -1658,12 +1658,12 @@
       "topicTag": "Prose Reading",
       "question": "In यः बालकः परिश्रमं करोति सः सफलः भवति, what is the relative clause?",
       "options": [
-        "सः सफलः भवति",
         "यः बालकः परिश्रमं करोति",
-        "परिश्रमं only",
-        "सफलः only"
+        "सफलः only",
+        "सः सफलः भवति",
+        "परिश्रमं only"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The clause introduced by यः is the relative clause."
     },
     {
@@ -1674,12 +1674,12 @@
       "topicTag": "Prose Reading",
       "question": "What should be checked before combining two clauses with an absolutive?",
       "options": [
-        "That the understood subject is shared",
         "That both verbs are future",
         "That both nouns are neuter",
-        "That no object occurs"
+        "That no object occurs",
+        "That the understood subject is shared"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The absolutive normally shares its subject with the main clause."
     },
     {
@@ -1690,12 +1690,12 @@
       "topicTag": "Prose Reading",
       "question": "How does an absolutive transformation change the sentence?",
       "options": [
-        "It expresses one action as prior to the main action",
-        "It changes the subject's gender",
         "It always makes a question",
-        "It removes all case endings"
+        "It removes all case endings",
+        "It expresses one action as prior to the main action",
+        "It changes the subject's gender"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The prior action is expressed by an indeclinable form."
     },
     {
@@ -1706,10 +1706,10 @@
       "topicTag": "Prose Reading",
       "question": "Which is a useful first step when reading a long paragraph?",
       "options": [
-        "Translate every word immediately",
+        "Look only for compounds",
         "Read the whole passage once for general sense",
-        "Ignore sentence boundaries",
-        "Look only for compounds"
+        "Translate every word immediately",
+        "Ignore sentence boundaries"
       ],
       "answer": 1,
       "explanation": "A first uninterrupted reading gives the overall context."
@@ -1738,12 +1738,12 @@
       "topicTag": "Prose Reading",
       "question": "In the student passage, सः repeatedly refers to:",
       "options": [
-        "the teacher",
-        "the student",
         "the village",
-        "the school"
+        "the school",
+        "the teacher",
+        "the student"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "सः refers back to the student introduced at the start."
     },
     {
@@ -1754,12 +1754,12 @@
       "topicTag": "Prose Reading",
       "question": "In मित्रेण सह, मित्रेण is:",
       "options": [
-        "Instrumental singular",
+        "Locative singular",
         "Accusative plural",
-        "Nominative dual",
-        "Locative singular"
+        "Instrumental singular",
+        "Nominative dual"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "सह commonly takes the instrumental."
     },
     {
@@ -1770,12 +1770,12 @@
       "topicTag": "Prose Reading",
       "question": "In स्नानं कृत्वा, कृत्वा expresses:",
       "options": [
-        "Having bathed/done",
         "Will bathe",
+        "Having bathed/done",
         "While bathing as an adjective",
         "The bath's location"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "कृत्वा is an absolutive from कृ."
     },
     {
@@ -1786,12 +1786,12 @@
       "topicTag": "Prose Reading",
       "question": "In मार्गे गच्छन्, गच्छन् describes:",
       "options": [
-        "मार्गे",
         "सः / the student",
         "मित्रम्",
-        "समयेन"
+        "समयेन",
+        "मार्गे"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "गच्छन् is a participle describing the student."
     },
     {
@@ -1802,12 +1802,12 @@
       "topicTag": "Prose Reading",
       "question": "Which is a finite verb in the passage?",
       "options": [
+        "प्रणम्य",
         "कृत्वा",
         "गच्छन्",
-        "पश्यति",
-        "प्रणम्य"
+        "पश्यति"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "पश्यति is finite; the other listed forms are participles or absolutives."
     },
     {
@@ -1818,12 +1818,12 @@
       "topicTag": "Prose Reading",
       "question": "What does समयेन commonly mean in the example?",
       "options": [
-        "on time / at the proper time",
         "from the road",
         "with a friend",
+        "on time / at the proper time",
         "having bathed"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "समयेन means at the proper time/in time in this context."
     },
     {
@@ -1834,12 +1834,12 @@
       "topicTag": "Prose Reading",
       "question": "What does विद्यालये indicate?",
       "options": [
-        "Location",
-        "Instrument",
         "Recipient",
-        "Agent"
+        "Location",
+        "Agent",
+        "Instrument"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "विद्यालये is locative, at school."
     },
     {
@@ -1851,9 +1851,9 @@
       "question": "In the final passage, उत्थाय is:",
       "options": [
         "An absolutive",
+        "A compound",
         "A nominative noun",
-        "A future verb",
-        "A compound"
+        "A future verb"
       ],
       "answer": 0,
       "explanation": "उत्थाय is an absolutive meaning having risen."
@@ -1866,12 +1866,12 @@
       "topicTag": "Prose Reading",
       "question": "In गुरवे प्रणमन्ति, गुरवे is:",
       "options": [
-        "Dative singular",
         "Accusative singular",
         "Locative plural",
-        "Instrumental dual"
+        "Instrumental dual",
+        "Dative singular"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "गुरवे is dative singular, to the teacher."
     },
     {
@@ -1882,12 +1882,12 @@
       "topicTag": "Prose Reading",
       "question": "In यः छात्रः … सः शीघ्रं विषयम् अवगच्छत्, यः and सः form:",
       "options": [
-        "A relative-correlative pair",
-        "A compound",
         "A dual noun",
-        "A visarga sandhi"
+        "A visarga sandhi",
+        "A relative-correlative pair",
+        "A compound"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The pair links the relative clause to the main clause."
     },
     {
@@ -1898,12 +1898,12 @@
       "topicTag": "Prose Reading",
       "question": "Which sequence is best for analysing a participle?",
       "options": [
+        "Ignore its gender",
         "Find its noun, check agreement, interpret its verbal meaning",
         "Translate only the suffix",
-        "Treat it as a finite verb every time",
-        "Ignore its gender"
+        "Treat it as a finite verb every time"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "A participle's agreement and noun connection help identify its role."
     },
     {
@@ -1914,12 +1914,12 @@
       "topicTag": "Prose Reading",
       "question": "What is the best way to translate a paragraph with absolutives?",
       "options": [
-        "Keep every Sanskrit word in the original order",
         "Translate the absolutive action before or in relation to the main verb",
+        "Keep every Sanskrit word in the original order",
         "Ignore the absolutive",
         "Translate only finite verbs"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Absolutives commonly express an earlier action."
     },
     {
@@ -1930,12 +1930,12 @@
       "topicTag": "Prose Reading",
       "question": "What is the goal of anvaya before translation?",
       "options": [
-        "To identify the grammatical connections and clear prose order",
-        "To add extra words",
         "To change the meaning",
-        "To replace Sanskrit with English word order"
+        "To replace Sanskrit with English word order",
+        "To add extra words",
+        "To identify the grammatical connections and clear prose order"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Anvaya makes syntactic relations explicit."
     },
     {
@@ -1946,12 +1946,12 @@
       "topicTag": "Prose Reading",
       "question": "What should you do if a pronoun's referent is unclear?",
       "options": [
-        "Use the surrounding sentences and grammatical agreement",
+        "Choose a meaning without checking",
         "Assume it refers to the nearest verb",
-        "Ignore the pronoun",
-        "Choose a meaning without checking"
+        "Use the surrounding sentences and grammatical agreement",
+        "Ignore the pronoun"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Context and agreement resolve reference."
     },
     {
@@ -1962,12 +1962,12 @@
       "topicTag": "Prose Reading",
       "question": "In the mini paragraph, सः refers to whom?",
       "options": [
-        "छात्रः",
         "गुरुः",
+        "छात्रः",
         "पुस्तकम्",
         "गुरुकुलम्"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "सः refers back to छात्रः."
     },
     {
@@ -1979,9 +1979,9 @@
       "question": "तस्मै means what in the paragraph?",
       "options": [
         "To the student",
-        "From the teacher",
         "In the book",
-        "With the friend"
+        "With the friend",
+        "From the teacher"
       ],
       "answer": 0,
       "explanation": "तस्मै is dative singular, referring to the student."
@@ -1994,12 +1994,12 @@
       "topicTag": "Prose Reading",
       "question": "What does उपविश्य express?",
       "options": [
-        "Having sat down",
+        "Sits",
         "While sitting tomorrow",
         "Will sit",
-        "Sits"
+        "Having sat down"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "उपविश्य is an absolutive, a prior action."
     },
     {
@@ -2010,12 +2010,12 @@
       "topicTag": "Prose Reading",
       "question": "Which word signals “then/afterwards”?",
       "options": [
-        "ततः",
         "कः",
         "न",
+        "ततः",
         "अपि"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "ततः marks sequence."
     },
     {
@@ -2026,12 +2026,12 @@
       "topicTag": "Prose Reading",
       "question": "Why track pronoun antecedents?",
       "options": [
-        "To know which participant is meant",
-        "To identify meter",
         "To find vowel length",
-        "To count syllables"
+        "To know which participant is meant",
+        "To count syllables",
+        "To identify meter"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Reference tracking maintains coherence across sentences."
     }
   ],

@@ -1212,10 +1212,10 @@
       "topicTag": "Vibhakti",
       "question": "What does subanta refer to?",
       "options": [
-        "A finite verb form",
-        "A nominal form with case/number ending",
         "A compound only",
-        "A sandhi rule"
+        "A nominal form with case/number ending",
+        "A sandhi rule",
+        "A finite verb form"
       ],
       "answer": 1,
       "explanation": "Subanta is a noun/pronoun/adjective form carrying nominal inflection."
@@ -1229,9 +1229,9 @@
       "question": "What is a prātipadika?",
       "options": [
         "A nominal stem",
+        "A punctuation mark",
         "A verb tense",
-        "A sentence",
-        "A punctuation mark"
+        "A sentence"
       ],
       "answer": 0,
       "explanation": "Prātipadika is the nominal stem/base."
@@ -1260,12 +1260,12 @@
       "topicTag": "Vibhakti",
       "question": "Which case commonly marks the subject?",
       "options": [
-        "Accusative",
-        "Nominative",
         "Instrumental",
-        "Locative"
+        "Locative",
+        "Nominative",
+        "Accusative"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Prathamā (nominative) commonly marks the subject."
     },
     {
@@ -1276,12 +1276,12 @@
       "topicTag": "Vibhakti",
       "question": "Which case commonly marks a direct object?",
       "options": [
-        "Dative",
-        "Genitive",
+        "Ablative",
         "Accusative",
-        "Ablative"
+        "Dative",
+        "Genitive"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Dvitīyā (accusative) commonly marks a direct object."
     },
     {
@@ -1308,12 +1308,12 @@
       "topicTag": "Vibhakti",
       "question": "Which case often marks a recipient, 'to/for'?",
       "options": [
-        "Ablative",
-        "Dative",
         "Nominative",
-        "Locative"
+        "Locative",
+        "Ablative",
+        "Dative"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Caturthī is the dative case."
     },
     {
@@ -1324,10 +1324,10 @@
       "topicTag": "Vibhakti",
       "question": "Which case often means 'from'?",
       "options": [
+        "Vocative",
         "Genitive",
-        "Accusative",
         "Ablative",
-        "Vocative"
+        "Accusative"
       ],
       "answer": 2,
       "explanation": "Pañcamī often marks source or separation."
@@ -1340,12 +1340,12 @@
       "topicTag": "Vibhakti",
       "question": "Which case often means 'of'?",
       "options": [
-        "Genitive",
         "Instrumental",
+        "Genitive",
         "Nominative",
         "Dative"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Ṣaṣṭhī commonly expresses relation or possession."
     },
     {
@@ -1357,9 +1357,9 @@
       "question": "Which case often expresses location, 'in/on/at'?",
       "options": [
         "Locative",
-        "Ablative",
         "Accusative",
-        "Vocative"
+        "Vocative",
+        "Ablative"
       ],
       "answer": 0,
       "explanation": "Saptamī is the locative case."
@@ -1372,12 +1372,12 @@
       "topicTag": "Vibhakti",
       "question": "Which case is used for direct address?",
       "options": [
+        "Dative",
         "Genitive",
-        "Vocative",
         "Instrumental",
-        "Dative"
+        "Vocative"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Sambodhana is the vocative."
     },
     {
@@ -1404,10 +1404,10 @@
       "topicTag": "Vibhakti",
       "question": "Which form is masculine a-stem nominative singular?",
       "options": [
-        "रामम्",
-        "रामः",
         "रामेण",
-        "रामस्य"
+        "रामः",
+        "रामस्य",
+        "रामम्"
       ],
       "answer": 1,
       "explanation": "रामः is nominative singular."
@@ -1420,12 +1420,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is the masculine a-stem accusative singular?",
       "options": [
-        "रामः",
-        "रामस्य",
         "रामम्",
-        "रामे"
+        "रामे",
+        "रामः",
+        "रामस्य"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "रामम् is accusative singular."
     },
     {
@@ -1436,12 +1436,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is the masculine a-stem instrumental singular?",
       "options": [
-        "रामेण",
         "रामाय",
         "रामात्",
-        "रामस्य"
+        "रामस्य",
+        "रामेण"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "रामेण means by/with Rāma."
     },
     {
@@ -1452,12 +1452,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is the masculine a-stem dative singular?",
       "options": [
-        "रामात्",
-        "रामाय",
         "रामस्य",
-        "रामे"
+        "रामे",
+        "रामाय",
+        "रामात्"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "रामाय is dative singular."
     },
     {
@@ -1468,12 +1468,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is the masculine a-stem ablative singular?",
       "options": [
-        "रामस्य",
-        "रामे",
+        "रामम्",
         "रामात्",
-        "रामम्"
+        "रामस्य",
+        "रामे"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "रामात् is ablative singular."
     },
     {
@@ -1500,12 +1500,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is the masculine a-stem locative singular?",
       "options": [
-        "रामम्",
-        "रामे",
         "रामात्",
-        "रामस्य"
+        "रामस्य",
+        "रामम्",
+        "रामे"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "रामे is locative singular."
     },
     {
@@ -1516,12 +1516,12 @@
       "topicTag": "Vibhakti",
       "question": "Which form is the vocative singular of राम?",
       "options": [
-        "हे राम",
+        "रामेण",
         "रामः",
-        "रामम्",
-        "रामेण"
+        "हे राम",
+        "रामम्"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "हे राम is the direct-address form."
     },
     {
@@ -1548,12 +1548,12 @@
       "topicTag": "Vibhakti",
       "question": "In neuter a-stems, nominative and accusative forms are generally…",
       "options": [
-        "Always different",
         "Identical",
         "Only identical in dual",
-        "Not declined"
+        "Not declined",
+        "Always different"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "For फल, the nominative and accusative forms are the same in all three numbers."
     },
     {
@@ -1564,12 +1564,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is feminine ā-stem nominative singular?",
       "options": [
+        "लतायाः",
         "लताम्",
         "लतया",
-        "लता",
-        "लतायाः"
+        "लता"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "लता is nominative singular."
     },
     {
@@ -1581,11 +1581,11 @@
       "question": "Which is feminine ā-stem instrumental singular?",
       "options": [
         "लतायै",
-        "लतया",
         "लतायाम्",
+        "लतया",
         "लतायाः"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "लतया means by/with the creeper."
     },
     {
@@ -1596,12 +1596,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is feminine ā-stem dative singular?",
       "options": [
-        "लतायै",
-        "लतया",
         "लतायाः",
-        "लतायाम्"
+        "लतायै",
+        "लतायाम्",
+        "लतया"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "लतायै is dative singular."
     },
     {
@@ -1612,12 +1612,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is feminine ī-stem nominative dual?",
       "options": [
-        "नदीः",
         "नद्यौ",
-        "नद्यः",
-        "नदीम्"
+        "नदीम्",
+        "नदीः",
+        "नद्यः"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "नद्यौ is the dual nominative."
     },
     {
@@ -1628,12 +1628,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is feminine ī-stem genitive plural?",
       "options": [
-        "नदीनाम्",
         "नदीषु",
         "नदीभिः",
-        "नद्यै"
+        "नद्यै",
+        "नदीनाम्"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "नदीनाम् means of the rivers."
     },
     {
@@ -1644,12 +1644,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is masculine i-stem nominative plural?",
       "options": [
-        "हरयः",
-        "हरीन्",
         "हरिभिः",
-        "हरिणा"
+        "हरिणा",
+        "हरयः",
+        "हरीन्"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "हरयः is nominative plural."
     },
     {
@@ -1660,10 +1660,10 @@
       "topicTag": "Vibhakti",
       "question": "Which is masculine u-stem instrumental singular?",
       "options": [
-        "गुरवे",
+        "गुरौ",
         "गुरुणा",
-        "गुरोः",
-        "गुरौ"
+        "गुरवे",
+        "गुरोः"
       ],
       "answer": 1,
       "explanation": "गुरुणा is instrumental singular."
@@ -1676,12 +1676,12 @@
       "topicTag": "Vibhakti",
       "question": "Which pronoun means 'I'?",
       "options": [
-        "त्वम्",
         "अहम्",
+        "त्वम्",
         "सः",
         "तत्"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "अहम् means I."
     },
     {
@@ -1692,12 +1692,12 @@
       "topicTag": "Vibhakti",
       "question": "Which pronoun means 'you' singular?",
       "options": [
-        "अहम्",
-        "त्वम्",
         "वयम्",
-        "सा"
+        "सा",
+        "अहम्",
+        "त्वम्"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "त्वम् means you."
     },
     {
@@ -1708,12 +1708,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is a common short genitive form meaning 'my'?",
       "options": [
-        "मे",
+        "ते",
         "नः",
-        "वः",
-        "ते"
+        "मे",
+        "वः"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "मे can function as a short enclitic form meaning my/to me depending on context; here it is the genitive short form."
     },
     {
@@ -1725,11 +1725,11 @@
       "question": "Which is third-person neuter singular nominative of tad?",
       "options": [
         "सः",
-        "सा",
         "तत्",
+        "सा",
         "ते"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "तत् is the neuter singular form."
     },
     {
@@ -1740,12 +1740,12 @@
       "topicTag": "Vibhakti",
       "question": "An adjective agrees with its noun in…",
       "options": [
-        "Only gender",
-        "Gender and number only",
         "Gender, number and case",
-        "Only case"
+        "Gender and number only",
+        "Only case",
+        "Only gender"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Adjectives agree in gender, number and case."
     },
     {
@@ -1756,12 +1756,12 @@
       "topicTag": "Vibhakti",
       "question": "Which adjective form agrees with masculine singular nominative बालकः?",
       "options": [
+        "सुन्दराणि",
         "सुन्दरी",
-        "सुन्दरः",
         "सुन्दरम्",
-        "सुन्दराणि"
+        "सुन्दरः"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "सुन्दरः बालकः: masculine singular nominative."
     },
     {
@@ -1788,12 +1788,12 @@
       "topicTag": "Vibhakti",
       "question": "Which adjective form agrees with neuter singular nominative फलम्?",
       "options": [
-        "सुन्दरः",
         "सुन्दरी",
         "सुन्दरं",
-        "सुन्दराः"
+        "सुन्दराः",
+        "सुन्दरः"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "सुन्दरं agrees with फलम्."
     },
     {
@@ -1804,12 +1804,12 @@
       "topicTag": "Vibhakti",
       "question": "In बालकः गुरवे पुस्तकम् ददाति, गुरवे is…",
       "options": [
-        "Nominative",
-        "Accusative",
         "Dative",
-        "Locative"
+        "Locative",
+        "Nominative",
+        "Accusative"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "गुरवे is dative singular: to the teacher."
     },
     {
@@ -1820,12 +1820,12 @@
       "topicTag": "Vibhakti",
       "question": "In रामः लेखन्या लिखति, लेखन्या is…",
       "options": [
-        "Instrumental",
         "Genitive",
         "Ablative",
-        "Vocative"
+        "Vocative",
+        "Instrumental"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "लेखन्या is instrumental: with/by means of a pen."
     },
     {
@@ -1836,12 +1836,12 @@
       "topicTag": "Vibhakti",
       "question": "In रामस्य पुस्तकम्, रामस्य expresses…",
       "options": [
-        "Location",
-        "Possession/relation",
         "Direct address",
-        "Instrument"
+        "Instrument",
+        "Possession/relation",
+        "Location"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "षष्ठी/genitive expresses relation or possession."
     },
     {
@@ -1852,12 +1852,12 @@
       "topicTag": "Vibhakti",
       "question": "रामेण in सीता रामेण सह गच्छति is which case?",
       "options": [
+        "Locative",
         "Instrumental",
         "Accusative",
-        "Dative",
-        "Locative"
+        "Dative"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "रामेण is instrumental singular; सह takes the instrumental."
     },
     {
@@ -1884,12 +1884,12 @@
       "topicTag": "Vibhakti",
       "question": "Which is the feminine pronoun “she”?",
       "options": [
-        "सा",
-        "सः",
         "तत्",
-        "अहम्"
+        "अहम्",
+        "सः",
+        "सा"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "सा is feminine nominative singular."
     },
     {
@@ -1900,12 +1900,12 @@
       "topicTag": "Vibhakti",
       "question": "Which form means “I read”?",
       "options": [
-        "पठामि",
+        "पठन्ति",
         "पठसि",
-        "पठति",
-        "पठन्ति"
+        "पठामि",
+        "पठति"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "पठामि is first-person singular."
     },
     {
@@ -1916,12 +1916,12 @@
       "topicTag": "Vibhakti",
       "question": "Why inspect noun endings?",
       "options": [
-        "They show grammatical relationships",
         "They always show tense",
+        "They show grammatical relationships",
         "They replace verbs",
         "They show punctuation only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Case endings help identify grammatical relationships."
     }
   ],

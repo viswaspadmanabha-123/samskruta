@@ -1500,12 +1500,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which part of a sentence tells what is happening?",
       "options": [
-        "Subject",
-        "Verb",
         "Adjective",
-        "Pronoun"
+        "Pronoun",
+        "Subject",
+        "Verb"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The verb expresses the action or state."
     },
     {
@@ -1516,12 +1516,12 @@
       "topicTag": "Simple Sentences",
       "question": "In रामः पठति।, which word is the subject?",
       "options": [
-        "रामः",
+        "Neither",
         "पठति",
-        "Both",
-        "Neither"
+        "रामः",
+        "Both"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "रामः names the person doing the action."
     },
     {
@@ -1548,12 +1548,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which is a common beginner word order for Sanskrit?",
       "options": [
-        "Verb–subject–object",
-        "Object–verb–subject",
         "Subject–object–verb",
-        "Adjective–verb–subject"
+        "Object–verb–subject",
+        "Adjective–verb–subject",
+        "Verb–subject–object"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Subject–object–verb is a useful starting pattern."
     },
     {
@@ -1564,12 +1564,12 @@
       "topicTag": "Simple Sentences",
       "question": "Is Sanskrit word order completely fixed?",
       "options": [
+        "Only poetry varies",
         "Yes, always SOV",
-        "No, it can vary",
         "Only questions vary",
-        "Only poetry varies"
+        "No, it can vary"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Case endings and context allow word order variation."
     },
     {
@@ -1581,11 +1581,11 @@
       "question": "Which is a masculine noun in the examples?",
       "options": [
         "फलम्",
-        "बालकः",
         "बालिका",
+        "बालकः",
         "पुस्तकम्"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "बालकः (boy) is masculine."
     },
     {
@@ -1596,12 +1596,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which is a feminine noun in the examples?",
       "options": [
-        "बालिका",
-        "फलम्",
         "जलम्",
-        "पुस्तकम्"
+        "बालिका",
+        "पुस्तकम्",
+        "फलम्"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "बालिका (girl) is feminine."
     },
     {
@@ -1612,12 +1612,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which is a neuter noun in the examples?",
       "options": [
-        "रामः",
-        "सीता",
         "फलम्",
-        "बालकः"
+        "बालकः",
+        "रामः",
+        "सीता"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "फलम् (fruit) is neuter."
     },
     {
@@ -1629,11 +1629,11 @@
       "question": "How many grammatical genders does Sanskrit have?",
       "options": [
         "Two",
-        "Three",
         "Four",
-        "One"
+        "One",
+        "Three"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Sanskrit has masculine, feminine and neuter genders."
     },
     {
@@ -1644,12 +1644,12 @@
       "topicTag": "Simple Sentences",
       "question": "Does grammatical gender always match biological sex?",
       "options": [
-        "Yes",
-        "No",
         "Only for objects",
-        "Only in plural"
+        "Only in plural",
+        "No",
+        "Yes"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Gender is a grammatical category; inanimate nouns also have gender."
     },
     {
@@ -1660,10 +1660,10 @@
       "topicTag": "Simple Sentences",
       "question": "How many grammatical numbers does Sanskrit have?",
       "options": [
-        "Two",
+        "Five",
         "Three",
-        "Four",
-        "Five"
+        "Two",
+        "Four"
       ],
       "answer": 1,
       "explanation": "Sanskrit has singular, dual and plural."
@@ -1676,12 +1676,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which number is used for exactly two?",
       "options": [
-        "Singular",
         "Dual",
+        "Singular",
         "Plural",
         "Collective"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The dual is a distinct grammatical number."
     },
     {
@@ -1692,12 +1692,12 @@
       "topicTag": "Simple Sentences",
       "question": "What is the dual subject form in the example रामः / रामौ / रामाः?",
       "options": [
-        "रामः",
-        "रामौ",
         "रामाः",
-        "रामम्"
+        "रामम्",
+        "रामः",
+        "रामौ"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "रामौ is the dual form in this example pattern."
     },
     {
@@ -1708,10 +1708,10 @@
       "topicTag": "Simple Sentences",
       "question": "Which pronoun means 'I'?",
       "options": [
+        "सः",
         "त्वम्",
-        "वयम्",
         "अहम्",
-        "सः"
+        "वयम्"
       ],
       "answer": 2,
       "explanation": "अहम् means I."
@@ -1741,9 +1741,9 @@
       "question": "Which pronoun means 'we'?",
       "options": [
         "वयम्",
-        "यूयम्",
         "युवाम्",
-        "त्वम्"
+        "त्वम्",
+        "यूयम्"
       ],
       "answer": 0,
       "explanation": "वयम् means we (plural)."
@@ -1756,12 +1756,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which is the feminine pronoun 'she' in the basic subject forms?",
       "options": [
+        "अहम्",
         "सः",
-        "सा",
         "तत्",
-        "अहम्"
+        "सा"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "सा means she / that woman."
     },
     {
@@ -1788,12 +1788,12 @@
       "topicTag": "Simple Sentences",
       "question": "In Sanskrit grammar, second person refers to whom?",
       "options": [
-        "The listener",
-        "The speaker",
         "The person spoken about",
-        "A thing"
+        "The listener",
+        "A thing",
+        "The speaker"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Second person is the person addressed: you."
     },
     {
@@ -1804,12 +1804,12 @@
       "topicTag": "Simple Sentences",
       "question": "In Sanskrit grammar, third person refers to whom?",
       "options": [
-        "The speaker",
-        "The listener",
         "The person or thing spoken about",
-        "Only a man"
+        "Only a man",
+        "The speaker",
+        "The listener"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Third person includes he, she, it and they."
     },
     {
@@ -1821,11 +1821,11 @@
       "question": "What is the root used for the beginner verb pattern 'read / study'?",
       "options": [
         "गम्",
-        "पठ्",
         "लिख्",
-        "खाद्"
+        "खाद्",
+        "पठ्"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "पठ् is the root associated with reading / studying."
     },
     {
@@ -1836,10 +1836,10 @@
       "topicTag": "Simple Sentences",
       "question": "Which form means 'I read / study'?",
       "options": [
-        "पठति",
         "पठसि",
+        "पठन्ति",
         "पठामि",
-        "पठन्ति"
+        "पठति"
       ],
       "answer": 2,
       "explanation": "पठामि is first-person singular."
@@ -1852,12 +1852,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which form means 'you read / study' (one person)?",
       "options": [
+        "पठथ",
         "पठसि",
         "पठामि",
-        "पठति",
-        "पठथ"
+        "पठति"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "पठसि is second-person singular."
     },
     {
@@ -1868,12 +1868,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which form means 'they read / study'?",
       "options": [
+        "पठन्ति",
         "पठति",
         "पठतः",
-        "पठन्ति",
         "पठामः"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "पठन्ति is third-person plural."
     },
     {
@@ -1884,12 +1884,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which is third-person dual of पठ्?",
       "options": [
-        "पठति",
-        "पठतः",
         "पठन्ति",
-        "पठथः"
+        "पठथः",
+        "पठति",
+        "पठतः"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "पठतः is third-person dual."
     },
     {
@@ -1900,10 +1900,10 @@
       "topicTag": "Simple Sentences",
       "question": "Which is first-person plural of पठ्?",
       "options": [
+        "पठथ",
         "पठावः",
-        "पठामि",
         "पठामः",
-        "पठथ"
+        "पठामि"
       ],
       "answer": 2,
       "explanation": "पठामः means we (more than two) read / study."
@@ -1932,12 +1932,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which word means 'not'?",
       "options": [
-        "किम्",
         "न",
         "च",
-        "अहम्"
+        "अहम्",
+        "किम्"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "न is a common negation particle."
     },
     {
@@ -1948,12 +1948,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which word can introduce a simple question?",
       "options": [
+        "पठति",
         "न",
         "फलम्",
-        "किम्",
-        "पठति"
+        "किम्"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "किम् can introduce a question."
     },
     {
@@ -1965,11 +1965,11 @@
       "question": "What does किं त्वं पठसि? mean?",
       "options": [
         "I read a book.",
-        "Do you read / study?",
         "Rāma reads.",
+        "Do you read / study?",
         "You do not read."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "किं introduces the yes/no question; त्वं पठसि means you read / study."
     },
     {
@@ -1980,12 +1980,12 @@
       "topicTag": "Simple Sentences",
       "question": "In बालिका लिखति, which word is the subject?",
       "options": [
-        "बालिका",
-        "लिखति",
         "Both are verbs",
-        "Neither"
+        "बालिका",
+        "Neither",
+        "लिखति"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "बालिका is the nominative subject."
     },
     {
@@ -1997,9 +1997,9 @@
       "question": "बालकौ क्रीडतः uses which number?",
       "options": [
         "Dual",
+        "No number",
         "Singular",
-        "Plural",
-        "No number"
+        "Plural"
       ],
       "answer": 0,
       "explanation": "बालकौ and क्रीडतः are dual."
@@ -2012,12 +2012,12 @@
       "topicTag": "Simple Sentences",
       "question": "What does कः पठति? ask?",
       "options": [
-        "Who reads?",
         "What is read?",
         "Where is the book?",
-        "Who writes?"
+        "Who writes?",
+        "Who reads?"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "कः is the masculine nominative interrogative “who?”."
     },
     {
@@ -2028,12 +2028,12 @@
       "topicTag": "Simple Sentences",
       "question": "Which verb agrees with बालकाः?",
       "options": [
-        "धावन्ति",
-        "धावति",
         "धावतः",
-        "धावसि"
+        "धावसि",
+        "धावन्ति",
+        "धावति"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "धावन्ति is third-person plural."
     },
     {
@@ -2044,12 +2044,12 @@
       "topicTag": "Simple Sentences",
       "question": "What does न do before a verb?",
       "options": [
+        "Forms a question",
         "Negates it",
         "Makes it plural",
-        "Marks location",
-        "Forms a question"
+        "Marks location"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "न is the common negative particle."
     }
   ],
