@@ -63,6 +63,7 @@ export default function WordBank({
   const [searchQuery, setSearchQuery] = useState('');
   const [page, setPage] = useState(1);
   const [selectedWord, setSelectedWord] = useState<WordBankEntry | null>(null);
+  const [isMobileExplorerOpen, setIsMobileExplorerOpen] = useState(false);
   const [packAddedBanner, setPackAddedBanner] = useState<string | null>(null);
 
   const loadBank = () => {
@@ -127,6 +128,7 @@ export default function WordBank({
     setSearchQuery('');
     setPage(1);
     setPackAddedBanner(null);
+    setIsMobileExplorerOpen(false);
     const targetPack = bundle?.packs.find((p) => p.id === nextId);
     if (targetPack?.words[0]) setSelectedWord(targetPack.words[0]);
     if (scrollToTop && typeof window !== 'undefined') {
@@ -162,6 +164,46 @@ export default function WordBank({
     () => matchingWords.filter((w) => !flashcardWordsSet.has(w.word.trim())).length,
     [matchingWords, flashcardWordsSet],
   );
+
+  const selectedWordIndex = useMemo(() => {
+    if (!selectedWord) return -1;
+    return matchingWords.findIndex((w) => w.id === selectedWord.id);
+  }, [matchingWords, selectedWord]);
+
+  const prevWordEntry =
+    selectedWordIndex > 0 ? matchingWords[selectedWordIndex - 1] : null;
+  const nextWordEntry =
+    selectedWordIndex >= 0 && selectedWordIndex < matchingWords.length - 1
+      ? matchingWords[selectedWordIndex + 1]
+      : null;
+
+  const handleInspectWord = (entry: WordBankEntry) => {
+    setSelectedWord(entry);
+    setIsMobileExplorerOpen(true);
+  };
+
+  // Close mobile/tablet Word Explorer on Escape and lock body scroll only on < lg viewports
+  useEffect(() => {
+    if (!isMobileExplorerOpen || typeof window === 'undefined') return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setIsMobileExplorerOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+
+    const isMobileOrTablet = window.matchMedia('(max-width: 1023px)').matches;
+    const prevOverflow = document.body.style.overflow;
+    if (isMobileOrTablet) {
+      document.body.style.overflow = 'hidden';
+    }
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      if (isMobileOrTablet) {
+        document.body.style.overflow = prevOverflow;
+      }
+    };
+  }, [isMobileExplorerOpen]);
 
   const handleAddPack = () => {
     const added = onAddWordBankPack(matchingWords);
@@ -394,6 +436,10 @@ export default function WordBank({
             </div>
           )}
 
+          <p className="lg:hidden px-1 text-xs text-[#78716C] dark:text-[#A4A097]">
+            Tap any word card to open Śabda-Vimarśa · Word Explorer.
+          </p>
+
           {pagedWords.length === 0 ? (
             <div className="bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-8 text-center text-sm text-[#78716C] dark:text-[#A4A097]">
               No matching words found for &ldquo;{searchQuery}&rdquo;.
@@ -406,13 +452,13 @@ export default function WordBank({
                 return (
                   <div
                     key={entry.id}
-                    onClick={() => setSelectedWord(entry)}
+                    onClick={() => handleInspectWord(entry)}
                     role="button"
                     tabIndex={0}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
-                        setSelectedWord(entry);
+                        handleInspectWord(entry);
                       }
                     }}
                     className={`text-left rounded-2xl border p-4 transition-colors cursor-pointer space-y-2.5 ${
@@ -437,7 +483,7 @@ export default function WordBank({
                             e.stopPropagation();
                             speakWord(entry.word);
                           }}
-                          className="p-1.5 rounded-lg text-[#78716C] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9] hover:bg-[#F1EEE6] dark:hover:bg-[#22252C]"
+                          className="min-w-[38px] min-h-[38px] sm:min-w-0 sm:min-h-0 p-1.5 inline-flex items-center justify-center rounded-lg text-[#78716C] dark:text-[#A4A097] hover:text-[#1C1917] dark:hover:text-[#F2EFE9] hover:bg-[#F1EEE6] dark:hover:bg-[#22252C]"
                           title="Pronounce Sanskrit word"
                           aria-label={`Pronounce ${entry.word}`}
                         >
@@ -450,7 +496,7 @@ export default function WordBank({
                             onAddWordBankCard(entry);
                           }}
                           disabled={isSaved}
-                          className={`p-1.5 rounded-lg transition-colors ${
+                          className={`min-w-[38px] min-h-[38px] sm:min-w-0 sm:min-h-0 p-1.5 inline-flex items-center justify-center rounded-lg transition-colors ${
                             isSaved
                               ? 'text-emerald-600 dark:text-emerald-400'
                               : 'text-[#1E3A8A] dark:text-[#93B4FF] hover:bg-[#EEF2FA] dark:hover:bg-[#1A243B]'
@@ -541,16 +587,16 @@ export default function WordBank({
           )}
         </div>
 
-        {/* Sticky Word Explorer (Śabda-Vimarśa) */}
-        <aside className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-20 bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 space-y-4">
+        {/* Desktop Sticky Word Explorer (Śabda-Vimarśa) */}
+        <aside className="hidden lg:block lg:col-span-5 xl:col-span-4 lg:sticky lg:top-20 bg-white dark:bg-[#16181D] border border-[#E6E1D6] dark:border-white/[0.09] rounded-2xl p-5 space-y-4">
           {selectedWord ? (
             <>
               <div className="flex items-start justify-between gap-3 pb-3 border-b border-[#E6E1D6] dark:border-white/[0.08]">
-                <div>
-                  <p className="text-[11px] font-semibold tracking-wider uppercase text-[#B45309] dark:text-[#F59E0B]">
+                <div className="min-w-0">
+                  <p className="text-[11px] font-semibold text-[#B45309] dark:text-[#F59E0B]">
                     Śabda-Vimarśa · Word Explorer
                   </p>
-                  <h2 className="font-devanagari text-3xl font-semibold text-[#1C1917] dark:text-[#F2EFE9] mt-1">
+                  <h2 className="font-devanagari text-3xl font-semibold text-[#1C1917] dark:text-[#F2EFE9] mt-1 break-words">
                     {selectedWord.word}
                   </h2>
                   <p className="text-sm italic text-[#78716C] dark:text-[#A4A097]">
@@ -560,7 +606,7 @@ export default function WordBank({
                 <button
                   type="button"
                   onClick={() => speakWord(selectedWord.word)}
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[#E6E1D6] dark:border-white/12 text-[#57534E] dark:text-[#B8B3AA] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026]"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[#E6E1D6] dark:border-white/12 text-[#57534E] dark:text-[#B8B3AA] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026] whitespace-nowrap shrink-0"
                 >
                   <Volume2 className="w-3.5 h-3.5" />
                   <span>Listen</span>
@@ -568,7 +614,7 @@ export default function WordBank({
               </div>
 
               <div className="space-y-1">
-                <p className="text-[11px] font-semibold tracking-wider uppercase text-[#78716C] dark:text-[#8C877E]">
+                <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
                   Artha · Meaning
                 </p>
                 <p className="text-sm font-medium text-[#1C1917] dark:text-[#F2EFE9] leading-relaxed">
@@ -577,7 +623,7 @@ export default function WordBank({
               </div>
 
               <div className="space-y-1.5 pt-2 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
-                <p className="text-[11px] font-semibold tracking-wider uppercase text-[#78716C] dark:text-[#8C877E]">
+                <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
                   Category · Padavibhāga
                 </p>
                 <div className="flex flex-wrap gap-1.5">
@@ -591,7 +637,7 @@ export default function WordBank({
               </div>
 
               <div className="space-y-1 pt-2 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
-                <p className="text-[11px] font-semibold tracking-wider uppercase text-[#78716C] dark:text-[#8C877E]">
+                <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
                   Analysis · Rūpa
                 </p>
                 <p className="font-devanagari text-sm font-medium text-[#1C1917] dark:text-[#F2EFE9]">
@@ -605,7 +651,7 @@ export default function WordBank({
 
               {selectedWord.morphology && (
                 <div className="space-y-1 pt-2 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
-                  <p className="text-[11px] font-semibold tracking-wider uppercase text-[#78716C] dark:text-[#8C877E]">
+                  <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
                     Morphology · Prakṛti + Pratyaya
                   </p>
                   <p className="font-devanagari text-sm text-[#1C1917] dark:text-[#F2EFE9] bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] rounded-xl px-3 py-2">
@@ -616,7 +662,7 @@ export default function WordBank({
 
               {selectedWord.relatedForms && selectedWord.relatedForms.length > 0 && (
                 <div className="space-y-1.5 pt-2 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
-                  <p className="text-[11px] font-semibold tracking-wider uppercase text-[#78716C] dark:text-[#8C877E]">
+                  <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
                     Related Forms
                   </p>
                   <div className="flex flex-wrap gap-1.5">
@@ -634,7 +680,7 @@ export default function WordBank({
 
               {selectedWord.example && selectedWord.example.sa && (
                 <div className="space-y-1 pt-2 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
-                  <p className="text-[11px] font-semibold tracking-wider uppercase text-[#78716C] dark:text-[#8C877E]">
+                  <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
                     Prayoga · Example Usage
                   </p>
                   <p className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] leading-relaxed">
@@ -661,7 +707,7 @@ export default function WordBank({
                   type="button"
                   onClick={() => onAddWordBankCard(selectedWord)}
                   disabled={flashcardWordsSet.has(selectedWord.word.trim())}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-xl bg-[#1E3A8A] dark:bg-[#2D4D9A] text-white disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-xl bg-[#1E3A8A] dark:bg-[#2D4D9A] text-white disabled:opacity-50 whitespace-nowrap shrink-0"
                 >
                   {flashcardWordsSet.has(selectedWord.word.trim()) ? (
                     <>
@@ -685,6 +731,208 @@ export default function WordBank({
           )}
         </aside>
       </div>
+
+      {/* Mobile & Tablet Slide-Up Word Explorer Sheet (< lg) */}
+      {isMobileExplorerOpen && selectedWord && (
+        <div
+          className="fixed inset-0 z-50 lg:hidden flex items-end sm:items-center justify-center sm:p-4 bg-black/50 backdrop-blur-xs"
+          onClick={() => setIsMobileExplorerOpen(false)}
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Śabda-Vimarśa Word Explorer for ${selectedWord.word}`}
+        >
+          <div
+            className="w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl max-h-[86vh] flex flex-col bg-white dark:bg-[#16181D] border-t sm:border border-[#E6E1D6] dark:border-white/12 shadow-2xl overflow-hidden"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Mobile grab handle */}
+            <div className="sm:hidden pt-2.5 pb-1 flex justify-center shrink-0">
+              <div className="w-10 h-1 rounded-full bg-[#D6D0C4] dark:bg-white/20" />
+            </div>
+
+            {/* Sheet Header */}
+            <div className="px-5 pt-2 sm:pt-4 pb-3 border-b border-[#E6E1D6] dark:border-white/[0.08] flex items-start justify-between gap-3 shrink-0">
+              <div className="min-w-0">
+                <p className="text-[11px] font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                  Śabda-Vimarśa · Word Explorer
+                  {selectedWordIndex >= 0 && matchingWords.length > 0 && (
+                    <span className="text-[#78716C] dark:text-[#A4A097] font-normal tabular-nums">
+                      {' '}
+                      · {selectedWordIndex + 1} / {matchingWords.length}
+                    </span>
+                  )}
+                </p>
+                <h2 className="font-devanagari text-2xl sm:text-3xl font-semibold text-[#1C1917] dark:text-[#F2EFE9] mt-0.5 break-words">
+                  {selectedWord.word}
+                </h2>
+                <p className="text-sm italic text-[#78716C] dark:text-[#A4A097]">
+                  {selectedWord.iast}
+                </p>
+              </div>
+
+              <div className="flex items-center gap-1.5 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => speakWord(selectedWord.word)}
+                  className="min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-xl border border-[#E6E1D6] dark:border-white/12 text-[#57534E] dark:text-[#B8B3AA] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026] whitespace-nowrap shrink-0"
+                >
+                  <Volume2 className="w-4 h-4" />
+                  <span>Listen</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setIsMobileExplorerOpen(false)}
+                  className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center rounded-xl text-[#78716C] dark:text-[#A4A097] hover:bg-[#F1EEE6] dark:hover:bg-[#1D2026]"
+                  aria-label="Close word explorer"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+
+            {/* Scrollable Body */}
+            <div className="overflow-y-auto px-5 py-4 space-y-4">
+              <div className="space-y-1">
+                <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
+                  Artha · Meaning
+                </p>
+                <p className="text-sm sm:text-[15px] font-medium text-[#1C1917] dark:text-[#F2EFE9] leading-relaxed">
+                  {selectedWord.meaning}
+                </p>
+              </div>
+
+              <div className="space-y-1.5 pt-2.5 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
+                <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
+                  Category · Padavibhāga
+                </p>
+                <p className="font-devanagari text-xs sm:text-sm text-[#1C1917] dark:text-[#F2EFE9]">
+                  <span className="font-medium text-[#1E3A8A] dark:text-[#93B4FF]">
+                    {selectedWord.padavibhaga}
+                  </span>
+                  <span className="text-[#78716C] dark:text-[#8C877E]" aria-hidden="true">
+                    {' · '}
+                  </span>
+                  <span className="text-[#57534E] dark:text-[#B8B3AA]">
+                    {selectedWord.genderOrClass}
+                  </span>
+                </p>
+              </div>
+
+              <div className="space-y-1 pt-2.5 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
+                <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
+                  Analysis · Rūpa
+                </p>
+                <p className="font-devanagari text-sm font-medium text-[#1C1917] dark:text-[#F2EFE9]">
+                  प्रातिपदिक / धातुः:{' '}
+                  <span className="text-[#1E3A8A] dark:text-[#93B4FF]">
+                    {selectedWord.rootOrStem}
+                  </span>
+                </p>
+                <p className="text-xs text-[#57534E] dark:text-[#B8B3AA]">{selectedWord.analysis}</p>
+              </div>
+
+              {selectedWord.morphology && (
+                <div className="space-y-1 pt-2.5 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
+                  <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
+                    Morphology · Prakṛti + Pratyaya
+                  </p>
+                  <p className="font-devanagari text-sm text-[#1C1917] dark:text-[#F2EFE9] bg-[#FAF9F6] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/[0.08] rounded-xl px-3 py-2">
+                    {selectedWord.morphology}
+                  </p>
+                </div>
+              )}
+
+              {selectedWord.relatedForms && selectedWord.relatedForms.length > 0 && (
+                <div className="space-y-1.5 pt-2.5 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
+                  <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
+                    Related Forms
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {selectedWord.relatedForms.map((rf, idx) => (
+                      <span
+                        key={idx}
+                        className="font-devanagari px-2.5 py-1 text-xs rounded-md bg-[#F6F4EF] dark:bg-[#111317] border border-[#E6E1D6] dark:border-white/10 text-[#1C1917] dark:text-[#F2EFE9]"
+                      >
+                        {rf}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {selectedWord.example && selectedWord.example.sa && (
+                <div className="space-y-1 pt-2.5 border-t border-[#E6E1D6]/70 dark:border-white/[0.06]">
+                  <p className="text-[11px] font-semibold text-[#78716C] dark:text-[#8C877E]">
+                    Prayoga · Example Usage
+                  </p>
+                  <p className="font-devanagari text-base text-[#1C1917] dark:text-[#F2EFE9] leading-relaxed">
+                    {selectedWord.example.sa}
+                  </p>
+                  {selectedWord.example.en && (
+                    <p className="font-reading text-xs text-[#57534E] dark:text-[#B8B3AA]">
+                      {selectedWord.example.en}
+                    </p>
+                  )}
+                  {selectedWord.example.iast && (
+                    <p className="text-[11px] italic text-[#78716C] dark:text-[#A4A097]">
+                      {selectedWord.example.iast}
+                    </p>
+                  )}
+                </div>
+              )}
+
+              <p className="text-[11px] text-[#78716C] dark:text-[#8C877E] pt-1">
+                {selectedWord.source}
+              </p>
+            </div>
+
+            {/* Pinned Sheet Action Bar */}
+            <div className="shrink-0 px-5 py-3 border-t border-[#E6E1D6] dark:border-white/[0.08] bg-[#FAF9F6] dark:bg-[#111317] flex items-center justify-between gap-2">
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  disabled={!prevWordEntry}
+                  onClick={() => prevWordEntry && setSelectedWord(prevWordEntry)}
+                  className="min-h-[40px] inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-xl border border-[#E6E1D6] dark:border-white/12 bg-white dark:bg-[#16181D] text-[#1C1917] dark:text-[#F2EFE9] disabled:opacity-35 whitespace-nowrap shrink-0"
+                  aria-label="Previous word"
+                >
+                  <ChevronLeft className="w-4 h-4" />
+                  <span>Prev</span>
+                </button>
+                <button
+                  type="button"
+                  disabled={!nextWordEntry}
+                  onClick={() => nextWordEntry && setSelectedWord(nextWordEntry)}
+                  className="min-h-[40px] inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-xl border border-[#E6E1D6] dark:border-white/12 bg-white dark:bg-[#16181D] text-[#1C1917] dark:text-[#F2EFE9] disabled:opacity-35 whitespace-nowrap shrink-0"
+                  aria-label="Next word"
+                >
+                  <span>Next</span>
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => onAddWordBankCard(selectedWord)}
+                disabled={flashcardWordsSet.has(selectedWord.word.trim())}
+                className="min-h-[40px] inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-medium rounded-xl bg-[#1E3A8A] hover:bg-[#172D6B] dark:bg-[#2D4D9A] dark:hover:bg-[#3B6FD9] text-white disabled:opacity-50 whitespace-nowrap shrink-0"
+              >
+                {flashcardWordsSet.has(selectedWord.word.trim()) ? (
+                  <>
+                    <Check className="w-3.5 h-3.5" />
+                    <span>In Flashcards</span>
+                  </>
+                ) : (
+                  <>
+                    <Plus className="w-3.5 h-3.5" />
+                    <span>Add to Flashcards</span>
+                  </>
+                )}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

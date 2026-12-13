@@ -3,7 +3,7 @@
   "sanskritTitle": "शब्दकोशः",
   "description": "Thematic vocabulary packs spanning everyday Sanskrit (fruits, vegetables, colors, daily items, Jyotiṣa & Pañcāṅga timekeeping, nature, verbs) and classical texts (Bhagavad Gītā, Upaniṣads, Kāvya, Vedas) enriched with Pāṇinian derivations.",
   "totalEntries": 760,
-  "distinctWords": 760,
+  "distinctWords": 820,
   "packs": [
     {
       "id": "fruits",
@@ -3149,7 +3149,7 @@
       "title": "Pūjā, Naivedyam & Homam",
       "sanskritTitle": "पूजाद्रव्याणि हविश्च",
       "group": "everyday",
-      "description": "Sacred offerings, upacāra items, patra-puṣpa leaves, naivedyam preparations, and homam dravyas.",
+      "description": "Upacāra offerings, royal honours (chāmara, canopy, garlands), naivedyam sweets, and homa items used in traditional daily pūjā.",
       "words": [
         {
           "id": "wb-puja-1",
@@ -3916,6 +3916,440 @@
             "en": "During puṇyāhavācana, purification is done with pañcagavyam."
           },
           "source": "Vedic & Smārta Kalpa"
+        },
+        {
+          "id": "wb-puja-36",
+          "word": "चामरम्",
+          "iast": "cāmaram",
+          "rootOrStem": "चामर",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · royal yak-tail fly-whisk waved as a ceremonial honour (rājopacāra) before the deity",
+          "meaning": "royal yak-tail fly-whisk waved as a ceremonial honour (rājopacāra) before the deity",
+          "morphology": "चमर + अण् + सु",
+          "relatedForms": [
+            "चामरम्",
+            "चामरे",
+            "चामराणि",
+            "व्यजनम्"
+          ],
+          "example": {
+            "sa": "राजादिदेवतायै भक्त्या चामरं वीजयन्ति।",
+            "iast": "rājādidevatāyai bhaktyā cāmaraṃ vījayanti.",
+            "en": "With devotion they wave the ceremonial cāmara whisk before the deity."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-37",
+          "word": "चन्दनम्",
+          "iast": "candanam",
+          "rootOrStem": "चन्दन",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · fragrant sandalwood paste offered as gandha in pūjā (cf. कलभम्)",
+          "meaning": "fragrant sandalwood paste offered as gandha in pūjā (cf. कलभम्)",
+          "morphology": "चन्दन + सु",
+          "relatedForms": [
+            "चन्दनः",
+            "चन्दनम्",
+            "मलयचन्दनम्"
+          ],
+          "example": {
+            "sa": "सुगन्धं मलयचन्दनं देवाय समर्पयामि।",
+            "iast": "sugandhaṃ malayacandanaṃ devāya samarpayāmi.",
+            "en": "I offer fragrant Malaya sandalwood paste to the Lord."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-38",
+          "word": "पुष्पमाला",
+          "iast": "puṣpamālā",
+          "rootOrStem": "पुष्पमाला",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · fresh flower garland offered to adorn the deity",
+          "meaning": "fresh flower garland offered to adorn the deity",
+          "morphology": "पुष्पाणां माला (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "माला",
+            "पुष्पमाला",
+            "वनमाला"
+          ],
+          "example": {
+            "sa": "सुगन्धिपुष्पमालां भगवते समर्पयामि।",
+            "iast": "sugandhipuṣpamālāṃ bhagavate samarpayāmi.",
+            "en": "I offer a garland of fragrant flowers to the Lord."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-39",
+          "word": "मधुपर्कः",
+          "iast": "madhuparkaḥ",
+          "rootOrStem": "मधुपर्क",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · traditional auspicious offering of honey",
+          "meaning": "traditional auspicious offering of honey, curd, and ghee",
+          "morphology": "मधु + पृच् / पर्कः",
+          "relatedForms": [
+            "मधुपर्कः",
+            "मधुपर्कम्"
+          ],
+          "example": {
+            "sa": "अतिथये देवाय च मधुपर्कः समर्प्यते।",
+            "iast": "atithaye devāya ca madhuparkaḥ samarpyate.",
+            "en": "Madhuparka is offered in honour to a revered guest and to the deity."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-40",
+          "word": "आभरणम्",
+          "iast": "ābharaṇam",
+          "rootOrStem": "आभरण",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · sacred ornaments / jewels offered in ṣoḍaśopacāra pūjā",
+          "meaning": "sacred ornaments / jewels offered in ṣoḍaśopacāra pūjā",
+          "morphology": "आ + √भृ + ल्युट्",
+          "relatedForms": [
+            "आभरणम्",
+            "भूषणम्",
+            "आभरणानि"
+          ],
+          "example": {
+            "sa": "दिव्यानि आभरणानि देवाय समर्पयामि।",
+            "iast": "divyāni ābharaṇāni devāya samarpayāmi.",
+            "en": "I offer divine ornaments to the Lord."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-41",
+          "word": "अभ्यञ्जनम्",
+          "iast": "abhyañjanam",
+          "rootOrStem": "अभ्यञ्जन",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · fragrant oil anointing offered before the ceremonial bath (abhyaṅga-snāna)",
+          "meaning": "fragrant oil anointing offered before the ceremonial bath (abhyaṅga-snāna)",
+          "morphology": "अभि + √अञ्ज् + ल्युट्",
+          "relatedForms": [
+            "अभ्यञ्जनम्",
+            "अभ्यङ्गः",
+            "तैलम्"
+          ],
+          "example": {
+            "sa": "सुगन्धितैलाभ्यञ्जनं स्नानात् पूर्वं समर्प्यते।",
+            "iast": "sugandhitailābhyañjanaṃ snānāt pūrvaṃ samarpyate.",
+            "en": "Fragrant oil anointing is offered prior to the ceremonial bath."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-42",
+          "word": "प्रदक्षिणा",
+          "iast": "pradakṣiṇā",
+          "rootOrStem": "प्रदक्षिणा",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · reverential clockwise circumambulation around the sanctum or sacred fire",
+          "meaning": "reverential clockwise circumambulation around the sanctum or sacred fire",
+          "morphology": "प्र + दक्षिण + टाप्",
+          "relatedForms": [
+            "प्रदक्षिणा",
+            "प्रदक्षिणम्"
+          ],
+          "example": {
+            "sa": "भक्तः देवालये तिस्रः प्रदक्षिणाः करोति।",
+            "iast": "bhaktaḥ devālaye tisraḥ pradakṣiṇāḥ karoti.",
+            "en": "The devotee performs three clockwise circumambulations at the temple."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-43",
+          "word": "मन्त्रपुष्पम्",
+          "iast": "mantrapuṣpam",
+          "rootOrStem": "मन्त्रपुष्प",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · consecrated flower offering accompanied by Vedic mantras at the climax of worship",
+          "meaning": "consecrated flower offering accompanied by Vedic mantras at the climax of worship",
+          "morphology": "मन्त्र + पुष्पम्",
+          "relatedForms": [
+            "मन्त्रपुष्पम्",
+            "पुष्पाञ्जलिः"
+          ],
+          "example": {
+            "sa": "पूजान्ते मन्त्रपुष्पं समर्पयामि।",
+            "iast": "pūjānte mantrapuṣpaṃ samarpayāmi.",
+            "en": "At the conclusion of worship I offer Mantrapuṣpa."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-44",
+          "word": "पुष्पाञ्जलिः",
+          "iast": "puṣpāñjaliḥ",
+          "rootOrStem": "पुष्पाञ्जलि",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · cupped handful of flowers offered in reverence",
+          "meaning": "cupped handful of flowers offered in reverence",
+          "morphology": "पुष्पाणाम् अञ्जलिः (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "अञ्जलिः",
+            "पुष्पाञ्जलिः"
+          ],
+          "example": {
+            "sa": "भक्त्या पुष्पाञ्जलिं देवाय अर्पय।",
+            "iast": "bhaktyā puṣpāñjaliṃ devāya arpaya.",
+            "en": "Offer a cupped handful of flowers to the Lord with devotion."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-45",
+          "word": "पञ्चपात्रम्",
+          "iast": "pañcapātram",
+          "rootOrStem": "पञ्चपात्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · ritual water tumbler used for ācamana and pūjā",
+          "meaning": "ritual water tumbler used for ācamana and pūjā",
+          "morphology": "पञ्च + पात्रम्",
+          "relatedForms": [
+            "पञ्चपात्रम्",
+            "उद्धरिणी"
+          ],
+          "example": {
+            "sa": "पञ्चपात्रे शुद्धं जलं स्थापय।",
+            "iast": "pañcapātre śuddhaṃ jalaṃ sthāpaya.",
+            "en": "Place pure water in the pañcapātra vessel."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-46",
+          "word": "उद्धरिणी",
+          "iast": "uddhariṇī",
+          "rootOrStem": "उद्धरिणी",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · small ritual copper or silver spoon used to draw water from the pañcapātra",
+          "meaning": "small ritual copper or silver spoon used to draw water from the pañcapātra",
+          "morphology": "उत् + √हृ + णिनि + ङीप्",
+          "relatedForms": [
+            "उद्धरिणी",
+            "पञ्चपात्रम्"
+          ],
+          "example": {
+            "sa": "उद्धरिण्या जलं गृहीत्वा आचमनं कुरु।",
+            "iast": "uddhariṇyā jalaṃ gṛhītvā ācamanaṃ kuru.",
+            "en": "Take water with the ritual spoon and perform ācamana."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-47",
+          "word": "पूर्णकुम्भः",
+          "iast": "pūrṇakumbhaḥ",
+          "rootOrStem": "पूर्णकुम्भ",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · auspicious water pitcher filled with consecrated water",
+          "meaning": "auspicious water pitcher filled with consecrated water, mango leaves, and coconut",
+          "morphology": "पूर्ण + कुम्भः (कर्मधारयः)",
+          "relatedForms": [
+            "पूर्णकुम्भः",
+            "कलशः"
+          ],
+          "example": {
+            "sa": "मङ्गलार्थं पूर्णकुम्भेन स्वागतं क्रियते।",
+            "iast": "maṅgalārthaṃ pūrṇakumbhena svāgataṃ kriyate.",
+            "en": "For auspiciousness, a ceremonial welcome is offered with a pūrṇakumbha."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-48",
+          "word": "समिधः",
+          "iast": "samidhaḥ",
+          "rootOrStem": "समिध्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम् (बहुवचनम्)",
+          "analysis": "स्त्रीलिङ्गम् (बहुवचनम्) · sacred twigs (palāśa",
+          "meaning": "sacred twigs (palāśa, aśvattha, śamī, etc.) offered into the homa fire",
+          "morphology": "सम् + √इन्ध् + क्विप्",
+          "relatedForms": [
+            "समिध्",
+            "समिधः",
+            "आहुतिः"
+          ],
+          "example": {
+            "sa": "अग्नये घृताक्ताः समिधः समर्प्यन्ते।",
+            "iast": "agnaye ghṛtāktāḥ samidhaḥ samarpyante.",
+            "en": "Ghee-anointed sacred twigs are offered into the fire."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-49",
+          "word": "स्रुक्",
+          "iast": "sruk",
+          "rootOrStem": "स्रुच्",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · large long-handled wooden sacrificial ladle for pouring ghee oblations in homa",
+          "meaning": "large long-handled wooden sacrificial ladle for pouring ghee oblations in homa",
+          "morphology": "स्रुच् + सु",
+          "relatedForms": [
+            "स्रुच्",
+            "स्रुक्",
+            "स्रुवः"
+          ],
+          "example": {
+            "sa": "स्रुचा स्वाहाकारेण घृताहुतिं जुहोति।",
+            "iast": "srucā svāhākāreṇa ghṛtāhutiṃ juhoti.",
+            "en": "With the sacrificial ladle one pours the ghee oblation saying svāhā."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-50",
+          "word": "स्रुवः",
+          "iast": "sruvaḥ",
+          "rootOrStem": "स्रुव",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · small wooden dipping spoon used to transfer ghee into the sruk during homa",
+          "meaning": "small wooden dipping spoon used to transfer ghee into the sruk during homa",
+          "morphology": "स्रुव + सु",
+          "relatedForms": [
+            "स्रुवः",
+            "स्रुक्",
+            "आज्यस्थाली"
+          ],
+          "example": {
+            "sa": "स्रुवेण आज्यपात्रात् घृतं गृह्यते।",
+            "iast": "sruveṇa ājyapātrāt ghṛtaṃ gṛhyate.",
+            "en": "Ghee is drawn from the ghee-vessel with the small sruva spoon."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-51",
+          "word": "वितानम्",
+          "iast": "vitānam",
+          "rootOrStem": "वितान",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · ceremonial canopy or awning held above the deity as a royal honour (rājopacāra)",
+          "meaning": "ceremonial canopy or awning held above the deity as a royal honour (rājopacāra)",
+          "morphology": "वि + √तन् + घञ्",
+          "relatedForms": [
+            "वितानम्",
+            "छत्रम्",
+            "चामरम्"
+          ],
+          "example": {
+            "sa": "छत्रचामरवितानोपचारान् देवाय समर्पयामि।",
+            "iast": "chatracāmaravitānopacārān devāya samarpayāmi.",
+            "en": "I offer the royal honours of parasol, fly-whisk, and canopy to the Lord."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-52",
+          "word": "ध्वजः",
+          "iast": "dhvajaḥ",
+          "rootOrStem": "ध्वज",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · ceremonial banner or temple flag raised in devotion and rājopacāra",
+          "meaning": "ceremonial banner or temple flag raised in devotion and rājopacāra",
+          "morphology": "ध्वज + सु",
+          "relatedForms": [
+            "ध्वजः",
+            "ध्वजस्तम्भः",
+            "पताका"
+          ],
+          "example": {
+            "sa": "मन्दिरस्य पुरतः ध्वजस्तम्भः विराजते।",
+            "iast": "mandirasya purataḥ dhvajastambhaḥ virājate.",
+            "en": "In front of the temple stands the ceremonial flagstaff."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-53",
+          "word": "दण्डप्रणामः",
+          "iast": "daṇḍapraṇāmaḥ",
+          "rootOrStem": "दण्डप्रणाम",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · full prostration offered at the conclusion of worship",
+          "meaning": "full prostration offered at the conclusion of worship",
+          "morphology": "दण्डवत् प्रणामः",
+          "relatedForms": [
+            "नमस्कारः",
+            "प्रणामः",
+            "दण्डप्रणामः"
+          ],
+          "example": {
+            "sa": "पूजान्ते देवस्य पुरतः दण्डप्रणामं करोति।",
+            "iast": "pūjānte devasya purataḥ daṇḍapraṇāmaṃ karoti.",
+            "en": "At the end of pūjā one offers full prostration before the Lord."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-54",
+          "word": "पञ्चारतिः",
+          "iast": "pañcāratiḥ",
+          "rootOrStem": "पञ्चारति",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · five-wick ceremonial oil or camphor lamp waved in āratī",
+          "meaning": "five-wick ceremonial oil or camphor lamp waved in āratī",
+          "morphology": "पञ्च + आरतिः",
+          "relatedForms": [
+            "पञ्चारतिः",
+            "नीराजनम्",
+            "कर्पूरम्"
+          ],
+          "example": {
+            "sa": "घण्टानादेन सह पञ्चारतिः दर्श्यते।",
+            "iast": "ghaṇṭānādena saha pañcāratiḥ darśyate.",
+            "en": "Accompanied by the ringing of the bell, the five-wick lamp is waved."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
+        },
+        {
+          "id": "wb-puja-55",
+          "word": "दर्भपवित्रम्",
+          "iast": "darbhapavitram",
+          "rootOrStem": "दर्भपवित्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · knotted ring of darbha/kuśa grass worn on the ring finger during Vedic pūjā and saṅkalpa",
+          "meaning": "knotted ring of darbha/kuśa grass worn on the ring finger during Vedic pūjā and saṅkalpa",
+          "morphology": "दर्भ + पवित्रम्",
+          "relatedForms": [
+            "दर्भः",
+            "कुशः",
+            "पवित्रम्"
+          ],
+          "example": {
+            "sa": "सङ्कल्पात् पूर्वं दर्भपवित्रं धारणीयम्।",
+            "iast": "saṅkalpāt pūrvaṃ darbhapavitraṃ dhāraṇīyam.",
+            "en": "Before taking the ritual resolve, the darbha ring should be worn."
+          },
+          "source": "Ṣoḍaśopacāra & Rājopacāra · Pūjā"
         }
       ]
     },
@@ -3924,7 +4358,7 @@
       "title": "Trees, Flowers & Flora",
       "sanskritTitle": "वृक्षाः पुष्पाणि च",
       "group": "everyday",
-      "description": "Trees, sacred plants, blossoms, and botanical terms from everyday Sanskrit and the Upaniṣads.",
+      "description": "Trees, sacred leaves (Ekaviṃśati Patra), temple blossoms (Puṣpa), and botanical terms from the Upaniṣads, Gītā, and daily worship.",
       "words": [
         {
           "id": "wb-trees_plants-1",
@@ -4569,6 +5003,874 @@
             "en": "Through rain a fresh sprout emerges from the seed."
           },
           "source": "Everyday Sanskrit · Flora"
+        },
+        {
+          "id": "wb-trees_plants-31",
+          "word": "माचीपत्रम्",
+          "iast": "mācīpatram",
+          "rootOrStem": "माचीपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · mugwort leaf (Artemisia vulgaris)",
+          "meaning": "mugwort leaf (Artemisia vulgaris), offered to Sumukha Vināyaka",
+          "morphology": "माची + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "माची",
+            "माचीपत्रम्",
+            "माचीपत्राणि"
+          ],
+          "example": {
+            "sa": "सुमुखाय नमः माचीपत्रं समर्पयामि।",
+            "iast": "sumukhāya namaḥ mācīpatraṃ samarpayāmi.",
+            "en": "Offering the mugwort leaf with salutations to Sumukha."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-32",
+          "word": "बृहतीपत्रम्",
+          "iast": "bṛhatīpatram",
+          "rootOrStem": "बृहतीपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · Indian nightshade leaf (Solanum indicum)",
+          "meaning": "Indian nightshade leaf (Solanum indicum), offered to Gaṇādhipa",
+          "morphology": "बृहती + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "बृहती",
+            "बृहतीपत्रम्",
+            "बृहतीपत्राणि"
+          ],
+          "example": {
+            "sa": "गणाधिपाय नमः बृहतीपत्रं समर्पयामि।",
+            "iast": "gaṇādhipāya namaḥ bṛhatīpatraṃ samarpayāmi.",
+            "en": "Offering the bṛhatī leaf with salutations to Gaṇādhipa."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-33",
+          "word": "बिल्वः",
+          "iast": "bilvaḥ",
+          "rootOrStem": "बिल्व",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · bael / wood apple tree (Aegle marmelos",
+          "meaning": "bael / wood apple tree (Aegle marmelos; cf. बिल्वपत्रम् offered to Śiva and Vināyaka)",
+          "morphology": "बिल्व + सु",
+          "relatedForms": [
+            "बिल्वः",
+            "बिल्वपत्रम्",
+            "बिल्वफलम्"
+          ],
+          "example": {
+            "sa": "उमापुत्राय बिल्वपत्रं प्रियमस्ति।",
+            "iast": "umāputrāya bilvapatraṃ priyam asti.",
+            "en": "The bilva leaf is dear to Umā's son (Gaṇeśa) and Śiva."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-34",
+          "word": "दूर्वायुग्मम्",
+          "iast": "dūrvāyugmam",
+          "rootOrStem": "दूर्वायुग्म",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · a twin pair of sacred dūrvā grass shoots offered to Gajamukha Vināyaka",
+          "meaning": "a twin pair of sacred dūrvā grass shoots offered to Gajamukha Vināyaka",
+          "morphology": "दूर्वा + युग्मम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "दूर्वा",
+            "दूर्वाङ्कुरः",
+            "दूर्वायुग्मम्"
+          ],
+          "example": {
+            "sa": "गजमुखाय नमः दूर्वायुग्मं समर्पयामि।",
+            "iast": "gajamukhāya namaḥ dūrvāyugmaṃ samarpayāmi.",
+            "en": "Offering twin blades of dūrvā grass to Gajamukha."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-35",
+          "word": "धत्तूरपत्रम्",
+          "iast": "dhattūrapatram",
+          "rootOrStem": "धत्तूरपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · datura / thorn-apple leaf (Datura stramonium)",
+          "meaning": "datura / thorn-apple leaf (Datura stramonium), offered in Vināyaka and Śiva pūjā",
+          "morphology": "धत्तूर + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "धत्तूरः",
+            "धत्तूरपत्रम्",
+            "धत्तूरपुष्पम्"
+          ],
+          "example": {
+            "sa": "हरसूनवे नमः धत्तूरपत्रं समर्पयामि।",
+            "iast": "harasūnave namaḥ dhattūrapatraṃ samarpayāmi.",
+            "en": "Offering the datura leaf to Śiva's son (Gaṇeśa)."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-36",
+          "word": "बदरीपत्रम्",
+          "iast": "badarīpatram",
+          "rootOrStem": "बदरीपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · jujube / ber leaf (Ziziphus mauritiana)",
+          "meaning": "jujube / ber leaf (Ziziphus mauritiana), offered to Lambodara",
+          "morphology": "बदरी + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "बदरी",
+            "बदरम्",
+            "बदरीपत्रम्"
+          ],
+          "example": {
+            "sa": "लम्बोदराय नमः बदरीपत्रं समर्पयामि।",
+            "iast": "lambodarāya namaḥ badarīpatraṃ samarpayāmi.",
+            "en": "Offering the jujube leaf with salutations to Lambodara."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-37",
+          "word": "अपामार्गपत्रम्",
+          "iast": "apāmārgapatram",
+          "rootOrStem": "अपामार्गपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · prickly chaff-flower leaf (Achyranthes aspera)",
+          "meaning": "prickly chaff-flower leaf (Achyranthes aspera), offered to Guhāgraja",
+          "morphology": "अपामार्ग + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "अपामार्गः",
+            "अपामार्गपत्रम्",
+            "अपामार्गपत्राणि"
+          ],
+          "example": {
+            "sa": "गुहाग्रजाय नमः अपामार्गपत्रं समर्पयामि।",
+            "iast": "guhāgrajāya namaḥ apāmārgapatraṃ samarpayāmi.",
+            "en": "Offering the apāmārga leaf to Guhāgraja (Gaṇeśa)."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-38",
+          "word": "चूतपत्रम्",
+          "iast": "cūtapatram",
+          "rootOrStem": "चूतपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · mango leaf (Mangifera indica)",
+          "meaning": "mango leaf (Mangifera indica), offered to Ekadanta and hung as auspicious festoons",
+          "morphology": "चूत + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "चूतः",
+            "आम्रपल्लवः",
+            "चूतपत्रम्"
+          ],
+          "example": {
+            "sa": "एकदन्ताय नमः चूतपत्रं समर्पयामि।",
+            "iast": "ekadantāya namaḥ cūtapatraṃ samarpayāmi.",
+            "en": "Offering the mango leaf with salutations to Ekadanta."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-39",
+          "word": "करवीरपत्रम्",
+          "iast": "karavīrapatram",
+          "rootOrStem": "करवीरपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · oleander leaf (Nerium oleander)",
+          "meaning": "oleander leaf (Nerium oleander), offered to Vikaṭa Vināyaka",
+          "morphology": "करवीर + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "करवीरः",
+            "करवीरपत्रम्",
+            "करवीरपुष्पम्"
+          ],
+          "example": {
+            "sa": "विकटाय नमः करवीरपत्रं समर्पयामि।",
+            "iast": "vikaṭāya namaḥ karavīrapatraṃ samarpayāmi.",
+            "en": "Offering the oleander leaf with salutations to Vikaṭa."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-40",
+          "word": "विष्णुक्रान्तपत्रम्",
+          "iast": "viṣṇukrāntapatram",
+          "rootOrStem": "विष्णुक्रान्तपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · dwarf morning-glory leaf (Evolvulus alsinoides)",
+          "meaning": "dwarf morning-glory leaf (Evolvulus alsinoides), offered to Bhinnadanta",
+          "morphology": "विष्णुक्रान्ता + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "विष्णुक्रान्ता",
+            "विष्णुक्रान्तपत्रम्"
+          ],
+          "example": {
+            "sa": "भिन्नदन्ताय नमः विष्णुक्रान्तपत्रं समर्पयामि।",
+            "iast": "bhinnadantāya namaḥ viṣṇukrāntapatraṃ samarpayāmi.",
+            "en": "Offering the viṣṇukrānta leaf to Bhinnadanta."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-41",
+          "word": "दाडिमीपत्रम्",
+          "iast": "dāḍimīpatram",
+          "rootOrStem": "दाडिमीपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · pomegranate leaf (Punica granatum)",
+          "meaning": "pomegranate leaf (Punica granatum), offered to Vaṭu Vināyaka",
+          "morphology": "दाडिमी + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "दाडिमी",
+            "दाडिमम्",
+            "दाडिमीपत्रम्"
+          ],
+          "example": {
+            "sa": "वटवे नमः दाडिमीपत्रं समर्पयामि।",
+            "iast": "vaṭave namaḥ dāḍimīpatraṃ samarpayāmi.",
+            "en": "Offering the pomegranate leaf with salutations to Vaṭu."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-42",
+          "word": "देवदारुपत्रम्",
+          "iast": "devadārupatram",
+          "rootOrStem": "देवदारुपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · Himalayan cedar needle/leaf (Cedrus deodara)",
+          "meaning": "Himalayan cedar needle/leaf (Cedrus deodara), offered to Sarveśvara",
+          "morphology": "देवदारु + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "देवदारुः",
+            "देवदारुपत्रम्"
+          ],
+          "example": {
+            "sa": "सर्वेश्वराय नमः देवदारुपत्रं समर्पयामि।",
+            "iast": "sarveśvarāya namaḥ devadārupatraṃ samarpayāmi.",
+            "en": "Offering the deodar cedar leaf to Sarveśvara."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-43",
+          "word": "मरुवकपत्रम्",
+          "iast": "maruvakapatram",
+          "rootOrStem": "मरुवकपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · sweet marjoram leaf (Origanum majorana)",
+          "meaning": "sweet marjoram leaf (Origanum majorana), offered to Phālacandra",
+          "morphology": "मरुवक + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "मरुवकः",
+            "मरुवकपत्रम्"
+          ],
+          "example": {
+            "sa": "फालचन्द्राय नमः मरुवकपत्रं समर्पयामि।",
+            "iast": "phālacandrāya namaḥ maruvakapatraṃ samarpayāmi.",
+            "en": "Offering the marjoram leaf with salutations to Phālacandra."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-44",
+          "word": "सिन्धुवारपत्रम्",
+          "iast": "sindhuvārapatram",
+          "rootOrStem": "सिन्धुवारपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · five-leaved chaste tree leaf (Vitex negundo / nirguṇḍī)",
+          "meaning": "five-leaved chaste tree leaf (Vitex negundo / nirguṇḍī), offered to Heramba",
+          "morphology": "सिन्धुवार + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "सिन्धुवारः",
+            "निर्गुण्डी",
+            "सिन्धुवारपत्रम्"
+          ],
+          "example": {
+            "sa": "हेरम्बाय नमः सिन्धुवारपत्रं समर्पयामि।",
+            "iast": "herambāya namaḥ sindhuvārapatraṃ samarpayāmi.",
+            "en": "Offering the chaste-tree leaf with salutations to Heramba."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-45",
+          "word": "जाजीपत्रम्",
+          "iast": "jājīpatram",
+          "rootOrStem": "जाजीपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · jasmine leaf (Jasminum grandiflorum)",
+          "meaning": "jasmine leaf (Jasminum grandiflorum), offered to Śūrpakarṇa",
+          "morphology": "जाजी + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "जाजी",
+            "जाती",
+            "जाजीपत्रम्"
+          ],
+          "example": {
+            "sa": "शूर्पकर्णाय नमः जाजीपत्रं समर्पयामि।",
+            "iast": "śūrpakarṇāya namaḥ jājīpatraṃ samarpayāmi.",
+            "en": "Offering the jasmine leaf with salutations to Śūrpakarṇa."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-46",
+          "word": "गण्डकीपत्रम्",
+          "iast": "gaṇḍakīpatram",
+          "rootOrStem": "गण्डकीपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · gaṇḍakī leaf offered to Surāgraja in the twenty-one patra pūjā",
+          "meaning": "gaṇḍakī leaf offered to Surāgraja in the twenty-one patra pūjā",
+          "morphology": "गण्डकी + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "गण्डकी",
+            "गण्डकीपत्रम्"
+          ],
+          "example": {
+            "sa": "सुराग्रजाय नमः गण्डकीपत्रं समर्पयामि।",
+            "iast": "surāgrajāya namaḥ gaṇḍakīpatraṃ samarpayāmi.",
+            "en": "Offering the gaṇḍakī leaf with salutations to Surāgraja."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-47",
+          "word": "अश्वत्थपत्रम्",
+          "iast": "aśvatthapatram",
+          "rootOrStem": "अश्वत्थपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · sacred fig / peepal leaf (Ficus religiosa)",
+          "meaning": "sacred fig / peepal leaf (Ficus religiosa), offered to Vināyaka",
+          "morphology": "अश्वत्थ + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "अश्वत्थः",
+            "अश्वत्थपत्रम्"
+          ],
+          "example": {
+            "sa": "विनायकाय नमः अश्वत्थपत्रं समर्पयामि।",
+            "iast": "vināyakāya namaḥ aśvatthapatraṃ samarpayāmi.",
+            "en": "Offering the peepal leaf with salutations to Vināyaka."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-48",
+          "word": "अर्जुनपत्रम्",
+          "iast": "arjunapatram",
+          "rootOrStem": "अर्जुनपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · arjuna tree leaf (Terminalia arjuna)",
+          "meaning": "arjuna tree leaf (Terminalia arjuna), offered to Kapila Vināyaka",
+          "morphology": "अर्जुन + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "अर्जुनः",
+            "अर्जुनपत्रम्"
+          ],
+          "example": {
+            "sa": "कपिलाय नमः अर्जुनपत्रं समर्पयामि।",
+            "iast": "kapilāya namaḥ arjunapatraṃ samarpayāmi.",
+            "en": "Offering the arjuna leaf with salutations to Kapila."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-49",
+          "word": "अर्कपत्रम्",
+          "iast": "arkapatram",
+          "rootOrStem": "अर्कपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · crown flower / madar leaf (Calotropis gigantea)",
+          "meaning": "crown flower / madar leaf (Calotropis gigantea), offered to Siddhivināyaka",
+          "morphology": "अर्क + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "अर्कः",
+            "श्वेतार्कः",
+            "अर्कपत्रम्"
+          ],
+          "example": {
+            "sa": "सिद्धिविनायकाय नमः अर्कपत्रं समर्पयामि।",
+            "iast": "siddhivināyakāya namaḥ arkapatraṃ samarpayāmi.",
+            "en": "Offering the arka leaf to Siddhivināyaka."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-50",
+          "word": "निर्गुण्डी",
+          "iast": "nirguṇḍī",
+          "rootOrStem": "निर्गुण्डी",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · chaste tree (Vitex negundo)",
+          "meaning": "chaste tree (Vitex negundo), whose fragrant leaves are used in ritual and medicine",
+          "morphology": "निर्गुण्डी (स्त्री.)",
+          "relatedForms": [
+            "निर्गुण्डी",
+            "सिन्धुवारः",
+            "निर्गुण्डीपत्रम्"
+          ],
+          "example": {
+            "sa": "निर्गुण्डीपत्राणि पूजार्थं संगृहीतानि।",
+            "iast": "nirguṇḍīpatrāṇi pūjārthaṃ saṃgṛhītāni.",
+            "en": "Nirguṇḍī leaves were gathered for the worship."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-51",
+          "word": "कपित्थपत्रम्",
+          "iast": "kapitthapatram",
+          "rootOrStem": "कपित्थपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · wood-apple leaf (Limonia acidissima)",
+          "meaning": "wood-apple leaf (Limonia acidissima), offered in Vināyaka and Devī pūjā",
+          "morphology": "कपित्थ + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "कपित्थः",
+            "कपित्थफलम्",
+            "कपित्थपत्रम्"
+          ],
+          "example": {
+            "sa": "कपित्थपत्रं गणेशाय प्रियम्।",
+            "iast": "kapitthapatraṃ gaṇeśāya priyam.",
+            "en": "Wood-apple leaf is pleasing to Lord Gaṇeśa."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-52",
+          "word": "आमलकपत्रम्",
+          "iast": "āmalakapatram",
+          "rootOrStem": "आमलकपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · Indian gooseberry (āmalakī / amla) leaf",
+          "meaning": "Indian gooseberry (āmalakī / amla) leaf, sacred in Viṣṇu and Kārttika worship",
+          "morphology": "आमलक + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "आमलकः",
+            "आमलकी",
+            "आमलकपत्रम्"
+          ],
+          "example": {
+            "sa": "पूजायाम् आमलकपत्रम् अपि अर्प्यते।",
+            "iast": "pūjāyām āmalakapatram api arpyate.",
+            "en": "Āmalakī leaves are also offered during worship."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-53",
+          "word": "भृङ्गराजपत्रम्",
+          "iast": "bhṛṅgarājapatram",
+          "rootOrStem": "भृङ्गराजपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · false daisy leaf (Eclipta prostrata)",
+          "meaning": "false daisy leaf (Eclipta prostrata), sacred herbal leaf used in patra pūjā",
+          "morphology": "भृङ्गराज + पत्रम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "भृङ्गराजः",
+            "भृङ्गराजपत्रम्"
+          ],
+          "example": {
+            "sa": "भृङ्गराजपत्रं पत्रपूजायाम् उपयुज्यते।",
+            "iast": "bhṛṅgarājapatraṃ patrapūjāyām upayujyate.",
+            "en": "Bhṛṅgarāja leaf is used in patra pūjā."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-54",
+          "word": "दर्भः",
+          "iast": "darbhaḥ",
+          "rootOrStem": "दर्भ",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · sacred sacrificial grass (Desmostachya bipinnata",
+          "meaning": "sacred sacrificial grass (Desmostachya bipinnata, closely allied with kuśa)",
+          "morphology": "दर्भ + सु",
+          "relatedForms": [
+            "दर्भः",
+            "दर्भौ",
+            "दर्भाः",
+            "पवित्रम्"
+          ],
+          "example": {
+            "sa": "वैदिककर्मणि दर्भपवित्रं धार्यते।",
+            "iast": "vaidikakarmaṇi darbhapavitraṃ dhāryate.",
+            "en": "A ring of darbha grass is worn during Vedic rites."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-55",
+          "word": "जाती",
+          "iast": "jātī",
+          "rootOrStem": "जाती",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · fragrant Spanish jasmine blossom (also called जाजी)",
+          "meaning": "fragrant Spanish jasmine blossom (also called जाजी)",
+          "morphology": "जाती (स्त्री.)",
+          "relatedForms": [
+            "जाती",
+            "जाजी",
+            "जातीपुष्पम्"
+          ],
+          "example": {
+            "sa": "जातीपुष्पैः देवस्य अर्चनं कुरु।",
+            "iast": "jātīpuṣpaiḥ devasya arcanaṃ kuru.",
+            "en": "Worship the Lord with fragrant jasmine flowers."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-56",
+          "word": "रक्तजपा",
+          "iast": "raktajapā",
+          "rootOrStem": "रक्तजपा",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · red hibiscus flower",
+          "meaning": "red hibiscus flower, especially beloved in Gaṇeśa and Devī worship",
+          "morphology": "रक्त + जपा (कर्मधारयः)",
+          "relatedForms": [
+            "जपा",
+            "रक्तजपा",
+            "जपाकुसुमम्"
+          ],
+          "example": {
+            "sa": "रक्तजपाकुसुमं गणपतये रोचते।",
+            "iast": "raktajapākusumaṃ gaṇapataye rocate.",
+            "en": "The red hibiscus blossom is especially dear to Gaṇapati."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-57",
+          "word": "शतपत्रम्",
+          "iast": "śatapatram",
+          "rootOrStem": "शतपत्र",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · hundred-petalled pink or red lotus",
+          "meaning": "hundred-petalled pink or red lotus",
+          "morphology": "शत + पत्रम् (बहुव्रीहिः)",
+          "relatedForms": [
+            "शतपत्रम्",
+            "कमलम्",
+            "पद्मम्"
+          ],
+          "example": {
+            "sa": "सहस्रदलं शतपत्रं पद्मम् अत्र विकसति।",
+            "iast": "sahasradalaṃ śatapatraṃ padmam atra vikasati.",
+            "en": "Here blooms the full-petalled lotus."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-58",
+          "word": "श्वेतार्कः",
+          "iast": "śvetārkaḥ",
+          "rootOrStem": "श्वेतार्क",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · white crown-flower shrub (Calotropis)",
+          "meaning": "white crown-flower shrub (Calotropis), sacred to Gaṇeśa, Sūrya, and Śiva",
+          "morphology": "श्वेत + अर्कः (कर्मधारयः)",
+          "relatedForms": [
+            "श्वेतार्कः",
+            "अर्कः",
+            "अर्कपुष्पम्"
+          ],
+          "example": {
+            "sa": "श्वेतार्कपुष्पाणि शङ्कराय गणपतये च अर्प्यन्ते।",
+            "iast": "śvetārkapuṣpāṇi śaṅkarāya gaṇapataye ca arpyante.",
+            "en": "White arka blossoms are offered to Śaṅkara and Gaṇapati."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-59",
+          "word": "करवीरः",
+          "iast": "karavīraḥ",
+          "rootOrStem": "करवीर",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · oleander plant and blossom (red",
+          "meaning": "oleander plant and blossom (red, yellow, or white), offered in pūjā",
+          "morphology": "करवीर + सु",
+          "relatedForms": [
+            "करवीरः",
+            "करवीरपत्रम्",
+            "करवीरपुष्पम्"
+          ],
+          "example": {
+            "sa": "उद्याने करवीरपुष्पाणि शोभन्ते।",
+            "iast": "udyāne karavīrapuṣpāṇi śobhante.",
+            "en": "Oleander blossoms shine brightly in the garden."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-60",
+          "word": "चम्पकः",
+          "iast": "campakaḥ",
+          "rootOrStem": "चम्पक",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · fragrant golden champak / magnolia tree and flower",
+          "meaning": "fragrant golden champak / magnolia tree and flower",
+          "morphology": "चम्पक + सु",
+          "relatedForms": [
+            "चम्पकः",
+            "चम्पकपुष्पम्"
+          ],
+          "example": {
+            "sa": "सुगन्धयुक्तं चम्पकपुष्पं देवाय अर्पय।",
+            "iast": "sugandhayuktaṃ campakapuṣpaṃ devāya arpaya.",
+            "en": "Offer the fragrant champaka blossom to the deity."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-61",
+          "word": "धत्तूरपुष्पम्",
+          "iast": "dhattūrapuṣpam",
+          "rootOrStem": "धत्तूरपुष्प",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · white or purple datura trumpet flower",
+          "meaning": "white or purple datura trumpet flower, offered in Śiva and Vināyaka pūjā",
+          "morphology": "धत्तूर + पुष्पम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "धत्तूरः",
+            "धत्तूरपुष्पम्",
+            "धत्तूरपत्रम्"
+          ],
+          "example": {
+            "sa": "शिवपूजने धत्तूरपुष्पं विशेषेण अर्प्यते।",
+            "iast": "śivapūjane dhattūrapuṣpaṃ viśeṣeṇa arpyate.",
+            "en": "The datura flower is especially offered in Śiva worship."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-62",
+          "word": "अर्कपुष्पम्",
+          "iast": "arkapuṣpam",
+          "rootOrStem": "अर्कपुष्प",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · crown-flower (Calotropis) blossom offered to Sūrya",
+          "meaning": "crown-flower (Calotropis) blossom offered to Sūrya, Śiva, and Gaṇapati",
+          "morphology": "अर्क + पुष्पम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "अर्कः",
+            "अर्कपुष्पम्",
+            "अर्कपत्रम्"
+          ],
+          "example": {
+            "sa": "आदित्याय अर्कपुष्पं समर्पयामि।",
+            "iast": "ādityāya arkapuṣpaṃ samarpayāmi.",
+            "en": "I offer the arka flower to the Sun-god."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-63",
+          "word": "द्रोणपुष्पम्",
+          "iast": "droṇapuṣpam",
+          "rootOrStem": "द्रोणपुष्प",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · thumbai / leucas flower (Leucas aspera)",
+          "meaning": "thumbai / leucas flower (Leucas aspera), sacred in Rudrābhiṣeka",
+          "morphology": "द्रोण + पुष्पम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "द्रोणः",
+            "द्रोणपुष्पम्"
+          ],
+          "example": {
+            "sa": "रुद्राभिषेके द्रोणपुष्पं समर्प्यते।",
+            "iast": "rudrābhiṣeke droṇapuṣpaṃ samarpyate.",
+            "en": "The droṇa flower is offered during Rudrābhiṣeka."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-64",
+          "word": "नागकेशरः",
+          "iast": "nāgakeśaraḥ",
+          "rootOrStem": "नागकेशर",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "पुंलिङ्गम्",
+          "analysis": "पुंलिङ्गम् · Ceylon ironwood tree and fragrant flower (Mesua ferrea)",
+          "meaning": "Ceylon ironwood tree and fragrant flower (Mesua ferrea)",
+          "morphology": "नाग + केशरः (कर्मधारयः)",
+          "relatedForms": [
+            "नागकेशरः",
+            "नागकेशरपुष्पम्"
+          ],
+          "example": {
+            "sa": "नागकेशरपुष्पाणि सुगन्धीनि भवन्ति।",
+            "iast": "nāgakeśarapuṣpāṇi sugandhīni bhavanti.",
+            "en": "Nāgakeśara blossoms are delightfully fragrant."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-65",
+          "word": "शेफालिका",
+          "iast": "śephālikā",
+          "rootOrStem": "शेफालिका",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · night-flowering coral jasmine (synonym of पारिजातः)",
+          "meaning": "night-flowering coral jasmine (synonym of पारिजातः)",
+          "morphology": "शेफालिका (स्त्री.)",
+          "relatedForms": [
+            "शेफालिका",
+            "पारिजातः"
+          ],
+          "example": {
+            "sa": "प्रभाते शेफालिकापुष्पाणि भूमौ पतन्ति।",
+            "iast": "prabhāte śephālikāpuṣpāṇi bhūmau patanti.",
+            "en": "At dawn the śephālikā blossoms fall to the ground."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-66",
+          "word": "शङ्खपुष्पी",
+          "iast": "śaṅkhapuṣpī",
+          "rootOrStem": "शङ्खपुष्पी",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · conch-shaped clitoria / morning-glory medicinal and sacred flower",
+          "meaning": "conch-shaped clitoria / morning-glory medicinal and sacred flower",
+          "morphology": "शङ्ख + पुष्प + ङीष्",
+          "relatedForms": [
+            "शङ्खपुष्पी",
+            "अपराजिता"
+          ],
+          "example": {
+            "sa": "शङ्खपुष्पी मेध्या पवित्रपुष्पिका च।",
+            "iast": "śaṅkhapuṣpī medhyā pavitrapuṣpikā ca.",
+            "en": "Śaṅkhapuṣpī is both a memory-tonic herb and a sacred flower."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-67",
+          "word": "अपराजिता",
+          "iast": "aparājitā",
+          "rootOrStem": "अपराजिता",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "स्त्रीलिङ्गम्",
+          "analysis": "स्त्रीलिङ्गम् · blue or white butterfly-pea flower (Clitoria ternatea)",
+          "meaning": "blue or white butterfly-pea flower (Clitoria ternatea), sacred to Devī and Śiva",
+          "morphology": "अ + पराजिता (नञ्-तत्पुरुषः)",
+          "relatedForms": [
+            "अपराजिता",
+            "गोकर्णी"
+          ],
+          "example": {
+            "sa": "नीलवर्णा अपराजिता देव्यै अर्प्यते।",
+            "iast": "nīlavarṇā aparājitā devyai arpyate.",
+            "en": "The blue aparājitā blossom is offered to the Goddess."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-68",
+          "word": "पुण्डरीकम्",
+          "iast": "puṇḍarīkam",
+          "rootOrStem": "पुण्डरीक",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · pure white lotus flower",
+          "meaning": "pure white lotus flower",
+          "morphology": "पुण्डरीक + सु",
+          "relatedForms": [
+            "पुण्डरीकम्",
+            "कमलम्",
+            "नीलोत्पलम्"
+          ],
+          "example": {
+            "sa": "पुण्डरीकमिव विशुद्धं हृदयं भवतु।",
+            "iast": "puṇḍarīkam iva viśuddhaṃ hṛdayaṃ bhavatu.",
+            "en": "May the heart be as pure as a white lotus."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-69",
+          "word": "नीलोत्पलम्",
+          "iast": "nīlotpalam",
+          "rootOrStem": "नीलोत्पल",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · blue water-lily / blue lotus",
+          "meaning": "blue water-lily / blue lotus",
+          "morphology": "नील + उत्पलम् (कर्मधारयः)",
+          "relatedForms": [
+            "उत्पलम्",
+            "नीलोत्पलम्",
+            "पुण्डरीकम्"
+          ],
+          "example": {
+            "sa": "सरोवरे नीलोत्पलानि शोभन्ते।",
+            "iast": "sarovare nīlotpalāni śobhante.",
+            "en": "Blue water-lilies adorn the lake."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
+        },
+        {
+          "id": "wb-trees_plants-70",
+          "word": "शमीपुष्पम्",
+          "iast": "śamīpuṣpam",
+          "rootOrStem": "शमीपुष्प",
+          "padavibhaga": "सुबन्त (Nominal)",
+          "genderOrClass": "नपुंसकलिङ्गम्",
+          "analysis": "नपुंसकलिङ्गम् · blossom of the sacred śamī tree",
+          "meaning": "blossom of the sacred śamī tree",
+          "morphology": "शमी + पुष्पम् (षष्ठी-तत्पुरुषः)",
+          "relatedForms": [
+            "शमी",
+            "शमीपत्रम्",
+            "शमीपुष्पम्"
+          ],
+          "example": {
+            "sa": "शमीपुष्पं पत्रं च देवाय समर्पयामि।",
+            "iast": "śamīpuṣpaṃ patraṃ ca devāya samarpayāmi.",
+            "en": "I offer both the śamī flower and leaf to the Lord."
+          },
+          "source": "Sacred Patra & Puṣpa · Everyday Flora"
         }
       ]
     },
